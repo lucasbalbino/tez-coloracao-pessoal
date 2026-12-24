@@ -1,4 +1,4 @@
-// Tez desktop — peças de layout repetidas nas telas largas.
+// Tez desktop - peças de layout repetidas nas telas largas.
 // Portado de "Tez Desktop.dc.html": a coluna de conteúdo tem largura máxima de
 // 1240px, os grids de produto são de 4 (ou 3) colunas e as telas de entrada
 // usam o painel escuro à esquerda com a marca.
@@ -26,7 +26,7 @@ export const gridProducts = (cols: 3 | 4): React.CSSProperties => ({
 export const stripe = (line: string, gap = 10) =>
   `repeating-linear-gradient(135deg, ${line} 0 1px, transparent 1px ${gap}px)`;
 
-/** Rótulo caps com tracking largo — o "eyebrow" que abre cada bloco. */
+/** Rótulo caps com tracking largo - o "eyebrow" que abre cada bloco. */
 export function Eyebrow({
   children,
   color,
@@ -47,7 +47,7 @@ export function Eyebrow({
   );
 }
 
-/** Título Bodoni itálico — o display do sistema. */
+/** Título Bodoni itálico - o display do sistema. */
 export function Display({
   children,
   font,

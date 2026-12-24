@@ -1,4 +1,4 @@
-// Tez — qual casca renderizar. Abaixo do breakpoint fica a coluna mobile;
+// Tez - qual casca renderizar. Abaixo do breakpoint fica a coluna mobile;
 // a partir dele entram os layouts desktop (telas divididas, grids largos).
 // O design desktop foi desenhado a 1440px e só respira a partir de ~1024px.
 import { useEffect, useState } from "react";

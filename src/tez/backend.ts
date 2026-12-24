@@ -1,4 +1,4 @@
-// Tez — conta e perfil no Supabase. É o único arquivo que fala com o backend.
+// Tez - conta e perfil no Supabase. É o único arquivo que fala com o backend.
 // A chave usada aqui é pública: quem protege os dados são as regras de acesso
 // em supabase/migrations.
 import type { SupabaseClient } from "@supabase/supabase-js";

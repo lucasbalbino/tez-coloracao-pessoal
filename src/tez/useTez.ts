@@ -1,17 +1,18 @@
-// Tez — estado e ações do app, compartilhados entre a casca mobile e a desktop.
+// Tez - estado e ações do app, compartilhados entre a casca mobile e a desktop.
 // Extraído de App.tsx para que as duas versões renderizem a partir da mesma
 // máquina de estados: só o layout muda com a viewport, nunca o comportamento.
 import { useEffect, useLayoutEffect, useState } from "react";
 import { PRODUCT_BY_ID, PRODUCTS } from "./catalog";
 import { preloadPhoto } from "./ProductPhoto";
 import { byScore } from "./search";
-import { POSTS, SEASON_BY_KEY, FONT_MONO } from "./data";
+import { SEASON_BY_KEY, FONT_MONO } from "./data";
+import { POSTS } from "./posts";
 import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "./logic";
 import { deleteAccount, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
 import { clearSaved, loadSaved, saveSaved, getNext, setNext } from "./storage";
 import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
 
-export type Screen = "onboarding" | "auth" | "pick" | "app" | "gate" | "privacy" | "notfound";
+export type Screen = "welcome" | "pick" | "app" | "gate" | "privacy" | "notfound";
 export type Tab = "home" | "search" | "curation" | "account";
 export type SearchMode = "texto" | "foto";
 
@@ -57,7 +58,7 @@ export interface EditDraft {
 }
 
 export const INITIAL: AppState = {
-  screen: "onboarding",
+  screen: "welcome",
   pendingSeason: null,
   season: null,
   entered: false,
@@ -106,7 +107,6 @@ export interface TezActions {
   openLatest: () => void;
   goSearchTab: () => void;
   logout: () => void;
-  goToLogin: () => void;
   loginGoogle: () => void;
   loginEmail: (email: string) => void;
   resetAuth: () => void;
@@ -126,7 +126,6 @@ export interface Tez {
   seasonLabel: string;
   logoSeason: string[] | null;
   actions: TezActions;
-  backToOnboarding: () => void;
   chooseSkip: () => void;
   pick: (k: string) => void;
   confirm: () => void;
@@ -139,11 +138,10 @@ const TAB_PATH: Record<Tab, string> = {
   account: PATHS.account,
 };
 
-/** Partes do estado que vêm da URL — nunca são gravadas com set(). */
+/** Partes do estado que vêm da URL - nunca são gravadas com set(). */
 function viewOf(r: Route): Partial<AppState> {
   switch (r.name) {
-    case "welcome": return { screen: "onboarding" };
-    case "auth": return { screen: "auth" };
+    case "welcome": return { screen: "welcome" };
     case "pick": return { screen: "pick" };
     case "notfound": return { screen: "notfound" };
     case "privacy": return { screen: "privacy" };
@@ -160,12 +158,12 @@ function viewOf(r: Route): Partial<AppState> {
 /** Endereços que não fazem sentido no estado atual levam a outro lugar. */
 function redirectOf(r: Route, s: AppState): string | null {
   if (s.account) {
-    if (r.name === "welcome" || r.name === "auth") return PATHS.home;
+    if (r.name === "welcome") return PATHS.home;
     if (r.name === "cartela" && !s.season) return PATHS.pick;
     return null;
   }
-  if (r.name === "account" && loginFailed && s.auth === "error") return PATHS.auth;
-  return s.accountState === "ready" && needsAccount(r) ? PATHS.auth : null;
+  if (r.name === "account" && loginFailed && s.auth === "error") return PATHS.welcome;
+  return s.accountState === "ready" && needsAccount(r) ? PATHS.welcome : null;
 }
 
 /** Sem a conta carregada nada do conteúdo aparece: a tela espera ou avisa. */
@@ -176,14 +174,14 @@ function isGated(r: Route, s: AppState): boolean {
 
 function titleOf(r: Route): string {
   const page: Partial<Record<Route["name"], string>> = {
-    auth: "Entrar", pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", curation: "Curadoria",
+    pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", curation: "Curadoria",
     account: "Conta", privacy: "Política de privacidade", notfound: "Página não encontrada",
   };
   const t =
     r.name === "product" ? PRODUCT_BY_ID[r.id].name
     : r.name === "post" ? POSTS.find((p) => p.id === r.id)!.title
     : page[r.name];
-  return t ? `${t} · Tez` : "Tez — Coloração Pessoal";
+  return t ? `${t} · Tez` : "Tez - Coloração Pessoal";
 }
 
 export function useTez(): Tez {
@@ -194,7 +192,8 @@ export function useTez(): Tez {
     return { ...INITIAL, ...saved, pendingSeason: saved.season };
   });
   const st: AppState = { ...local, ...viewOf(route), ...(isGated(route, local) ? { screen: "gate" } : {}) };
-  const redirect = redirectOf(route, st);
+  // /entrar é o endereço antigo do login: mostra a entrada e corrige a barra.
+  const redirect = redirectOf(route, st) ?? (route.name === "welcome" && url !== PATHS.welcome ? PATHS.welcome : null);
   const pushSeason = (a: Account, season: string) =>
     saveProfile(a.id, { season }).then(
       () => set({ seasonUnsaved: false }),
@@ -206,7 +205,7 @@ export function useTez(): Tez {
   useLayoutEffect(() => {
     if (!redirect) return;
     // Quem chegou por um link direto volta para ele depois de entrar.
-    if (redirect === PATHS.auth && !loginFailed) setNext(url);
+    if (needsAccount(route) && redirect === PATHS.welcome && !loginFailed) setNext(url);
     navigate(redirect, { replace: true });
   }, [redirect]);
 
@@ -256,12 +255,6 @@ export function useTez(): Tez {
   const seasonLabel = st.season ? SEASON_BY_KEY[st.season].label : "tez";
   const logoSeason = st.season ? T.swatches : null;
 
-  const backToOnboarding = () => goBack(PATHS.welcome);
-  const goToLogin = () => {
-    setNext(null);
-    set({ auth: "idle" });
-    navigate(PATHS.auth);
-  };
   const login = (request: () => Promise<void>, done: AppState["auth"]) => {
     set({ auth: "busy" });
     request().then(() => set({ auth: done }), () => set({ auth: "error" }));
@@ -357,12 +350,12 @@ export function useTez(): Tez {
     goToPick, openCartelaFn, closeCartela, setTab, setMode, doSearch, scan, clearSearch,
     openProductFn, closeProduct, openPostFn, closePost, toggleNotif, openLatest, goSearchTab, logout, onQuery,
     openEdit, setEdit, cancelEdit, saveEdit, dismissSaved,
-    goToLogin, loginGoogle, loginEmail, resetAuth, removeAccount, retrySeason,
+    loginGoogle, loginEmail, resetAuth, removeAccount, retrySeason,
   };
 
   return {
     st, set, T, fd: T.fontDisplay, fm: FONT_MONO, ct, resAcc, seasonLabel, logoSeason,
-    actions, backToOnboarding, chooseSkip, pick, confirm,
+    actions, chooseSkip, pick, confirm,
   };
 }
 
@@ -371,7 +364,7 @@ export function profileOf(st: AppState) {
   return { name: st.account?.name ?? "", email: st.account?.email ?? "" };
 }
 
-/** Validação do rascunho — devolve só os campos com problema. */
+/** Validação do rascunho - devolve só os campos com problema. */
 export function editErrors(d: EditDraft): { name?: string } {
   const name = d.name.trim();
   if (!name) return { name: "Diga como quer ser chamada." };

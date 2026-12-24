@@ -1,4 +1,4 @@
-// Tez — ProductCard, ported from ProductCard.dc.html.
+// Tez - ProductCard, ported from ProductCard.dc.html.
 import React from "react";
 import type { Product } from "./catalog";
 import type { CardTheme } from "./logic";

@@ -1,4 +1,4 @@
-// Tez — o miolo do login e da conta, igual no mobile e no desktop. Cada casca
+// Tez - o miolo do login e da conta, igual no mobile e no desktop. Cada casca
 // cuida só da moldura em volta.
 import React, { useState } from "react";
 import { FONT_MONO } from "./data";
@@ -60,7 +60,7 @@ export function LoginForm({ st, T, actions }: Part) {
         </form>
       )}
       <p style={{ ...text(T), fontSize: 12 }}>
-        Guardamos a sua cartela e os dados que o Google envia: nome, e-mail e link da foto. Você pode excluir a conta quando quiser. Veja a <PrivacyLink>política de privacidade</PrivacyLink>.
+        Guardamos a sua cartela e os dados que o Google envia: nome, e-mail e link da foto. Você pode pedir a exclusão da conta quando quiser. A política de privacidade fica na página Conta.
       </p>
     </div>
   );
@@ -82,14 +82,15 @@ export function Gate({ st, T }: Pick<Part, "st" | "T">) {
   );
 }
 
-/** Sair ou excluir a conta — esta pede confirmação. */
+/** Sair, ler a política ou excluir a conta (oculto em features.ts), que pede confirmação. */
 export function AccountExit({ st, T, actions }: Part) {
   const [asking, setAsking] = useState(false);
   if (!asking) {
     return (
-      <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8 }}>
         <Button variant="text" onClick={actions.logout}>sair da conta ↦</Button>
-        <Button variant="text" onClick={() => setAsking(true)}>excluir conta</Button>
+        {FEATURES.deleteAccount && <Button variant="text" onClick={() => setAsking(true)}>excluir conta</Button>}
+        <span style={{ ...text(T), fontSize: 12, padding: "0 8px" }}><PrivacyLink /></span>
       </div>
     );
   }

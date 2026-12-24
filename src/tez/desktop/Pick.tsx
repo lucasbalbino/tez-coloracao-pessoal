@@ -1,4 +1,4 @@
-// Tez desktop — escolha da cartela.
+// Tez desktop - escolha da cartela.
 // A roda ocupa a coluna esquerda inteira; a leitura da estação selecionada
 // abre na coluna direita, sem empurrar a roda para fora da tela.
 import React from "react";

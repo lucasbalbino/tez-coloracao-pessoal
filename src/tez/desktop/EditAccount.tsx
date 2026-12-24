@@ -1,4 +1,4 @@
-// Tez desktop — Editar dados. Um diálogo sobre a conta para mudar o nome.
+// Tez desktop - Editar dados. Um diálogo sobre a conta para mudar o nome.
 // O e-mail aparece travado (é a chave da conta) e os erros só surgem depois da
 // primeira tentativa de salvar. Esc e clique no fundo fecham sem salvar.
 import React from "react";

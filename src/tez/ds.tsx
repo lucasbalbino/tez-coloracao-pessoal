@@ -1,4 +1,4 @@
-// Tez — brand + core primitives, ported from the design-system bundle.
+// Tez - brand + core primitives, ported from the design-system bundle.
 // Logo (wordmark + fan), FanSymbol (fan alone), Button (the pill).
 import React from "react";
 

@@ -1,6 +1,6 @@
-// Tez — season icons, ported from the prototype's roundedStar/iconInner system.
+// Tez - season icons, ported from the prototype's roundedStar/iconInner system.
 // The SHAPE encodes the family (primavera 5-point, verao 12, outono 3,
-// inverno 6); the TREATMENT (mod) gives sub-season rhythm. Always monochrome —
+// inverno 6); the TREATMENT (mod) gives sub-season rhythm. Always monochrome -
 // color belongs to content, never the icon chrome.
 import React from "react";
 import { SEASON_BY_KEY, META, type FamilyKey } from "./data";

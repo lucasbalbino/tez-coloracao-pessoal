@@ -1,4 +1,4 @@
-// Tez — fotos dos produtos.
+// Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano: para avaliação, com acesso restrito. Divulgar o site
 // com elas depende da autorização da marca (ver "Antes de divulgar" no README).

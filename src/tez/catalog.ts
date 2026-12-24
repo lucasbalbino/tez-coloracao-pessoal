@@ -1,4 +1,4 @@
-// Tez — o catálogo. Uma linha de produtos por bloco; só dados, sem cálculo.
+// Tez - o catálogo. Uma linha de produtos por bloco; só dados, sem cálculo.
 //
 // Ficam de fora os tons de fantasia e de mistura, que não são de cartela nenhuma
 // (pretos, 322 Sapphire Green, 323 Imperial Blu).

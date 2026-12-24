@@ -1,4 +1,4 @@
-// Tez desktop — Conta. Cabeçalho com avatar e nome; abaixo, duas colunas:
+// Tez desktop - Conta. Cabeçalho com avatar e nome; abaixo, duas colunas:
 // cartela + dados pessoais à esquerda, notificações e suporte à direita.
 import React from "react";
 import { FONT_MONO } from "../data";

@@ -1,4 +1,4 @@
-// Tez — política de privacidade, igual no mobile e no desktop. O texto descreve
+// Tez - política de privacidade, igual no mobile e no desktop. O texto descreve
 // o que o código faz hoje: mudou o que é guardado ou quem recebe, muda aqui.
 import React from "react";
 import { FONT_MONO } from "./data";
@@ -23,7 +23,7 @@ const SECTIONS: Section[] = [
       "Para usar o Tez é preciso ter uma conta, criada com o login do Google.",
       "Guardamos o necessário para reconhecer você e lembrar da sua cartela.",
       "Não vendemos os seus dados, não mostramos anúncios e não usamos ferramentas de rastreamento.",
-      "Você pode excluir a sua conta quando quiser, na página Conta.",
+      "Você pode pedir a exclusão da sua conta quando quiser, pelo e-mail no fim desta página.",
     ],
   },
   {
@@ -44,7 +44,7 @@ const SECTIONS: Section[] = [
       ["Manter a sua conta", "Reconhecer você no login e mostrar a sua cartela em qualquer aparelho. Tratamos esses dados para prestar o serviço que você pediu ao criar a conta."],
       ["Manter o site seguro", "Identificar falhas e acessos indevidos. Tratamos esses dados com base no nosso interesse legítimo em proteger o serviço e quem o usa."],
     ],
-    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a entrada, o login e esta política abrem sem ela. A foto de perfil chega junto com o login, mas não é exibida no site nem usada para analisar as suas cores.",
+    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada e esta política abrem sem ela. A foto de perfil chega junto com o login, mas não é exibida no site nem usada para analisar as suas cores.",
   },
   {
     title: "quem mais recebe dados",
@@ -67,7 +67,7 @@ const SECTIONS: Section[] = [
   {
     title: "por quanto tempo",
     body: [
-      "Os dados da conta ficam guardados enquanto ela existir. Quando você exclui a conta, apagamos do nosso banco o nome, o e-mail, o link da foto e a cartela. Não dá para desfazer, e para voltar a usar o Tez será preciso criar outra conta.",
+      "Os dados da conta ficam guardados enquanto ela existir. Quando a conta é excluída, apagamos do nosso banco o nome, o e-mail, o link da foto e a cartela. Não dá para desfazer, e para voltar a usar o Tez será preciso criar outra conta.",
       "Os registros técnicos podem permanecer por mais algum tempo, conforme os prazos dos serviços citados acima.",
     ],
   },
@@ -80,7 +80,7 @@ const SECTIONS: Section[] = [
       "Pedir a exclusão dos seus dados ou se opor a um uso.",
       "Saber com quem os dados foram compartilhados.",
     ],
-    after: "O nome e a cartela podem ser alterados na página Conta, onde também dá para excluir a conta. Para o restante, escreva para nós. Se a resposta não resolver, você pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).",
+    after: "O nome e a cartela podem ser alterados no próprio site. Para excluir a conta e para o restante, escreva para nós. Se a resposta não resolver, você pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).",
   },
   {
     title: "crianças e adolescentes",
@@ -134,15 +134,7 @@ export function Privacy({ T, fd }: { T: Theme; fd: string }) {
   );
 }
 
-export function PrivacyLink({ children = "Política de privacidade" }: { children?: React.ReactNode }) {
-  return <a {...linkTo(PATHS.privacy)} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>{children}</a>;
-}
-
-/** Link discreto para a tela de entrada. */
-export function PrivacyFooter({ T }: { T: Theme }) {
-  return (
-    <div style={{ textAlign: "center", fontFamily: FONT_MONO, fontSize: 12, color: T.muted, padding: "8px 0" }}>
-      <PrivacyLink />
-    </div>
-  );
+/** Aparece só na página Conta. */
+export function PrivacyLink() {
+  return <a {...linkTo(PATHS.privacy)} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>Política de privacidade</a>;
 }

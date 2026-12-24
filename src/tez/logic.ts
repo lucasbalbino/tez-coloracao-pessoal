@@ -1,4 +1,4 @@
-// Tez — color, theme and scoring helpers, ported from Tez.dc.html.
+// Tez - color, theme and scoring helpers, ported from Tez.dc.html.
 import { INST, SEASON_BY_KEY, SEASONS, MAIN_LABEL, META, type Season } from "./data";
 import { LINE_DESC, type Product } from "./catalog";
 import { axesOf, gapsOf, scoreAxes, targetOf, type AxisKey } from "./color";
@@ -150,7 +150,7 @@ export function analyze(p: Product, season: string) {
   const above = c[worst] > targetOf(season)[worst];
   const prose =
     gaps[worst] < OFF
-      ? "Temperatura, profundidade e intensidade conversam com a sua cartela — a cor acende a pele em vez de apagá-la."
+      ? "Temperatura, profundidade e intensidade conversam com a sua cartela - a cor acende a pele em vez de apagá-la."
       : {
           temp: `A cor é mais ${above ? "quente" : "fria"} do que a sua cartela pede e tende a competir com a sua pele em vez de iluminá-la.`,
           light: `A cor é mais ${above ? "clara" : "escura"} do que a sua cartela pede e pode ${above ? "sumir no rosto" : "pesar no rosto"}.`,
@@ -208,6 +208,9 @@ export function ranking(p: Product): RankRow[] {
 
 /** Abaixo disto o veredito é "arriscado" ou pior: não se sugere. */
 export const USABLE = 55;
+
+/** A partir daqui o veredito é "ótimo" ou melhor. */
+export const GREAT = 70;
 
 /** Cartelas em que o tom funciona, mais a da própria pessoa. */
 export const compatible = (p: Product, season: string | null) =>

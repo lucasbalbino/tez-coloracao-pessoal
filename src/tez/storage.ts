@@ -1,4 +1,4 @@
-// Tez — o que fica guardado no navegador, além da sessão do login.
+// Tez - o que fica guardado no navegador, além da sessão do login.
 import { SEASON_BY_KEY } from "./data";
 
 const KEY = "tez:v1";

@@ -1,7 +1,8 @@
-// Tez desktop — a cartela da usuária. Texto editorial à esquerda, a paleta
-// numa ficha fixa à direita, com os quatro tons-chave e seus hexadecimais.
+// Tez desktop - a cartela da usuária. Texto editorial à esquerda, a paleta
+// numa ficha fixa à direita, com o nome e o hexadecimal dos quatro tons-chave.
 import React from "react";
-import { SEASON_BY_KEY, META, SEASON_INFO, FONT_MONO } from "../data";
+import { SEASON_BY_KEY, META, SEASON_INFO, SWATCH_NAME, FONT_EDITORIAL, FONT_MONO } from "../data";
+import { STORIES } from "../stories";
 import type { Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
 import type { AppState } from "../useTez";
@@ -24,7 +25,8 @@ export function CartelaView({
 }) {
   const s = SEASON_BY_KEY[st.season!];
   const meta = META[s.key];
-  const info = SEASON_INFO[s.key] || { desc: s.blurb, more: [] };
+  const info = SEASON_INFO[s.key];
+  const story = STORIES[s.key];
 
   return (
     <div style={CONTENT_WRAP}>
@@ -46,11 +48,19 @@ export function CartelaView({
           <div style={{ marginTop: 18 }}>
             <Pills items={[meta.t, meta.v, meta.i]} T={T} />
           </div>
-          <p style={{ fontFamily: FONT_MONO, fontSize: 16, lineHeight: 1.65, color: T.ink, margin: "22px 0 0", textWrap: "pretty" }}>
-            {info.desc}
+          <p style={{ fontFamily: FONT_EDITORIAL, fontStyle: "italic", fontSize: 34, lineHeight: 1.18, color: T.ink, margin: "28px 0 0", textWrap: "pretty" }}>
+            {story.lead}
           </p>
-          <div style={{ marginTop: 14 }}>
-            {info.more.map((para) => (
+          {story.paras.map((para) => (
+            <p key={para} style={{ fontFamily: FONT_MONO, fontSize: 16, lineHeight: 1.7, color: T.ink, margin: "18px 0 0", textWrap: "pretty" }}>
+              {para}
+            </p>
+          ))}
+          <div style={{ marginTop: 32, paddingTop: 24, borderTop: `1px solid ${T.line}` }}>
+            <Eyebrow color={T.muted} size={9} track=".14em" style={{ marginBottom: 12 }}>
+              COMO USAR AS SUAS CORES
+            </Eyebrow>
+            {[info.desc, ...info.more].map((para) => (
               <p key={para} style={{ fontFamily: FONT_MONO, fontSize: 14, lineHeight: 1.6, color: T.muted, margin: "0 0 12px", textWrap: "pretty" }}>
                 {para}
               </p>
@@ -97,9 +107,10 @@ export function CartelaView({
           </div>
           <div style={{ display: "flex", marginTop: 10 }}>
             {s.swatches.map((c) => (
-              <span key={c} style={{ flex: 1, fontFamily: FONT_MONO, fontSize: 10, letterSpacing: ".04em", color: T.muted, textAlign: "center" }}>
-                {c.toUpperCase()}
-              </span>
+              <div key={c} style={{ flex: 1, minWidth: 0, padding: "0 4px", fontFamily: FONT_MONO, textAlign: "center" }}>
+                <div style={{ fontSize: 13, lineHeight: 1.25, color: T.ink, textWrap: "balance" }}>{SWATCH_NAME[c]}</div>
+                <div style={{ fontSize: 10, letterSpacing: ".04em", color: T.muted, marginTop: 4 }}>{c.toUpperCase()}</div>
+              </div>
             ))}
           </div>
         </div>

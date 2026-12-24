@@ -1,11 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import { PRODUCTS, PRODUCT_BY_ID } from "./catalog";
-import { POSTS, SEASONS } from "./data";
-import { contrast, makeTheme, mix, ranking, scoreOf } from "./logic";
+import { SEASONS, SWATCH_NAME } from "./data";
+import { STORIES } from "./stories";
+import { contrast, makeTheme, mix, ranking, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
+import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { searchProducts, similarTo } from "./search";
+import { editionProducts, ofLine, searchProducts, similarTo } from "./search";
 import { parseSaved } from "./storage";
 
 test("catálogo sem códigos repetidos e com cores válidas", () => {
@@ -27,8 +30,8 @@ test("rotas desconhecidas viram notfound", () => {
   assert.deepEqual(parseRoute(PATHS.search("rosa & frio")), { name: "search", q: "rosa & frio" });
 });
 
-test("só a entrada, o login e a política abrem sem conta", () => {
-  for (const u of [PATHS.welcome, PATHS.auth, PATHS.privacy]) assert.equal(needsAccount(parseRoute(u)), false, u);
+test("só a entrada e a política abrem sem conta", () => {
+  for (const u of [PATHS.welcome, "/entrar", PATHS.privacy]) assert.equal(needsAccount(parseRoute(u)), false, u);
   for (const u of [PATHS.home, PATHS.pick, PATHS.cartela, PATHS.search("batom"), PATHS.curation, PATHS.account, PATHS.product(PRODUCTS[0].id), PATHS.post(POSTS[0].id)])
     assert.equal(needsAccount(parseRoute(u)), true, u);
 });
@@ -39,6 +42,22 @@ test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317"]);
   assert.deepEqual(searchProducts("ruby woo mac"), []);
   assert.deepEqual(searchProducts("  "), []);
+});
+
+test("clicar na marca ou na linha acha todos os produtos dela", () => {
+  for (const field of ["brand", "line"] as const)
+    for (const term of new Set(PRODUCTS.map((p) => p[field]))) {
+      const route = parseRoute(PATHS.search(term));
+      assert.ok(route.name === "search");
+      assert.deepEqual(searchProducts(route.q), PRODUCTS.filter((p) => p[field] === term), term);
+    }
+});
+
+test("toda cartela tem história e um nome diferente para cada tom", () => {
+  assert.deepEqual(Object.keys(STORIES).sort(), SEASONS.map((s) => s.key).sort());
+  const hexes = [...new Set(SEASONS.flatMap((s) => s.swatches))];
+  for (const c of hexes) assert.ok(SWATCH_NAME[c], c);
+  assert.equal(new Set(hexes.map((c) => SWATCH_NAME[c])).size, hexes.length);
 });
 
 test("parecidos não incluem o próprio produto", () => {
@@ -65,15 +84,43 @@ test("a nota respeita temperatura e intensidade", () => {
   assert.ok(score("05", "ver-cla") > 85 && score("05", "out-pur") < 40, "malva frio não é de outono quente");
 });
 
-test("o que as edições afirmam bate com a nota", () => {
-  const best = (code: string) => ranking(PRODUCT_BY_ID[`kiko-lmv-${code}`])[0].key;
-  assert.deepEqual(["01", "04", "05"].map(best), ["pri-cla", "out-sua", "ver-cla"]);
-  assert.deepEqual(["10", "11", "12"].map(best), ["pri-bri", "pri-bri", "pri-bri"]);
-  for (const c of ["14", "15"]) assert.ok(best(c).startsWith("inv"), c);
-  const deep = PRODUCTS.filter((p) => p.id.startsWith("kiko-lmv")).sort((a, b) => scoreOf(b, "out-pro") - scoreOf(a, "out-pro"))[0];
-  assert.equal(deep.id, "kiko-lmv-16");
-  assert.ok(PRODUCTS.some((p) => p.id.startsWith("kiko-vp") && scoreOf(p, "out-pro") >= 85));
-  for (const post of POSTS) for (const id of post.pids) assert.ok(PRODUCT_BY_ID[id], id);
+test("cada linha do catálogo tem uma edição completa, com capa e nota para toda cartela", () => {
+  assert.deepEqual(new Set(POSTS.map((p) => p.lineName)), new Set(PRODUCTS.map((p) => p.line)));
+  for (const post of POSTS) {
+    assert.ok(ofLine(post.line).every((p) => p.line === post.lineName) && ofLine(post.line).length, post.id);
+    assert.deepEqual(Object.keys(post.notes).sort(), SEASONS.map((s) => s.key).sort(), post.id);
+    for (const w of [800, 1600]) assert.ok(existsSync(new URL(`../../public/curadoria/${post.cover.file}-${w}.webp`, import.meta.url)), post.id);
+  }
+});
+
+test("os tons que as notas indicam ou desaconselham batem com a nota", () => {
+  for (const post of POSTS)
+    for (const [season, note] of Object.entries(post.notes)) {
+      assert.ok(!/[{}]/.test(parseNote(note).map((x) => ("text" in x ? x.text : "")).join("")), `${post.id} ${season}`);
+      for (const part of parseNote(note)) {
+        if ("text" in part) continue;
+        const p = PRODUCT_BY_ID[`${post.line}-${part.code}`];
+        assert.ok(p, `${post.id} ${season} ${part.code}`);
+        const score = scoreOf(p, season);
+        assert.equal(score < USABLE, part.avoid, `${post.id} ${season}: ${p.name} tem nota ${score}`);
+      }
+    }
+});
+
+test("os produtos da edição servem à cartela; sem cartela, são um sorteio da linha", () => {
+  for (const post of POSTS) {
+    for (const s of SEASONS) {
+      const { list, other } = editionProducts(post.line, s.key, 6);
+      assert.ok(list.length > 0 && list.length <= 6, `${post.id} ${s.key}`);
+      for (const p of list) {
+        assert.ok(scoreOf(p, s.key) >= USABLE, `${post.id} ${s.key} ${p.name}`);
+        assert.equal(p.line !== post.lineName, other);
+      }
+    }
+    const { list } = editionProducts(post.line, null, 6);
+    assert.equal(new Set(list.map((p) => p.id)).size, 6);
+    assert.ok(list.every((p) => p.line === post.lineName));
+  }
 });
 
 test("cada foto é de um produto do catálogo, por https, sem repetição", () => {

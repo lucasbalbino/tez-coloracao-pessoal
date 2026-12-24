@@ -1,4 +1,4 @@
-// Tez desktop — Busca. O cabeçalho editorial e o campo ficam numa coluna
+// Tez desktop - Busca. O cabeçalho editorial e o campo ficam numa coluna
 // estreita; os resultados se abrem em grade de quatro colunas abaixo.
 import React from "react";
 import { FONT_MONO } from "../data";
@@ -96,7 +96,7 @@ export function Search({
           combina comigo?
         </Display>
         <div style={{ fontFamily: FONT_MONO, fontSize: 14.5, lineHeight: 1.5, color: T.muted, marginTop: 14, maxWidth: "52ch", textWrap: "pretty" }}>
-          {FEATURES.barcode ? "Escaneie o código de barras ou digite" : "Digite"} a marca, a linha ou o produto — o score com a sua paleta aparece na
+          {FEATURES.barcode ? "Escaneie o código de barras ou digite" : "Digite"} a marca, a linha ou o produto - o score com a sua paleta aparece na
           hora.
         </div>
 

@@ -1,8 +1,8 @@
-// Tez desktop — a casca larga. Mesma máquina de estados do mobile (useTez),
+// Tez desktop - a casca larga. Mesma máquina de estados do mobile (useTez),
 // outro layout: telas divididas na entrada e navegação no topo dentro do app.
 import React from "react";
 import type { Tez } from "../useTez";
-import { Onboarding, Auth } from "./Splash";
+import { Welcome } from "./Splash";
 import { Pick } from "./Pick";
 import { Nav } from "./Nav";
 import { Home } from "./Home";
@@ -13,30 +13,16 @@ import { CartelaView } from "./CartelaView";
 import { Account } from "./Account";
 import { Gate, SeasonSaveError } from "../AccountParts";
 import { Privacy } from "../Privacy";
-import { FooterNote, NotFound } from "../Notice";
+import { NotFound } from "../Notice";
 
 export function Desktop(tez: Tez) {
   const { st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
   const root: React.CSSProperties = { minHeight: "100vh", background: T.bg, color: T.ink, fontFamily: fm };
 
-  if (st.screen === "onboarding") {
+  if (st.screen === "welcome") {
     return (
       <div style={root}>
-        <Onboarding T={T} fd={fd} onLogin={actions.goToLogin} />
-      </div>
-    );
-  }
-
-  if (st.screen === "auth") {
-    return (
-      <div style={root}>
-        <Auth
-          st={st}
-          T={T}
-          fd={fd}
-          onBack={tez.backToOnboarding}
-          actions={actions}
-        />
+        <Welcome st={st} T={T} fd={fd} actions={actions} />
       </div>
     );
   }
@@ -88,7 +74,6 @@ export function Desktop(tez: Tez) {
       <main style={{ flex: 1, minWidth: 0 }}>
         <Content {...tez} />
       </main>
-      <FooterNote T={T} />
     </div>
   );
 }
@@ -149,6 +134,7 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
           ct={ct}
           onOpenPost={actions.openPostFn}
           onClosePost={actions.closePost}
+          onGoToPick={actions.goToPick}
           onOpenProduct={actions.openProductFn}
         />
       );

@@ -1,12 +1,12 @@
-// Tez — Coloração Pessoal. React port of the Claude Design prototype (Tez.dc.html).
+// Tez - Coloração Pessoal. React port of the Claude Design prototype (Tez.dc.html).
 // A calm, editorial personal-color app: onboarding → auth → season wheel → app
 // (home / search / curation / account) with product compatibility scoring.
 import React from "react";
 import {
   SEASON_BY_KEY,
-  POSTS,
   SEASON_INFO,
   META,
+  SWATCH_NAME,
   FONT_MONO,
   FONT_EDITORIAL,
 } from "./tez/data";
@@ -17,12 +17,16 @@ import { IconEl, SeasonIconEl } from "./tez/icons";
 import { Wheel } from "./tez/Wheel";
 import { ProductCard } from "./tez/ProductCard";
 import { ProductPhoto } from "./tez/ProductPhoto";
+import { SearchLink } from "./tez/SearchLink";
+import { STORIES } from "./tez/stories";
 import { AppShell } from "./tez/Shell";
+import { Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edition";
+import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
 import { byScore, searchProducts, similarTo, suggestions } from "./tez/search";
-import { Privacy, PrivacyFooter } from "./tez/Privacy";
-import { FooterNote, NoResults, NotFound } from "./tez/Notice";
+import { Privacy } from "./tez/Privacy";
+import { NoResults, NotFound } from "./tez/Notice";
 import { AccountExit, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
 import { useTez, profileOf, editErrors, NOTIF_DEFS, SUPPORT_ROWS } from "./tez/useTez";
 import { useIsDesktop } from "./tez/useIsDesktop";
@@ -53,10 +57,7 @@ export default function App() {
   return (
     <AppShell bg={T.bg}>
       <div style={screenStyle}>
-        {st.screen === "onboarding" && <Onboarding T={T} fm={fm} onLogin={actions.goToLogin} />}
-        {st.screen === "auth" && (
-          <Auth st={st} T={T} fd={fd} fm={fm} onBack={tez.backToOnboarding} actions={actions} />
-        )}
+        {st.screen === "welcome" && <Welcome st={st} T={T} fm={fm} actions={actions} />}
         {st.screen === "pick" && <Pick st={st} T={T} fd={fd} fm={fm} onPick={tez.pick} onSkip={tez.chooseSkip} onConfirm={tez.confirm} />}
         {st.screen === "notfound" && <NotFound T={T} fd={fd} />}
         {st.screen === "gate" && <Gate st={st} T={T} />}
@@ -79,43 +80,22 @@ export default function App() {
   );
 }
 
-// ── Onboarding ─────────────────────────────────────────────────────────────────
-function Onboarding({ T, fm, onLogin }: { T: Theme; fm: string; onLogin: () => void }) {
+// ── Entrada (apresentação + login) ──────────────────────────────────────────────
+function Welcome({ st, T, fm, actions }: any) {
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: 14, minHeight: 0 }}>
       <div style={{ flex: 1, border: `1px solid ${T.line}`, background: T.surface, borderRadius: 4, boxShadow: "0 1px 3px rgba(0,0,0,.08)", display: "flex", flexDirection: "column", padding: "22px 18px 18px", minHeight: 0, overflow: "auto" }}>
-        <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center" }}>
+        <div style={{ flex: "1 0 auto", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center" }}>
           <Logo size={118} />
           <div style={{ fontFamily: fm, fontSize: 11, letterSpacing: ".36em", marginTop: 18 }}>COLORAÇÃO PESSOAL</div>
           <div style={{ width: 42, height: 1, background: T.ink, marginTop: 22 }} />
           <p style={{ fontFamily: fm, fontSize: 13.5, lineHeight: 1.5, color: T.muted, maxWidth: "32ch", margin: "22px auto 0", textWrap: "pretty" }}>
-            O Tez mostra a maquiagem que combina com você. Escolha a sua cartela de coloração pessoal e receba recomendações feitas para as suas cores.
+            O Tez mostra a maquiagem que combina com você. Entre ou crie a sua conta para escolher a sua cartela e receber recomendações feitas para as suas cores.
           </p>
         </div>
-        <div style={{ marginTop: 18, display: "flex", flexDirection: "column", gap: 10 }}>
-          <Button variant="emphasis" full onClick={onLogin}>entrar ou criar conta →</Button>
-          <PrivacyFooter T={T} />
+        <div style={{ marginTop: 26 }}>
+          <LoginForm st={st} T={T} actions={actions} />
         </div>
-      </div>
-    </div>
-  );
-}
-
-// ── Auth ───────────────────────────────────────────────────────────────────────
-function Auth({ st, T, fd, fm, onBack, actions }: any) {
-  return (
-    <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: 14, minHeight: 0 }}>
-      <div style={{ flex: 1, border: `1px solid ${T.line}`, background: T.surface, borderRadius: 4, boxShadow: "0 1px 3px rgba(0,0,0,.08)", display: "flex", flexDirection: "column", padding: "20px 18px 18px", minHeight: 0, overflow: "auto" }}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <span onClick={onBack} style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".14em", color: T.muted, cursor: "pointer" }}>← VOLTAR</span>
-          <Logo size={30} />
-        </div>
-        <div style={{ marginTop: 24 }}>
-          <div style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".2em", color: T.muted }}>SUA CONTA</div>
-          <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 34, lineHeight: 1, letterSpacing: "-.02em", marginTop: 9, textWrap: "pretty" }}>entre ou crie a sua conta</div>
-          <p style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.5, color: T.muted, margin: "10px 0 26px", maxWidth: "34ch", textWrap: "pretty" }}>Para usar o Tez é preciso ter uma conta. Ela guarda a sua cartela em qualquer aparelho.</p>
-        </div>
-        <LoginForm st={st} T={T} actions={actions} />
       </div>
     </div>
   );
@@ -216,7 +196,6 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
       {/* A key devolve a rolagem ao topo quando a tela muda. */}
       <div key={[st.tab, st.openProduct, st.openPost, st.openCartela].join()} style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
         {body}
-        <FooterNote T={T} />
       </div>
 
       <BottomNav tab={st.tab} T={T} fm={fm} />
@@ -276,22 +255,20 @@ function Home({ st, T, fd, fm, actions }: any) {
       )}
       <div onClick={actions.goSearchTab} style={{ margin: "22px 16px 0", border: `1px solid ${T.line}`, padding: 16, cursor: "pointer" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
-          <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".16em", color: T.muted }}>01 — BUSCA</span>
+          <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".16em", color: T.muted }}>01 - BUSCA</span>
           <span style={{ fontFamily: fm, fontSize: 14, color: T.accent }}>↗</span>
         </div>
         <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 23, marginTop: 8, lineHeight: 1 }}>busque um produto</div>
-        <div style={{ fontFamily: fm, fontSize: 12, color: T.muted, marginTop: 6 }}>{FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} — receba o score com a sua paleta.</div>
+        <div style={{ fontFamily: fm, fontSize: 12, color: T.muted, marginTop: 6 }}>{FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} - receba o score com a sua paleta.</div>
         <div style={{ marginTop: 13, border: `1px solid ${T.line}`, padding: "11px 12px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <span style={{ fontFamily: fm, fontSize: 12.5, color: T.muted }}>marca, linha ou produto…</span>
           <span style={{ fontFamily: fm, fontSize: 11, color: T.accent }}>buscar</span>
         </div>
       </div>
       <div onClick={actions.openLatest} style={{ margin: "14px 16px 24px", border: `1px solid ${T.line}`, cursor: "pointer" }}>
-        <div style={{ aspectRatio: "16 / 9", backgroundColor: T.surface, backgroundImage: stripe(T.line), display: "flex", alignItems: "center", justifyContent: "center", borderBottom: `1px solid ${T.line}` }}>
-          <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.muted, background: T.surface, padding: "4px 8px" }}>CAPA · {latest.title}</span>
-        </div>
+        <Cover post={latest} T={T} ratio="16 / 9" sizes="100vw" style={{ borderBottom: `1px solid ${T.line}` }} />
         <div style={{ padding: "14px 14px 15px" }}>
-          <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.accent }}>02 — CURADORIA · {latest.kind} · {latest.date}</div>
+          <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.accent }}>02 - CURADORIA · {postMeta(latest)}</div>
           <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 22, marginTop: 7, lineHeight: 1.02 }}>{latest.title}</div>
           <div style={{ fontFamily: fm, fontSize: 12, color: T.muted, marginTop: 6, lineHeight: 1.4 }}>{latest.dek}</div>
           <div style={{ fontFamily: fm, fontSize: 11, color: T.accent, marginTop: 11 }}>ler edição →</div>
@@ -328,7 +305,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
     <div style={{ padding: "24px 16px 24px" }}>
       <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".16em", color: T.muted }}>BUSCA DE PRODUTOS</div>
       <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 44, lineHeight: 0.94, marginTop: 8, letterSpacing: "-.02em" }}>combina<br />comigo?</div>
-      <div style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.45, color: T.muted, marginTop: 11, maxWidth: "32ch" }}>{FEATURES.barcode ? "Escaneie o código de barras ou digite" : "Digite"} a marca, a linha ou o produto — o score com a sua paleta aparece na hora.</div>
+      <div style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.45, color: T.muted, marginTop: 11, maxWidth: "32ch" }}>{FEATURES.barcode ? "Escaneie o código de barras ou digite" : "Digite"} a marca, a linha ou o produto - o score com a sua paleta aparece na hora.</div>
 
       {noSeason && (
         <div onClick={actions.goToPick} style={{ marginTop: 16, border: `1px solid ${T.line}`, padding: "13px 14px", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
@@ -404,32 +381,22 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
 
 // ── Curation ────────────────────────────────────────────────────────────────────
 function Curation({ st, T, fd, fm, ct, actions }: any) {
-  const noSeason = !st.season;
   if (st.openPost) {
     const po = POSTS.find((x) => x.id === st.openPost)!;
-    const paras = po.body;
-    const cards = po.pids.map((id) => PRODUCT_BY_ID[id]);
     return (
       <div>
         <div style={{ padding: "12px 16px", borderBottom: `1px solid ${T.line}` }}>
           <span onClick={actions.closePost} style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".12em", color: T.muted, cursor: "pointer" }}>← TODAS AS EDIÇÕES</span>
         </div>
-        <div style={{ aspectRatio: "16 / 10", backgroundColor: T.surface, backgroundImage: stripe(T.line), display: "flex", alignItems: "center", justifyContent: "center", borderBottom: `1px solid ${T.line}` }}>
-          <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.muted, background: T.surface, padding: "5px 9px" }}>CAPA DA EDIÇÃO</span>
-        </div>
+        <Cover post={po} T={T} ratio="16 / 10" sizes="100vw" credit style={{ borderBottom: `1px solid ${T.line}` }} />
         <div style={{ padding: "20px 16px 26px" }}>
-          <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.accent }}>{po.kind} · {po.date} · {po.read}</div>
-          <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 36, lineHeight: 1, marginTop: 9, letterSpacing: "-.02em", textWrap: "pretty" }}>{po.title}</div>
+          <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.accent }}>{postMeta(po)}</div>
+          <h1 style={{ fontFamily: fd, fontStyle: "italic", fontWeight: "inherit", fontSize: 36, lineHeight: 1, margin: "9px 0 0", letterSpacing: "-.02em", textWrap: "pretty" }}>{po.title}</h1>
           <div style={{ fontFamily: FONT_EDITORIAL, fontSize: 21, fontStyle: "italic", color: T.muted, marginTop: 12, lineHeight: 1.35 }}>{po.dek}</div>
           <div style={{ height: 1, background: T.ink, margin: "18px 0" }} />
-          {paras.map((para, i) => <p key={i} style={{ fontFamily: fm, fontSize: 13.5, lineHeight: 1.62, color: T.ink, margin: "0 0 14px" }}>{para}</p>)}
-          <div style={{ display: "flex", alignItems: "center", gap: 10, margin: "22px 0 12px" }}>
-            <span style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, whiteSpace: "nowrap" }}>PRODUTOS DESTA EDIÇÃO</span>
-            <span style={{ flex: 1, height: 1, background: T.line }} />
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-            {cards.map((c) => <ProductCard key={c.id} product={c} score={scoreOf(c, st.season)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(c.id)} />)}
-          </div>
+          <EditionBody post={po} T={T} />
+          <EditionForSeason post={po} season={st.season} T={T} onGoToPick={actions.goToPick} />
+          <EditionProducts post={po} season={st.season} T={T} ct={ct} onGoToPick={actions.goToPick} onOpenProduct={actions.openProductFn} />
         </div>
       </div>
     );
@@ -441,9 +408,9 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
       <div style={{ marginTop: 14, borderTop: `1px solid ${T.line}` }}>
         {POSTS.map((p) => (
           <div key={p.id} onClick={() => actions.openPostFn(p.id)} style={{ display: "flex", gap: 15, padding: "18px 0", borderBottom: `1px solid ${T.line}`, cursor: "pointer" }}>
-            <div style={{ width: 104, height: 104, flexShrink: 0, backgroundColor: T.surface, backgroundImage: stripe(T.line, 8), border: `1px solid ${T.line}` }} />
+            <Cover post={p} T={T} ratio="1 / 1" sizes="185px" style={{ width: 104, height: 104, flexShrink: 0, border: `1px solid ${T.line}` }} />
             <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".12em", color: T.accent }}>{p.kind} · {p.date} · {p.read}</div>
+              <div style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".12em", color: T.accent }}>{postMeta(p)}</div>
               <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 23, lineHeight: 1.02, marginTop: 6, textWrap: "pretty" }}>{p.title}</div>
               <div style={{ fontFamily: fm, fontSize: 12.5, color: T.muted, marginTop: 6, lineHeight: 1.4 }}>{p.dek}</div>
             </div>
@@ -480,7 +447,8 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           <div style={{ flex: 1, minWidth: 0 }}>
             <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".12em", textTransform: "uppercase", color: T.muted }}>{p.brand} · {p.line}</div>
             <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 28, lineHeight: 1, marginTop: 5, letterSpacing: "-.01em", textWrap: "pretty" }}>{p.name}</div>
-            <div style={{ fontFamily: fm, fontSize: 10, color: T.muted, marginTop: 5 }}>{(p.shade || "").toUpperCase()}</div>
+            <div style={{ fontFamily: fm, fontSize: 12.5, color: T.ink, marginTop: 7 }}>{p.color}</div>
+            <div style={{ fontFamily: fm, fontSize: 10, color: T.muted, marginTop: 2 }}>{p.shade.toUpperCase()}</div>
           </div>
         </div>
 
@@ -490,14 +458,14 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
             <div style={{ display: "flex", gap: 11 }}>
               <span style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".12em", color: T.muted, width: 46, flexShrink: 0, paddingTop: 2 }}>MARCA</span>
               <div style={{ flex: 1, minWidth: 0 }}>
-                <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 16, lineHeight: 1.05 }}>{p.brand}</div>
+                <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 16, lineHeight: 1.05 }}><SearchLink term={p.brand} /></div>
                 <div style={{ fontFamily: fm, fontSize: 12, lineHeight: 1.45, color: T.muted, marginTop: 3 }}>{BRAND_INFO[p.brand] || ""}</div>
               </div>
             </div>
             <div style={{ display: "flex", gap: 11 }}>
               <span style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".12em", color: T.muted, width: 46, flexShrink: 0, paddingTop: 2 }}>LINHA</span>
               <div style={{ flex: 1, minWidth: 0, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
-                <span style={{ fontFamily: fd, fontStyle: "italic", fontSize: 16, lineHeight: 1.05 }}>{p.line}</span>
+                <span style={{ fontFamily: fd, fontStyle: "italic", fontSize: 16, lineHeight: 1.05 }}><SearchLink term={p.line} /></span>
                 <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".1em", color: T.muted, textAlign: "right" }}>{p.category}</span>
               </div>
             </div>
@@ -567,7 +535,8 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
 function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, headerIcon }: any) {
   const s = SEASON_BY_KEY[st.season];
   const m = META[st.season];
-  const info = SEASON_INFO[st.season] || { desc: "", more: [] };
+  const info = SEASON_INFO[st.season];
+  const story = STORIES[st.season];
   const pillStyle: React.CSSProperties = { fontFamily: fm, fontSize: 9.5, letterSpacing: ".08em", textTransform: "uppercase", color: T.muted, border: `1px solid ${T.line}`, padding: "5px 9px" };
   return (
     <div>
@@ -583,8 +552,11 @@ function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, headerIcon }:
         <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 15 }}>
           {[m.t, m.v, m.i].map((pl, i) => <span key={i} style={pillStyle}>{pl}</span>)}
         </div>
-        <p style={{ fontFamily: fm, fontSize: 14, lineHeight: 1.6, color: T.ink, margin: "16px 0 0", textWrap: "pretty" }}>{info.desc}</p>
-        <div style={{ marginTop: 12 }}>
+        <p style={{ fontFamily: FONT_EDITORIAL, fontStyle: "italic", fontSize: 25, lineHeight: 1.2, color: T.ink, margin: "20px 0 0", textWrap: "pretty" }}>{story.lead}</p>
+        {story.paras.map((para) => <p key={para} style={{ fontFamily: fm, fontSize: 14, lineHeight: 1.65, color: T.ink, margin: "14px 0 0", textWrap: "pretty" }}>{para}</p>)}
+        <div style={{ marginTop: 24, paddingTop: 20, borderTop: `1px solid ${T.line}` }}>
+          <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.muted, marginBottom: 10 }}>COMO USAR AS SUAS CORES</div>
+          <p style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.55, color: T.muted, margin: "0 0 10px" }}>{info.desc}</p>
           {info.more.map((para, i) => <p key={i} style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.55, color: T.muted, margin: "0 0 10px" }}>{para}</p>)}
         </div>
         <div style={{ marginTop: 24, paddingTop: 20, borderTop: `1px solid ${T.line}` }}>
@@ -595,8 +567,13 @@ function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, headerIcon }:
           <div style={{ display: "flex", height: 64, border: `1px solid ${T.line}`, marginTop: 11 }}>
             {s.swatches.map((c: string, i: number) => <span key={i} style={{ background: c, flex: 1, height: "100%" }} />)}
           </div>
-          <div style={{ display: "flex", marginTop: 8 }}>
-            {s.swatches.map((c: string, i: number) => <span key={i} style={{ flex: 1, fontFamily: fm, fontSize: 9, letterSpacing: ".04em", color: T.muted, textAlign: "center" }}>{c.toUpperCase()}</span>)}
+          <div style={{ display: "flex", marginTop: 9 }}>
+            {s.swatches.map((c) => (
+              <div key={c} style={{ flex: 1, minWidth: 0, padding: "0 3px", fontFamily: fm, textAlign: "center" }}>
+                <div style={{ fontSize: 12, lineHeight: 1.25, color: T.ink, textWrap: "balance" }}>{SWATCH_NAME[c]}</div>
+                <div style={{ fontSize: 9, letterSpacing: ".04em", color: T.muted, marginTop: 3 }}>{c.toUpperCase()}</div>
+              </div>
+            ))}
           </div>
         </div>
         <div style={{ marginTop: 34, textAlign: "center" }}>

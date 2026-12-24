@@ -1,4 +1,4 @@
-// Tez desktop — análise de um produto.
+// Tez desktop - análise de um produto.
 // Duas colunas: a ficha editorial à esquerda, a leitura de compatibilidade
 // numa coluna fixa (sticky) à direita, que acompanha a rolagem da ficha.
 import React from "react";
@@ -8,6 +8,7 @@ import { analyze, compatible, describe, scoreOf, type CardTheme, type Theme } fr
 import { IconEl, SeasonIconEl } from "../icons";
 import { ProductCard } from "../ProductCard";
 import { ProductPhoto } from "../ProductPhoto";
+import { SearchLink } from "../SearchLink";
 import { similarTo } from "../search";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, gridProducts, stripe } from "./parts";
@@ -97,8 +98,9 @@ export function ProductDetail({
               <Display font={fd} size={38} style={{ marginTop: 6, letterSpacing: "-.01em" }}>
                 {p.name}
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 11, color: T.muted, marginTop: 6 }}>
-                {(p.shade || "").toUpperCase()}
+              <div style={{ fontFamily: FONT_MONO, fontSize: 14, color: T.ink, marginTop: 8 }}>{p.color}</div>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 11, color: T.muted, marginTop: 3 }}>
+                {p.shade.toUpperCase()}
               </div>
             </div>
           </div>
@@ -110,7 +112,7 @@ export function ProductDetail({
           <div style={{ marginTop: 22, borderTop: `1px solid ${T.line}`, paddingTop: 18, display: "flex", flexDirection: "column", gap: 16 }}>
             <MetaRow label="MARCA" T={T}>
               <Display font={fd} size={19} style={{ lineHeight: 1.05, letterSpacing: "normal" }}>
-                {p.brand}
+                <SearchLink term={p.brand} />
               </Display>
               <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: T.muted, marginTop: 4 }}>
                 {BRAND_INFO[p.brand] || ""}
@@ -119,7 +121,7 @@ export function ProductDetail({
             <MetaRow label="LINHA" T={T}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
                 <Display font={fd} size={19} style={{ lineHeight: 1.05, letterSpacing: "normal" }}>
-                  {p.line}
+                  <SearchLink term={p.line} />
                 </Display>
                 <span style={{ fontFamily: FONT_MONO, fontSize: 10, letterSpacing: ".1em", color: T.muted, textAlign: "right" }}>
                   {p.category}

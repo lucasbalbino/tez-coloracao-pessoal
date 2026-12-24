@@ -1,12 +1,12 @@
-// Tez — as URLs do site. Cada tela tem um endereço; o histórico do navegador é
+// Tez - as URLs do site. Cada tela tem um endereço; o histórico do navegador é
 // a única fonte de verdade sobre onde a pessoa está.
 import { useSyncExternalStore } from "react";
-import { POSTS } from "./data";
+import { POSTS } from "./posts";
 import { PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
 import { normalize } from "./search";
 
 export type Route =
-  | { name: "welcome" | "auth" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "notfound" }
+  | { name: "welcome" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "notfound" }
   | { name: "search"; q: string }
   | { name: "product" | "post"; id: string };
 
@@ -18,7 +18,8 @@ const productSlug = (p: Product) => slugify(`${p.line} ${p.name}`);
 
 const STATIC = {
   "/": "welcome",
-  "/entrar": "auth",
+  // Endereço antigo do login, hoje na própria entrada (ver useTez.ts).
+  "/entrar": "welcome",
   "/estacao": "pick",
   "/inicio": "home",
   "/cartela": "cartela",
@@ -29,7 +30,6 @@ const STATIC = {
 
 export const PATHS = {
   welcome: "/",
-  auth: "/entrar",
   pick: "/estacao",
   home: "/inicio",
   cartela: "/cartela",
@@ -60,8 +60,8 @@ export function parseRoute(url: string): Route {
   return { name: "notfound" };
 }
 
-/** Só a entrada, o login e a política abrem sem conta. */
-const OPEN: Route["name"][] = ["welcome", "auth", "privacy", "notfound"];
+/** Só a entrada, que tem o login, e a política abrem sem conta. */
+const OPEN: Route["name"][] = ["welcome", "privacy", "notfound"];
 export const needsAccount = (r: Route) => !OPEN.includes(r.name);
 
 // ── histórico ──────────────────────────────────────────────────────────────────

@@ -1,4 +1,4 @@
-/* Tez — global stylesheet.
+/* Tez - global stylesheet.
    Display/editorial: Bodoni Moda (italic) + Cormorant Garamond (italic).
    Support/UI: Helvetica Neue (system). */
 @import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500;1,6..96,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300;1,400;1,500&display=swap");
@@ -30,7 +30,7 @@ body {
   overscroll-behavior-y: none;
 }
 
-/* Casca do app — uma coluna do tamanho da viewport.
+/* Casca do app - uma coluna do tamanho da viewport.
    Até 412px ela ocupa a tela inteira; acima disso fica centralizada sobre o
    fundo institucional do body. Sem moldura de aparelho: isto é um site. */
 .tez-shell {

@@ -1,4 +1,4 @@
-// Tez desktop — a barra de navegação do topo.
+// Tez desktop - a barra de navegação do topo.
 // Marca à esquerda, abas no meio, cartela + avatar da conta à direita.
 // A aba "conta" não aparece na lista: chega-se a ela pelo avatar.
 import React from "react";

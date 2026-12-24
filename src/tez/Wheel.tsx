@@ -1,4 +1,4 @@
-// Tez — the seasons wheel, ported from Tez.dc.html buildWheel().
+// Tez - the seasons wheel, ported from Tez.dc.html buildWheel().
 // Four families around the rim, three sub-seasons per family as color blades;
 // the centre plots the four shared variations + the Quente/Frio axis.
 import React from "react";

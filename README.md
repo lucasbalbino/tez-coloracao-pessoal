@@ -1,4 +1,4 @@
-# Tez — Coloração Pessoal
+# Tez - Coloração Pessoal
 
 Escolha a sua cartela entre as 12 estações e veja o quanto cada maquiagem combina com você.
 
@@ -38,22 +38,25 @@ npm run deploy
 3. Em Authentication → Providers, ligue o Google com o Client ID e o Secret do Google Cloud.
 4. Copie `.env.example` para `.env.local`, preencha a URL e a chave *publishable*, e publique de novo.
 
-Os valores entram no site durante o `npm run build`, que falha sem eles: só a entrada, o login e a
-política de privacidade abrem sem conta.
+Os valores entram no site durante o `npm run build`, que falha sem eles: só a entrada, que
+tem o login, e a política de privacidade abrem sem conta.
 
 ## Como está organizado
 
-- `src/tez/route.ts` — URLs do site; o histórico do navegador diz qual tela mostrar.
-- `src/tez/useTez.ts` — estado e ações, comuns ao mobile (`src/App.tsx`) e ao desktop (`src/tez/desktop/`).
-- `src/tez/storage.ts` — o que fica no navegador: preferências e o destino depois do login.
-- `src/tez/backend.ts` — conta e perfil no Supabase. A cartela vem sempre da conta.
-- `src/tez/features.ts` — o que está ligado. Código de barras, notificações e suporte
+- `src/tez/route.ts` - URLs do site; o histórico do navegador diz qual tela mostrar.
+- `src/tez/useTez.ts` - estado e ações, comuns ao mobile (`src/App.tsx`) e ao desktop (`src/tez/desktop/`).
+- `src/tez/storage.ts` - o que fica no navegador: preferências e o destino depois do login.
+- `src/tez/backend.ts` - conta e perfil no Supabase. A cartela vem sempre da conta.
+- `src/tez/features.ts` - o que está ligado. Código de barras, notificações e suporte
   têm layout pronto, mas ficam ocultos até funcionarem.
-- `src/tez/data.ts` — estações e edições da curadoria.
-- `src/tez/catalog.ts` — os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no
+- `src/tez/data.ts` - as estações.
+- `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.
+- `src/tez/posts.ts` - as edições da curadoria: uma resenha por linha, com uma nota para cada cartela.
+  As capas ficam em `public/curadoria/` (Unsplash, uso livre).
+- `src/tez/catalog.ts` - os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no
   site da marca: **precisam ser confirmadas antes do teste com usuários**. O `noindex` em
   `index.html` fica até lá.
-- `src/tez/color.ts` — a nota: cor do tom → temperatura, profundidade e intensidade → distância
+- `src/tez/color.ts` - a nota: cor do tom → temperatura, profundidade e intensidade → distância
   até cada cartela. Os alvos das cartelas são uma proposta, a revisar com uma consultora.
 
 `server.ts` tem uma API de análise por IA que o site ainda não usa. Para rodá-la compilada:

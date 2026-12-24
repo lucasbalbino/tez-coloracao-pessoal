@@ -1,11 +1,13 @@
-// Tez desktop — Início. Manchete editorial, o convite à cartela quando ela
+// Tez desktop - Início. Manchete editorial, o convite à cartela quando ela
 // ainda não foi escolhida, e dois cartões lado a lado: busca e última edição.
 import React from "react";
-import { POSTS, FONT_MONO } from "../data";
+import { FONT_MONO } from "../data";
+import { POSTS, postMeta } from "../posts";
+import { Cover } from "../Edition";
 import type { Theme } from "../logic";
 import { FEATURES } from "../features";
 import type { AppState } from "../useTez";
-import { CONTENT_WRAP, Display, Eyebrow, stripe } from "./parts";
+import { CONTENT_WRAP, Display, Eyebrow } from "./parts";
 
 export function Home({
   st,
@@ -73,7 +75,7 @@ export function Home({
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
             <Eyebrow color={T.muted} size={9}>
-              01 — BUSCA
+              01 - BUSCA
             </Eyebrow>
             <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.accent }}>↗</span>
           </div>
@@ -81,7 +83,7 @@ export function Home({
             busque um produto
           </Display>
           <div style={{ fontFamily: FONT_MONO, fontSize: 13.5, color: T.muted, marginTop: 10, lineHeight: 1.5 }}>
-            {FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} — receba o score com a sua paleta.
+            {FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} - receba o score com a sua paleta.
           </div>
           <div
             style={{
@@ -99,24 +101,10 @@ export function Home({
         </div>
 
         <div onClick={onOpenLatest} style={{ border: `1px solid ${T.line}`, cursor: "pointer" }}>
-          <div
-            style={{
-              aspectRatio: "16 / 9",
-              backgroundColor: T.surface,
-              backgroundImage: stripe(T.line),
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              borderBottom: `1px solid ${T.line}`,
-            }}
-          >
-            <span style={{ fontFamily: FONT_MONO, fontSize: 10, letterSpacing: ".14em", color: T.muted, background: T.surface, padding: "5px 10px" }}>
-              CAPA · {latest.title}
-            </span>
-          </div>
+          <Cover post={latest} T={T} ratio="16 / 9" sizes="600px" style={{ borderBottom: `1px solid ${T.line}` }} />
           <div style={{ padding: "20px 22px 22px" }}>
             <Eyebrow color={T.accent} size={9} track=".14em">
-              02 — CURADORIA · {latest.kind} · {latest.date}
+              02 - CURADORIA · {postMeta(latest)}
             </Eyebrow>
             <Display font={fd} size={30} style={{ marginTop: 9, lineHeight: 1.02, letterSpacing: "normal" }}>
               {latest.title}

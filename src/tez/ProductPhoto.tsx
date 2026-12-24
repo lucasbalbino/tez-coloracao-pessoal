@@ -1,4 +1,4 @@
-// Tez — a foto do produto, com skeleton enquanto carrega. O servidor das fotos
+// Tez - a foto do produto, com skeleton enquanto carrega. O servidor das fotos
 // leva mais de um segundo na primeira vez, por isso elas também são adiantadas.
 import React, { useState } from "react";
 import type { Product } from "./catalog";

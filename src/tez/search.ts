@@ -1,7 +1,7 @@
-// Tez — busca no catálogo e produtos próximos.
+// Tez - busca no catálogo e produtos próximos.
 import { PRODUCTS, type Product } from "./catalog";
 import { distance } from "./color";
-import { scoreOf, USABLE } from "./logic";
+import { GREAT, scoreOf, USABLE } from "./logic";
 
 /** Minúsculas e sem acento: "Pêssego" e "pessego" são a mesma busca. */
 export const normalize = (s: string) =>
@@ -30,4 +30,35 @@ export function similarTo(p: Product, n: number): Product[] {
   return PRODUCTS.filter((x) => x.id !== p.id)
     .sort((a, b) => distance(a.shade, p.shade) - distance(b.shade, p.shade))
     .slice(0, n);
+}
+
+/** Os tons de uma linha, na ordem do catálogo. */
+export const ofLine = (line: string) => PRODUCTS.filter((p) => p.id.startsWith(`${line}-`));
+
+/** Os tons da linha separados pelo quanto servem à cartela, do melhor ao pior. */
+export function lineFit(line: string, season: string) {
+  const all = byScore(ofLine(line), season);
+  const between = (min: number, max: number) => all.filter((p) => scoreOf(p, season) >= min && scoreOf(p, season) < max);
+  return { good: between(GREAT, 100), caution: between(USABLE, GREAT), avoid: between(0, USABLE) };
+}
+
+function shuffled<T>(list: T[]): T[] {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/**
+ * Os produtos de uma edição: os tons da linha que servem à cartela, do melhor ao
+ * pior. Se nenhum servir, os que servem nas outras linhas (`other`). Sem cartela,
+ * um sorteio da linha.
+ */
+export function editionProducts(line: string, season: string | null, n: number): { list: Product[]; other: boolean } {
+  if (!season) return { list: shuffled(ofLine(line)).slice(0, n), other: false };
+  const { good, caution } = lineFit(line, season);
+  const own = [...good, ...caution];
+  return own.length ? { list: own.slice(0, n), other: false } : { list: suggestions(season, n), other: true };
 }

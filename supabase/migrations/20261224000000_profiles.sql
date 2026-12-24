@@ -1,4 +1,4 @@
--- Tez — perfis. Cada pessoa lê e altera apenas a própria linha.
+-- Tez - perfis. Cada pessoa lê e altera apenas a própria linha.
 create table public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   name text check (char_length(name) between 1 and 80),

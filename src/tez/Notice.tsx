@@ -1,19 +1,9 @@
-// Tez — avisos compartilhados pelas cascas mobile e desktop.
+// Tez - avisos compartilhados pelas cascas mobile e desktop.
 import React from "react";
 import { FONT_MONO } from "./data";
 import { Button } from "./ds";
-import { PrivacyLink } from "./Privacy";
 import type { Theme } from "./logic";
 import { navigate, PATHS } from "./route";
-
-/** Rodapé com o link da privacidade. */
-export function FooterNote({ T }: { T: Theme }) {
-  return (
-    <div style={{ borderTop: `1px solid ${T.line}`, padding: "14px 16px", textAlign: "center", fontFamily: FONT_MONO, fontSize: 11.5, lineHeight: 1.5, color: T.muted, textWrap: "pretty" }}>
-      <PrivacyLink />
-    </div>
-  );
-}
 
 export function NotFound({ T, fd }: { T: Theme; fd: string }) {
   return (

@@ -1,4 +1,4 @@
-// Tez — da cor de um batom aos três eixos da coloração pessoal, e daí à nota.
+// Tez - da cor de um batom aos três eixos da coloração pessoal, e daí à nota.
 //
 // Tudo parte do hex do tom, convertido para L*a*b* (D65):
 //   temperatura  −1 fria … +1 quente, pelo ângulo de matiz
