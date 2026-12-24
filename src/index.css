@@ -15,14 +15,42 @@ body {
   padding: 0;
 }
 
+html,
+body {
+  height: 100%;
+}
+
 body {
   background: #d6d2ca;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   color: #1b1a18;
   -webkit-font-smoothing: antialiased;
+  /* O scroll mora dentro da casca, nunca no body. */
+  overflow: hidden;
+  overscroll-behavior-y: none;
 }
 
-/* Hide scrollbars inside the device frame */
+/* Casca do app — uma coluna do tamanho da viewport.
+   Até 412px ela ocupa a tela inteira; acima disso fica centralizada sobre o
+   fundo institucional do body. Sem moldura de aparelho: isto é um site. */
+.tez-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 412px;
+  height: 100vh; /* fallback para navegadores sem dvh */
+  height: 100dvh;
+  margin: 0 auto;
+  overflow: hidden;
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Indicador de home do iOS / barra inferior do navegador não cobrem a nav. */
+.tez-safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Hide scrollbars inside the app shell */
 ::-webkit-scrollbar {
   width: 0;
   height: 0;
@@ -66,4 +94,28 @@ body {
 .tez-blades {
   transform-box: fill-box;
   transform-origin: center;
+}
+
+/* ── Desktop ───────────────────────────────────────────────────────────────
+   A partir de 1024px o site deixa de ser uma coluna de altura fixa: o scroll
+   volta para a página (a casca .tez-shell nem chega a ser renderizada) e as
+   barras de rolagem voltam a aparecer, como no design desktop. */
+@media (min-width: 1024px) {
+  html,
+  body {
+    height: auto;
+    overflow: visible;
+  }
+
+  body {
+    background: #e9e7e2;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.14);
+  }
 }

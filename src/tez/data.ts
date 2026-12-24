@@ -198,3 +198,11 @@ export const SEASON_INFO: Record<string, { desc: string; more: string[] }> = {
 export function varName(key: string): string {
   return VAR_FEM[META[key].mod] || META[key].mod;
 }
+
+// Corpo editorial das edições. Por ora todas as edições compartilham o mesmo
+// texto de exemplo — mobile e desktop leem daqui em vez de repeti-lo na tela.
+export const POST_BODY: string[] = [
+  'A coloração pessoal não classifica cores em "bonitas" ou "feias" — classifica relações. Uma cor que ilumina a pele fria some sobre a pele quente, e vice-versa.',
+  "Nesta edição testamos cada produto contra as doze estações estendidas, medindo temperatura, profundidade e intensidade. O número que acompanha cada item resume essa leitura.",
+  "O que se repete: subtom decide tudo. Antes da marca, antes do acabamento, antes do preço, é o subtom que aprova ou reprova uma cor no seu rosto.",
+];

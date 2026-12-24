@@ -1,7 +1,7 @@
 // Tez — Coloração Pessoal. React port of the Claude Design prototype (Tez.dc.html).
 // A calm, editorial personal-color app: onboarding → auth → season wheel → app
 // (home / search / curation / account) with product compatibility scoring.
-import React, { useState } from "react";
+import React from "react";
 import {
   SEASON_BY_KEY,
   PRODUCT_BY_ID,
@@ -10,6 +10,7 @@ import {
   BRAND_INFO,
   PROD_DESC,
   SEASON_INFO,
+  POST_BODY,
   META,
   FONT_MONO,
   FONT_EDITORIAL,
@@ -20,147 +21,56 @@ import { Logo, FanSymbol, Button } from "./tez/ds";
 import { IconEl, SeasonIconEl } from "./tez/icons";
 import { Wheel } from "./tez/Wheel";
 import { ProductCard } from "./tez/ProductCard";
-import { AndroidDevice } from "./tez/Device";
-
-type Screen = "onboarding" | "auth" | "pick" | "app";
-type Tab = "home" | "search" | "curation" | "account";
-type AuthMode = "signup" | "login";
-type SearchMode = "texto" | "foto";
-
-interface AppState {
-  screen: Screen;
-  pendingSeason: string | null;
-  season: string | null;
-  tab: Tab;
-  searchMode: SearchMode;
-  searchQuery: string;
-  result: string | null;
-  openPost: string | null;
-  openProduct: string | null;
-  stationMore: boolean;
-  openCartela: boolean;
-  authMode: AuthMode;
-  authName: string;
-  authEmail: string;
-  authPhone: string;
-  authPass: string;
-  notif: Record<string, boolean>;
-}
-
-const INITIAL: AppState = {
-  screen: "onboarding",
-  pendingSeason: null,
-  season: null,
-  tab: "home",
-  searchMode: "texto",
-  searchQuery: "",
-  result: null,
-  openPost: null,
-  openProduct: null,
-  stationMore: false,
-  openCartela: false,
-  authMode: "signup",
-  authName: "",
-  authEmail: "",
-  authPhone: "",
-  authPass: "",
-  notif: { curadoria: true, novos: true, ofertas: false, email: true },
-};
+import { AppShell } from "./tez/Shell";
+import { useTez, profileOf, editErrors, maskPhone, NOTIF_DEFS, SUPPORT_ROWS, PLAN_OPTIONS, PLAN_BY_ID } from "./tez/useTez";
+import { useIsDesktop } from "./tez/useIsDesktop";
+import { Desktop } from "./tez/desktop";
 
 const stripe = (line: string, gap = 9) => `repeating-linear-gradient(135deg, ${line} 0 1px, transparent 1px ${gap}px)`;
 
 export default function App() {
-  const [st, setSt] = useState<AppState>(INITIAL);
-  const set = (patch: Partial<AppState> | ((s: AppState) => Partial<AppState>)) =>
-    setSt((s) => ({ ...s, ...(typeof patch === "function" ? patch(s) : patch) }));
+  const tez = useTez();
+  const isDesktop = useIsDesktop();
+  const { st, set, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
 
-  const T = makeTheme(st.season);
-  const fm = FONT_MONO;
-  const fd = T.fontDisplay;
-  const resAcc = resultAccent(st.season, T);
-  const ct = cardTheme(st.season, T);
-  const seasonLabel = st.season ? SEASON_BY_KEY[st.season].label : "tez";
-  const logoSeason = st.season ? T.swatches : null;
+  // A partir de 1024px o site troca de casca: layouts largos, navegação no
+  // topo e rolagem da página. Abaixo disso segue a coluna única do mobile.
+  if (isDesktop) return <Desktop {...tez} />;
 
-  // ── actions ────────────────────────────────────────────────────────────────
-  const googleAuth = () => set({ screen: "pick" });
-  const start = () => set({ screen: "auth", authMode: "login" });
-  const backToOnboarding = () => set({ screen: "onboarding" });
-  const toggleAuthMode = () => set((s) => ({ authMode: s.authMode === "signup" ? "login" : "signup" }));
-  const submitAuth = () => set({ screen: "pick" });
-  const chooseSkip = () => set({ screen: "app", season: null, pendingSeason: null, tab: "home", result: null, openPost: null, openProduct: null, searchQuery: "" });
-  const goToPick = () => set({ screen: "pick", openProduct: null, openPost: null });
-  const pick = (k: string) => set({ pendingSeason: k, stationMore: false });
-  const confirm = () => st.pendingSeason && set({ season: st.pendingSeason, screen: "app", tab: "home" });
-  const setTab = (t: Tab) => set({ tab: t, openPost: null, openProduct: null, openCartela: false });
-  const setMode = (m: SearchMode) => set({ searchMode: m });
-  const doSearch = (name?: string) => {
-    const q = ((typeof name === "string" ? name : st.searchQuery) || "").toLowerCase();
-    let p: Product | null | undefined = PRODUCTS.find((x) => (x.name + " " + x.brand + " " + x.line + " " + x.category).toLowerCase().includes(q));
-    if (!q) p = null;
-    if (q && !p) p = PRODUCTS[0];
-    set({ result: p ? p.id : null, searchQuery: typeof name === "string" ? name : st.searchQuery });
-  };
-  const scan = () => set({ result: "p8", searchMode: "foto", searchQuery: "cód. 7891000 · escaneado" });
-  const clearSearch = () => set({ result: null, searchQuery: "" });
-  const openProductFn = (id: string) => set({ openProduct: id });
-  const closeProduct = () => set({ openProduct: null });
-  const openPostFn = (id: string) => set({ openPost: id });
-  const closePost = () => set({ openPost: null });
-  const openCartelaFn = () => set({ openCartela: true, openProduct: null, openPost: null });
-  const closeCartela = () => set({ openCartela: false });
-  const toggleNotif = (k: string) => set((s) => ({ notif: { ...s.notif, [k]: !s.notif[k] } }));
-  const openLatest = () => set({ tab: "curation", openPost: POSTS[0].id });
-  const goSearchTab = () => setTab("search");
-  const logout = () => set(INITIAL);
-
+  // Ocupa a altura toda da casca; cada tela cuida do próprio scroll.
   const screenStyle: React.CSSProperties = {
-    height: "100%",
+    flex: 1,
+    minHeight: 0,
     display: "flex",
     flexDirection: "column",
-    background: T.bg,
     color: T.ink,
     fontFamily: fm,
     overflow: "hidden",
   };
 
   return (
-    <div
-      style={{
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        width: "100%",
-        minHeight: "100dvh",
-        padding: 28,
-        background: "#d6d2ca",
-        fontFamily: fm,
-        boxSizing: "border-box",
-      }}
-    >
-      <AndroidDevice bg={T.bg}>
-        <div style={screenStyle}>
-          {st.screen === "onboarding" && <Onboarding T={T} fm={fm} onGoogle={googleAuth} onStart={start} />}
-          {st.screen === "auth" && (
-            <Auth st={st} set={set} T={T} fd={fd} fm={fm} onBack={backToOnboarding} onSubmit={submitAuth} onToggle={toggleAuthMode} onGoogle={googleAuth} />
-          )}
-          {st.screen === "pick" && <Pick st={st} T={T} fd={fd} fm={fm} onPick={pick} onSkip={chooseSkip} onConfirm={confirm} />}
-          {st.screen === "app" && (
-            <AppScreen
-              st={st}
-              T={T}
-              fd={fd}
-              fm={fm}
-              ct={ct}
-              resAcc={resAcc}
-              seasonLabel={seasonLabel}
-              logoSeason={logoSeason}
-              actions={{ goToPick, openCartelaFn, closeCartela, setTab, setMode, doSearch, scan, clearSearch, openProductFn, closeProduct, openPostFn, closePost, toggleNotif, openLatest, goSearchTab, logout, onQuery: (e: React.ChangeEvent<HTMLInputElement>) => set({ searchQuery: e.target.value }) }}
-            />
-          )}
-        </div>
-      </AndroidDevice>
-    </div>
+    <AppShell bg={T.bg}>
+      <div style={screenStyle}>
+        {st.screen === "onboarding" && <Onboarding T={T} fm={fm} onGoogle={tez.googleAuth} onStart={tez.start} />}
+        {st.screen === "auth" && (
+          <Auth st={st} set={set} T={T} fd={fd} fm={fm} onBack={tez.backToOnboarding} onSubmit={tez.submitAuth} onToggle={tez.toggleAuthMode} onGoogle={tez.googleAuth} />
+        )}
+        {st.screen === "pick" && <Pick st={st} T={T} fd={fd} fm={fm} onPick={tez.pick} onSkip={tez.chooseSkip} onConfirm={tez.confirm} />}
+        {st.screen === "app" && (
+          <AppScreen
+            st={st}
+            T={T}
+            fd={fd}
+            fm={fm}
+            ct={ct}
+            resAcc={resAcc}
+            seasonLabel={seasonLabel}
+            logoSeason={logoSeason}
+            actions={actions}
+          />
+        )}
+      </div>
+    </AppShell>
   );
 }
 
@@ -168,7 +78,7 @@ export default function App() {
 function Onboarding({ T, fm, onGoogle, onStart }: { T: Theme; fm: string; onGoogle: () => void; onStart: () => void }) {
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: 14, minHeight: 0 }}>
-      <div style={{ flex: 1, border: `1px solid ${T.line}`, background: T.surface, borderRadius: 4, boxShadow: "0 1px 3px rgba(0,0,0,.08)", display: "flex", flexDirection: "column", padding: "22px 18px 18px", minHeight: 0 }}>
+      <div style={{ flex: 1, border: `1px solid ${T.line}`, background: T.surface, borderRadius: 4, boxShadow: "0 1px 3px rgba(0,0,0,.08)", display: "flex", flexDirection: "column", padding: "22px 18px 18px", minHeight: 0, overflow: "auto" }}>
         <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center" }}>
           <Logo size={118} />
           <div style={{ fontFamily: fm, fontSize: 11, letterSpacing: ".36em", marginTop: 18 }}>COLORAÇÃO PESSOAL</div>
@@ -259,7 +169,7 @@ function Pick({ st, T, fd, fm, onPick, onSkip, onConfirm }: any) {
   const pillStyle: React.CSSProperties = { fontFamily: fm, fontSize: 9.5, letterSpacing: ".08em", textTransform: "uppercase", color: T.muted, border: `1px solid ${T.line}`, padding: "5px 9px" };
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", minHeight: 0 }}>
-      <div style={{ padding: "18px 18px 12px", borderBottom: `1px solid ${T.line}` }}>
+      <div style={{ padding: "18px 18px 12px", borderBottom: `1px solid ${T.line}`, flexShrink: 0 }}>
         <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 12 }}>
           <div style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".2em", color: T.muted }}>{chooseHi}</div>
           <span onClick={onSkip} style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".12em", color: T.muted, cursor: "pointer", borderBottom: `1px solid ${T.line}`, paddingBottom: 2, whiteSpace: "nowrap", flexShrink: 0 }}>ENTRAR SEM SELECIONAR →</span>
@@ -319,11 +229,12 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
   else if (st.tab === "home") body = <Home st={st} T={T} fd={fd} fm={fm} actions={actions} />;
   else if (st.tab === "search") body = <Search st={st} T={T} fd={fd} fm={fm} ct={ct} actions={actions} />;
   else if (st.tab === "curation") body = <Curation st={st} T={T} fd={fd} fm={fm} ct={ct} actions={actions} />;
+  else if (st.tab === "account" && st.edit) body = <EditAccount st={st} T={T} fd={fd} fm={fm} actions={actions} />;
   else if (st.tab === "account") body = <Account st={st} T={T} fd={fd} fm={fm} seasonLabel={seasonLabel} actions={actions} headerIcon={headerIcon} />;
 
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", minHeight: 0 }}>
-      <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", padding: "13px 16px 11px", borderBottom: `1px solid ${T.line}` }}>
+      <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", padding: "13px 16px 11px", borderBottom: `1px solid ${T.line}`, flexShrink: 0 }}>
         <Logo size={30} season={logoSeason} />
         {hasSeason ? (
           <div onClick={actions.openCartelaFn} style={{ textAlign: "right", cursor: "pointer" }}>
@@ -364,7 +275,7 @@ function BottomNav({ tab, T, fm, onGo }: any) {
   const glyph = (g: string) => <span style={{ fontFamily: fm, fontSize: 14, lineHeight: 1 }}>{g}</span>;
   const label = (l: string) => <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".1em" }}>{l}</span>;
   return (
-    <div style={{ display: "flex", borderTop: `1px solid ${T.line}`, background: T.bg }}>
+    <div className="tez-safe-bottom" style={{ display: "flex", borderTop: `1px solid ${T.line}`, background: T.bg, flexShrink: 0 }}>
       <div onClick={() => onGo("home")} style={item(tab === "home")}>{glyph("◆")}{label("INÍCIO")}</div>
       <div onClick={() => onGo("search")} style={item(tab === "search")}>{glyph("◎")}{label("BUSCA")}</div>
       <div onClick={() => onGo("curation")} style={item(tab === "curation")}>{glyph("▦")}{label("CURADORIA")}</div>
@@ -526,11 +437,7 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
   const noSeason = !st.season;
   if (st.openPost) {
     const po = POSTS.find((x) => x.id === st.openPost)!;
-    const paras = [
-      'A coloração pessoal não classifica cores em "bonitas" ou "feias" — classifica relações. Uma cor que ilumina a pele fria some sobre a pele quente, e vice-versa.',
-      "Nesta edição testamos cada produto contra as doze estações estendidas, medindo temperatura, profundidade e intensidade. O número que acompanha cada item resume essa leitura.",
-      "O que se repete: subtom decide tudo. Antes da marca, antes do acabamento, antes do preço, é o subtom que aprova ou reprova uma cor no seu rosto.",
-    ];
+    const paras = POST_BODY;
     const cards = po.pids.map((id) => PRODUCT_BY_ID[id]);
     return (
       <div>
@@ -741,12 +648,7 @@ function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, headerIcon }:
 
 // ── Account ─────────────────────────────────────────────────────────────────────
 function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
-  const profile = {
-    name: (st.authName || "").trim() || "Marina Alves",
-    email: (st.authEmail || "").trim() || "marina.alves@email.com",
-    phone: (st.authPhone || "").trim() || "(11) 99832-4471",
-    plan: "Tez · plano gratuito",
-  };
+  const profile = profileOf(st);
   const accountRows = [
     { k: "NOME", v: profile.name },
     { k: "E-MAIL", v: profile.email },
@@ -756,8 +658,8 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
   const offTrack = mix(T.line, T.ink, 0.3);
   const track = (on: boolean): React.CSSProperties => ({ width: 46, height: 26, borderRadius: 30, border: "none", padding: 0, position: "relative", cursor: "pointer", flexShrink: 0, background: on ? T.ink : offTrack, transition: "background .18s ease" });
   const knob = (on: boolean): React.CSSProperties => ({ position: "absolute", top: 3, left: 3, width: 20, height: 20, borderRadius: "50%", background: "#fff", boxShadow: "0 1px 3px rgba(0,0,0,.08)", transition: "transform .18s ease", transform: on ? "translateX(20px)" : "none" });
-  const notifDefs = [{ id: "curadoria", label: "curadoria semanal", desc: "A edição de sexta com resenhas e produtos para a sua cartela." }];
-  const supportRows = ["Privacidade", "Termos de uso", "Central de ajuda"];
+  const notifDefs = NOTIF_DEFS;
+  const supportRows = SUPPORT_ROWS;
   const contaCartelaLabel = st.season ? seasonLabel : "escolher cartela";
   const contaCartelaTap = () => (st.season ? actions.openCartelaFn() : actions.goToPick());
 
@@ -785,6 +687,13 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
 
       <div style={{ padding: "20px 16px 0" }}>
         <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".16em", color: T.muted }}>DADOS PESSOAIS</div>
+        {st.editSaved && (
+          <div style={{ marginTop: 10, display: "flex", alignItems: "center", gap: 10, border: `1px solid ${T.line}`, background: T.surface, padding: "10px 12px" }}>
+            <span style={{ fontFamily: fm, fontSize: 12, color: T.accent }}>✓</span>
+            <span style={{ flex: 1, minWidth: 0, fontFamily: fm, fontSize: 12, color: T.ink, textWrap: "pretty" }}>Dados atualizados.</span>
+            <span onClick={actions.dismissSaved} style={{ fontFamily: fm, fontSize: 13, color: T.faint, cursor: "pointer" }}>×</span>
+          </div>
+        )}
         <div style={{ marginTop: 6, borderTop: `1px solid ${T.line}` }}>
           {accountRows.map((r) => (
             <div key={r.k} style={{ display: "flex", alignItems: "baseline", gap: 12, padding: "13px 0", borderBottom: `1px solid ${T.line}` }}>
@@ -794,7 +703,7 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
           ))}
         </div>
         <div style={{ marginTop: 10 }}>
-          <Button variant="text" onClick={() => {}}>editar dados →</Button>
+          <Button variant="text" onClick={actions.openEdit}>editar dados →</Button>
         </div>
       </div>
 
@@ -829,6 +738,145 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
           <Button variant="text" onClick={actions.logout}>sair da conta ↦</Button>
         </div>
         <div style={{ textAlign: "center", marginTop: 18, fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.faint }}>TEZ · COLORAÇÃO PESSOAL · V1.0</div>
+      </div>
+    </div>
+  );
+}
+
+// ── Editar dados ────────────────────────────────────────────────────────────────
+// Nome, telefone e plano. O e-mail fica visível mas travado: é a chave da conta.
+// Erros só aparecem depois da primeira tentativa de salvar (st.editTried).
+function EditAccount({ st, T, fd, fm, actions }: any) {
+  const draft = st.edit;
+  const errs = editErrors(draft);
+  const show = (k: "name" | "phone") => (st.editTried ? errs[k] : undefined);
+  const profile = profileOf(st);
+  const changed =
+    draft.name.trim() !== profile.name || draft.phone.trim() !== profile.phone || draft.plan !== st.plan;
+
+  const field = (err?: string): React.CSSProperties => ({
+    width: "100%",
+    border: "none",
+    borderBottom: `1px solid ${err ? "#b4544e" : T.line}`,
+    background: "transparent",
+    padding: "9px 0",
+    fontFamily: fm,
+    fontSize: 15,
+    color: T.ink,
+    outline: "none",
+  });
+  const labelStyle: React.CSSProperties = { fontFamily: fm, fontSize: 8.5, letterSpacing: ".16em", color: T.muted };
+  const errStyle: React.CSSProperties = { fontFamily: fm, fontSize: 11, color: "#b4544e", marginTop: 6, textWrap: "pretty" };
+
+  return (
+    <div style={{ display: "flex", flexDirection: "column", minHeight: "100%" }}>
+      <div style={{ flex: 1, padding: "20px 16px 24px" }}>
+        <span onClick={actions.cancelEdit} style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".14em", color: T.muted, cursor: "pointer" }}>← VOLTAR</span>
+        <div style={{ marginTop: 18 }}>
+          <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".16em", color: T.muted }}>SUA CONTA</div>
+          <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 31, lineHeight: 1, letterSpacing: "-.02em", marginTop: 8, textWrap: "pretty" }}>editar dados</div>
+          <p style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.5, color: T.muted, margin: "9px 0 0", maxWidth: "34ch", textWrap: "pretty" }}>
+            Ajuste como quer ser chamada, o telefone de contato e o seu plano.
+          </p>
+        </div>
+
+        <div style={{ marginTop: 26, display: "flex", flexDirection: "column", gap: 20 }}>
+          <label style={{ display: "block" }}>
+            <span style={labelStyle}>NOME</span>
+            <input
+              value={draft.name}
+              onChange={(e) => actions.setEdit({ name: e.target.value })}
+              placeholder="como quer ser chamada"
+              aria-invalid={!!show("name")}
+              style={field(show("name"))}
+            />
+            {show("name") && <div style={errStyle}>{show("name")}</div>}
+          </label>
+
+          <label style={{ display: "block" }}>
+            <span style={labelStyle}>TELEFONE</span>
+            <input
+              value={draft.phone}
+              onChange={(e) => actions.setEdit({ phone: maskPhone(e.target.value) })}
+              type="tel"
+              inputMode="tel"
+              placeholder="(11) 99999-9999"
+              aria-invalid={!!show("phone")}
+              style={field(show("phone"))}
+            />
+            {show("phone") && <div style={errStyle}>{show("phone")}</div>}
+          </label>
+
+          <div>
+            <span style={labelStyle}>E-MAIL</span>
+            <div style={{ borderBottom: `1px solid ${T.line}`, padding: "9px 0", fontFamily: fm, fontSize: 15, color: T.faint }}>{profile.email}</div>
+            <div style={{ fontFamily: fm, fontSize: 11, color: T.faint, marginTop: 6, textWrap: "pretty" }}>
+              O e-mail identifica a sua conta e não pode ser alterado por aqui.
+            </div>
+          </div>
+        </div>
+
+        <div style={{ marginTop: 30 }}>
+          <span style={labelStyle}>PLANO</span>
+          <div style={{ marginTop: 10, display: "flex", flexDirection: "column", gap: 8 }}>
+            {PLAN_OPTIONS.map((p) => {
+              const on = draft.plan === p.id;
+              return (
+                <div
+                  key={p.id}
+                  onClick={() => actions.setEdit({ plan: p.id })}
+                  role="radio"
+                  aria-checked={on}
+                  style={{
+                    border: `1px solid ${on ? T.accent : T.line}`,
+                    background: on ? T.surface : "transparent",
+                    padding: "13px 14px",
+                    display: "flex",
+                    gap: 12,
+                    cursor: "pointer",
+                  }}
+                >
+                  <span
+                    style={{
+                      width: 15,
+                      height: 15,
+                      borderRadius: "50%",
+                      border: `1px solid ${on ? T.accent : T.line}`,
+                      flexShrink: 0,
+                      marginTop: 3,
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                    }}
+                  >
+                    {on && <span style={{ width: 7, height: 7, borderRadius: "50%", background: T.accent }} />}
+                  </span>
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
+                      <span style={{ flex: 1, minWidth: 0, fontFamily: fd, fontStyle: "italic", fontSize: 19, lineHeight: 1.1, color: T.ink, textWrap: "pretty" }}>{p.label}</span>
+                      <span style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".08em", color: T.muted, whiteSpace: "nowrap" }}>{p.price}</span>
+                    </div>
+                    <div style={{ fontFamily: fm, fontSize: 11.5, lineHeight: 1.45, color: T.muted, marginTop: 4, textWrap: "pretty" }}>{p.desc}</div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          {draft.plan !== st.plan && (
+            <div style={{ fontFamily: fm, fontSize: 11, color: T.muted, marginTop: 10, textWrap: "pretty" }}>
+              De {PLAN_BY_ID[st.plan].label} para {PLAN_BY_ID[draft.plan].label} — a troca vale a partir de hoje.
+            </div>
+          )}
+        </div>
+        <div style={{ height: 24 }} />
+      </div>
+
+      <div
+        className="tez-safe-bottom"
+        style={{ position: "sticky", bottom: 0, display: "flex", alignItems: "center", gap: 10, padding: "12px 16px", background: T.bg, borderTop: `1px solid ${T.line}` }}
+      >
+        <Button variant="text" onClick={actions.cancelEdit}>cancelar</Button>
+        <Button variant="emphasis" style={{ flex: 1 }} disabled={!changed} onClick={actions.saveEdit}>salvar alterações</Button>
       </div>
     </div>
   );
