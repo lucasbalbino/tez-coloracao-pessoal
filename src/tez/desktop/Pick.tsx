@@ -7,7 +7,7 @@ import type { Theme } from "../logic";
 import { Logo, Button } from "../ds";
 import { IconEl } from "../icons";
 import { Wheel } from "../Wheel";
-import type { AppState } from "../useTez";
+import { profileOf, type AppState } from "../useTez";
 import { Display, Eyebrow, Pills } from "./parts";
 
 export function Pick({
@@ -28,7 +28,7 @@ export function Pick({
   const pend = st.pendingSeason ? SEASON_BY_KEY[st.pendingSeason] : null;
   const meta = pend ? META[pend.key] : null;
   const info = pend ? SEASON_INFO[pend.key] || { desc: pend.blurb, more: [] } : null;
-  const firstName = (st.authName || "").trim().split(" ")[0];
+  const firstName = profileOf(st).name.split(" ")[0];
   const hi = firstName ? `OLÁ, ${firstName.toUpperCase()}` : "SUA CARTELA";
 
   return (
@@ -61,7 +61,7 @@ export function Pick({
               paddingBottom: 3,
             }}
           >
-            ENTRAR SEM SELECIONAR →
+            {st.season ? "MANTER A ATUAL →" : "ENTRAR SEM SELECIONAR →"}
           </span>
         </div>
       </header>

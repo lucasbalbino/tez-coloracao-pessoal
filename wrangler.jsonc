@@ -1,0 +1,11 @@
+// Publicação na Cloudflare: só os arquivos estáticos de dist/, sem servidor.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "tez",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // As rotas (/busca, /produto/…) são resolvidas pelo app no navegador.
+    "not_found_handling": "single-page-application"
+  }
+}

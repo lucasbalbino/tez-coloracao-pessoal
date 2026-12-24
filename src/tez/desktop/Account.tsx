@@ -5,7 +5,9 @@ import { FONT_MONO } from "../data";
 import { mix, type Theme } from "../logic";
 import { FanSymbol, Button } from "../ds";
 import { SeasonIconEl } from "../icons";
-import { profileOf, NOTIF_DEFS, SUPPORT_ROWS, type AppState, type EditDraft } from "../useTez";
+import { FEATURES } from "../features";
+import { profileOf, NOTIF_DEFS, SUPPORT_ROWS, type AppState, type EditDraft, type TezActions } from "../useTez";
+import { AccountExit } from "../AccountParts";
 import { EditAccount } from "./EditAccount";
 import { CONTENT_WRAP, Display, Eyebrow } from "./parts";
 
@@ -16,7 +18,7 @@ export function Account({
   seasonLabel,
   onCartelaTap,
   onToggleNotif,
-  onLogout,
+  actions,
   onOpenEdit,
   onChangeEdit,
   onCancelEdit,
@@ -29,7 +31,7 @@ export function Account({
   seasonLabel: string;
   onCartelaTap: () => void;
   onToggleNotif: (k: string) => void;
-  onLogout: () => void;
+  actions: TezActions;
   onOpenEdit: () => void;
   onChangeEdit: (patch: Partial<EditDraft>) => void;
   onCancelEdit: () => void;
@@ -40,8 +42,6 @@ export function Account({
   const rows = [
     { k: "NOME", v: profile.name },
     { k: "E-MAIL", v: profile.email },
-    { k: "TELEFONE", v: profile.phone },
-    { k: "ASSINATURA", v: profile.plan },
   ];
   const offTrack = mix(T.line, T.ink, 0.3);
   const track = (on: boolean): React.CSSProperties => ({
@@ -95,7 +95,7 @@ export function Account({
             SUA CONTA
           </Eyebrow>
           <Display font={fd} size={38} style={{ marginTop: 6, letterSpacing: "-.01em" }}>
-            {profile.name}
+            {profile.name || "olá!"}
           </Display>
           <div style={{ fontFamily: FONT_MONO, fontSize: 13, color: T.muted, marginTop: 5 }}>{profile.email}</div>
         </div>
@@ -163,6 +163,7 @@ export function Account({
         </div>
 
         <div>
+          {FEATURES.newsletter && <>
           <Eyebrow color={T.muted} size={9.5}>
             NOTIFICAÇÕES
           </Eyebrow>
@@ -186,20 +187,19 @@ export function Account({
               );
             })}
           </div>
+          </>}
 
-          <div style={{ marginTop: 30 }}>
-            <div style={{ borderTop: `1px solid ${T.line}` }}>
+          <div style={{ marginTop: FEATURES.newsletter ? 30 : 0 }}>
+            {FEATURES.support && <div style={{ borderTop: `1px solid ${T.line}` }}>
               {SUPPORT_ROWS.map((r) => (
                 <div key={r} style={{ display: "flex", alignItems: "center", padding: "15px 0", borderBottom: `1px solid ${T.line}`, cursor: "pointer" }}>
                   <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 14, color: T.ink }}>{r}</span>
                   <span style={{ fontFamily: FONT_MONO, fontSize: 14, color: T.faint }}>›</span>
                 </div>
               ))}
-            </div>
-            <div style={{ marginTop: 26 }}>
-              <Button variant="text" onClick={onLogout}>
-                sair da conta ↦
-              </Button>
+            </div>}
+            <div style={{ marginTop: FEATURES.support ? 26 : 0 }}>
+              <AccountExit st={st} T={T} actions={actions} />
             </div>
             <Eyebrow color={T.faint} size={9} track=".14em" style={{ marginTop: 20 }}>
               TEZ · COLORAÇÃO PESSOAL · V1.0 · DESKTOP

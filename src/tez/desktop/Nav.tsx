@@ -7,12 +7,13 @@ import type { Theme } from "../logic";
 import { Logo, FanSymbol } from "../ds";
 import { SeasonIconEl } from "../icons";
 import type { Tab } from "../useTez";
+import { linkTo, PATHS } from "../route";
 import { NAV_HEIGHT, Eyebrow } from "./parts";
 
-const TABS: { tab: Tab; label: string }[] = [
-  { tab: "home", label: "início" },
-  { tab: "search", label: "busca" },
-  { tab: "curation", label: "curadoria" },
+const TABS: { tab: Tab; label: string; to: string }[] = [
+  { tab: "home", label: "início", to: PATHS.home },
+  { tab: "search", label: "busca", to: PATHS.search() },
+  { tab: "curation", label: "curadoria", to: PATHS.curation },
 ];
 
 export function Nav({
@@ -22,8 +23,6 @@ export function Nav({
   logoSeason,
   T,
   fd,
-  onGo,
-  onOpenCartela,
   onGoToPick,
 }: {
   tab: Tab;
@@ -32,8 +31,6 @@ export function Nav({
   logoSeason: string[] | null;
   T: Theme;
   fd: string;
-  onGo: (t: Tab) => void;
-  onOpenCartela: () => void;
   onGoToPick: () => void;
 }) {
   const accountActive = tab === "account";
@@ -60,10 +57,12 @@ export function Nav({
         {TABS.map((t) => {
           const active = tab === t.tab;
           return (
-            <div
+            <a
               key={t.tab}
-              onClick={() => onGo(t.tab)}
+              {...linkTo(t.to)}
+              aria-current={active ? "page" : undefined}
               style={{
+                textDecoration: "none",
                 display: "flex",
                 alignItems: "center",
                 height: NAV_HEIGHT,
@@ -77,15 +76,17 @@ export function Nav({
               }}
             >
               {t.label}
-            </div>
+            </a>
           );
         })}
       </div>
 
       <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 20 }}>
-        <div
-          onClick={season ? onOpenCartela : onGoToPick}
-          style={{ display: "flex", alignItems: "center", gap: 10, cursor: "pointer" }}
+        <a
+          {...linkTo(season ? PATHS.cartela : PATHS.pick)}
+          // Sem cartela, a roda precisa lembrar de onde a pessoa veio.
+          {...(season ? {} : { onClick: (e: React.MouseEvent) => { e.preventDefault(); onGoToPick(); } })}
+          style={{ color: "inherit", textDecoration: "none", display: "flex", alignItems: "center", gap: 10, cursor: "pointer" }}
         >
           {season && <SeasonIconEl seasonKey={season} px={16} color={T.seasonInk} />}
           <div style={{ minWidth: 0 }}>
@@ -102,11 +103,12 @@ export function Nav({
               </div>
             )}
           </div>
-        </div>
+        </a>
 
-        <div
-          onClick={() => onGo("account")}
+        <a
+          {...linkTo(PATHS.account)}
           title="conta"
+          aria-label="Conta"
           style={{
             width: 40,
             height: 40,
@@ -122,7 +124,7 @@ export function Nav({
           }}
         >
           <FanSymbol size={22} tone="mono" />
-        </div>
+        </a>
       </div>
     </nav>
   );

@@ -1,9 +1,12 @@
 // Tez desktop — Busca. O cabeçalho editorial e o campo ficam numa coluna
 // estreita; os resultados se abrem em grade de quatro colunas abaixo.
 import React from "react";
-import { PRODUCTS, PRODUCT_BY_ID, FONT_MONO } from "../data";
+import { FONT_MONO } from "../data";
 import { scoreOf, type CardTheme, type Theme } from "../logic";
 import { ProductCard } from "../ProductCard";
+import { FEATURES } from "../features";
+import { searchProducts, similarTo, suggestions } from "../search";
+import { NoResults } from "../Notice";
 import type { AppState, SearchMode } from "../useTez";
 import { CONTENT_WRAP, Display, Eyebrow, RuleLabel, gridProducts } from "./parts";
 
@@ -51,10 +54,11 @@ export function Search({
   onClear: () => void;
   onOpenProduct: (id: string) => void;
 }) {
-  const result = st.result ? PRODUCT_BY_ID[st.result] : null;
+  const results = searchProducts(st.submittedQuery);
+  const only = results.length === 1 ? results[0] : null;
   const locked = !st.season;
-  const similars = result ? PRODUCTS.filter((x) => x.id !== result.id).slice(0, 4) : [];
-  const browse = PRODUCTS.slice(0, 4);
+  const similars = only ? similarTo(only, 4) : [];
+  const browse = suggestions(T, !locked, 4);
 
   const modeStyle = (active: boolean): React.CSSProperties => ({
     flex: 1,
@@ -92,7 +96,7 @@ export function Search({
           combina comigo?
         </Display>
         <div style={{ fontFamily: FONT_MONO, fontSize: 14.5, lineHeight: 1.5, color: T.muted, marginTop: 14, maxWidth: "52ch", textWrap: "pretty" }}>
-          Escaneie o código de barras ou digite a marca, a linha ou o produto — o score com a sua paleta aparece na
+          {FEATURES.barcode ? "Escaneie o código de barras ou digite" : "Digite"} a marca, a linha ou o produto — o score com a sua paleta aparece na
           hora.
         </div>
 
@@ -119,7 +123,7 @@ export function Search({
           </div>
         )}
 
-        <div style={{ display: "flex", border: `1px solid ${T.line}`, marginTop: 22 }}>
+        {FEATURES.barcode && <div style={{ display: "flex", border: `1px solid ${T.line}`, marginTop: 22 }}>
           <div onClick={() => onMode("texto")} style={modeStyle(st.searchMode === "texto")}>
             <IconTexto />
             Texto
@@ -128,14 +132,15 @@ export function Search({
             <IconFoto />
             Foto · Código de barras
           </div>
-        </div>
+        </div>}
 
         {st.searchMode === "texto" ? (
-          <div style={{ border: `1px solid ${T.line}`, borderTop: "none", padding: 20, display: "flex", gap: 14 }}>
+          <div style={{ border: `1px solid ${T.line}`, ...(FEATURES.barcode ? { borderTop: "none" } : { marginTop: 22 }), padding: 20, display: "flex", gap: 14 }}>
             <input
               value={st.searchQuery}
               onChange={onQuery}
               onKeyDown={(e) => e.key === "Enter" && onSearch()}
+              aria-label="Buscar produto"
               placeholder="marca, linha ou produto…"
               style={{
                 flex: 1,
@@ -177,21 +182,32 @@ export function Search({
         )}
       </div>
 
-      {result ? (
+      {st.submittedQuery && !results.length && (
+        <div style={{ marginTop: 28, maxWidth: 760 }}>
+          <NoResults query={st.submittedQuery} T={T} fd={fd} />
+        </div>
+      )}
+
+      {results.length > 0 ? (
         <div style={{ marginTop: 44 }}>
-          <RuleLabel T={T}>ENCONTRADO · CLIQUE PARA A ANÁLISE</RuleLabel>
-          <div style={{ maxWidth: 300 }}>
-            <ProductCard
-              product={result}
-              score={scoreOf(result, T)}
-              locked={locked}
-              theme={ct}
-              onOpen={() => onOpenProduct(result.id)}
-            />
+          <RuleLabel T={T}>{only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · CLIQUE PARA A ANÁLISE</RuleLabel>
+          <div style={gridProducts(4)}>
+            {results.map((p) => (
+              <ProductCard
+                key={p.id}
+                product={p}
+                score={scoreOf(p, T)}
+                locked={locked}
+                theme={ct}
+                onOpen={() => onOpenProduct(p.id)}
+              />
+            ))}
           </div>
-          <Eyebrow color={T.muted} size={9.5} track=".14em" style={{ margin: "36px 0 14px" }}>
-            PARECIDOS PARA VOCÊ
-          </Eyebrow>
+          {only && (
+            <Eyebrow color={T.muted} size={9.5} track=".14em" style={{ margin: "36px 0 14px" }}>
+              CORES PARECIDAS
+            </Eyebrow>
+          )}
           <div style={gridProducts(4)}>
             {similars.map((p) => (
               <ProductCard
@@ -231,7 +247,7 @@ export function Search({
               ENQUANTO ISSO
             </Eyebrow>
             <span style={{ fontFamily: FONT_MONO, fontSize: 12, color: T.muted }}>
-              · algumas sugestões para a sua estação
+              · algumas sugestões {locked ? "do catálogo" : "para a sua estação"}
             </span>
           </div>
           <div style={gridProducts(4)}>

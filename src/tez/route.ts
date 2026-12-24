@@ -1,0 +1,105 @@
+// Tez — as URLs do site. Cada tela tem um endereço; o histórico do navegador é
+// a única fonte de verdade sobre onde a pessoa está.
+import { useSyncExternalStore } from "react";
+import { PRODUCTS, POSTS, PRODUCT_BY_ID } from "./data";
+import { normalize } from "./search";
+
+export type Route =
+  | { name: "welcome" | "auth" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "notfound" }
+  | { name: "search"; q: string }
+  | { name: "product" | "post"; id: string };
+
+export const slugify = (s: string) =>
+  normalize(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+const STATIC = {
+  "/": "welcome",
+  "/entrar": "auth",
+  "/estacao": "pick",
+  "/inicio": "home",
+  "/cartela": "cartela",
+  "/curadoria": "curation",
+  "/conta": "account",
+  "/privacidade": "privacy",
+} as const;
+
+export const PATHS = {
+  welcome: "/",
+  auth: "/entrar",
+  pick: "/estacao",
+  home: "/inicio",
+  cartela: "/cartela",
+  curation: "/curadoria",
+  account: "/conta",
+  privacy: "/privacidade",
+  search: (q = "") => (q.trim() ? `/busca?q=${encodeURIComponent(q.trim())}` : "/busca"),
+  product: (id: string) => `/produto/${slugify(PRODUCT_BY_ID[id].name)}`,
+  post: (id: string) => `/curadoria/${slugify(POSTS.find((p) => p.id === id)!.title)}`,
+};
+
+export function parseRoute(url: string): Route {
+  const u = new URL(url, "http://tez.local");
+  const path = u.pathname.replace(/\/+$/, "") || "/";
+  if (Object.hasOwn(STATIC, path)) return { name: STATIC[path as keyof typeof STATIC] };
+  if (path === "/busca") return { name: "search", q: (u.searchParams.get("q") || "").trim() };
+  const [, section, slug, extra] = path.split("/");
+  if (slug && !extra) {
+    if (section === "produto") {
+      const p = PRODUCTS.find((x) => slugify(x.name) === slug);
+      if (p) return { name: "product", id: p.id };
+    }
+    if (section === "curadoria") {
+      const p = POSTS.find((x) => slugify(x.title) === slug);
+      if (p) return { name: "post", id: p.id };
+    }
+  }
+  return { name: "notfound" };
+}
+
+/** Só a entrada, o login e a política abrem sem conta. */
+const OPEN: Route["name"][] = ["welcome", "auth", "privacy", "notfound"];
+export const needsAccount = (r: Route) => !OPEN.includes(r.name);
+
+// ── histórico ──────────────────────────────────────────────────────────────────
+const listeners = new Set<() => void>();
+const notify = () => listeners.forEach((f) => f());
+const subscribe = (f: () => void) => {
+  listeners.add(f);
+  window.addEventListener("popstate", f);
+  return () => {
+    listeners.delete(f);
+    window.removeEventListener("popstate", f);
+  };
+};
+export const currentUrl = () => window.location.pathname + window.location.search;
+export const useUrl = () => useSyncExternalStore(subscribe, currentUrl);
+
+/** Quantas páginas do próprio site ficaram para trás nesta aba. */
+const depth = (): number => window.history.state?.tezDepth ?? 0;
+
+export function navigate(to: string, { replace = false } = {}) {
+  if (to === currentUrl()) return;
+  const samePage = to.split("?")[0] === window.location.pathname;
+  if (replace) window.history.replaceState({ tezDepth: depth() }, "", to);
+  else window.history.pushState({ tezDepth: depth() + 1 }, "", to);
+  if (!samePage) window.scrollTo(0, 0);
+  notify();
+}
+
+/** Volta uma página; quem chegou por link direto vai para `fallback`. */
+export function goBack(fallback: string) {
+  if (depth() > 0) window.history.back();
+  else navigate(fallback, { replace: true });
+}
+
+/** Props de um link interno: href real, sem recarregar no clique comum. */
+export function linkTo(to: string) {
+  return {
+    href: to,
+    onClick: (e: React.MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      navigate(to);
+    },
+  };
+}

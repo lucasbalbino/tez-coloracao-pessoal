@@ -1,18 +1,14 @@
 import express from "express";
 import path from "path";
-import { fileURLToPath } from "url";
 import { GoogleGenAI, Type } from "@google/genai";
 import dotenv from "dotenv";
 
-dotenv.config();
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+dotenv.config({ path: [".env.local", ".env"] });
 
 const app = express();
 app.use(express.json());
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 // Initialize Gemini Client
 const apiKey = process.env.GEMINI_API_KEY;
@@ -469,11 +465,11 @@ app.get("/api/products", (req, res) => {
 });
 
 // Configure Vite integration for dev server or serve build static files for prod
-import { createServer as createViteServer } from "vite";
 
 async function startServer() {
   if (process.env.NODE_ENV !== "production") {
     console.log("Setting up Vite Development Server middleware...");
+    const { createServer: createViteServer } = await import("vite");
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: "spa",

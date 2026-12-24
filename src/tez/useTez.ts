@@ -1,35 +1,45 @@
 // Tez — estado e ações do app, compartilhados entre a casca mobile e a desktop.
 // Extraído de App.tsx para que as duas versões renderizem a partir da mesma
 // máquina de estados: só o layout muda com a viewport, nunca o comportamento.
-import { useState } from "react";
-import { PRODUCTS, POSTS, SEASON_BY_KEY, FONT_MONO, type Product } from "./data";
+import { useEffect, useLayoutEffect, useState } from "react";
+import { POSTS, PRODUCT_BY_ID, SEASON_BY_KEY, FONT_MONO } from "./data";
 import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "./logic";
+import { deleteAccount, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
+import { clearSaved, loadSaved, saveSaved, getNext, setNext } from "./storage";
+import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
 
-export type Screen = "onboarding" | "auth" | "pick" | "app";
+export type Screen = "onboarding" | "auth" | "pick" | "app" | "gate" | "privacy" | "notfound";
 export type Tab = "home" | "search" | "curation" | "account";
-export type AuthMode = "signup" | "login";
 export type SearchMode = "texto" | "foto";
 
 export interface AppState {
   screen: Screen;
   pendingSeason: string | null;
   season: string | null;
+  /** Já entrou na conta neste navegador. */
+  entered: boolean;
+  /** Para onde voltar depois da roda de estações. */
+  returnTo: string | null;
   tab: Tab;
   searchMode: SearchMode;
   searchQuery: string;
-  result: string | null;
+  /** Busca feita (está na URL); vazia quando ainda não houve busca. */
+  submittedQuery: string;
   openPost: string | null;
   openProduct: string | null;
   stationMore: boolean;
   openCartela: boolean;
-  authMode: AuthMode;
-  authName: string;
-  authEmail: string;
-  authPhone: string;
-  authPass: string;
+  account: Account | null;
+  /** "loading" até sabermos se há alguém logado. */
+  accountState: "loading" | "ready" | "error";
+  /** Andamento do pedido de login. */
+  auth: "idle" | "busy" | "sent" | "error";
+  /** Salvando (ou falhou ao salvar) dados da conta. */
+  saving: boolean;
+  saveError: boolean;
+  /** A cartela trocada ainda não chegou à conta. */
+  seasonUnsaved: boolean;
   notif: Record<string, boolean>;
-  /** Plano assinado — id de PLAN_OPTIONS. */
-  plan: string;
   /** Rascunho da edição de dados; null quando o fluxo está fechado. */
   edit: EditDraft | null;
   /** Só mostra erro depois da primeira tentativa de salvar. */
@@ -38,32 +48,32 @@ export interface AppState {
   editSaved: boolean;
 }
 
-/** Os três campos editáveis na conta. */
+/** O que dá para editar na conta. */
 export interface EditDraft {
   name: string;
-  phone: string;
-  plan: string;
 }
 
 export const INITIAL: AppState = {
   screen: "onboarding",
   pendingSeason: null,
   season: null,
+  entered: false,
+  returnTo: null,
   tab: "home",
   searchMode: "texto",
   searchQuery: "",
-  result: null,
+  submittedQuery: "",
   openPost: null,
   openProduct: null,
   stationMore: false,
   openCartela: false,
-  authMode: "signup",
-  authName: "",
-  authEmail: "",
-  authPhone: "",
-  authPass: "",
+  account: null,
+  accountState: "loading",
+  auth: loginFailed ? "error" : "idle",
+  saving: false,
+  saveError: false,
+  seasonUnsaved: false,
   notif: { curadoria: true, novos: true, ofertas: false, email: true },
-  plan: "gratuito",
   edit: null,
   editTried: false,
   editSaved: false,
@@ -93,6 +103,12 @@ export interface TezActions {
   openLatest: () => void;
   goSearchTab: () => void;
   logout: () => void;
+  goToLogin: () => void;
+  loginGoogle: () => void;
+  loginEmail: (email: string) => void;
+  resetAuth: () => void;
+  removeAccount: () => void;
+  retrySeason: () => void;
   onQuery: (e: React.ChangeEvent<HTMLInputElement>) => void;
 }
 
@@ -107,20 +123,122 @@ export interface Tez {
   seasonLabel: string;
   logoSeason: string[] | null;
   actions: TezActions;
-  googleAuth: () => void;
-  start: () => void;
   backToOnboarding: () => void;
-  toggleAuthMode: () => void;
-  submitAuth: () => void;
   chooseSkip: () => void;
   pick: (k: string) => void;
   confirm: () => void;
 }
 
+const TAB_PATH: Record<Tab, string> = {
+  home: PATHS.home,
+  search: PATHS.search(),
+  curation: PATHS.curation,
+  account: PATHS.account,
+};
+
+/** Partes do estado que vêm da URL — nunca são gravadas com set(). */
+function viewOf(r: Route): Partial<AppState> {
+  switch (r.name) {
+    case "welcome": return { screen: "onboarding" };
+    case "auth": return { screen: "auth" };
+    case "pick": return { screen: "pick" };
+    case "notfound": return { screen: "notfound" };
+    case "privacy": return { screen: "privacy" };
+    case "home": return { screen: "app", tab: "home" };
+    case "cartela": return { screen: "app", tab: "home", openCartela: true };
+    case "search": return { screen: "app", tab: "search", submittedQuery: r.q };
+    case "product": return { screen: "app", tab: "search", openProduct: r.id };
+    case "curation": return { screen: "app", tab: "curation" };
+    case "post": return { screen: "app", tab: "curation", openPost: r.id };
+    case "account": return { screen: "app", tab: "account" };
+  }
+}
+
+/** Endereços que não fazem sentido no estado atual levam a outro lugar. */
+function redirectOf(r: Route, s: AppState): string | null {
+  if (s.account) {
+    if (r.name === "welcome" || r.name === "auth") return PATHS.home;
+    if (r.name === "cartela" && !s.season) return PATHS.pick;
+    return null;
+  }
+  if (r.name === "account" && loginFailed && s.auth === "error") return PATHS.auth;
+  return s.accountState === "ready" && needsAccount(r) ? PATHS.auth : null;
+}
+
+/** Sem a conta carregada nada do conteúdo aparece: a tela espera ou avisa. */
+function isGated(r: Route, s: AppState): boolean {
+  if (s.account) return false;
+  return needsAccount(r) || (r.name === "welcome" && s.entered && s.accountState === "loading");
+}
+
+function titleOf(r: Route): string {
+  const page: Partial<Record<Route["name"], string>> = {
+    auth: "Entrar", pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", curation: "Curadoria",
+    account: "Conta", privacy: "Política de privacidade", notfound: "Página não encontrada",
+  };
+  const t =
+    r.name === "product" ? PRODUCT_BY_ID[r.id].name
+    : r.name === "post" ? POSTS.find((p) => p.id === r.id)!.title
+    : page[r.name];
+  return t ? `${t} · Tez` : "Tez — Coloração Pessoal";
+}
+
 export function useTez(): Tez {
-  const [st, setSt] = useState<AppState>(INITIAL);
+  const url = useUrl();
+  const route = parseRoute(url);
+  const [local, setSt] = useState<AppState>(() => {
+    const saved = loadSaved();
+    return { ...INITIAL, ...saved, pendingSeason: saved.season };
+  });
+  const st: AppState = { ...local, ...viewOf(route), ...(isGated(route, local) ? { screen: "gate" } : {}) };
+  const redirect = redirectOf(route, st);
+  const pushSeason = (a: Account, season: string) =>
+    saveProfile(a.id, { season }).then(
+      () => set({ seasonUnsaved: false }),
+      () => set({ seasonUnsaved: true }),
+    );
   const set: SetState = (patch) =>
     setSt((s) => ({ ...s, ...(typeof patch === "function" ? patch(s) : patch) }));
+
+  useLayoutEffect(() => {
+    if (!redirect) return;
+    // Quem chegou por um link direto volta para ele depois de entrar.
+    if (redirect === PATHS.auth && !loginFailed) setNext(url);
+    navigate(redirect, { replace: true });
+  }, [redirect]);
+
+  useEffect(() => {
+    document.title = titleOf(route);
+    // O campo acompanha a URL ao voltar e avançar; a edição aberta se fecha.
+    set({ edit: null, editTried: false, editSaved: false, saveError: false, ...(route.name === "search" ? { searchQuery: route.q } : {}) });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [url]);
+
+  // A cartela vem sempre da conta: o aparelho pode ser de mais de uma pessoa.
+  useEffect(() => {
+    // Quem desiste na tela do Google e volta encontra a página congelada.
+    const onShow = (e: PageTransitionEvent) => e.persisted && set({ auth: "idle" });
+    window.addEventListener("pageshow", onShow);
+    const stop = watchAccount((a) => {
+      if (a === "error") return set({ account: null, accountState: "error" });
+      if (!a) return set({ account: null, accountState: "ready", seasonUnsaved: false });
+      const next = getNext();
+      setNext(null);
+      set({ account: a, accountState: "ready", auth: "idle", entered: true, season: a.season, pendingSeason: a.season, returnTo: a.season ? null : next });
+      // Acabou de entrar: segue para onde ia, passando pela roda se ainda não
+      // tem cartela.
+      if (next) navigate(a.season ? next : PATHS.pick, { replace: true });
+    });
+    return () => {
+      stop();
+      window.removeEventListener("pageshow", onShow);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    if (local.season || local.entered) saveSaved({ season: local.season, entered: local.entered });
+  }, [local.season, local.entered]);
 
   const T = makeTheme(st.season);
   const resAcc = resultAccent(st.season, T);
@@ -128,134 +246,127 @@ export function useTez(): Tez {
   const seasonLabel = st.season ? SEASON_BY_KEY[st.season].label : "tez";
   const logoSeason = st.season ? T.swatches : null;
 
-  const googleAuth = () => set({ screen: "pick" });
-  const start = () => set({ screen: "auth", authMode: "login" });
-  const backToOnboarding = () => set({ screen: "onboarding" });
-  const toggleAuthMode = () => set((s) => ({ authMode: s.authMode === "signup" ? "login" : "signup" }));
-  const submitAuth = () => set({ screen: "pick" });
-  const chooseSkip = () =>
-    set({ screen: "app", season: null, pendingSeason: null, tab: "home", result: null, openPost: null, openProduct: null, searchQuery: "" });
-  const goToPick = () => set({ screen: "pick", openProduct: null, openPost: null, openCartela: false });
+  const backToOnboarding = () => goBack(PATHS.welcome);
+  const goToLogin = () => {
+    setNext(null);
+    set({ auth: "idle" });
+    navigate(PATHS.auth);
+  };
+  const login = (request: () => Promise<void>, done: AppState["auth"]) => {
+    set({ auth: "busy" });
+    request().then(() => set({ auth: done }), () => set({ auth: "error" }));
+  };
+  // No Google a página sai do site: o botão fica travado até lá.
+  const loginGoogle = () => {
+    setNext(getNext() ?? PATHS.home);
+    login(signInWithGoogle, "busy");
+  };
+  const loginEmail = (email: string) => login(() => signInWithEmail(email), "sent");
+  const resetAuth = () => set({ auth: "idle" });
+  // Sair da roda sem escolher mantém a cartela que já existia.
+  const leavePick = () => {
+    set({ returnTo: null });
+    if (st.returnTo) goBack(st.returnTo);
+    else navigate(PATHS.home, { replace: true });
+  };
+  const chooseSkip = () => {
+    set({ pendingSeason: st.season });
+    leavePick();
+  };
+  // Quem veio de um produto ou da busca volta para lá, já com o score.
+  const goToPick = () => {
+    const keep = route.name === "product" || route.name === "post" || route.name === "search";
+    set({ returnTo: keep ? currentUrl() : null, pendingSeason: st.season });
+    navigate(PATHS.pick);
+  };
   const pick = (k: string) => set({ pendingSeason: k, stationMore: false });
   const confirm = () => {
-    if (st.pendingSeason) set({ season: st.pendingSeason, screen: "app", tab: "home" });
+    if (!st.pendingSeason) return;
+    set({ season: st.pendingSeason });
+    if (st.account) pushSeason(st.account, st.pendingSeason);
+    leavePick();
   };
-  const setTab = (t: Tab) =>
-    set({ tab: t, openPost: null, openProduct: null, openCartela: false, edit: null, editTried: false, editSaved: false });
+  const retrySeason = () => {
+    if (st.account && st.season) pushSeason(st.account, st.season);
+  };
+  const setTab = (t: Tab) => navigate(TAB_PATH[t]);
   const setMode = (m: SearchMode) => set({ searchMode: m });
-  const doSearch = (name?: string) => {
-    const q = ((typeof name === "string" ? name : st.searchQuery) || "").toLowerCase();
-    let p: Product | null | undefined = PRODUCTS.find((x) =>
-      (x.name + " " + x.brand + " " + x.line + " " + x.category).toLowerCase().includes(q),
-    );
-    if (!q) p = null;
-    if (q && !p) p = PRODUCTS[0];
-    set({ result: p ? p.id : null, searchQuery: typeof name === "string" ? name : st.searchQuery });
+  const doSearch = (name?: string) => navigate(PATHS.search(typeof name === "string" ? name : st.searchQuery));
+  // Sem câmera ainda: a aba só aparece quando FEATURES.barcode for ligada.
+  const scan = () => {};
+  const clearSearch = () => {
+    set({ searchQuery: "" });
+    navigate(PATHS.search());
   };
-  const scan = () => set({ result: "p8", searchMode: "foto", searchQuery: "cód. 7891000 · escaneado" });
-  const clearSearch = () => set({ result: null, searchQuery: "" });
-  const openProductFn = (id: string) => set({ openProduct: id });
-  const closeProduct = () => set({ openProduct: null });
-  const openPostFn = (id: string) => set({ openPost: id });
-  const closePost = () => set({ openPost: null });
-  const openCartelaFn = () => set({ openCartela: true, openProduct: null, openPost: null });
-  const closeCartela = () => set({ openCartela: false });
+  const openProductFn = (id: string) => navigate(PATHS.product(id));
+  const closeProduct = () => goBack(PATHS.search());
+  const openPostFn = (id: string) => navigate(PATHS.post(id));
+  const closePost = () => navigate(PATHS.curation);
+  const openCartelaFn = () => navigate(PATHS.cartela);
+  const closeCartela = () => goBack(PATHS.home);
   const toggleNotif = (k: string) => set((s) => ({ notif: { ...s.notif, [k]: !s.notif[k] } }));
   const openEdit = () =>
     set((s) => {
       const p = profileOf(s);
-      return { edit: { name: p.name, phone: p.phone, plan: s.plan }, editTried: false, editSaved: false };
+      return { edit: { name: p.name }, editTried: false, editSaved: false, saveError: false };
     });
   const setEdit = (patch: Partial<EditDraft>) =>
     set((s) => (s.edit ? { edit: { ...s.edit, ...patch } } : {}));
   const cancelEdit = () => set({ edit: null, editTried: false });
-  const saveEdit = () =>
-    set((s) => {
-      if (!s.edit) return {};
-      if (Object.keys(editErrors(s.edit)).length) return { editTried: true };
-      return {
-        authName: s.edit.name.trim(),
-        authPhone: s.edit.phone.trim(),
-        plan: s.edit.plan,
-        edit: null,
-        editTried: false,
-        editSaved: true,
-      };
-    });
+  const saveEdit = () => {
+    if (!st.edit || !st.account || st.saving) return;
+    if (editErrors(st.edit).name) return set({ editTried: true });
+    const name = st.edit.name.trim();
+    set({ saving: true, saveError: false });
+    saveProfile(st.account.id, { name }).then(
+      () => set((s) => ({ saving: false, account: s.account && { ...s.account, name }, edit: null, editTried: false, editSaved: true })),
+      () => set({ saving: false, saveError: true }),
+    );
+  };
   const dismissSaved = () => set({ editSaved: false });
-  const openLatest = () => set({ tab: "curation", openPost: POSTS[0].id });
+  const openLatest = () => openPostFn(POSTS[0].id);
   const goSearchTab = () => setTab("search");
-  const logout = () => set(INITIAL);
+  // Em aparelho compartilhado nada fica para trás: sair também limpa a cartela
+  // do navegador, que continua guardada na conta.
+  const forget = () => {
+    clearSaved();
+    setNext(null);
+    setSt({ ...INITIAL, accountState: "ready", auth: "idle" });
+    navigate(PATHS.welcome);
+  };
+  const logout = () => {
+    signOut().then(forget, forget);
+  };
+  const removeAccount = () => {
+    set({ saving: true, saveError: false });
+    deleteAccount().then(forget, () => set({ saving: false, saveError: true }));
+  };
   const onQuery = (e: React.ChangeEvent<HTMLInputElement>) => set({ searchQuery: e.target.value });
 
   const actions: TezActions = {
     goToPick, openCartelaFn, closeCartela, setTab, setMode, doSearch, scan, clearSearch,
     openProductFn, closeProduct, openPostFn, closePost, toggleNotif, openLatest, goSearchTab, logout, onQuery,
     openEdit, setEdit, cancelEdit, saveEdit, dismissSaved,
+    goToLogin, loginGoogle, loginEmail, resetAuth, removeAccount, retrySeason,
   };
 
   return {
     st, set, T, fd: T.fontDisplay, fm: FONT_MONO, ct, resAcc, seasonLabel, logoSeason,
-    actions, googleAuth, start, backToOnboarding, toggleAuthMode, submitAuth, chooseSkip, pick, confirm,
+    actions, backToOnboarding, chooseSkip, pick, confirm,
   };
 }
 
-/** Perfil exibido na conta — o que a usuária digitou no cadastro, com exemplo
- *  como fallback enquanto não há backend. Compartilhado por mobile e desktop. */
+/** Perfil exibido na conta. Compartilhado por mobile e desktop. */
 export function profileOf(st: AppState) {
-  return {
-    name: (st.authName || "").trim() || "Marina Alves",
-    email: (st.authEmail || "").trim() || "marina.alves@email.com",
-    phone: (st.authPhone || "").trim() || "(11) 99832-4471",
-    plan: (PLAN_BY_ID[st.plan] || PLAN_OPTIONS[0]).label,
-  };
-}
-
-/** Planos oferecidos — o que a usuária escolhe ao editar a assinatura. */
-export const PLAN_OPTIONS = [
-  {
-    id: "gratuito",
-    label: "Tez · plano gratuito",
-    price: "R$ 0",
-    desc: "Sua cartela, a busca por produtos e a curadoria de sexta-feira.",
-  },
-  {
-    id: "essencial",
-    label: "Tez · plano essencial",
-    price: "R$ 19 / mês",
-    desc: "Análise por foto sem limite e listas de produtos salvas para depois.",
-  },
-  {
-    id: "atelie",
-    label: "Tez · plano ateliê",
-    price: "R$ 49 / mês",
-    desc: "Uma consultoria por ano com consultora e curadoria feita à mão.",
-  },
-];
-
-export const PLAN_BY_ID: Record<string, (typeof PLAN_OPTIONS)[number]> = Object.fromEntries(
-  PLAN_OPTIONS.map((p) => [p.id, p]),
-);
-
-/** Máscara de telefone brasileiro: (11) 99832-4471. */
-export function maskPhone(v: string): string {
-  const d = v.replace(/\D/g, "").slice(0, 11);
-  if (d.length <= 2) return d ? `(${d}` : "";
-  if (d.length <= 6) return `(${d.slice(0, 2)}) ${d.slice(2)}`;
-  if (d.length <= 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
-  return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+  return { name: st.account?.name ?? "", email: st.account?.email ?? "" };
 }
 
 /** Validação do rascunho — devolve só os campos com problema. */
-export function editErrors(d: EditDraft): { name?: string; phone?: string } {
-  const e: { name?: string; phone?: string } = {};
+export function editErrors(d: EditDraft): { name?: string } {
   const name = d.name.trim();
-  if (!name) e.name = "Diga como quer ser chamada.";
-  else if (name.length < 2) e.name = "Nome muito curto.";
-  const digits = d.phone.replace(/\D/g, "");
-  if (!digits) e.phone = "Informe um telefone para contato.";
-  else if (digits.length < 10) e.phone = "Telefone incompleto — use DDD e número.";
-  return e;
+  if (!name) return { name: "Diga como quer ser chamada." };
+  if (name.length > 80) return { name: "Use até 80 caracteres." };
+  return {};
 }
 
 /** Definição das notificações oferecidas na conta. */

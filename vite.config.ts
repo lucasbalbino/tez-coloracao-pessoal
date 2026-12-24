@@ -1,9 +1,14 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
-import {defineConfig} from 'vite';
+import {defineConfig, loadEnv} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({command, mode}) => {
+  // Ninguém usa o site sem conta: sem estes valores ele sairia trancado.
+  const env = loadEnv(mode, __dirname, 'VITE_');
+  if (command === 'build' && !(env.VITE_SUPABASE_URL && env.VITE_SUPABASE_PUBLISHABLE_KEY)) {
+    throw new Error('Faltam VITE_SUPABASE_URL e VITE_SUPABASE_PUBLISHABLE_KEY em .env.local (veja .env.example).');
+  }
   return {
     plugins: [react(), tailwindcss()],
     resolve: {

@@ -1,0 +1,101 @@
+// Tez — conta e perfil no Supabase. É o único arquivo que fala com o backend.
+// A chave usada aqui é pública: quem protege os dados são as regras de acesso
+// em supabase/migrations.
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { SEASON_BY_KEY } from "./data";
+import { PATHS } from "./route";
+
+export interface Account {
+  id: string;
+  email: string;
+  name: string;
+  season: string | null;
+}
+
+// Um login que falhou volta com o erro na URL; lido já, antes de alguém limpar.
+const returned = typeof window === "undefined" ? "" : window.location.hash.slice(1) + "&" + window.location.search.slice(1);
+export const loginFailed = !!new URLSearchParams(returned).get("error");
+
+// Baixada à parte, para a tela de entrada não esperar por ela.
+let client: Promise<SupabaseClient> | undefined;
+const db = () =>
+  (client ??= import("@supabase/supabase-js").then(({ createClient }) =>
+    createClient(import.meta.env.VITE_SUPABASE_URL, import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY),
+  ));
+
+const backToSite = () => window.location.origin + PATHS.account;
+
+function check({ error }: { error: unknown }) {
+  if (error) throw error;
+}
+
+export async function signInWithGoogle() {
+  check(await (await db()).auth.signInWithOAuth({ provider: "google", options: { redirectTo: backToSite() } }));
+}
+
+/** Manda um link de acesso; quem ainda não tem conta ganha uma ao abri-lo. */
+export async function signInWithEmail(email: string) {
+  check(await (await db()).auth.signInWithOtp({ email, options: { emailRedirectTo: backToSite() } }));
+}
+
+export async function saveProfile(id: string, patch: { name?: string; season?: string }) {
+  check(await (await db()).from("profiles").upsert({ id, ...patch }));
+}
+
+export async function signOut() {
+  // "local": sai só deste navegador, e funciona mesmo sem conexão.
+  await (await db()).auth.signOut({ scope: "local" });
+}
+
+export async function deleteAccount() {
+  check(await (await db()).rpc("delete_my_account"));
+  await signOut();
+}
+
+/**
+ * Avisa quem está logado: a conta com o perfil já carregado, `null` quando não
+ * há login, "error" quando há login mas o perfil não pôde ser lido.
+ */
+export function watchAccount(cb: (a: Account | null | "error") => void): () => void {
+  let stopped = false;
+  let unsubscribe = () => {};
+  let current: string | null | undefined;
+
+  const load = async (supabase: SupabaseClient, user: { id: string; email?: string; user_metadata: Record<string, unknown> }) => {
+    const { data, error } = await supabase.from("profiles").select("name, season").eq("id", user.id).maybeSingle();
+    if (stopped || current !== user.id) return;
+    if (error) {
+      current = undefined;
+      return cb("error");
+    }
+    const googleName = user.user_metadata.full_name;
+    cb({
+      id: user.id,
+      email: user.email ?? "",
+      name: data?.name ?? (typeof googleName === "string" ? googleName.trim().slice(0, 80) : ""),
+      season: data?.season && Object.hasOwn(SEASON_BY_KEY, data.season) ? data.season : null,
+    });
+  };
+
+  db().then(
+    (supabase) => {
+      if (stopped) return;
+      const { data } = supabase.auth.onAuthStateChange((_event, session) => {
+        const id = session?.user.id ?? null;
+        // O evento se repete a cada volta à aba; só interessa quando muda a pessoa.
+        if (id === current) return;
+        current = id;
+        if (!session) return cb(null);
+        // Fora do callback: chamar o Supabase aqui dentro trava a biblioteca.
+        setTimeout(() => load(supabase, session.user), 0);
+      });
+      unsubscribe = () => data.subscription.unsubscribe();
+    },
+    () => !stopped && cb("error"),
+  );
+
+  return () => {
+    stopped = true;
+    unsubscribe();
+  };
+}

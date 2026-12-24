@@ -1,14 +1,13 @@
-// Tez desktop — Editar dados. Um diálogo sobre a conta: nome, telefone e plano.
+// Tez desktop — Editar dados. Um diálogo sobre a conta para mudar o nome.
 // O e-mail aparece travado (é a chave da conta) e os erros só surgem depois da
 // primeira tentativa de salvar. Esc e clique no fundo fecham sem salvar.
 import React from "react";
 import { FONT_MONO } from "../data";
 import type { Theme } from "../logic";
 import { Button } from "../ds";
-import { editErrors, maskPhone, profileOf, PLAN_OPTIONS, PLAN_BY_ID, type AppState, type EditDraft } from "../useTez";
+import { ERR, ErrorText } from "../AccountParts";
+import { editErrors, profileOf, type AppState, type EditDraft } from "../useTez";
 import { Display, Eyebrow } from "./parts";
-
-const ERR = "#b4544e";
 
 export function EditAccount({
   st,
@@ -27,10 +26,9 @@ export function EditAccount({
 }) {
   const draft = st.edit!;
   const errs = editErrors(draft);
-  const show = (k: "name" | "phone") => (st.editTried ? errs[k] : undefined);
+  const show = (k: "name") => (st.editTried ? errs[k] : undefined);
   const profile = profileOf(st);
-  const changed =
-    draft.name.trim() !== profile.name || draft.phone.trim() !== profile.phone || draft.plan !== st.plan;
+  const changed = draft.name.trim() !== profile.name && !st.saving;
 
   // Esc fecha; enquanto o diálogo está aberto a página atrás não rola.
   React.useEffect(() => {
@@ -82,7 +80,7 @@ export function EditAccount({
         onClick={(e) => e.stopPropagation()}
         style={{
           width: "100%",
-          maxWidth: 880,
+          maxWidth: 520,
           background: T.bg,
           border: `1px solid ${T.line}`,
           boxShadow: "0 18px 60px rgba(0,0,0,.22)",
@@ -97,7 +95,7 @@ export function EditAccount({
               editar dados
             </Display>
             <p style={{ fontFamily: FONT_MONO, fontSize: 13.5, lineHeight: 1.5, color: T.muted, margin: "10px 0 0", maxWidth: "48ch", textWrap: "pretty" }}>
-              Ajuste como quer ser chamada, o telefone de contato e o seu plano.
+              Ajuste como quer ser chamada.
             </p>
           </div>
           <button
@@ -109,7 +107,7 @@ export function EditAccount({
           </button>
         </div>
 
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 52, padding: "30px 36px 34px", alignItems: "start" }}>
+        <div style={{ padding: "30px 36px 34px" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
             <label style={{ display: "block" }}>
               <span style={labelStyle}>NOME</span>
@@ -124,20 +122,6 @@ export function EditAccount({
               {show("name") && <div style={errStyle}>{show("name")}</div>}
             </label>
 
-            <label style={{ display: "block" }}>
-              <span style={labelStyle}>TELEFONE</span>
-              <input
-                value={draft.phone}
-                onChange={(e) => onChange({ phone: maskPhone(e.target.value) })}
-                type="tel"
-                inputMode="tel"
-                placeholder="(11) 99999-9999"
-                aria-invalid={!!show("phone")}
-                style={input(show("phone"))}
-              />
-              {show("phone") && <div style={errStyle}>{show("phone")}</div>}
-            </label>
-
             <div>
               <span style={labelStyle}>E-MAIL</span>
               <div style={{ borderBottom: `1px solid ${T.line}`, padding: "10px 0", fontFamily: FONT_MONO, fontSize: 16, color: T.faint }}>
@@ -147,62 +131,7 @@ export function EditAccount({
                 O e-mail identifica a sua conta e não pode ser alterado por aqui.
               </div>
             </div>
-          </div>
-
-          <div>
-            <span style={labelStyle}>PLANO</span>
-            <div style={{ marginTop: 12, display: "flex", flexDirection: "column", gap: 10 }}>
-              {PLAN_OPTIONS.map((p) => {
-                const on = draft.plan === p.id;
-                return (
-                  <div
-                    key={p.id}
-                    onClick={() => onChange({ plan: p.id })}
-                    role="radio"
-                    aria-checked={on}
-                    style={{
-                      border: `1px solid ${on ? T.accent : T.line}`,
-                      background: on ? T.surface : "transparent",
-                      padding: "15px 16px",
-                      display: "flex",
-                      gap: 13,
-                      cursor: "pointer",
-                      transition: "border-color .18s ease, background .18s ease",
-                    }}
-                  >
-                    <span
-                      style={{
-                        width: 16,
-                        height: 16,
-                        borderRadius: "50%",
-                        border: `1px solid ${on ? T.accent : T.line}`,
-                        flexShrink: 0,
-                        marginTop: 3,
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                      }}
-                    >
-                      {on && <span style={{ width: 8, height: 8, borderRadius: "50%", background: T.accent }} />}
-                    </span>
-                    <div style={{ flex: 1, minWidth: 0 }}>
-                      <div style={{ display: "flex", alignItems: "baseline", gap: 10 }}>
-                        <span style={{ flex: 1, minWidth: 0, fontFamily: fd, fontStyle: "italic", fontSize: 21, lineHeight: 1.1, color: T.ink, textWrap: "pretty" }}>
-                          {p.label}
-                        </span>
-                        <span style={{ fontFamily: FONT_MONO, fontSize: 10.5, letterSpacing: ".08em", color: T.muted, whiteSpace: "nowrap" }}>{p.price}</span>
-                      </div>
-                      <div style={{ fontFamily: FONT_MONO, fontSize: 12.5, lineHeight: 1.45, color: T.muted, marginTop: 5, textWrap: "pretty" }}>{p.desc}</div>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-            {draft.plan !== st.plan && (
-              <div style={{ fontFamily: FONT_MONO, fontSize: 12, color: T.muted, marginTop: 12, textWrap: "pretty" }}>
-                De {PLAN_BY_ID[st.plan].label} para {PLAN_BY_ID[draft.plan].label} — a troca vale a partir de hoje.
-              </div>
-            )}
+            {st.saveError && <ErrorText>Não foi possível salvar. Tente de novo.</ErrorText>}
           </div>
         </div>
 

@@ -2,10 +2,11 @@
 // Duas colunas: a ficha editorial à esquerda, a leitura de compatibilidade
 // numa coluna fixa (sticky) à direita, que acompanha a rolagem da ficha.
 import React from "react";
-import { PRODUCTS, PRODUCT_BY_ID, BRAND_INFO, PROD_DESC, META, FONT_MONO, type FamilyKey } from "../data";
+import { PRODUCT_BY_ID, BRAND_INFO, PROD_DESC, META, FONT_MONO, type FamilyKey } from "../data";
 import { ranking, scoreOf, type CardTheme, type Theme } from "../logic";
 import { IconEl, SeasonIconEl } from "../icons";
 import { ProductCard } from "../ProductCard";
+import { similarTo } from "../search";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, gridProducts, stripe } from "./parts";
 
@@ -61,7 +62,7 @@ export function ProductDetail({
     { k: "PROFUNDIDADE", v: depthLabel, ok: depthAligned },
   ];
   const rank = ranking(p).slice(0, 6);
-  const similars = PRODUCTS.filter((x) => x.id !== p.id).slice(0, 4);
+  const similars = similarTo(p, 4);
 
   return (
     <div style={CONTENT_WRAP}>
@@ -236,7 +237,7 @@ export function ProductDetail({
 
       <div style={{ marginTop: 50 }}>
         <Eyebrow color={T.muted} size={9.5} track=".14em" style={{ marginBottom: 12 }}>
-          PARECIDOS PARA VOCÊ
+          CORES PARECIDAS
         </Eyebrow>
         <div style={gridProducts(4)}>
           {similars.map((s) => (

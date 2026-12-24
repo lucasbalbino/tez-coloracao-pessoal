@@ -5,7 +5,6 @@ import React from "react";
 import {
   SEASON_BY_KEY,
   PRODUCT_BY_ID,
-  PRODUCTS,
   POSTS,
   BRAND_INFO,
   PROD_DESC,
@@ -22,7 +21,13 @@ import { IconEl, SeasonIconEl } from "./tez/icons";
 import { Wheel } from "./tez/Wheel";
 import { ProductCard } from "./tez/ProductCard";
 import { AppShell } from "./tez/Shell";
-import { useTez, profileOf, editErrors, maskPhone, NOTIF_DEFS, SUPPORT_ROWS, PLAN_OPTIONS, PLAN_BY_ID } from "./tez/useTez";
+import { FEATURES } from "./tez/features";
+import { linkTo, PATHS } from "./tez/route";
+import { searchProducts, similarTo, suggestions } from "./tez/search";
+import { Privacy, PrivacyFooter } from "./tez/Privacy";
+import { DemoNote, NoResults, NotFound } from "./tez/Notice";
+import { AccountExit, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
+import { useTez, profileOf, editErrors, NOTIF_DEFS, SUPPORT_ROWS } from "./tez/useTez";
 import { useIsDesktop } from "./tez/useIsDesktop";
 import { Desktop } from "./tez/desktop";
 
@@ -51,11 +56,14 @@ export default function App() {
   return (
     <AppShell bg={T.bg}>
       <div style={screenStyle}>
-        {st.screen === "onboarding" && <Onboarding T={T} fm={fm} onGoogle={tez.googleAuth} onStart={tez.start} />}
+        {st.screen === "onboarding" && <Onboarding T={T} fm={fm} onLogin={actions.goToLogin} />}
         {st.screen === "auth" && (
-          <Auth st={st} set={set} T={T} fd={fd} fm={fm} onBack={tez.backToOnboarding} onSubmit={tez.submitAuth} onToggle={tez.toggleAuthMode} onGoogle={tez.googleAuth} />
+          <Auth st={st} T={T} fd={fd} fm={fm} onBack={tez.backToOnboarding} actions={actions} />
         )}
         {st.screen === "pick" && <Pick st={st} T={T} fd={fd} fm={fm} onPick={tez.pick} onSkip={tez.chooseSkip} onConfirm={tez.confirm} />}
+        {st.screen === "notfound" && <NotFound T={T} fd={fd} />}
+        {st.screen === "gate" && <Gate st={st} T={T} />}
+        {st.screen === "privacy" && <Privacy T={T} fd={fd} />}
         {st.screen === "app" && (
           <AppScreen
             st={st}
@@ -75,7 +83,7 @@ export default function App() {
 }
 
 // ── Onboarding ─────────────────────────────────────────────────────────────────
-function Onboarding({ T, fm, onGoogle, onStart }: { T: Theme; fm: string; onGoogle: () => void; onStart: () => void }) {
+function Onboarding({ T, fm, onLogin }: { T: Theme; fm: string; onLogin: () => void }) {
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: 14, minHeight: 0 }}>
       <div style={{ flex: 1, border: `1px solid ${T.line}`, background: T.surface, borderRadius: 4, boxShadow: "0 1px 3px rgba(0,0,0,.08)", display: "flex", flexDirection: "column", padding: "22px 18px 18px", minHeight: 0, overflow: "auto" }}>
@@ -88,8 +96,8 @@ function Onboarding({ T, fm, onGoogle, onStart }: { T: Theme; fm: string; onGoog
           </p>
         </div>
         <div style={{ marginTop: 18, display: "flex", flexDirection: "column", gap: 10 }}>
-          <Button variant="emphasis" full onClick={onGoogle}>continuar com Google</Button>
-          <Button variant="primary" full onClick={onStart}>continuar com e-mail</Button>
+          <Button variant="emphasis" full onClick={onLogin}>entrar ou criar conta →</Button>
+          <PrivacyFooter T={T} />
         </div>
       </div>
     </div>
@@ -97,27 +105,7 @@ function Onboarding({ T, fm, onGoogle, onStart }: { T: Theme; fm: string; onGoog
 }
 
 // ── Auth ───────────────────────────────────────────────────────────────────────
-function Field({ label, ...rest }: { label: string } & React.InputHTMLAttributes<HTMLInputElement>) {
-  return (
-    <label style={{ display: "block" }}>
-      <span style={{ fontFamily: FONT_MONO, fontSize: 8.5, letterSpacing: ".16em", color: "#6f6a62" }}>{label}</span>
-      <input
-        {...rest}
-        style={{ width: "100%", border: "none", borderBottom: "1px solid #e6e0d6", background: "transparent", padding: "9px 0", fontFamily: FONT_MONO, fontSize: 15, color: "#1b1a18", outline: "none" }}
-      />
-    </label>
-  );
-}
-
-function Auth({ st, set, T, fd, fm, onBack, onSubmit, onToggle, onGoogle }: any) {
-  const isSignup = st.authMode === "signup";
-  const isLogin = st.authMode === "login";
-  const eyebrow = isSignup ? "CRIAR CONTA" : "ENTRAR";
-  const title = isSignup ? "crie a sua conta" : "bem-vinda de volta";
-  const sub = isSignup ? "Guarde a sua cartela e receba as recomendações feitas para as suas cores." : "Entre para reencontrar a sua cartela e as suas recomendações.";
-  const cta = isSignup ? "criar conta →" : "entrar →";
-  const switchText = isSignup ? "Já tem conta?" : "Novo por aqui?";
-  const switchCta = isSignup ? "entrar" : "criar conta";
+function Auth({ st, T, fd, fm, onBack, actions }: any) {
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: 14, minHeight: 0 }}>
       <div style={{ flex: 1, border: `1px solid ${T.line}`, background: T.surface, borderRadius: 4, boxShadow: "0 1px 3px rgba(0,0,0,.08)", display: "flex", flexDirection: "column", padding: "20px 18px 18px", minHeight: 0, overflow: "auto" }}>
@@ -126,36 +114,11 @@ function Auth({ st, set, T, fd, fm, onBack, onSubmit, onToggle, onGoogle }: any)
           <Logo size={30} />
         </div>
         <div style={{ marginTop: 24 }}>
-          <div style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".2em", color: T.muted }}>{eyebrow}</div>
-          <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 34, lineHeight: 1, letterSpacing: "-.02em", marginTop: 9, textWrap: "pretty" }}>{title}</div>
-          <p style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.5, color: T.muted, margin: "10px 0 0", maxWidth: "34ch", textWrap: "pretty" }}>{sub}</p>
+          <div style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".2em", color: T.muted }}>SUA CONTA</div>
+          <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 34, lineHeight: 1, letterSpacing: "-.02em", marginTop: 9, textWrap: "pretty" }}>entre ou crie a sua conta</div>
+          <p style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.5, color: T.muted, margin: "10px 0 26px", maxWidth: "34ch", textWrap: "pretty" }}>Para usar o Tez é preciso ter uma conta. Ela guarda a sua cartela em qualquer aparelho.</p>
         </div>
-        <div style={{ marginTop: 22, display: "flex", flexDirection: "column", gap: 16 }}>
-          {isSignup && <Field label="NOME" value={st.authName} onChange={(e) => set({ authName: e.target.value })} placeholder="como quer ser chamada" />}
-          <Field label="E-MAIL" type="email" value={st.authEmail} onChange={(e) => set({ authEmail: e.target.value })} placeholder="voce@email.com" />
-          {isSignup && <Field label="TELEFONE" type="tel" value={st.authPhone} onChange={(e) => set({ authPhone: e.target.value })} placeholder="(11) 99999-9999" />}
-          {isLogin && (
-            <>
-              <Field label="SENHA" type="password" value={st.authPass} onChange={(e) => set({ authPass: e.target.value })} placeholder="••••••••" />
-              <div style={{ textAlign: "right", marginTop: -8 }}>
-                <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".12em", color: T.accent, cursor: "pointer" }}>ESQUECI MINHA SENHA</span>
-              </div>
-            </>
-          )}
-        </div>
-        <div style={{ marginTop: 22 }}>
-          <Button variant="emphasis" full onClick={onSubmit}>{cta}</Button>
-        </div>
-        <div style={{ display: "flex", alignItems: "center", gap: 12, margin: "20px 0" }}>
-          <span style={{ flex: 1, height: 1, background: T.line }} />
-          <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".18em", color: T.faint }}>OU</span>
-          <span style={{ flex: 1, height: 1, background: T.line }} />
-        </div>
-        <Button variant="primary" full onClick={onGoogle}>continuar com Google</Button>
-        <div style={{ marginTop: "auto", paddingTop: 22, textAlign: "center" }}>
-          <span style={{ fontFamily: fm, fontSize: 12.5, color: T.muted }}>{switchText} </span>
-          <span onClick={onToggle} style={{ fontFamily: fd, fontStyle: "italic", fontSize: 15, color: T.ink, cursor: "pointer", borderBottom: `1px solid ${T.ink}`, paddingBottom: 1 }}>{switchCta}</span>
-        </div>
+        <LoginForm st={st} T={T} actions={actions} />
       </div>
     </div>
   );
@@ -164,7 +127,7 @@ function Auth({ st, set, T, fd, fm, onBack, onSubmit, onToggle, onGoogle }: any)
 // ── Pick (season wheel) ─────────────────────────────────────────────────────────
 function Pick({ st, T, fd, fm, onPick, onSkip, onConfirm }: any) {
   const pend = st.pendingSeason ? SEASON_BY_KEY[st.pendingSeason] : null;
-  const chooseHi = (st.authName || "").trim() ? "OLÁ, " + (st.authName || "").trim().split(" ")[0].toUpperCase() : "SUA CARTELA";
+  const chooseHi = profileOf(st).name ? "OLÁ, " + profileOf(st).name.split(" ")[0].toUpperCase() : "SUA CARTELA";
   const pInfo = pend ? SEASON_INFO[pend.key] || { desc: pend.blurb, more: [] } : null;
   const pillStyle: React.CSSProperties = { fontFamily: fm, fontSize: 9.5, letterSpacing: ".08em", textTransform: "uppercase", color: T.muted, border: `1px solid ${T.line}`, padding: "5px 9px" };
   return (
@@ -172,7 +135,7 @@ function Pick({ st, T, fd, fm, onPick, onSkip, onConfirm }: any) {
       <div style={{ padding: "18px 18px 12px", borderBottom: `1px solid ${T.line}`, flexShrink: 0 }}>
         <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 12 }}>
           <div style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".2em", color: T.muted }}>{chooseHi}</div>
-          <span onClick={onSkip} style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".12em", color: T.muted, cursor: "pointer", borderBottom: `1px solid ${T.line}`, paddingBottom: 2, whiteSpace: "nowrap", flexShrink: 0 }}>ENTRAR SEM SELECIONAR →</span>
+          <span onClick={onSkip} style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".12em", color: T.muted, cursor: "pointer", borderBottom: `1px solid ${T.line}`, paddingBottom: 2, whiteSpace: "nowrap", flexShrink: 0 }}>{st.season ? "MANTER A ATUAL →" : "ENTRAR SEM SELECIONAR →"}</span>
         </div>
         <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 34, lineHeight: 0.98, letterSpacing: "-.02em", marginTop: 10 }}>qual é a sua<br />estação?</div>
         <div style={{ fontFamily: fm, fontSize: 12, lineHeight: 1.45, color: T.muted, marginTop: 9, maxWidth: "36ch" }}>
@@ -252,14 +215,19 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
         )}
       </div>
 
-      <div style={{ flex: 1, overflow: "auto", minHeight: 0 }}>{body}</div>
+      <SeasonSaveError st={st} T={T} actions={actions} />
+      {/* A key devolve a rolagem ao topo quando a tela muda. */}
+      <div key={[st.tab, st.openProduct, st.openPost, st.openCartela].join()} style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
+        {body}
+        <DemoNote T={T} />
+      </div>
 
-      <BottomNav tab={st.tab} T={T} fm={fm} onGo={actions.setTab} />
+      <BottomNav tab={st.tab} T={T} fm={fm} />
     </div>
   );
 }
 
-function BottomNav({ tab, T, fm, onGo }: any) {
+function BottomNav({ tab, T, fm }: any) {
   const item = (active: boolean): React.CSSProperties => ({
     display: "flex",
     flexDirection: "column",
@@ -268,6 +236,7 @@ function BottomNav({ tab, T, fm, onGo }: any) {
     gap: 5,
     flex: 1,
     cursor: "pointer",
+    textDecoration: "none",
     padding: "10px 0 8px",
     color: active ? T.accent : T.muted,
     borderTop: `2px solid ${active ? T.accent : "transparent"}`,
@@ -275,18 +244,18 @@ function BottomNav({ tab, T, fm, onGo }: any) {
   const glyph = (g: string) => <span style={{ fontFamily: fm, fontSize: 14, lineHeight: 1 }}>{g}</span>;
   const label = (l: string) => <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".1em" }}>{l}</span>;
   return (
-    <div className="tez-safe-bottom" style={{ display: "flex", borderTop: `1px solid ${T.line}`, background: T.bg, flexShrink: 0 }}>
-      <div onClick={() => onGo("home")} style={item(tab === "home")}>{glyph("◆")}{label("INÍCIO")}</div>
-      <div onClick={() => onGo("search")} style={item(tab === "search")}>{glyph("◎")}{label("BUSCA")}</div>
-      <div onClick={() => onGo("curation")} style={item(tab === "curation")}>{glyph("▦")}{label("CURADORIA")}</div>
-      <div onClick={() => onGo("account")} style={item(tab === "account")}>
+    <nav className="tez-safe-bottom" style={{ display: "flex", borderTop: `1px solid ${T.line}`, background: T.bg, flexShrink: 0 }}>
+      <a {...linkTo(PATHS.home)} style={item(tab === "home")}>{glyph("◆")}{label("INÍCIO")}</a>
+      <a {...linkTo(PATHS.search())} style={item(tab === "search")}>{glyph("◎")}{label("BUSCA")}</a>
+      <a {...linkTo(PATHS.curation)} style={item(tab === "curation")}>{glyph("▦")}{label("CURADORIA")}</a>
+      <a {...linkTo(PATHS.account)} style={item(tab === "account")}>
         <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="8" cy="5.2" r="2.7" />
           <path d="M2.8 13.4c0-2.9 2.3-4.5 5.2-4.5s5.2 1.6 5.2 4.5" />
         </svg>
         {label("CONTA")}
-      </div>
-    </div>
+      </a>
+    </nav>
   );
 }
 
@@ -314,7 +283,7 @@ function Home({ st, T, fd, fm, actions }: any) {
           <span style={{ fontFamily: fm, fontSize: 14, color: T.accent }}>↗</span>
         </div>
         <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 23, marginTop: 8, lineHeight: 1 }}>busque um produto</div>
-        <div style={{ fontFamily: fm, fontSize: 12, color: T.muted, marginTop: 6 }}>Pela foto do código de barras ou pelo nome — receba o score com a sua paleta.</div>
+        <div style={{ fontFamily: fm, fontSize: 12, color: T.muted, marginTop: 6 }}>{FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} — receba o score com a sua paleta.</div>
         <div style={{ marginTop: 13, border: `1px solid ${T.line}`, padding: "11px 12px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <span style={{ fontFamily: fm, fontSize: 12.5, color: T.muted }}>marca, linha ou produto…</span>
           <span style={{ fontFamily: fm, fontSize: 11, color: T.accent }}>buscar</span>
@@ -354,14 +323,15 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
     background: active ? T.btnBg : "transparent",
     color: active ? T.btnFg : T.muted,
   });
-  const result = st.result ? PRODUCT_BY_ID[st.result] : null;
-  const similars = result ? PRODUCTS.filter((x) => x.id !== result.id).slice(0, 2) : [];
-  const browse = PRODUCTS.slice(0, 2);
+  const results = searchProducts(st.submittedQuery);
+  const only = results.length === 1 ? results[0] : null;
+  const similars = only ? similarTo(only, 2) : [];
+  const browse = suggestions(T, !noSeason, 2);
   return (
     <div style={{ padding: "24px 16px 24px" }}>
       <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".16em", color: T.muted }}>BUSCA DE PRODUTOS</div>
       <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 44, lineHeight: 0.94, marginTop: 8, letterSpacing: "-.02em" }}>combina<br />comigo?</div>
-      <div style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.45, color: T.muted, marginTop: 11, maxWidth: "32ch" }}>Escaneie o código de barras ou digite a marca, a linha ou o produto — o score com a sua paleta aparece na hora.</div>
+      <div style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.45, color: T.muted, marginTop: 11, maxWidth: "32ch" }}>{FEATURES.barcode ? "Escaneie o código de barras ou digite" : "Digite"} a marca, a linha ou o produto — o score com a sua paleta aparece na hora.</div>
 
       {noSeason && (
         <div onClick={actions.goToPick} style={{ marginTop: 16, border: `1px solid ${T.line}`, padding: "13px 14px", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
@@ -370,7 +340,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
         </div>
       )}
 
-      <div style={{ display: "flex", border: `1px solid ${T.line}`, marginTop: 18 }}>
+      {FEATURES.barcode && <div style={{ display: "flex", border: `1px solid ${T.line}`, marginTop: 18 }}>
         <div onClick={() => actions.setMode("texto")} style={modeStyle(st.searchMode === "texto")}>
           <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round">
             <line x1="2.5" y1="4.5" x2="13.5" y2="4.5" /><line x1="2.5" y1="8" x2="13.5" y2="8" /><line x1="2.5" y1="11.5" x2="9.5" y2="11.5" />
@@ -383,12 +353,12 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
           </svg>
           Foto · Código de barras
         </div>
-      </div>
+      </div>}
 
       {st.searchMode === "texto" && (
-        <div style={{ border: `1px solid ${T.line}`, borderTop: "none", padding: 16, display: "flex", flexDirection: "column", minHeight: 216 }}>
+        <div style={{ border: `1px solid ${T.line}`, ...(FEATURES.barcode ? { borderTop: "none", minHeight: 216 } : { marginTop: 18 }), padding: 16, display: "flex", flexDirection: "column" }}>
           <div style={{ flex: 1, border: `1px solid ${T.line}`, display: "flex", alignItems: "flex-start" }}>
-            <input value={st.searchQuery} onChange={actions.onQuery} placeholder="marca, linha ou produto…" style={{ flex: 1, minWidth: 0, border: "none", background: "transparent", padding: "15px 14px", fontFamily: fm, fontSize: 15, color: T.ink, outline: "none" }} />
+            <input value={st.searchQuery} onChange={actions.onQuery} onKeyDown={(e) => e.key === "Enter" && actions.doSearch()} aria-label="Buscar produto" enterKeyHint="search" placeholder="marca, linha ou produto…" style={{ flex: 1, minWidth: 0, border: "none", background: "transparent", padding: "15px 14px", fontFamily: fm, fontSize: 15, color: T.ink, outline: "none" }} />
           </div>
           <button onClick={() => actions.doSearch()} style={{ marginTop: 14, width: "100%", height: 50, border: "none", borderRadius: 30, background: T.btnBg, color: T.btnFg, fontFamily: fm, fontSize: 12, letterSpacing: ".14em", cursor: "pointer" }}>BUSCAR</button>
         </div>
@@ -402,14 +372,17 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
         </div>
       )}
 
-      {result && (
+      {st.submittedQuery && !results.length && <div style={{ marginTop: 22 }}><NoResults query={st.submittedQuery} T={T} fd={fd} /></div>}
+      {results.length > 0 && (
         <div style={{ marginTop: 22 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 9, marginBottom: 10 }}>
-            <span style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, whiteSpace: "nowrap" }}>ENCONTRADO · TOQUE PARA ANÁLISE</span>
+            <span style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, whiteSpace: "nowrap" }}>{only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · TOQUE PARA ANÁLISE</span>
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
-          <ProductCard product={result} score={scoreOf(result, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(result.id)} style={{ display: "block" }} />
-          <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>PARECIDOS PARA VOCÊ</div>
+          <div style={{ display: "grid", gridTemplateColumns: only ? "1fr" : "1fr 1fr", gap: 10 }}>
+            {results.map((r) => <ProductCard key={r.id} product={r} score={scoreOf(r, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(r.id)} />)}
+          </div>
+          {only && <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>CORES PARECIDAS</div>}
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
             {similars.map((s) => <ProductCard key={s.id} product={s} score={scoreOf(s, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(s.id)} />)}
           </div>
@@ -417,11 +390,11 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
         </div>
       )}
 
-      {!result && (
+      {!results.length && (
         <div style={{ marginTop: 36, paddingTop: 18, borderTop: `1px solid ${T.line}` }}>
           <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 11 }}>
             <span style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".14em", color: T.muted }}>ENQUANTO ISSO</span>
-            <span style={{ fontFamily: fm, fontSize: 11, color: T.muted }}>· algumas sugestões para a sua estação</span>
+            <span style={{ fontFamily: fm, fontSize: 11, color: T.muted }}>· algumas sugestões{noSeason ? " do catálogo" : " para a sua estação"}</span>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
             {browse.map((b) => <ProductCard key={b.id} product={b} score={scoreOf(b, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(b.id)} />)}
@@ -502,7 +475,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
     ? "O subtom " + (p.warm ? "quente" : "frio") + " deste produto conversa com a sua estação — a cor acende a pele em vez de apagá-la."
     : "A temperatura puxa para o lado oposto da sua paleta: usável, mas tende a competir com a sua pele em vez de iluminá-la.";
   const rank = ranking(p).slice(0, 6);
-  const similars = PRODUCTS.filter((x) => x.id !== p.id).slice(0, 2);
+  const similars = similarTo(p, 2);
   const rankingLabel = st.season ? "OUTRAS ESTAÇÕES COMPATÍVEIS" : "ESTAÇÕES COMPATÍVEIS";
 
   return (
@@ -593,7 +566,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           })}
         </div>
 
-        <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>PARECIDOS PARA VOCÊ</div>
+        <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>CORES PARECIDAS</div>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
           {similars.map((s) => <ProductCard key={s.id} product={s} score={scoreOf(s, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(s.id)} />)}
         </div>
@@ -652,8 +625,6 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
   const accountRows = [
     { k: "NOME", v: profile.name },
     { k: "E-MAIL", v: profile.email },
-    { k: "TELEFONE", v: profile.phone },
-    { k: "ASSINATURA", v: profile.plan },
   ];
   const offTrack = mix(T.line, T.ink, 0.3);
   const track = (on: boolean): React.CSSProperties => ({ width: 46, height: 26, borderRadius: 30, border: "none", padding: 0, position: "relative", cursor: "pointer", flexShrink: 0, background: on ? T.ink : offTrack, transition: "background .18s ease" });
@@ -671,8 +642,8 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".16em", color: T.muted }}>SUA CONTA</div>
-          <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 27, lineHeight: 1, marginTop: 5, letterSpacing: "-.01em", textWrap: "pretty" }}>{profile.name}</div>
-          <div style={{ fontFamily: fm, fontSize: 12, color: T.muted, marginTop: 4 }}>{profile.email}</div>
+          <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 27, lineHeight: 1, marginTop: 5, letterSpacing: "-.01em", textWrap: "pretty" }}>{profile.name || "olá!"}</div>
+          <div style={{ fontFamily: fm, fontSize: 12, lineHeight: 1.4, color: T.muted, marginTop: 4 }}>{profile.email}</div>
         </div>
       </div>
 
@@ -707,7 +678,7 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
         </div>
       </div>
 
-      <div style={{ padding: "24px 16px 0" }}>
+      {FEATURES.newsletter && <div style={{ padding: "24px 16px 0" }}>
         <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".16em", color: T.muted }}>NOTIFICAÇÕES</div>
         <div style={{ marginTop: 12, borderTop: `1px solid ${T.line}` }}>
           {notifDefs.map((n) => {
@@ -723,19 +694,19 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
             );
           })}
         </div>
-      </div>
+      </div>}
 
       <div style={{ padding: "24px 16px 40px" }}>
-        <div style={{ borderTop: `1px solid ${T.line}` }}>
+        {FEATURES.support && <div style={{ borderTop: `1px solid ${T.line}` }}>
           {supportRows.map((r) => (
             <div key={r} style={{ display: "flex", alignItems: "center", padding: "14px 0", borderBottom: `1px solid ${T.line}`, cursor: "pointer" }}>
               <span style={{ flex: 1, minWidth: 0, fontFamily: fm, fontSize: 13.5, color: T.ink }}>{r}</span>
               <span style={{ fontFamily: fm, fontSize: 13, color: T.faint }}>›</span>
             </div>
           ))}
-        </div>
+        </div>}
         <div style={{ marginTop: 22, display: "flex", justifyContent: "center" }}>
-          <Button variant="text" onClick={actions.logout}>sair da conta ↦</Button>
+          <AccountExit st={st} T={T} actions={actions} />
         </div>
         <div style={{ textAlign: "center", marginTop: 18, fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.faint }}>TEZ · COLORAÇÃO PESSOAL · V1.0</div>
       </div>
@@ -744,15 +715,14 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
 }
 
 // ── Editar dados ────────────────────────────────────────────────────────────────
-// Nome, telefone e plano. O e-mail fica visível mas travado: é a chave da conta.
+// Só o nome. O e-mail fica visível mas travado: é a chave da conta.
 // Erros só aparecem depois da primeira tentativa de salvar (st.editTried).
 function EditAccount({ st, T, fd, fm, actions }: any) {
   const draft = st.edit;
   const errs = editErrors(draft);
-  const show = (k: "name" | "phone") => (st.editTried ? errs[k] : undefined);
+  const show = (k: "name") => (st.editTried ? errs[k] : undefined);
   const profile = profileOf(st);
-  const changed =
-    draft.name.trim() !== profile.name || draft.phone.trim() !== profile.phone || draft.plan !== st.plan;
+  const changed = draft.name.trim() !== profile.name && !st.saving;
 
   const field = (err?: string): React.CSSProperties => ({
     width: "100%",
@@ -776,7 +746,7 @@ function EditAccount({ st, T, fd, fm, actions }: any) {
           <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".16em", color: T.muted }}>SUA CONTA</div>
           <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 31, lineHeight: 1, letterSpacing: "-.02em", marginTop: 8, textWrap: "pretty" }}>editar dados</div>
           <p style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.5, color: T.muted, margin: "9px 0 0", maxWidth: "34ch", textWrap: "pretty" }}>
-            Ajuste como quer ser chamada, o telefone de contato e o seu plano.
+            Ajuste como quer ser chamada.
           </p>
         </div>
 
@@ -793,20 +763,6 @@ function EditAccount({ st, T, fd, fm, actions }: any) {
             {show("name") && <div style={errStyle}>{show("name")}</div>}
           </label>
 
-          <label style={{ display: "block" }}>
-            <span style={labelStyle}>TELEFONE</span>
-            <input
-              value={draft.phone}
-              onChange={(e) => actions.setEdit({ phone: maskPhone(e.target.value) })}
-              type="tel"
-              inputMode="tel"
-              placeholder="(11) 99999-9999"
-              aria-invalid={!!show("phone")}
-              style={field(show("phone"))}
-            />
-            {show("phone") && <div style={errStyle}>{show("phone")}</div>}
-          </label>
-
           <div>
             <span style={labelStyle}>E-MAIL</span>
             <div style={{ borderBottom: `1px solid ${T.line}`, padding: "9px 0", fontFamily: fm, fontSize: 15, color: T.faint }}>{profile.email}</div>
@@ -816,58 +772,7 @@ function EditAccount({ st, T, fd, fm, actions }: any) {
           </div>
         </div>
 
-        <div style={{ marginTop: 30 }}>
-          <span style={labelStyle}>PLANO</span>
-          <div style={{ marginTop: 10, display: "flex", flexDirection: "column", gap: 8 }}>
-            {PLAN_OPTIONS.map((p) => {
-              const on = draft.plan === p.id;
-              return (
-                <div
-                  key={p.id}
-                  onClick={() => actions.setEdit({ plan: p.id })}
-                  role="radio"
-                  aria-checked={on}
-                  style={{
-                    border: `1px solid ${on ? T.accent : T.line}`,
-                    background: on ? T.surface : "transparent",
-                    padding: "13px 14px",
-                    display: "flex",
-                    gap: 12,
-                    cursor: "pointer",
-                  }}
-                >
-                  <span
-                    style={{
-                      width: 15,
-                      height: 15,
-                      borderRadius: "50%",
-                      border: `1px solid ${on ? T.accent : T.line}`,
-                      flexShrink: 0,
-                      marginTop: 3,
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                    }}
-                  >
-                    {on && <span style={{ width: 7, height: 7, borderRadius: "50%", background: T.accent }} />}
-                  </span>
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
-                      <span style={{ flex: 1, minWidth: 0, fontFamily: fd, fontStyle: "italic", fontSize: 19, lineHeight: 1.1, color: T.ink, textWrap: "pretty" }}>{p.label}</span>
-                      <span style={{ fontFamily: fm, fontSize: 10, letterSpacing: ".08em", color: T.muted, whiteSpace: "nowrap" }}>{p.price}</span>
-                    </div>
-                    <div style={{ fontFamily: fm, fontSize: 11.5, lineHeight: 1.45, color: T.muted, marginTop: 4, textWrap: "pretty" }}>{p.desc}</div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-          {draft.plan !== st.plan && (
-            <div style={{ fontFamily: fm, fontSize: 11, color: T.muted, marginTop: 10, textWrap: "pretty" }}>
-              De {PLAN_BY_ID[st.plan].label} para {PLAN_BY_ID[draft.plan].label} — a troca vale a partir de hoje.
-            </div>
-          )}
-        </div>
+        {st.saveError && <div style={{ marginTop: 24 }}><ErrorText>Não foi possível salvar. Tente de novo.</ErrorText></div>}
         <div style={{ height: 24 }} />
       </div>
 

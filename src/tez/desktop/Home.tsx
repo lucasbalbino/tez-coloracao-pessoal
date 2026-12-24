@@ -3,6 +3,7 @@
 import React from "react";
 import { POSTS, FONT_MONO } from "../data";
 import type { Theme } from "../logic";
+import { FEATURES } from "../features";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, Display, Eyebrow, stripe } from "./parts";
 
@@ -80,7 +81,7 @@ export function Home({
             busque um produto
           </Display>
           <div style={{ fontFamily: FONT_MONO, fontSize: 13.5, color: T.muted, marginTop: 10, lineHeight: 1.5 }}>
-            Pela foto do código de barras ou pelo nome — receba o score com a sua paleta.
+            {FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} — receba o score com a sua paleta.
           </div>
           <div
             style={{

@@ -11,15 +11,18 @@ import { Curation } from "./Curation";
 import { ProductDetail } from "./ProductDetail";
 import { CartelaView } from "./CartelaView";
 import { Account } from "./Account";
+import { Gate, SeasonSaveError } from "../AccountParts";
+import { Privacy } from "../Privacy";
+import { DemoNote, NotFound } from "../Notice";
 
 export function Desktop(tez: Tez) {
-  const { st, set, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
+  const { st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
   const root: React.CSSProperties = { minHeight: "100vh", background: T.bg, color: T.ink, fontFamily: fm };
 
   if (st.screen === "onboarding") {
     return (
       <div style={root}>
-        <Onboarding T={T} fd={fd} onGoogle={tez.googleAuth} onStart={tez.start} />
+        <Onboarding T={T} fd={fd} onLogin={actions.goToLogin} />
       </div>
     );
   }
@@ -29,13 +32,10 @@ export function Desktop(tez: Tez) {
       <div style={root}>
         <Auth
           st={st}
-          set={set}
           T={T}
           fd={fd}
           onBack={tez.backToOnboarding}
-          onSubmit={tez.submitAuth}
-          onToggle={tez.toggleAuthMode}
-          onGoogle={tez.googleAuth}
+          actions={actions}
         />
       </div>
     );
@@ -49,6 +49,30 @@ export function Desktop(tez: Tez) {
     );
   }
 
+  if (st.screen === "gate") {
+    return (
+      <div style={{ ...root, display: "flex" }}>
+        <Gate st={st} T={T} />
+      </div>
+    );
+  }
+
+  if (st.screen === "privacy") {
+    return (
+      <div style={root}>
+        <Privacy T={T} fd={fd} />
+      </div>
+    );
+  }
+
+  if (st.screen === "notfound") {
+    return (
+      <div style={root}>
+        <NotFound T={T} fd={fd} />
+      </div>
+    );
+  }
+
   return (
     <div style={{ ...root, display: "flex", flexDirection: "column" }}>
       <Nav
@@ -58,13 +82,13 @@ export function Desktop(tez: Tez) {
         logoSeason={logoSeason}
         T={T}
         fd={fd}
-        onGo={actions.setTab}
-        onOpenCartela={actions.openCartelaFn}
         onGoToPick={actions.goToPick}
       />
+      <SeasonSaveError st={st} T={T} actions={actions} />
       <main style={{ flex: 1, minWidth: 0 }}>
         <Content {...tez} />
       </main>
+      <DemoNote T={T} />
     </div>
   );
 }
@@ -137,7 +161,7 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
           seasonLabel={seasonLabel}
           onCartelaTap={() => (st.season ? actions.openCartelaFn() : actions.goToPick())}
           onToggleNotif={actions.toggleNotif}
-          onLogout={actions.logout}
+          actions={actions}
           onOpenEdit={actions.openEdit}
           onChangeEdit={actions.setEdit}
           onCancelEdit={actions.cancelEdit}
