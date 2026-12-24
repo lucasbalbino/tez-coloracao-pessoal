@@ -1,17 +1,15 @@
 // Tez — avisos compartilhados pelas cascas mobile e desktop.
 import React from "react";
 import { FONT_MONO } from "./data";
-import { FEATURES } from "./features";
 import { Button } from "./ds";
 import { PrivacyLink } from "./Privacy";
 import type { Theme } from "./logic";
 import { navigate, PATHS } from "./route";
 
-/** Rodapé: avisa que o catálogo ainda é fictício e leva à privacidade. */
-export function DemoNote({ T }: { T: Theme }) {
+/** Rodapé com o link da privacidade. */
+export function FooterNote({ T }: { T: Theme }) {
   return (
     <div style={{ borderTop: `1px solid ${T.line}`, padding: "14px 16px", textAlign: "center", fontFamily: FONT_MONO, fontSize: 11.5, lineHeight: 1.5, color: T.muted, textWrap: "pretty" }}>
-      {!FEATURES.realCatalog && <>Versão de demonstração: marcas, produtos e edições são fictícios. </>}
       <PrivacyLink />
     </div>
   );
@@ -35,7 +33,7 @@ export function NoResults({ query, T, fd }: { query: string; T: Theme; fd: strin
     <div role="status" style={{ border: `1px solid ${T.line}`, padding: "22px 18px" }}>
       <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 24, lineHeight: 1.1, overflowWrap: "anywhere" }}>não encontramos “{query}”</div>
       <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: T.muted, marginTop: 8 }}>
-        Tente só a marca ou o tipo de produto, como “batom” ou “blush”.
+        Por enquanto temos só batons. Tente o nome do tom ou a cor, como “malva” ou “vermelho”.
       </div>
     </div>
   );

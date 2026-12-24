@@ -6,7 +6,7 @@ import type { Theme } from "./logic";
 import { goBack, linkTo, PATHS } from "./route";
 
 const CONTACT = "tez.coloracaopessoal@gmail.com";
-const UPDATED = "23 de dezembro de 2026";
+const UPDATED = "24 de dezembro de 2026";
 
 type Item = string | [title: string, text: string];
 interface Section {
@@ -52,6 +52,7 @@ const SECTIONS: Section[] = [
       ["Supabase", "Guarda as contas e as cartelas. O banco de dados fica em São Paulo."],
       ["Cloudflare", "Entrega as páginas do site até você."],
       ["Google", "Faz o login e fornece as fontes de texto do site. Por causa das fontes, recebe o seu endereço IP já na tela de entrada, antes do login."],
+      ["Kiko Milano", "As fotos dos batons são carregadas do site da marca, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
     ],
     after: "Essas empresas atuam em vários países, por isso parte dos dados pode ser tratada fora do Brasil. Também podemos entregar dados quando a lei ou uma ordem judicial exigir.",
   },

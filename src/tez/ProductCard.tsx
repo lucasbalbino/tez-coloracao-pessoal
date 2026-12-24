@@ -1,7 +1,8 @@
 // Tez — ProductCard, ported from ProductCard.dc.html.
 import React from "react";
-import type { Product } from "./data";
+import type { Product } from "./catalog";
 import type { CardTheme } from "./logic";
+import { ProductPhoto, preloadPhoto } from "./ProductPhoto";
 
 export function ProductCard({
   product,
@@ -21,6 +22,7 @@ export function ProductCard({
   const surface = theme.surface || "#fff";
   const ink = theme.ink || "#111";
   const accent = theme.accent || "#111";
+  const accentText = theme.accentText || accent;
   const line = theme.line || "rgba(0,0,0,.14)";
   const muted = theme.muted || "rgba(0,0,0,.5)";
   const fontDisplay = theme.fontDisplay || "'Bodoni Moda', Georgia, serif";
@@ -38,6 +40,7 @@ export function ProductCard({
   return (
     <div
       onClick={onOpen}
+      onPointerEnter={() => preloadPhoto(product, 800)}
       style={{
         background: surface,
         border: `1px solid ${line}`,
@@ -81,6 +84,7 @@ export function ProductCard({
         >
           {product.category}
         </span>
+        <ProductPhoto product={product} px={400} background={surface} />
         <span
           style={{
             position: "absolute",
@@ -104,10 +108,10 @@ export function ProductCard({
         {!locked && (
           <>
             <div style={{ display: "flex", alignItems: "baseline", gap: 4, marginTop: 2 }}>
-              <span style={{ fontFamily: fontDisplay, fontStyle: "italic", fontSize: 30, lineHeight: 0.9, color: accent, fontWeight: 600, letterSpacing: "-.02em" }}>
+              <span style={{ fontFamily: fontDisplay, fontStyle: "italic", fontSize: 30, lineHeight: 0.9, color: accentText, fontWeight: 600, letterSpacing: "-.02em" }}>
                 {score}
               </span>
-              <span style={{ fontFamily: mono, fontSize: 11, color: accent }}>%</span>
+              <span style={{ fontFamily: mono, fontSize: 11, color: accentText }}>%</span>
               <span style={{ marginLeft: "auto", fontFamily: mono, fontSize: 8.5, letterSpacing: ".08em", textTransform: "uppercase", color: muted, alignSelf: "flex-end" }}>
                 {verdict}
               </span>
@@ -118,7 +122,7 @@ export function ProductCard({
           </>
         )}
         {locked && (
-          <div style={{ fontFamily: fontDisplay, fontStyle: "italic", fontSize: 15, lineHeight: 1.1, color: accent, marginTop: 2, textWrap: "pretty" }}>
+          <div style={{ fontFamily: fontDisplay, fontStyle: "italic", fontSize: 15, lineHeight: 1.1, color: accentText, marginTop: 2, textWrap: "pretty" }}>
             escolha sua cartela para o score
           </div>
         )}
@@ -134,7 +138,7 @@ export function ProductCard({
             fontSize: 9,
             letterSpacing: ".12em",
             textTransform: "uppercase",
-            color: accent,
+            color: accentText,
           }}
         >
           <span>ver análise</span>

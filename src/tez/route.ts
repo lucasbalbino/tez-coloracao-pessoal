@@ -1,7 +1,8 @@
 // Tez — as URLs do site. Cada tela tem um endereço; o histórico do navegador é
 // a única fonte de verdade sobre onde a pessoa está.
 import { useSyncExternalStore } from "react";
-import { PRODUCTS, POSTS, PRODUCT_BY_ID } from "./data";
+import { POSTS } from "./data";
+import { PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
 import { normalize } from "./search";
 
 export type Route =
@@ -11,6 +12,9 @@ export type Route =
 
 export const slugify = (s: string) =>
   normalize(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/** A linha entra no endereço: linhas diferentes repetem nomes de tom. */
+const productSlug = (p: Product) => slugify(`${p.line} ${p.name}`);
 
 const STATIC = {
   "/": "welcome",
@@ -33,7 +37,7 @@ export const PATHS = {
   account: "/conta",
   privacy: "/privacidade",
   search: (q = "") => (q.trim() ? `/busca?q=${encodeURIComponent(q.trim())}` : "/busca"),
-  product: (id: string) => `/produto/${slugify(PRODUCT_BY_ID[id].name)}`,
+  product: (id: string) => `/produto/${productSlug(PRODUCT_BY_ID[id])}`,
   post: (id: string) => `/curadoria/${slugify(POSTS.find((p) => p.id === id)!.title)}`,
 };
 
@@ -45,7 +49,7 @@ export function parseRoute(url: string): Route {
   const [, section, slug, extra] = path.split("/");
   if (slug && !extra) {
     if (section === "produto") {
-      const p = PRODUCTS.find((x) => slugify(x.name) === slug);
+      const p = PRODUCTS.find((x) => productSlug(x) === slug);
       if (p) return { name: "product", id: p.id };
     }
     if (section === "curadoria") {

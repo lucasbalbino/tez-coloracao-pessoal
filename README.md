@@ -22,6 +22,14 @@ npx wrangler@4 login
 npm run deploy
 ```
 
+## Antes de divulgar
+
+- [ ] Autorização da Kiko Milano para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
+- [ ] Nome do responsável pelos dados na política de privacidade.
+- [ ] Testar o login com uma segunda conta e em um celular.
+- [ ] Tirar o `noindex` de `index.html`.
+
 ## Login (Supabase)
 
 1. Crie um projeto e rode `supabase/migrations/20261224000000_profiles.sql` no SQL Editor.
@@ -41,8 +49,12 @@ política de privacidade abrem sem conta.
 - `src/tez/backend.ts` — conta e perfil no Supabase. A cartela vem sempre da conta.
 - `src/tez/features.ts` — o que está ligado. Código de barras, notificações e suporte
   têm layout pronto, mas ficam ocultos até funcionarem.
-- `src/tez/data.ts` — estações, produtos e edições. **O catálogo ainda é fictício**: por isso o
-  aviso de demonstração e o `noindex` em `index.html`, que saem juntos quando o catálogo real entrar.
+- `src/tez/data.ts` — estações e edições da curadoria.
+- `src/tez/catalog.ts` — os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no
+  site da marca: **precisam ser confirmadas antes do teste com usuários**. O `noindex` em
+  `index.html` fica até lá.
+- `src/tez/color.ts` — a nota: cor do tom → temperatura, profundidade e intensidade → distância
+  até cada cartela. Os alvos das cartelas são uma proposta, a revisar com uma consultora.
 
 `server.ts` tem uma API de análise por IA que o site ainda não usa. Para rodá-la compilada:
 `npm run build && npm run build:server && npm start`. A chave `GEMINI_API_KEY` vai em `.env.local`.

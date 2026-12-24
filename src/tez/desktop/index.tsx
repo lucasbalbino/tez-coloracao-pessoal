@@ -13,7 +13,7 @@ import { CartelaView } from "./CartelaView";
 import { Account } from "./Account";
 import { Gate, SeasonSaveError } from "../AccountParts";
 import { Privacy } from "../Privacy";
-import { DemoNote, NotFound } from "../Notice";
+import { FooterNote, NotFound } from "../Notice";
 
 export function Desktop(tez: Tez) {
   const { st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
@@ -88,7 +88,7 @@ export function Desktop(tez: Tez) {
       <main style={{ flex: 1, minWidth: 0 }}>
         <Content {...tez} />
       </main>
-      <DemoNote T={T} />
+      <FooterNote T={T} />
     </div>
   );
 }

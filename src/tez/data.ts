@@ -10,23 +10,8 @@ export interface Season {
   main: FamilyKey;
   famInk: string; // family label ink (--season-*)
   accent: string;
-  hue: number;
-  warm: boolean;
-  depth: number;
   swatches: string[];
   blurb: string;
-}
-
-export interface Product {
-  id: string;
-  category: string;
-  brand: string;
-  line: string;
-  name: string;
-  shade: string;
-  hue: number;
-  warm: boolean;
-  depth: number;
 }
 
 export interface Post {
@@ -36,6 +21,7 @@ export interface Post {
   title: string;
   dek: string;
   read: string;
+  body: string[];
   pids: string[];
 }
 
@@ -80,70 +66,56 @@ export const VAR_FEM: Record<string, string> = {
 
 // SEASONAL (product) colors — dress user content only.
 export const SEASONS: Season[] = [
-  { key: "inv-bri", label: "inverno brilhante", main: "inverno", famInk: "#6a7280", accent: "#b11e3c", hue: 330, warm: false, depth: 0.5, swatches: ["#b11e3c", "#2e73a6", "#1f8a6d", "#e0e3ea"], blurb: "Contraste alto, frio e límpido." },
-  { key: "inv-pur", label: "inverno frio", main: "inverno", famInk: "#6a7280", accent: "#2e73a6", hue: 350, warm: false, depth: 0.6, swatches: ["#2e73a6", "#3a6e8a", "#6f86b0", "#c7cbd6"], blurb: "Frio puro, vermelho e azul reais." },
-  { key: "inv-pro", label: "inverno profundo", main: "inverno", famInk: "#6a7280", accent: "#1c2a3a", hue: 340, warm: false, depth: 0.85, swatches: ["#14161c", "#3a1f2c", "#1c2a3a", "#c7cbd6"], blurb: "Escuro, frio e intenso." },
-  { key: "ver-cla", label: "verão claro", main: "verao", famInk: "#9a7f93", accent: "#d8bccb", hue: 330, warm: false, depth: 0.25, swatches: ["#e7d4dd", "#d8bccb", "#cdd3e6", "#cfe0df"], blurb: "Frio, claro e suave." },
-  { key: "ver-pur", label: "verão frio", main: "verao", famInk: "#9a7f93", accent: "#b884a0", hue: 320, warm: false, depth: 0.4, swatches: ["#b884a0", "#8fa2c0", "#7f9fb8", "#a9c0c4"], blurb: "Frio, médio e elegante." },
-  { key: "ver-sua", label: "verão suave", main: "verao", famInk: "#9a7f93", accent: "#c4a9b6", hue: 350, warm: false, depth: 0.35, swatches: ["#c4a9b6", "#a8acc0", "#9cb7b8", "#c3cdd2"], blurb: "Frio, acinzentado e discreto." },
-  { key: "out-sua", label: "outono suave", main: "outono", famInk: "#9a6e44", accent: "#c79a6b", hue: 25, warm: true, depth: 0.4, swatches: ["#c79a6b", "#a98a52", "#8a8a55", "#b08a6a"], blurb: "Quente, médio e empoeirado." },
-  { key: "out-pur", label: "outono quente", main: "outono", famInk: "#9a6e44", accent: "#c8763f", hue: 20, warm: true, depth: 0.55, swatches: ["#c8763f", "#9a7b3c", "#7c7a3e", "#a8492e"], blurb: "Quente puro, terroso e rico." },
-  { key: "out-pro", label: "outono profundo", main: "outono", famInk: "#9a6e44", accent: "#8a4a28", hue: 30, warm: true, depth: 0.8, swatches: ["#8a4a28", "#6f5a24", "#55552c", "#7a2f22"], blurb: "Quente, escuro e denso." },
-  { key: "pri-cla", label: "primavera clara", main: "primavera", famInk: "#a98a63", accent: "#f4c79c", hue: 14, warm: true, depth: 0.25, swatches: ["#f7ddc0", "#f4c79c", "#f0d98a", "#cdd98f"], blurb: "Quente, claro e fresco." },
-  { key: "pri-pur", label: "primavera quente", main: "primavera", famInk: "#a98a63", accent: "#e89a55", hue: 30, warm: true, depth: 0.35, swatches: ["#e89a55", "#d9a441", "#d9c264", "#9cbf6e"], blurb: "Quente puro, vivo e radiante." },
-  { key: "pri-bri", label: "primavera brilhante", main: "primavera", famInk: "#a98a63", accent: "#e8b53e", hue: 348, warm: true, depth: 0.4, swatches: ["#f2a65a", "#e8b53e", "#c6cf5a", "#7fc06a"], blurb: "Quente, vívido e brilhante." },
+  { key: "inv-bri", label: "inverno brilhante", main: "inverno", famInk: "#6a7280", accent: "#b11e3c", swatches: ["#b11e3c", "#2e73a6", "#1f8a6d", "#e0e3ea"], blurb: "Contraste alto, frio e límpido." },
+  { key: "inv-pur", label: "inverno frio", main: "inverno", famInk: "#6a7280", accent: "#2e73a6", swatches: ["#2e73a6", "#3a6e8a", "#6f86b0", "#c7cbd6"], blurb: "Frio puro, vermelho e azul reais." },
+  { key: "inv-pro", label: "inverno profundo", main: "inverno", famInk: "#6a7280", accent: "#1c2a3a", swatches: ["#14161c", "#3a1f2c", "#1c2a3a", "#c7cbd6"], blurb: "Escuro, frio e intenso." },
+  { key: "ver-cla", label: "verão claro", main: "verao", famInk: "#9a7f93", accent: "#d8bccb", swatches: ["#e7d4dd", "#d8bccb", "#cdd3e6", "#cfe0df"], blurb: "Frio, claro e suave." },
+  { key: "ver-pur", label: "verão frio", main: "verao", famInk: "#9a7f93", accent: "#b884a0", swatches: ["#b884a0", "#8fa2c0", "#7f9fb8", "#a9c0c4"], blurb: "Frio, médio e elegante." },
+  { key: "ver-sua", label: "verão suave", main: "verao", famInk: "#9a7f93", accent: "#c4a9b6", swatches: ["#c4a9b6", "#a8acc0", "#9cb7b8", "#c3cdd2"], blurb: "Frio, acinzentado e discreto." },
+  { key: "out-sua", label: "outono suave", main: "outono", famInk: "#9a6e44", accent: "#c79a6b", swatches: ["#c79a6b", "#a98a52", "#8a8a55", "#b08a6a"], blurb: "Quente, médio e empoeirado." },
+  { key: "out-pur", label: "outono quente", main: "outono", famInk: "#9a6e44", accent: "#c8763f", swatches: ["#c8763f", "#9a7b3c", "#7c7a3e", "#a8492e"], blurb: "Quente puro, terroso e rico." },
+  { key: "out-pro", label: "outono profundo", main: "outono", famInk: "#9a6e44", accent: "#8a4a28", swatches: ["#8a4a28", "#6f5a24", "#55552c", "#7a2f22"], blurb: "Quente, escuro e denso." },
+  { key: "pri-cla", label: "primavera clara", main: "primavera", famInk: "#a98a63", accent: "#f4c79c", swatches: ["#f7ddc0", "#f4c79c", "#f0d98a", "#cdd98f"], blurb: "Quente, claro e fresco." },
+  { key: "pri-pur", label: "primavera quente", main: "primavera", famInk: "#a98a63", accent: "#e89a55", swatches: ["#e89a55", "#d9a441", "#d9c264", "#9cbf6e"], blurb: "Quente puro, vivo e radiante." },
+  { key: "pri-bri", label: "primavera brilhante", main: "primavera", famInk: "#a98a63", accent: "#e8b53e", swatches: ["#f2a65a", "#e8b53e", "#c6cf5a", "#7fc06a"], blurb: "Quente, vívido e brilhante." },
 ];
 
 export const SEASON_BY_KEY: Record<string, Season> = Object.fromEntries(
   SEASONS.map((s) => [s.key, s]),
 );
 
-export const PRODUCTS: Product[] = [
-  { id: "p1", category: "BATOM · MATTE", brand: "Maison Generic", line: "Velour", name: "Batom matte vinho", shade: "#7a0f2e", hue: 345, warm: false, depth: 0.8 },
-  { id: "p2", category: "BATOM · CREMOSO", brand: "Atelier No.4", line: "Satin", name: "Batom coral cremoso", shade: "#ff7a5c", hue: 14, warm: true, depth: 0.3 },
-  { id: "p3", category: "BASE · FLUIDA", brand: "Studio Mute", line: "Seconde Peau", name: "Base bege neutro", shade: "#d8a878", hue: 30, warm: true, depth: 0.5 },
-  { id: "p4", category: "BLUSH · PÓ", brand: "Maison Generic", line: "Flou", name: "Blush rosa frio", shade: "#c98aa6", hue: 330, warm: false, depth: 0.3 },
-  { id: "p5", category: "SOMBRA · CINTILANTE", brand: "Atelier No.4", line: "Prisme", name: "Sombra ametista", shade: "#7b2ff2", hue: 270, warm: false, depth: 0.6 },
-  { id: "p6", category: "GLOSS · BRILHO", brand: "Studio Mute", line: "Verre", name: "Gloss nude rosado", shade: "#d99b8a", hue: 18, warm: true, depth: 0.25 },
-  { id: "p7", category: "DELINEADOR · LÍQUIDO", brand: "Noir Generic", line: "Trait", name: "Delineador preto azulado", shade: "#0e1a3a", hue: 230, warm: false, depth: 0.9 },
-  { id: "p8", category: "BATOM · MATTE", brand: "Atelier No.4", line: "Velour", name: "Batom terracota", shade: "#b5561e", hue: 20, warm: true, depth: 0.55 },
-  { id: "p9", category: "ILUMINADOR · PÓ", brand: "Maison Generic", line: "Halo", name: "Iluminador champanhe", shade: "#e6c88a", hue: 42, warm: true, depth: 0.2 },
-  { id: "p10", category: "SOMBRA · MATTE", brand: "Studio Mute", line: "Terre", name: "Sombra oliva", shade: "#6e7d2e", hue: 75, warm: true, depth: 0.5 },
-  { id: "p11", category: "BATOM · CREMOSO", brand: "Noir Generic", line: "Satin", name: "Batom pink frio", shade: "#e10a7d", hue: 330, warm: false, depth: 0.45 },
-  { id: "p12", category: "BLUSH · CREME", brand: "Atelier No.4", line: "Flou", name: "Blush pêssego", shade: "#ff9f7a", hue: 20, warm: true, depth: 0.25 },
-];
-
-export const PRODUCT_BY_ID: Record<string, Product> = Object.fromEntries(
-  PRODUCTS.map((p) => [p.id, p]),
-);
-
-export const BRAND_INFO: Record<string, string> = {
-  "Maison Generic": "Casa francesa de alta perfumaria que estende seu savoir-faire à maquiagem de acabamento couture.",
-  "Atelier No.4": "Marca de autor com produção em pequenos lotes e foco em texturas second-skin.",
-  "Studio Mute": "Beauty lab minimalista — fórmulas clean, embalagens recarregáveis e paleta sóbria.",
-  "Noir Generic": "Linha-conceito de alto contraste, pensada para peles que pedem cor saturada e definição.",
-};
-
-export const PROD_DESC: Record<string, string> = {
-  p1: "Batom de textura matte aveludada e cobertura total em um só gesto. O vinho profundo carrega fundo azulado, que realça dentes e ilumina peles de subtom frio.",
-  p2: "Bastão cremoso de brilho acetinado e deslize confortável. O coral aquecido traz vivacidade imediata, ideal para um look fresco de dia.",
-  p3: "Base fluida de média cobertura e acabamento natural. O bege neutro equilibra subtons sem puxar para rosa nem amarelo.",
-  p4: "Blush em pó sedoso, pigmentação construível. O rosa frio simula o rubor natural de peles claras e médias-frias.",
-  p5: "Sombra de partícula cintilante e fixação alta. A ametista esfria o olhar e adiciona brilho sem cair.",
-  p6: "Gloss de brilho espelhado, sensação não pegajosa. O nude rosado dá volume com leveza sobre qualquer batom.",
-  p7: "Delineador líquido de ponta fina e secagem rápida. O preto azulado intensifica o contorno em vez do preto puro.",
-  p8: "Batom matte de pigmento terroso e conforto prolongado. A terracota quente assina os looks de outono.",
-  p9: "Iluminador em pó de reflexo champanhe e textura fina. Realça a maçã do rosto com glow quente e discreto.",
-  p10: "Sombra matte de cor densa e esfumado fácil. A oliva quente traz um neutro inesperado e sofisticado.",
-  p11: "Batom cremoso de alta saturação e brilho leve. O pink frio acende peles de inverno num gesto.",
-  p12: "Blush em creme de acabamento dewy. O pêssego quente devolve viço com aparência de pele real.",
-};
-
+// As notas que acompanham os produtos vêm do cálculo em color.ts; se ele mudar,
+// confira se os textos abaixo continuam verdadeiros (tez.test.ts cobre isso).
 export const POSTS: Post[] = [
-  { id: "e1", date: "19 JUN 2026", kind: "REVIEW", title: "a linha Velour, decifrada", dek: "Seis batons matte sob a lente da coloração pessoal — os quentes, os frios e os que enganam.", read: "6 MIN", pids: ["p1", "p8", "p11"] },
-  { id: "e2", date: "12 JUN 2026", kind: "RESENHA", title: "o mito do nude universal", dek: 'Por que o "nude que serve em todo mundo" não existe — e o que olhar no subtom.', read: "4 MIN", pids: ["p6", "p3", "p12"] },
-  { id: "e3", date: "05 JUN 2026", kind: "REVIEW", title: "cintilantes para invernos", dek: "Sombras que brilham sem amarelar a pele fria.", read: "5 MIN", pids: ["p5", "p7", "p9"] },
-  { id: "e4", date: "29 MAI 2026", kind: "RESENHA", title: "terracota é para todas?", dek: "A cor-assinatura do outono, testada nas doze estações.", read: "5 MIN", pids: ["p8", "p10", "p2"] },
+  {
+    id: "e1",
+    date: "24 DEZ 2026",
+    kind: "GUIA",
+    title: "dezesseis tons, doze cartelas",
+    dek: "Para quem é cada cor da Lasting Matte Veil, da Kiko Milano — dos malvas aos vermelhos.",
+    read: "1 MIN",
+    body: [
+      "Uma linha de batom raramente fala com todo mundo do mesmo jeito. Comparamos dezesseis cores da Lasting Matte Veil com as doze cartelas, olhando temperatura, profundidade e intensidade.",
+      "Os malvas, como Natural Mauve e Warm Mauve, são território dos verões: frios e discretos. Magenta e Vivid Plum têm a mesma frieza com muito mais intensidade, e por isso pendem para os invernos.",
+      "Do lado quente, Cappuccino e Mocha ficam entre a primavera clara e os outonos. Já Magnetic Coral, Classic Red e Crimson Red pedem uma cartela que sustente cor viva, como a primavera brilhante.",
+      "O outono profundo é quem encontra menos opções aqui: a linha tem poucas cores escuras. Deep Amaranth é a que chega mais perto; para tons fechados, vale olhar a Velvet Passion.",
+    ],
+    pids: ["kiko-lmv-05", "kiko-lmv-03", "kiko-lmv-14"],
+  },
+  {
+    id: "e2",
+    date: "24 DEZ 2026",
+    kind: "GUIA",
+    title: "o mito do nude universal",
+    dek: "Três nudes da mesma linha, três cartelas diferentes — e o que olhar antes de escolher.",
+    read: "1 MIN",
+    body: [
+      "“Nude” não é uma cor, é uma relação: é o tom que some na sua boca. Como cada pele tem um fundo diferente, o nude de uma pessoa é o batom apagado de outra.",
+      "Caffelatte é claro e bem quente, e conversa com a primavera clara. Milk Chocolate é mais próximo do neutro e pouco saturado, do jeito que o outono suave gosta. Natural Mauve puxa para o frio e favorece o verão claro.",
+      "Antes de escolher pelo nome na embalagem, repare no fundo da cor: se ele puxa para o pêssego, para o marrom ou para o malva.",
+    ],
+    pids: ["kiko-lmv-01", "kiko-lmv-04", "kiko-lmv-05"],
+  },
 ];
 
 export interface SeasonMeta {
@@ -198,11 +170,3 @@ export const SEASON_INFO: Record<string, { desc: string; more: string[] }> = {
 export function varName(key: string): string {
   return VAR_FEM[META[key].mod] || META[key].mod;
 }
-
-// Corpo editorial das edições. Por ora todas as edições compartilham o mesmo
-// texto de exemplo — mobile e desktop leem daqui em vez de repeti-lo na tela.
-export const POST_BODY: string[] = [
-  'A coloração pessoal não classifica cores em "bonitas" ou "feias" — classifica relações. Uma cor que ilumina a pele fria some sobre a pele quente, e vice-versa.',
-  "Nesta edição testamos cada produto contra as doze estações estendidas, medindo temperatura, profundidade e intensidade. O número que acompanha cada item resume essa leitura.",
-  "O que se repete: subtom decide tudo. Antes da marca, antes do acabamento, antes do preço, é o subtom que aprova ou reprova uma cor no seu rosto.",
-];

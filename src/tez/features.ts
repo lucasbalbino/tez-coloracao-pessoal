@@ -4,7 +4,7 @@
 const env: Partial<ImportMetaEnv> = import.meta.env ?? {};
 
 export const FEATURES: Record<
-  "emailLogin" | "barcode" | "newsletter" | "support" | "realCatalog",
+  "emailLogin" | "barcode" | "newsletter" | "support",
   boolean
 > = {
   /** Link de acesso por e-mail — depende de um serviço de envio (SMTP) próprio. */
@@ -15,6 +15,4 @@ export const FEATURES: Record<
   newsletter: false,
   /** Privacidade, termos e ajuda — textos da fase 4. */
   support: false,
-  /** Desligado, o site avisa que produtos e edições são de demonstração. */
-  realCatalog: false,
 };

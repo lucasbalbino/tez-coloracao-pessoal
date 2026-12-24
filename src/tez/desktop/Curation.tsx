@@ -1,7 +1,8 @@
 // Tez desktop — Curadoria. Índice em duas colunas de capas largas; a edição
 // aberta vira uma página de revista: capa panorâmica e texto em coluna única.
 import React from "react";
-import { POSTS, POST_BODY, PRODUCT_BY_ID, FONT_MONO, FONT_EDITORIAL } from "../data";
+import { POSTS, FONT_MONO, FONT_EDITORIAL } from "../data";
+import { PRODUCT_BY_ID } from "../catalog";
 import { scoreOf, type CardTheme, type Theme } from "../logic";
 import { ProductCard } from "../ProductCard";
 import type { AppState } from "../useTez";
@@ -63,7 +64,7 @@ export function Curation({
             {open.dek}
           </div>
           <div style={{ height: 1, background: T.ink, margin: "24px 0" }} />
-          {POST_BODY.map((para, i) => (
+          {open.body.map((para, i) => (
             <p key={i} style={{ fontFamily: FONT_MONO, fontSize: 15.5, lineHeight: 1.7, color: T.ink, margin: "0 0 18px", textWrap: "pretty" }}>
               {para}
             </p>
@@ -77,7 +78,7 @@ export function Curation({
               <ProductCard
                 key={c.id}
                 product={c}
-                score={scoreOf(c, T)}
+                score={scoreOf(c, st.season)}
                 locked={locked}
                 theme={ct}
                 onOpen={() => onOpenProduct(c.id)}

@@ -85,7 +85,36 @@ body {
     opacity: 1;
   }
 }
+@keyframes tezShimmer {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+/* Lugar da foto enquanto ela carrega. */
+.tez-skeleton {
+  overflow: hidden;
+}
+.tez-skeleton::before,
+.tez-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.tez-skeleton::before {
+  background: rgba(27, 26, 24, 0.06);
+}
+.tez-skeleton::after {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+  animation: tezShimmer 1.3s ease-in-out infinite;
+}
 @media (prefers-reduced-motion: reduce) {
+  .tez-skeleton::after {
+    animation: none;
+    background: none;
+  }
   [data-wheel-pulse],
   .tez-blades {
     animation: none !important;

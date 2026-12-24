@@ -4,28 +4,25 @@
 import React from "react";
 import {
   SEASON_BY_KEY,
-  PRODUCT_BY_ID,
   POSTS,
-  BRAND_INFO,
-  PROD_DESC,
   SEASON_INFO,
-  POST_BODY,
   META,
   FONT_MONO,
   FONT_EDITORIAL,
-  type Product,
 } from "./tez/data";
-import { makeTheme, scoreOf, resultAccent, cardTheme, ranking, mix, type Theme } from "./tez/logic";
+import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
+import { analyze, compatible, describe, makeTheme, scoreOf, resultAccent, cardTheme, mix, type Theme } from "./tez/logic";
 import { Logo, FanSymbol, Button } from "./tez/ds";
 import { IconEl, SeasonIconEl } from "./tez/icons";
 import { Wheel } from "./tez/Wheel";
 import { ProductCard } from "./tez/ProductCard";
+import { ProductPhoto } from "./tez/ProductPhoto";
 import { AppShell } from "./tez/Shell";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
-import { searchProducts, similarTo, suggestions } from "./tez/search";
+import { byScore, searchProducts, similarTo, suggestions } from "./tez/search";
 import { Privacy, PrivacyFooter } from "./tez/Privacy";
-import { DemoNote, NoResults, NotFound } from "./tez/Notice";
+import { FooterNote, NoResults, NotFound } from "./tez/Notice";
 import { AccountExit, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
 import { useTez, profileOf, editErrors, NOTIF_DEFS, SUPPORT_ROWS } from "./tez/useTez";
 import { useIsDesktop } from "./tez/useIsDesktop";
@@ -219,7 +216,7 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
       {/* A key devolve a rolagem ao topo quando a tela muda. */}
       <div key={[st.tab, st.openProduct, st.openPost, st.openCartela].join()} style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
         {body}
-        <DemoNote T={T} />
+        <FooterNote T={T} />
       </div>
 
       <BottomNav tab={st.tab} T={T} fm={fm} />
@@ -323,10 +320,10 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
     background: active ? T.btnBg : "transparent",
     color: active ? T.btnFg : T.muted,
   });
-  const results = searchProducts(st.submittedQuery);
+  const results = byScore(searchProducts(st.submittedQuery), st.season);
   const only = results.length === 1 ? results[0] : null;
   const similars = only ? similarTo(only, 2) : [];
-  const browse = suggestions(T, !noSeason, 2);
+  const browse = suggestions(st.season, 2);
   return (
     <div style={{ padding: "24px 16px 24px" }}>
       <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".16em", color: T.muted }}>BUSCA DE PRODUTOS</div>
@@ -380,11 +377,11 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
           <div style={{ display: "grid", gridTemplateColumns: only ? "1fr" : "1fr 1fr", gap: 10 }}>
-            {results.map((r) => <ProductCard key={r.id} product={r} score={scoreOf(r, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(r.id)} />)}
+            {results.map((r) => <ProductCard key={r.id} product={r} score={scoreOf(r, st.season)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(r.id)} />)}
           </div>
           {only && <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>CORES PARECIDAS</div>}
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-            {similars.map((s) => <ProductCard key={s.id} product={s} score={scoreOf(s, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(s.id)} />)}
+            {similars.map((s) => <ProductCard key={s.id} product={s} score={scoreOf(s, st.season)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(s.id)} />)}
           </div>
           <button onClick={actions.clearSearch} style={{ marginTop: 20, width: "100%", height: 46, border: `1px solid ${T.accent}`, borderRadius: 30, background: "transparent", color: T.accent, fontFamily: fm, fontSize: 11, letterSpacing: ".14em", cursor: "pointer" }}>NOVA BUSCA</button>
         </div>
@@ -397,7 +394,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
             <span style={{ fontFamily: fm, fontSize: 11, color: T.muted }}>· algumas sugestões{noSeason ? " do catálogo" : " para a sua estação"}</span>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-            {browse.map((b) => <ProductCard key={b.id} product={b} score={scoreOf(b, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(b.id)} />)}
+            {browse.map((b) => <ProductCard key={b.id} product={b} score={scoreOf(b, st.season)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(b.id)} />)}
           </div>
         </div>
       )}
@@ -410,7 +407,7 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
   const noSeason = !st.season;
   if (st.openPost) {
     const po = POSTS.find((x) => x.id === st.openPost)!;
-    const paras = POST_BODY;
+    const paras = po.body;
     const cards = po.pids.map((id) => PRODUCT_BY_ID[id]);
     return (
       <div>
@@ -431,7 +428,7 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-            {cards.map((c) => <ProductCard key={c.id} product={c} score={scoreOf(c, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(c.id)} />)}
+            {cards.map((c) => <ProductCard key={c.id} product={c} score={scoreOf(c, st.season)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(c.id)} />)}
           </div>
         </div>
       </div>
@@ -461,20 +458,10 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
 function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any) {
   const p: Product = PRODUCT_BY_ID[st.openProduct];
   const noSeason = !st.season;
-  const sc = scoreOf(p, T);
+  const sc = scoreOf(p, st.season);
   const verdict = sc >= 85 ? "perfeito para você" : sc >= 70 ? "ótimo, pode usar" : sc >= 55 ? "ok, com cautela" : sc >= 40 ? "arriscado" : "melhor evitar";
-  const tempAlign = !!p.warm === !!T.warm;
-  const dRef = T.depth == null ? 0.5 : T.depth;
-  const dDiff = Math.abs(p.depth - dRef);
-  const depthLabel = p.depth < 0.35 ? "Clara" : p.depth < 0.65 ? "Média" : "Profunda";
-  const analysis = [
-    { k: "TEMPERATURA", v: p.warm ? "Quente" : "Frio", ok: tempAlign },
-    { k: "PROFUNDIDADE", v: depthLabel, ok: dDiff < 0.28 },
-  ];
-  const prose = tempAlign
-    ? "O subtom " + (p.warm ? "quente" : "frio") + " deste produto conversa com a sua estação — a cor acende a pele em vez de apagá-la."
-    : "A temperatura puxa para o lado oposto da sua paleta: usável, mas tende a competir com a sua pele em vez de iluminá-la.";
-  const rank = ranking(p).slice(0, 6);
+  const analysis = st.season ? analyze(p, st.season) : null;
+  const rank = compatible(p, st.season);
   const similars = similarTo(p, 2);
   const rankingLabel = st.season ? "OUTRAS ESTAÇÕES COMPATÍVEIS" : "ESTAÇÕES COMPATÍVEIS";
 
@@ -485,6 +472,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
       </div>
       <div style={{ position: "relative", aspectRatio: "4 / 3", width: "100%", backgroundColor: T.surface, backgroundImage: stripe(T.line, 10), borderBottom: `1px solid ${T.ink}`, display: "flex", alignItems: "center", justifyContent: "center" }}>
         <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.muted, background: T.surface, padding: "5px 9px" }}>{p.category}</span>
+        <ProductPhoto product={p} px={800} background={T.surface} />
       </div>
       <div style={{ padding: "18px 16px 28px" }}>
         <div style={{ display: "flex", alignItems: "flex-start", gap: 13 }}>
@@ -497,7 +485,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
         </div>
 
         <div style={{ marginTop: 18 }}>
-          <p style={{ fontFamily: fm, fontSize: 14, lineHeight: 1.6, color: T.ink, margin: 0 }}>{PROD_DESC[p.id]}</p>
+          <p style={{ fontFamily: fm, fontSize: 14, lineHeight: 1.6, color: T.ink, margin: 0 }}>{describe(p)}</p>
           <div style={{ marginTop: 16, borderTop: `1px solid ${T.line}`, paddingTop: 14, display: "flex", flexDirection: "column", gap: 12 }}>
             <div style={{ display: "flex", gap: 11 }}>
               <span style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".12em", color: T.muted, width: 46, flexShrink: 0, paddingTop: 2 }}>MARCA</span>
@@ -527,23 +515,23 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           <div style={{ marginTop: 22, border: `1px solid ${T.line}`, padding: 16 }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
               <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.muted }}>COMPATIBILIDADE</span>
-              <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.seasonInk }}>
+              <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.seasonInkText }}>
                 <span style={{ lineHeight: 0 }}><SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} /></span>{seasonLabel}
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "baseline", gap: 5, marginTop: 8 }}>
-              <span style={{ fontFamily: fd, fontStyle: "italic", fontSize: 80, lineHeight: 0.76, color: T.seasonInk, fontWeight: 600, letterSpacing: "-.03em" }}>{sc}</span>
-              <span style={{ fontFamily: fm, fontSize: 22, color: T.seasonInk }}>%</span>
+              <span style={{ fontFamily: fd, fontStyle: "italic", fontSize: 80, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>{sc}</span>
+              <span style={{ fontFamily: fm, fontSize: 22, color: T.seasonInkText }}>%</span>
               <span style={{ marginLeft: "auto", fontFamily: fm, fontSize: 10, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>{verdict}</span>
             </div>
             <div style={{ height: 9, width: "100%", background: T.line, marginTop: 14 }}><div style={{ height: 9, width: sc + "%", background: resAcc }} /></div>
-            <div style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.5, color: T.ink, marginTop: 13 }}>{prose}</div>
-            <div style={{ display: "flex", gap: 10, marginTop: 14 }}>
-              {analysis.map((a) => (
-                <div key={a.k} style={{ flex: 1, border: `1px solid ${T.line}`, padding: 10 }}>
-                  <div style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".12em", color: T.muted }}>{a.k}</div>
+            <div style={{ fontFamily: fm, fontSize: 13, lineHeight: 1.5, color: T.ink, marginTop: 13 }}>{analysis!.prose}</div>
+            <div style={{ display: "flex", gap: 8, marginTop: 14 }}>
+              {analysis!.axes.map((a) => (
+                <div key={a.k} style={{ flex: 1, minWidth: 0, border: `1px solid ${T.line}`, padding: "10px 8px" }}>
+                  <div style={{ fontFamily: fm, fontSize: 8.5, letterSpacing: ".04em", color: T.muted }}>{a.k}</div>
                   <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 18, marginTop: 4, lineHeight: 1 }}>{a.v}</div>
-                  <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".1em", textTransform: "uppercase", color: a.ok ? resAcc : T.muted }}>{a.ok ? "✓ alinha" : "✕ destoa"}</div>
+                  <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".1em", textTransform: "uppercase", color: a.ok ? T.seasonAccentText : T.muted }}>{a.ok ? "✓ alinha" : "✕ destoa"}</div>
                 </div>
               ))}
             </div>
@@ -558,9 +546,9 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
               <div key={r.key} style={{ display: "flex", alignItems: "center", gap: 10, padding: "11px 12px", borderBottom: `1px solid ${T.line}`, background: mine ? T.seasonInk + "12" : "transparent" }}>
                 <span style={{ fontFamily: fm, fontSize: 10, color: T.muted }}>{("0" + (i + 1)).slice(-2)}</span>
                 <span style={{ lineHeight: 0 }}><IconEl main={r.rawMain as any} mod={META[r.key].mod} px={20} color={r.accent} /></span>
-                <div style={{ flex: 1, minWidth: 0, fontFamily: fd, fontStyle: "italic", fontSize: 17, color: mine ? T.seasonInk : T.ink }}>{r.label}</div>
+                <div style={{ flex: 1, minWidth: 0, fontFamily: fd, fontStyle: "italic", fontSize: 17, color: mine ? T.seasonInkText : T.ink }}>{r.label}</div>
                 <div style={{ height: 4, width: 64, background: T.line, flexShrink: 0 }}><div style={{ height: 4, width: r.score + "%", background: mine ? T.seasonInk : r.accent }} /></div>
-                <span style={{ fontFamily: fm, fontSize: 14, color: mine ? T.seasonInk : T.muted, fontWeight: 700, letterSpacing: ".02em" }}>{r.score}</span>
+                <span style={{ fontFamily: fm, fontSize: 14, color: mine ? T.seasonInkText : T.muted, fontWeight: 700, letterSpacing: ".02em" }}>{r.score}</span>
               </div>
             );
           })}
@@ -568,7 +556,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
 
         <div style={{ fontFamily: fm, fontSize: 9.5, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>CORES PARECIDAS</div>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-          {similars.map((s) => <ProductCard key={s.id} product={s} score={scoreOf(s, T)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(s.id)} />)}
+          {similars.map((s) => <ProductCard key={s.id} product={s} score={scoreOf(s, st.season)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(s.id)} />)}
         </div>
       </div>
     </div>

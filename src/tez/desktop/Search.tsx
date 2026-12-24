@@ -5,7 +5,7 @@ import { FONT_MONO } from "../data";
 import { scoreOf, type CardTheme, type Theme } from "../logic";
 import { ProductCard } from "../ProductCard";
 import { FEATURES } from "../features";
-import { searchProducts, similarTo, suggestions } from "../search";
+import { byScore, searchProducts, similarTo, suggestions } from "../search";
 import { NoResults } from "../Notice";
 import type { AppState, SearchMode } from "../useTez";
 import { CONTENT_WRAP, Display, Eyebrow, RuleLabel, gridProducts } from "./parts";
@@ -54,11 +54,11 @@ export function Search({
   onClear: () => void;
   onOpenProduct: (id: string) => void;
 }) {
-  const results = searchProducts(st.submittedQuery);
+  const results = byScore(searchProducts(st.submittedQuery), st.season);
   const only = results.length === 1 ? results[0] : null;
   const locked = !st.season;
   const similars = only ? similarTo(only, 4) : [];
-  const browse = suggestions(T, !locked, 4);
+  const browse = suggestions(st.season, 4);
 
   const modeStyle = (active: boolean): React.CSSProperties => ({
     flex: 1,
@@ -196,7 +196,7 @@ export function Search({
               <ProductCard
                 key={p.id}
                 product={p}
-                score={scoreOf(p, T)}
+                score={scoreOf(p, st.season)}
                 locked={locked}
                 theme={ct}
                 onOpen={() => onOpenProduct(p.id)}
@@ -213,7 +213,7 @@ export function Search({
               <ProductCard
                 key={p.id}
                 product={p}
-                score={scoreOf(p, T)}
+                score={scoreOf(p, st.season)}
                 locked={locked}
                 theme={ct}
                 onOpen={() => onOpenProduct(p.id)}
@@ -255,7 +255,7 @@ export function Search({
               <ProductCard
                 key={p.id}
                 product={p}
-                score={scoreOf(p, T)}
+                score={scoreOf(p, st.season)}
                 locked={locked}
                 theme={ct}
                 onOpen={() => onOpenProduct(p.id)}

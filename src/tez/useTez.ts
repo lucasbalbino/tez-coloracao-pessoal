@@ -2,7 +2,10 @@
 // Extraído de App.tsx para que as duas versões renderizem a partir da mesma
 // máquina de estados: só o layout muda com a viewport, nunca o comportamento.
 import { useEffect, useLayoutEffect, useState } from "react";
-import { POSTS, PRODUCT_BY_ID, SEASON_BY_KEY, FONT_MONO } from "./data";
+import { PRODUCT_BY_ID, PRODUCTS } from "./catalog";
+import { preloadPhoto } from "./ProductPhoto";
+import { byScore } from "./search";
+import { POSTS, SEASON_BY_KEY, FONT_MONO } from "./data";
 import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "./logic";
 import { deleteAccount, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
 import { clearSaved, loadSaved, saveSaved, getNext, setNext } from "./storage";
@@ -239,6 +242,13 @@ export function useTez(): Tez {
   useEffect(() => {
     if (local.season || local.entered) saveSaved({ season: local.season, entered: local.entered });
   }, [local.season, local.entered]);
+
+  // Já com a conta aberta, adianta as fotos que a busca e as sugestões mostram
+  // primeiro.
+  const accountId = st.account?.id;
+  useEffect(() => {
+    if (accountId) byScore(PRODUCTS, st.season).slice(0, 12).forEach((p) => preloadPhoto(p, 400));
+  }, [accountId, st.season]);
 
   const T = makeTheme(st.season);
   const resAcc = resultAccent(st.season, T);
