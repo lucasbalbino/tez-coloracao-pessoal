@@ -11,10 +11,20 @@ import type { Tez } from "./useTez";
 export const ERR = "#a3423c";
 type Part = Pick<Tez, "st" | "T" | "actions">;
 
-const text = (T: Theme): React.CSSProperties => ({ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: T.muted, margin: 0, textWrap: "pretty" });
+const text = (T: Theme): React.CSSProperties => ({ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: 0, textWrap: "pretty" });
 
 export function ErrorText({ children }: { children: React.ReactNode }) {
-  return <div role="alert" style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: ERR, textWrap: "pretty" }}>{children}</div>;
+  return <div role="alert" style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: ERR, textWrap: "pretty" }}>{children}</div>;
+}
+
+/** O convite da entrada. */
+export function EntryIntro({ T, size }: { T: Theme; size: number }) {
+  return (
+    <>
+      <h1 style={{ fontFamily: T.fontDisplay, fontWeight: 400, fontSize: size, lineHeight: 1.05, letterSpacing: "-.015em", margin: 0, textWrap: "balance" }}>descubra a maquiagem que combina com você</h1>
+      <p style={{ ...text(T), fontSize: 17, margin: "16px 0 26px" }}>Escolha a sua cartela de coloração pessoal e receba recomendações feitas para as suas cores.</p>
+    </>
+  );
 }
 
 export function LoginForm({ st, T, actions }: Part) {
@@ -45,7 +55,7 @@ export function LoginForm({ st, T, actions }: Part) {
           style={{ display: "flex", flexDirection: "column", gap: 18 }}
         >
           <label style={{ display: "block" }}>
-            <span style={{ fontFamily: FONT_MONO, fontSize: 9, letterSpacing: ".16em", color: T.muted }}>OU RECEBA UM LINK POR E-MAIL</span>
+            <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>OU RECEBA UM LINK POR E-MAIL</span>
             <input
               type="email"
               required
@@ -53,14 +63,14 @@ export function LoginForm({ st, T, actions }: Part) {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="voce@email.com"
-              style={{ width: "100%", border: "none", borderBottom: `1px solid ${T.line}`, background: "transparent", padding: "10px 0", fontFamily: FONT_MONO, fontSize: 16, color: T.ink, outline: "none" }}
+              style={{ width: "100%", border: "none", borderBottom: `1px solid ${T.field}`, background: "transparent", padding: "10px 0", fontFamily: FONT_MONO, fontSize: 16, color: T.ink, outline: "none" }}
             />
           </label>
           <Button variant="primary" full type="submit" disabled={busy}>enviar link</Button>
         </form>
       )}
-      <p style={{ ...text(T), fontSize: 12 }}>
-        Guardamos a sua cartela e os dados que o Google envia: nome, e-mail e link da foto. Você pode pedir a exclusão da conta quando quiser. A política de privacidade fica na página Conta.
+      <p style={text(T)}>
+        Guardamos a sua cartela e os dados que o Google envia: nome, e-mail e link da foto. Você pode pedir a exclusão da conta quando quiser. Veja a <PrivacyLink>política de privacidade</PrivacyLink>.
       </p>
     </div>
   );
@@ -87,10 +97,15 @@ export function AccountExit({ st, T, actions }: Part) {
   const [asking, setAsking] = useState(false);
   if (!asking) {
     return (
-      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8 }}>
-        <Button variant="text" onClick={actions.logout}>sair da conta ↦</Button>
-        {FEATURES.deleteAccount && <Button variant="text" onClick={() => setAsking(true)}>excluir conta</Button>}
-        <span style={{ ...text(T), fontSize: 12, padding: "0 8px" }}><PrivacyLink /></span>
+      <div style={{ width: "100%" }}>
+        <Button variant="primary" full onClick={actions.logout}>sair da conta ↦</Button>
+        <p style={{ ...text(T), marginTop: 18 }}><PrivacyLink /></p>
+        {FEATURES.deleteAccount && (
+          <div style={{ marginTop: 34, borderTop: `1px solid ${T.line}`, paddingTop: 18 }}>
+            <p style={text(T)}>Excluir a conta apaga os seus dados e a sua cartela, sem volta.</p>
+            <Button variant="text" style={{ color: ERR, padding: "13px 0" }} onClick={() => setAsking(true)}>excluir conta</Button>
+          </div>
+        )}
       </div>
     );
   }
