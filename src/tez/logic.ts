@@ -163,8 +163,11 @@ export interface RankRow {
   rawMain: string;
   accent: string;
   score: number;
+  /** Posição entre as 12, a partir de 1. */
+  place: number;
 }
 
+/** As 12 cartelas, da maior nota para a menor. */
 export function ranking(p: Product): RankRow[] {
   return SEASONS.map((s: Season) => ({
     key: s.key,
@@ -173,7 +176,9 @@ export function ranking(p: Product): RankRow[] {
     rawMain: s.main,
     accent: s.accent,
     score: scoreOf(p, s.key),
-  })).sort((a, b) => b.score - a.score);
+  }))
+    .sort((a, b) => b.score - a.score)
+    .map((r, i) => ({ ...r, place: i + 1 }));
 }
 
 /** Abaixo disto o veredito é "arriscado" ou pior: não se sugere. */

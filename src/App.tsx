@@ -10,10 +10,11 @@ import {
   FONT_EDITORIAL,
 } from "./tez/data";
 import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
-import { analyze, compatible, describe, scoreOf, mix } from "./tez/logic";
+import { analyze, describe, scoreOf, mix } from "./tez/logic";
 import { Avatar } from "./tez/Avatar";
+import { SeasonRanking } from "./tez/SeasonRanking";
 import { Logo, Button, QuietButton } from "./tez/ds";
-import { IconEl, SeasonIconEl } from "./tez/icons";
+import { SeasonIconEl } from "./tez/icons";
 import { PickSeason } from "./tez/PickSeason";
 import { EntryFan } from "./tez/EntryFan";
 import { SearchBox } from "./tez/SearchBox";
@@ -319,9 +320,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
   const sc = scoreOf(p, st.season);
   const verdict = sc >= 85 ? "perfeito para você" : sc >= 70 ? "ótimo, pode usar" : sc >= 55 ? "ok, com cautela" : sc >= 40 ? "arriscado" : "melhor evitar";
   const analysis = st.season ? analyze(p, st.season) : null;
-  const rank = compatible(p, st.season);
   const similars = similarTo(p, 2);
-  const rankingLabel = st.season ? "OUTRAS ESTAÇÕES COMPATÍVEIS" : "ESTAÇÕES COMPATÍVEIS";
 
   return (
     <div>
@@ -397,21 +396,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           </div>
         )}
 
-        <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, margin: "22px 0 4px" }}>{rankingLabel}</div>
-        <div style={{ border: `1px solid ${T.line}` }}>
-          {rank.map((r, i) => {
-            const mine = r.key === st.season;
-            return (
-              <div key={r.key} style={{ display: "flex", alignItems: "center", gap: 10, padding: "11px 12px", borderBottom: `1px solid ${T.line}`, background: mine ? T.seasonInk + "12" : "transparent" }}>
-                <span style={{ fontFamily: fm, fontSize: 15, color: T.muted }}>{("0" + (i + 1)).slice(-2)}</span>
-                <span style={{ lineHeight: 0 }}><IconEl main={r.rawMain as any} mod={META[r.key].mod} px={20} color={r.accent} /></span>
-                <div style={{ flex: 1, minWidth: 0, fontFamily: fd, fontSize: 17, color: mine ? T.seasonInkText : T.ink }}>{r.label}</div>
-                <div style={{ height: 4, width: 64, background: T.line, flexShrink: 0 }}><div style={{ height: 4, width: r.score + "%", background: mine ? T.seasonInk : r.accent }} /></div>
-                <span style={{ fontFamily: fm, fontSize: 15, color: mine ? T.seasonInkText : T.muted, fontWeight: 700, letterSpacing: ".02em" }}>{r.score}</span>
-              </div>
-            );
-          })}
-        </div>
+        <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
 
         <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>CORES PARECIDAS</div>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>

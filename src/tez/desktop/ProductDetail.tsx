@@ -2,13 +2,14 @@
 // Duas colunas: a ficha editorial à esquerda, a leitura de compatibilidade
 // numa coluna fixa (sticky) à direita, que acompanha a rolagem da ficha.
 import React from "react";
-import { META, FONT_MONO, type FamilyKey } from "../data";
+import { FONT_MONO } from "../data";
 import { BRAND_INFO, PRODUCT_BY_ID } from "../catalog";
-import { analyze, compatible, describe, scoreOf, type CardTheme, type Theme } from "../logic";
-import { IconEl, SeasonIconEl } from "../icons";
+import { analyze, describe, scoreOf, type CardTheme, type Theme } from "../logic";
+import { SeasonIconEl } from "../icons";
 import { ProductCard } from "../ProductCard";
 import { ProductPhoto } from "../ProductPhoto";
 import { SearchLink } from "../SearchLink";
+import { SeasonRanking } from "../SeasonRanking";
 import { similarTo } from "../search";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, gridProducts, stripe } from "./parts";
@@ -58,7 +59,6 @@ export function ProductDetail({
   const locked = !st.season;
   const score = scoreOf(p, st.season);
   const analysis = st.season ? analyze(p, st.season) : null;
-  const rank = compatible(p, st.season);
   const similars = similarTo(p, 4);
 
   return (
@@ -196,39 +196,7 @@ export function ProductDetail({
             </div>
           )}
 
-          <Eyebrow color={T.muted} track=".14em" style={{ margin: "22px 0 8px" }}>
-            {st.season ? "OUTRAS ESTAÇÕES COMPATÍVEIS" : "ESTAÇÕES COMPATÍVEIS"}
-          </Eyebrow>
-          <div style={{ border: `1px solid ${T.line}` }}>
-            {rank.map((r, i) => {
-              const mine = r.key === st.season;
-              return (
-                <div
-                  key={r.key}
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    gap: 10,
-                    padding: "12px 14px",
-                    borderBottom: `1px solid ${T.line}`,
-                    background: mine ? `${T.seasonInk}12` : "transparent",
-                  }}
-                >
-                  <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted }}>{("0" + (i + 1)).slice(-2)}</span>
-                  <IconEl main={r.rawMain as FamilyKey} mod={META[r.key].mod} px={20} color={r.accent} />
-                  <div style={{ flex: 1, minWidth: 0, fontFamily: fd, fontSize: 18, color: mine ? T.seasonInkText : T.ink }}>
-                    {r.label}
-                  </div>
-                  <div style={{ height: 4, width: 64, background: T.line, flexShrink: 0 }}>
-                    <div style={{ height: 4, width: `${r.score}%`, background: mine ? T.seasonInk : r.accent }} />
-                  </div>
-                  <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: mine ? T.seasonInkText : T.muted, fontWeight: 700, letterSpacing: ".02em" }}>
-                    {r.score}
-                  </span>
-                </div>
-              );
-            })}
-          </div>
+          <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
         </div>
       </div>
 
