@@ -2,7 +2,7 @@
 import React from "react";
 import type { Product } from "./catalog";
 import { FONT_DISPLAY, FONT_MONO } from "./data";
-import type { CardTheme } from "./logic";
+import { verdictFor, type CardTheme } from "./logic";
 import { ProductPhoto, preloadPhoto } from "./ProductPhoto";
 
 export function ProductCard({
@@ -28,12 +28,6 @@ export function ProductCard({
   const muted = theme.muted || "rgba(0,0,0,.5)";
   const fontDisplay = theme.fontDisplay || FONT_DISPLAY;
   const shade = product.shade || accent;
-
-  let verdict = "evite";
-  if (score >= 85) verdict = "perfeito p/ você";
-  else if (score >= 70) verdict = "ótimo";
-  else if (score >= 55) verdict = "ok com cautela";
-  else if (score >= 40) verdict = "arriscado";
 
   const stripe = `repeating-linear-gradient(135deg, ${line} 0 1px, transparent 1px 9px)`;
   const mono = FONT_MONO;
@@ -114,7 +108,7 @@ export function ProductCard({
               </span>
               <span style={{ fontFamily: mono, fontSize: 15, color: accentText }}>%</span>
               <span style={{ fontFamily: mono, fontSize: 13, letterSpacing: ".04em", textTransform: "uppercase", color: muted }}>
-                {verdict}
+                {verdictFor(score)}
               </span>
             </div>
             <div style={{ height: 3, background: line, width: "100%", marginTop: 2 }}>

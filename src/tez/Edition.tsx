@@ -137,7 +137,7 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
         <div style={label(T)}>PARA A SUA CARTELA</div>
         <h2 style={{ ...heading(wide), color: T.ink, margin: "10px 0 0" }}>e em você, funciona?</h2>
         <p style={{ ...prose(wide), color: T.muted, margin: "12px 0 20px" }}>
-          Escolha a sua cartela para saber se a {post.lineName} combina com você, quais tons usar e quais evitar.
+          Escolha a sua cartela para saber se a {post.lineName} combina com você, quais tons somam e quais destoam.
         </p>
         <Button size="md" onClick={onGoToPick}>Escolher minha cartela</Button>
       </section>
@@ -151,7 +151,7 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
   const groups: [string, Product[]][] = [
     ["Indicados", fit.good],
     ["Com cautela", fit.caution],
-    ["Melhor evitar", fit.avoid],
+    ["Destoam", fit.avoid],
   ];
 
   return (

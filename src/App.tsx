@@ -10,7 +10,7 @@ import {
   FONT_EDITORIAL,
 } from "./tez/data";
 import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
-import { analyze, describe, scoreOf, mix } from "./tez/logic";
+import { analyze, describe, scoreOf, verdictFor, mix } from "./tez/logic";
 import { Avatar } from "./tez/Avatar";
 import { SeasonRanking } from "./tez/SeasonRanking";
 import { Logo, Button, QuietButton } from "./tez/ds";
@@ -21,6 +21,7 @@ import { Opening } from "./tez/Opening";
 import { SearchBox } from "./tez/SearchBox";
 import { daily } from "./tez/daily";
 import { ProductCard } from "./tez/ProductCard";
+import { BetterOptions, LineTones, ShadeNote, TryOn } from "./tez/BuyingGuide";
 import { ProductPhoto } from "./tez/ProductPhoto";
 import { SearchLink } from "./tez/SearchLink";
 import { STORIES } from "./tez/stories";
@@ -327,7 +328,6 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
   const p: Product = PRODUCT_BY_ID[st.openProduct];
   const noSeason = !st.season;
   const sc = scoreOf(p, st.season);
-  const verdict = sc >= 85 ? "perfeito para você" : sc >= 70 ? "ótimo, pode usar" : sc >= 55 ? "ok, com cautela" : sc >= 40 ? "arriscado" : "melhor evitar";
   const analysis = st.season ? analyze(p, st.season) : null;
   const similars = similarTo(p, 2);
 
@@ -348,6 +348,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
             <div style={{ fontFamily: fd, fontSize: 28, lineHeight: 1, marginTop: 5, letterSpacing: "-.01em", textWrap: "pretty" }}>{p.name}</div>
             <div style={{ fontFamily: fm, fontSize: 15, color: T.ink, marginTop: 7 }}>{p.color}</div>
             <div style={{ fontFamily: fm, fontSize: 15, color: T.muted, marginTop: 2 }}>{p.shade.toUpperCase()}</div>
+            <ShadeNote product={p} T={T} />
           </div>
         </div>
 
@@ -389,7 +390,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
             <div style={{ display: "flex", alignItems: "baseline", gap: 5, marginTop: 8 }}>
               <span style={{ fontFamily: fd, fontSize: 80, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>{sc}</span>
               <span style={{ fontFamily: fm, fontSize: 22, color: T.seasonInkText }}>%</span>
-              <span style={{ marginLeft: "auto", fontFamily: fm, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>{verdict}</span>
+              <span style={{ marginLeft: "auto", fontFamily: fm, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>{verdictFor(sc)}</span>
             </div>
             <div style={{ height: 9, width: "100%", background: T.line, marginTop: 14 }}><div style={{ height: 9, width: sc + "%", background: resAcc }} /></div>
             <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.5, color: T.ink, marginTop: 13 }}>{analysis!.prose}</div>
@@ -405,7 +406,10 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           </div>
         )}
 
+        <BetterOptions product={p} season={st.season} T={T} ct={ct} onOpenProduct={actions.openProductFn} />
+        <TryOn T={T} />
         <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
+        <LineTones product={p} season={st.season} T={T} ct={ct} onOpenProduct={actions.openProductFn} />
 
         <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>CORES PARECIDAS</div>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
