@@ -255,7 +255,7 @@ function Home({ st, T, fd, fm, actions }: any) {
       )}
       <div onClick={actions.goSearchTab} style={{ margin: "22px 16px 0", border: `1px solid ${T.line}`, padding: 16, cursor: "pointer" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
-          <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".16em", color: T.muted }}>01 - BUSCA</span>
+          <span style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".16em", color: T.muted }}>BUSCA</span>
           <span style={{ fontFamily: fm, fontSize: 14, color: T.accent }}>↗</span>
         </div>
         <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 23, marginTop: 8, lineHeight: 1 }}>busque um produto</div>
@@ -268,7 +268,7 @@ function Home({ st, T, fd, fm, actions }: any) {
       <div onClick={actions.openLatest} style={{ margin: "14px 16px 24px", border: `1px solid ${T.line}`, cursor: "pointer" }}>
         <Cover post={latest} T={T} ratio="16 / 9" sizes="100vw" style={{ borderBottom: `1px solid ${T.line}` }} />
         <div style={{ padding: "14px 14px 15px" }}>
-          <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.accent }}>02 - CURADORIA · {postMeta(latest)}</div>
+          <div style={{ fontFamily: fm, fontSize: 9, letterSpacing: ".14em", color: T.accent }}>CURADORIA · {postMeta(latest)}</div>
           <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 22, marginTop: 7, lineHeight: 1.02 }}>{latest.title}</div>
           <div style={{ fontFamily: fm, fontSize: 12, color: T.muted, marginTop: 6, lineHeight: 1.4 }}>{latest.dek}</div>
           <div style={{ fontFamily: fm, fontSize: 11, color: T.accent, marginTop: 11 }}>ler edição →</div>

@@ -6,6 +6,9 @@ import { POSTS, postMeta } from "../posts";
 import { Cover } from "../Edition";
 import type { Theme } from "../logic";
 import { FEATURES } from "../features";
+import { ProductPhoto } from "../ProductPhoto";
+import { linkTo, PATHS } from "../route";
+import { suggestions } from "../search";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, Display, Eyebrow } from "./parts";
 
@@ -25,6 +28,7 @@ export function Home({
   onOpenLatest: () => void;
 }) {
   const latest = POSTS[0];
+  const picks = suggestions(st.season, 4);
 
   return (
     <div style={CONTENT_WRAP}>
@@ -75,7 +79,7 @@ export function Home({
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
             <Eyebrow color={T.muted} size={9}>
-              01 - BUSCA
+              BUSCA
             </Eyebrow>
             <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.accent }}>↗</span>
           </div>
@@ -84,6 +88,20 @@ export function Home({
           </Display>
           <div style={{ fontFamily: FONT_MONO, fontSize: 13.5, color: T.muted, marginTop: 10, lineHeight: 1.5 }}>
             {FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} - receba o score com a sua paleta.
+          </div>
+          {/* Cada miniatura abre o próprio produto; o resto do cartão abre a busca. */}
+          <div onClick={(e) => e.stopPropagation()} style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 10, margin: "24px 0" }}>
+            {picks.map((p) => (
+              <a
+                key={p.id}
+                {...linkTo(PATHS.product(p.id))}
+                title={`${p.line} ${p.name}`}
+                style={{ position: "relative", aspectRatio: "1 / 1", border: `1px solid ${T.line}`, background: T.surface, overflow: "hidden" }}
+              >
+                <ProductPhoto product={p} px={400} background={T.surface} />
+                <span aria-hidden="true" style={{ position: "absolute", left: 8, bottom: 0, width: 16, height: 16, background: p.shade, border: `1px solid ${T.ink}`, borderBottom: "none" }} />
+              </a>
+            ))}
           </div>
           <div
             style={{
@@ -104,7 +122,7 @@ export function Home({
           <Cover post={latest} T={T} ratio="16 / 9" sizes="600px" style={{ borderBottom: `1px solid ${T.line}` }} />
           <div style={{ padding: "20px 22px 22px" }}>
             <Eyebrow color={T.accent} size={9} track=".14em">
-              02 - CURADORIA · {postMeta(latest)}
+              CURADORIA · {postMeta(latest)}
             </Eyebrow>
             <Display font={fd} size={30} style={{ marginTop: 9, lineHeight: 1.02, letterSpacing: "normal" }}>
               {latest.title}
