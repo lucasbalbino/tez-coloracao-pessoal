@@ -5,7 +5,7 @@ import { PRODUCTS, PRODUCT_BY_ID } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
-import { contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE } from "./logic";
+import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
@@ -183,4 +183,17 @@ test("a foto do Google só entra por https e no tamanho do site", () => {
   assert.equal(photoOf({ avatar_url: "https://lh3.googleusercontent.com/a/x=s96-c" }), "https://lh3.googleusercontent.com/a/x=s192-c");
   assert.equal(photoOf({ picture: "https://a.b/c.jpg" }), "https://a.b/c.jpg");
   for (const m of [{}, { avatar_url: "javascript:alert(1)" }, { avatar_url: 3 }]) assert.equal(photoOf(m), "");
+});
+
+test("a lista completa do produto traz as 12 cartelas em ordem, mesmo com nota zero", () => {
+  for (const p of PRODUCTS) {
+    const all = ranking(p);
+    assert.deepEqual(all.map((r) => r.key).sort(), SEASONS.map((s) => s.key).sort());
+    all.forEach((r, i) => {
+      assert.equal(r.place, i + 1);
+      if (i) assert.ok(all[i - 1].score >= r.score, p.id);
+    });
+    // Na lista curta, cada cartela mantém a posição que tem entre as 12.
+    for (const r of compatible(p, "inv-bri")) assert.equal(all[r.place - 1].key, r.key);
+  }
 });
