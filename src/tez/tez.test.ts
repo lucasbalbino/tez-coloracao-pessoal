@@ -5,11 +5,12 @@ import { PRODUCTS, PRODUCT_BY_ID } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
-import { contrast, makeTheme, mix, ranking, scoreOf, USABLE } from "./logic";
+import { contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { editionProducts, ofLine, searchProducts, similarTo } from "./search";
+import { editionProducts, homePicks, ofLine, searchProducts, similarTo } from "./search";
+import { photoOf } from "./backend";
 import { parseSaved } from "./storage";
 
 test("catálogo sem códigos repetidos e com cores válidas", () => {
@@ -161,4 +162,25 @@ test("o título do Início muda a cada dia e se repete depois do último", () =>
   assert.equal(at(1, 0), at(1, 23));
   assert.equal(new Set(TITLES.map((_, i) => at(1 + i))).size, TITLES.length);
   assert.equal(at(1), at(1 + TITLES.length));
+});
+
+test("o Início sorteia entre os mais compatíveis e guarda o sorteio", () => {
+  for (const { key } of SEASONS) {
+    const list = homePicks(key, 4);
+    assert.equal(new Set(list.map((p) => p.id)).size, 4, key);
+    const scores = list.map((p) => scoreOf(p, key));
+    assert.ok(scores.every((s) => s >= GREAT), key);
+    assert.deepEqual(scores, [...scores].sort((a, b) => b - a), key);
+    assert.equal(homePicks(key, 4), list);
+  }
+  assert.equal(new Set(homePicks(null, 4).map((p) => p.id)).size, 4);
+  // Nove sorteios: sair sempre o mesmo primeiro é quase impossível.
+  const draws = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => homePicks("out-pur", n)[0].id);
+  assert.ok(new Set(draws).size > 1);
+});
+
+test("a foto do Google só entra por https e no tamanho do site", () => {
+  assert.equal(photoOf({ avatar_url: "https://lh3.googleusercontent.com/a/x=s96-c" }), "https://lh3.googleusercontent.com/a/x=s192-c");
+  assert.equal(photoOf({ picture: "https://a.b/c.jpg" }), "https://a.b/c.jpg");
+  for (const m of [{}, { avatar_url: "javascript:alert(1)" }, { avatar_url: 3 }]) assert.equal(photoOf(m), "");
 });

@@ -349,7 +349,7 @@ export function useTez(): Tez {
 
 /** Perfil exibido na conta. Compartilhado por mobile e desktop. */
 export function profileOf(st: AppState) {
-  return { name: st.account?.name ?? "", email: st.account?.email ?? "" };
+  return { name: st.account?.name ?? "", email: st.account?.email ?? "", photo: st.account?.photo ?? "" };
 }
 
 /** Validação do rascunho - devolve só os campos com problema. */

@@ -3,7 +3,8 @@
 import React from "react";
 import { FONT_MONO } from "../data";
 import { mix, type Theme } from "../logic";
-import { FanSymbol, Button, QuietButton } from "../ds";
+import { Avatar } from "../Avatar";
+import { Button, QuietButton } from "../ds";
 import { SeasonIconEl } from "../icons";
 import { FEATURES } from "../features";
 import { profileOf, NOTIF_DEFS, SUPPORT_ROWS, type AppState, type EditDraft, type TezActions } from "../useTez";
@@ -88,7 +89,7 @@ export function Account({
             flexShrink: 0,
           }}
         >
-          <FanSymbol size={56} tone="mono" />
+          <Avatar photo={profile.photo} fan={56} />
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
           <Eyebrow color={T.muted}>

@@ -25,6 +25,29 @@ export function byScore(list: Product[], season: string | null): Product[] {
 export const suggestions = (season: string | null, n: number) =>
   byScore(PRODUCTS, season).filter((p) => !season || scoreOf(p, season) >= USABLE).slice(0, n);
 
+/** Entre quantos produtos o Início sorteia. */
+const POOL = 12;
+const drawn = new Map<string, Product[]>();
+
+/**
+ * Os produtos do Início: um sorteio entre os mais compatíveis (veredito "ótimo"
+ * ou melhor), do melhor ao pior; sem cartela, entre todo o catálogo. Vale até a
+ * página ser recarregada, para a lista não mudar quando a pessoa volta de um
+ * produto.
+ */
+export function homePicks(season: string | null, n: number): Product[] {
+  const key = `${season}:${n}`;
+  let list = drawn.get(key);
+  if (!list) {
+    const best = suggestions(season, POOL).filter((p) => scoreOf(p, season) >= GREAT);
+    // Se os ótimos não bastarem, entram os seguintes.
+    const pool = !season ? PRODUCTS : best.length >= n ? best : suggestions(season, n);
+    list = byScore(shuffled(pool).slice(0, n), season);
+    drawn.set(key, list);
+  }
+  return list;
+}
+
 /** Os de cor mais próxima de um produto. */
 export function similarTo(p: Product, n: number): Product[] {
   return PRODUCTS.filter((x) => x.id !== p.id)

@@ -11,7 +11,8 @@ import {
 } from "./tez/data";
 import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
 import { analyze, compatible, describe, scoreOf, mix } from "./tez/logic";
-import { Logo, FanSymbol, Button, QuietButton } from "./tez/ds";
+import { Avatar } from "./tez/Avatar";
+import { Logo, Button, QuietButton } from "./tez/ds";
 import { IconEl, SeasonIconEl } from "./tez/icons";
 import { PickSeason } from "./tez/PickSeason";
 import { EntryFan } from "./tez/EntryFan";
@@ -26,7 +27,7 @@ import { Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edi
 import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
-import { byScore, searchProducts, similarTo, suggestions } from "./tez/search";
+import { byScore, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
 import { Privacy } from "./tez/Privacy";
 import { NoResults, NotFound } from "./tez/Notice";
 import { AccountExit, EntryIntro, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
@@ -207,7 +208,7 @@ function Home({ st, T, fd, fm, ct, actions }: any) {
       <div style={{ padding: "34px 16px 30px" }}>
         <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 27, lineHeight: 1.05, margin: "0 0 14px" }}>{st.season ? "para a sua cartela" : "do catálogo"}</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 10 }}>
-          {suggestions(st.season, 4).map((p) => <ProductCard key={p.id} product={p} score={scoreOf(p, st.season)} locked={!st.season} theme={ct} onOpen={() => actions.openProductFn(p.id)} />)}
+          {homePicks(st.season, 4).map((p) => <ProductCard key={p.id} product={p} score={scoreOf(p, st.season)} locked={!st.season} theme={ct} onOpen={() => actions.openProductFn(p.id)} />)}
         </div>
         <div style={{ marginTop: 16 }}><Button variant="primary" full onClick={actions.goSearchTab}>ver mais →</Button></div>
       </div>
@@ -494,7 +495,7 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
     <div>
       <div style={{ padding: "24px 16px 20px", borderBottom: `1px solid ${T.line}`, display: "flex", alignItems: "center", gap: 15 }}>
         <div style={{ width: 66, height: 66, border: `1px solid ${T.line}`, background: T.surface, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-          <FanSymbol size={48} tone="mono" />
+          <Avatar photo={profile.photo} fan={48} />
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>SUA CONTA</div>

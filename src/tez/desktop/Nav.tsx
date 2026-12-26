@@ -4,7 +4,8 @@
 import React from "react";
 import { FONT_MONO } from "../data";
 import type { Theme } from "../logic";
-import { Logo, FanSymbol } from "../ds";
+import { Avatar } from "../Avatar";
+import { Logo } from "../ds";
 import { SeasonIconEl } from "../icons";
 import type { Tab } from "../useTez";
 import { linkTo, PATHS } from "../route";
@@ -21,6 +22,7 @@ export function Nav({
   season,
   seasonLabel,
   logoSeason,
+  photo,
   T,
   fd,
   onGoToPick,
@@ -29,6 +31,8 @@ export function Nav({
   season: string | null;
   seasonLabel: string;
   logoSeason: string[] | null;
+  /** Foto da conta Google; vazia quando não há. */
+  photo: string;
   T: Theme;
   fd: string;
   onGoToPick: () => void;
@@ -123,7 +127,7 @@ export function Nav({
             transition: "border-color .18s ease",
           }}
         >
-          <FanSymbol size={22} tone="mono" />
+          <Avatar photo={photo} fan={22} />
         </a>
       </div>
     </nav>
