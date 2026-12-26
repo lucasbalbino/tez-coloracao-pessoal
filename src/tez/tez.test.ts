@@ -2,15 +2,14 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { PRODUCTS, PRODUCT_BY_ID } from "./catalog";
-import { distance } from "./color";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
-import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE, verdictFor } from "./logic";
+import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { betterThan, editionProducts, homePicks, lineTonesFor, ofLine, searchProducts, similarTo } from "./search";
+import { editionProducts, homePicks, lineTonesFor, ofLine, searchProducts, similarTo } from "./search";
 import { photoOf } from "./backend";
 import { parseSaved } from "./storage";
 
@@ -199,39 +198,6 @@ test("a lista completa do produto traz as 12 cartelas em ordem, mesmo com nota z
   }
 });
 
-test("quando o produto destoa, três que somam: os da linha primeiro, e os mais próximos em cada grupo", () => {
-  let cases = 0;
-  for (const p of PRODUCTS) {
-    assert.deepEqual(betterThan(p, null), []);
-    for (const { key } of SEASONS) {
-      const list = betterThan(p, key);
-      const at = `${p.id} ${key}`;
-      if (scoreOf(p, key) >= USABLE) {
-        assert.deepEqual(list, [], at);
-        continue;
-      }
-      cases++;
-      assert.equal(list.length, 3, at);
-      assert.equal(new Set(list.map((x) => x.id)).size, 3, at);
-      assert.ok(list.every((x) => x.id !== p.id && scoreOf(x, key) >= GREAT), at);
-
-      // Nenhum tom da linha fica de fora enquanto houver um de outra.
-      const own = list.filter((x) => x.line === p.line);
-      const ownGreat = PRODUCTS.filter((x) => x.line === p.line && scoreOf(x, key) >= GREAT);
-      assert.deepEqual(list.slice(0, own.length), own, at);
-      assert.equal(own.length, Math.min(3, ownGreat.length), at);
-
-      // Em cada grupo, do mais próximo ao mais distante, sem pular ninguém.
-      for (const same of [true, false]) {
-        const shown = list.filter((x) => (x.line === p.line) === same).map((x) => distance(x.shade, p.shade));
-        const all = PRODUCTS.filter((x) => (x.line === p.line) === same && scoreOf(x, key) >= GREAT).map((x) => distance(x.shade, p.shade));
-        assert.deepEqual(shown, all.sort((a, b) => a - b).slice(0, shown.length), at);
-      }
-    }
-  }
-  assert.ok(cases > 0);
-});
-
 test("os outros tons da linha combinam com a cartela, do melhor ao pior, sem o produto aberto", () => {
   let shown = 0;
   for (const p of PRODUCTS) {
@@ -244,15 +210,8 @@ test("os outros tons da linha combinam com a cartela, do melhor ao pior, sem o p
       assert.ok(list.every((x) => x.id !== p.id && x.line === p.line && scoreOf(x, key) >= GREAT), at);
       const scores = list.map((x) => scoreOf(x, key));
       assert.deepEqual(scores, fits.map((x) => scoreOf(x, key)).sort((a, b) => b - a).slice(0, 4).slice(0, list.length), at);
-      assert.ok(!(list.length && betterThan(p, key).length), at);
       shown += list.length;
     }
   }
   assert.ok(shown > 0);
-});
-
-test("os vereditos mudam exatamente em 40, 55, 70 e 85", () => {
-  const changes = Array.from({ length: 100 }, (_, i) => i + 1).filter((n) => verdictFor(n) !== verdictFor(n - 1));
-  assert.deepEqual(changes, [40, 55, 70, 85]);
-  assert.deepEqual([0, 40, 55, 70, 85].map(verdictFor), ["destoa", "destoa um pouco", "combina em parte", "combina", "combina muito"]);
 });

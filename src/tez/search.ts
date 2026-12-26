@@ -30,7 +30,7 @@ const POOL = 12;
 const drawn = new Map<string, Product[]>();
 
 /**
- * Os produtos do Início: um sorteio entre os mais compatíveis (veredito "combina"
+ * Os produtos do Início: um sorteio entre os mais compatíveis (veredito "ótimo"
  * ou melhor), do melhor ao pior; sem cartela, entre todo o catálogo. Vale até a
  * página ser recarregada, para a lista não mudar quando a pessoa volta de um
  * produto.
@@ -40,7 +40,7 @@ export function homePicks(season: string | null, n: number): Product[] {
   let list = drawn.get(key);
   if (!list) {
     const best = suggestions(season, POOL).filter((p) => scoreOf(p, season) >= GREAT);
-    // Se eles não bastarem, entram os seguintes.
+    // Se os ótimos não bastarem, entram os seguintes.
     const pool = !season ? PRODUCTS : best.length >= n ? best : suggestions(season, n);
     list = byScore(shuffled(pool).slice(0, n), season);
     drawn.set(key, list);
@@ -48,11 +48,11 @@ export function homePicks(season: string | null, n: number): Product[] {
   return list;
 }
 
-const byDistance = (p: Product) => (a: Product, b: Product) => distance(a.shade, p.shade) - distance(b.shade, p.shade);
-
 /** Os de cor mais próxima de um produto. */
 export function similarTo(p: Product, n: number): Product[] {
-  return PRODUCTS.filter((x) => x.id !== p.id).sort(byDistance(p)).slice(0, n);
+  return PRODUCTS.filter((x) => x.id !== p.id)
+    .sort((a, b) => distance(a.shade, p.shade) - distance(b.shade, p.shade))
+    .slice(0, n);
 }
 
 /** Os tons de uma linha, na ordem do catálogo. */
@@ -66,18 +66,8 @@ export function lineFit(line: string, season: string) {
 }
 
 /**
- * "Três que somam": quando o produto destoa da cartela, três que combinam com
- * ela. Primeiro os da mesma linha; em cada grupo, os de cor mais próxima.
- */
-export function betterThan(p: Product, season: string | null): Product[] {
-  if (!season || scoreOf(p, season) >= USABLE) return [];
-  const great = PRODUCTS.filter((x) => scoreOf(x, season) >= GREAT).sort(byDistance(p));
-  return [...great.filter((x) => x.line === p.line), ...great.filter((x) => x.line !== p.line)].slice(0, 3);
-}
-
-/**
  * Quando o produto serve à cartela, até quatro outros tons da linha que combinam
- * com ela, do melhor ao pior. Nunca aparece junto com betterThan.
+ * com ela, do melhor ao pior.
  */
 export function lineTonesFor(p: Product, season: string | null): Product[] {
   if (!season || scoreOf(p, season) < USABLE) return [];

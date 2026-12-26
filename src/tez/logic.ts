@@ -181,20 +181,11 @@ export function ranking(p: Product): RankRow[] {
     .map((r, i) => ({ ...r, place: i + 1 }));
 }
 
-/** Abaixo disto o veredito é "destoa um pouco" ou pior: não se sugere. */
+/** Abaixo disto o veredito é "arriscado" ou pior: não se sugere. */
 export const USABLE = 55;
 
-/** A partir daqui o veredito é "combina" ou melhor. */
+/** A partir daqui o veredito é "ótimo" ou melhor. */
 export const GREAT = 70;
-
-/** A nota em palavras, nos cartões e na página do produto. */
-export function verdictFor(score: number): string {
-  if (score >= 85) return "combina muito";
-  if (score >= GREAT) return "combina";
-  if (score >= USABLE) return "combina em parte";
-  if (score >= 40) return "destoa um pouco";
-  return "destoa";
-}
 
 /** Cartelas em que o tom funciona, mais a da própria pessoa. */
 export const compatible = (p: Product, season: string | null) =>

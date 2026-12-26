@@ -4,9 +4,9 @@
 import React from "react";
 import { FONT_MONO } from "../data";
 import { BRAND_INFO, PRODUCT_BY_ID } from "../catalog";
-import { analyze, describe, scoreOf, verdictFor, type CardTheme, type Theme } from "../logic";
+import { analyze, describe, scoreOf, type CardTheme, type Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
-import { BetterOptions, LineTones, ShadeNote, TryOn } from "../BuyingGuide";
+import { LineTones, TryOn } from "../BuyingGuide";
 import { ProductCard } from "../ProductCard";
 import { ProductPhoto } from "../ProductPhoto";
 import { SearchLink } from "../SearchLink";
@@ -14,6 +14,14 @@ import { SeasonRanking } from "../SeasonRanking";
 import { similarTo } from "../search";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, gridProducts, stripe } from "./parts";
+
+function verdictFor(score: number): string {
+  if (score >= 85) return "perfeito para você";
+  if (score >= 70) return "ótimo, pode usar";
+  if (score >= 55) return "ok, com cautela";
+  if (score >= 40) return "arriscado";
+  return "melhor evitar";
+}
 
 /** Linha "MARCA" / "LINHA" da ficha: rótulo estreito + conteúdo. */
 function MetaRow({ label, T, children }: { label: string; T: Theme; children: React.ReactNode }) {
@@ -95,7 +103,6 @@ export function ProductDetail({
               <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 3 }}>
                 {p.shade.toUpperCase()}
               </div>
-              <ShadeNote product={p} T={T} />
             </div>
           </div>
 
@@ -190,7 +197,6 @@ export function ProductDetail({
             </div>
           )}
 
-          <BetterOptions product={p} season={st.season} T={T} ct={ct} onOpenProduct={onOpenProduct} />
           <TryOn T={T} />
           <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
         </div>
