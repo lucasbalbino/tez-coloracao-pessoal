@@ -1,7 +1,6 @@
-/* Tez - global stylesheet.
-   Display/editorial: Bodoni Moda (italic) + Cormorant Garamond (italic).
-   Support/UI: Helvetica Neue (system). */
-@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500;1,6..96,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300;1,400;1,500&display=swap");
+/* Tez - estilos globais. Títulos em Bodoni Moda reta (itálico só no logo);
+   leitura, rótulos e botões em Instrument Sans. */
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Instrument+Sans:wght@400..700&display=swap");
 
 *,
 *::before,
@@ -21,9 +20,9 @@ body {
 }
 
 body {
-  background: #d6d2ca;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  color: #1b1a18;
+  background: #ffffff;
+  font-family: "Instrument Sans", Arial, sans-serif;
+  color: #1f1519;
   -webkit-font-smoothing: antialiased;
   /* O scroll mora dentro da casca, nunca no body. */
   overflow: hidden;
@@ -31,13 +30,12 @@ body {
 }
 
 /* Casca do app - uma coluna do tamanho da viewport.
-   Até 412px ela ocupa a tela inteira; acima disso fica centralizada sobre o
-   fundo institucional do body. Sem moldura de aparelho: isto é um site. */
+   Vale até 767px, sempre na largura toda. Sem moldura de aparelho: isto é um site. */
 .tez-shell {
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 412px;
+  max-width: 100%;
   height: 100vh; /* fallback para navegadores sem dvh */
   height: 100dvh;
   margin: 0 auto;
@@ -56,14 +54,6 @@ body {
   height: 0;
 }
 
-@keyframes tezFlood {
-  from {
-    clip-path: circle(0% at 50% 88%);
-  }
-  to {
-    clip-path: circle(150% at 50% 88%);
-  }
-}
 @keyframes tezUp {
   from {
     opacity: 0;
@@ -72,17 +62,6 @@ body {
   to {
     opacity: 1;
     transform: none;
-  }
-}
-@keyframes tezPulse {
-  0%,
-  100% {
-    transform: scale(1);
-    opacity: 0.92;
-  }
-  50% {
-    transform: scale(1.035);
-    opacity: 1;
   }
 }
 @keyframes tezShimmer {
@@ -104,7 +83,7 @@ body {
   inset: 0;
 }
 .tez-skeleton::before {
-  background: rgba(27, 26, 24, 0.06);
+  background: rgba(31, 21, 25, 0.06);
 }
 .tez-skeleton::after {
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
@@ -115,21 +94,13 @@ body {
     animation: none;
     background: none;
   }
-  [data-wheel-pulse],
-  .tez-blades {
-    animation: none !important;
-  }
-}
-.tez-blades {
-  transform-box: fill-box;
-  transform-origin: center;
 }
 
 /* ── Desktop ───────────────────────────────────────────────────────────────
-   A partir de 1024px o site deixa de ser uma coluna de altura fixa: o scroll
+   A partir de 768px o site deixa de ser uma coluna de altura fixa: o scroll
    volta para a página (a casca .tez-shell nem chega a ser renderizada) e as
    barras de rolagem voltam a aparecer, como no design desktop. */
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   html,
   body {
     height: auto;
@@ -137,7 +108,7 @@ body {
   }
 
   body {
-    background: #e9e7e2;
+    background: #ffffff;
   }
 
   ::-webkit-scrollbar {
@@ -147,4 +118,16 @@ body {
   ::-webkit-scrollbar-thumb {
     background: rgba(0, 0, 0, 0.14);
   }
+}
+
+/* Roda das estações. */
+.tez-slice { transition: transform 0.25s ease; }
+/* Leque da entrada: abre lâmina por lâmina e segue numa onda lenta. */
+.tez-fan-open { animation: tezFanOpen 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 45ms) backwards; }
+.tez-fan-wave { animation: tezFanWave 7s ease-in-out calc(1.9s + var(--i) * 260ms) infinite; }
+@keyframes tezFanOpen { from { transform: rotate(var(--from)); } }
+@keyframes tezFanWave { 0%, 24%, 100% { transform: none; } 12% { transform: translate(var(--x), var(--y)); } }
+@media (prefers-reduced-motion: reduce) {
+  .tez-fan-open, .tez-fan-wave { animation: none; }
+  .tez-slice, .tez-slide { transition: none !important; }
 }

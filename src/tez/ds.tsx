@@ -2,7 +2,7 @@
 // Logo (wordmark + fan), FanSymbol (fan alone), Button (the pill).
 import React from "react";
 
-const FONT_DISPLAY = '"Bodoni Moda", Georgia, serif';
+import { FONT_DISPLAY, FONT_MONO, INST } from "./data";
 
 type Tone = "color" | "mono" | "invert" | "invert-mono";
 
@@ -22,13 +22,13 @@ export function Logo({
   style?: React.CSSProperties;
 }) {
   const k = size / 68;
-  let textColor = "#3f3946";
-  let backBlade = "#3f3946";
+  let textColor = "#1f1519";
+  let backBlade = "#1f1519";
   let front = ["#b884a0", "#8fa2c0", "#a9c0c4", "#d8bccb"];
-  let dot = "#3f3946";
+  let dot = "#1f1519";
   if (tone === "mono") {
-    textColor = backBlade = dot = "#1b1a18";
-    front = front.map(() => "#1b1a18");
+    textColor = backBlade = dot = "#1f1519";
+    front = front.map(() => "#1f1519");
   } else if (tone === "invert") {
     textColor = backBlade = dot = "#f4f0f2";
   } else if (tone === "invert-mono") {
@@ -109,12 +109,12 @@ export function FanSymbol({
 }) {
   const BASE = 130;
   const s = size / BASE;
-  const inst = ["#d8bccb", "#a9c0c4", "#8fa2c0", "#b884a0", "#3f3946"];
+  const inst = ["#d8bccb", "#a9c0c4", "#8fa2c0", "#b884a0", "#1f1519"];
   let blades = colors && colors.length >= 5 ? colors.slice(0, 5) : inst;
-  let dot = pivot || "#3f3946";
+  let dot = pivot || "#1f1519";
   if (tone === "mono") {
-    blades = blades.map(() => "#1b1a18");
-    dot = "#1b1a18";
+    blades = blades.map(() => "#1f1519");
+    dot = "#1f1519";
   }
   if (tone === "invert") {
     blades = blades.map(() => "#f4f0f2");
@@ -159,8 +159,22 @@ export function FanSymbol({
   );
 }
 
+// ── QuietButton ──────────────────────────────────────────────────────────────
+// Ação discreta em texto (voltar, trocar, fechar): 44 px de toque, sem mudar o
+// espaço que o texto ocupa na tela.
+export function QuietButton({ style, ...rest }: React.ButtonHTMLAttributes<HTMLButtonElement>) {
+  return (
+    <button
+      type="button"
+      style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 44, margin: "-14px 0", padding: 0, border: 0, background: "none", fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".12em", lineHeight: "16px", color: INST.muted, cursor: "pointer", ...style }}
+      {...rest}
+    />
+  );
+}
+
 // ── Button ───────────────────────────────────────────────────────────────────
-// The Tez pill. primary = ink outline · emphasis = solid ink · text = bare label.
+// The Tez pill. emphasis = ação principal, grafite sólido, uma por
+// tela · primary = secundária, contorno · text = terciária, só texto.
 type ButtonProps = {
   variant?: "primary" | "emphasis" | "text";
   size?: "sm" | "md" | "lg";
@@ -175,9 +189,9 @@ export function Button({ variant = "primary", size = "md", full = false, disable
     width: full ? "100%" : undefined,
     textAlign: "center",
     boxSizing: "border-box",
-    fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif",
-    fontSize: 12,
-    letterSpacing: "2.5px",
+    fontFamily: FONT_MONO,
+    fontSize: 14,
+    letterSpacing: "1.8px",
     textTransform: "uppercase",
     borderRadius: 30,
     padding: pad,
@@ -188,10 +202,10 @@ export function Button({ variant = "primary", size = "md", full = false, disable
     userSelect: "none",
   };
   const variants: Record<string, React.CSSProperties> = {
-    primary: { border: "1px solid #3f3946", color: "#3f3946", background: "transparent" },
-    emphasis: { background: "#3f3946", color: "#f4f0f2", border: "1px solid #3f3946" },
+    primary: { border: `1px solid ${INST.accent}`, color: INST.ink, background: "transparent" },
+    emphasis: { background: INST.accent, color: "#ffffff", border: `1px solid ${INST.accent}` },
     text: {
-      color: "#6f6a62",
+      color: INST.muted,
       background: "transparent",
       borderRadius: 0,
       padding: size === "sm" ? "9px 8px" : "13px 10px",

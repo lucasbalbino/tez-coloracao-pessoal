@@ -16,20 +16,21 @@ export interface Season {
 
 // Institutional (chrome) tokens - constant, never seasonal.
 export const INST = {
-  bg: "#e9e7e2",
-  surface: "#fcfaf6",
-  sunken: "#f6f1e9",
-  ink: "#1b1a18",
-  muted: "#6f6a62",
-  faint: "#a59e90",
-  line: "#e6e0d6",
-  accent: "#b884a0",
+  bg: "#ffffff",
+  surface: "#f8f6f7",
+  sunken: "#f4f2f3",
+  ink: "#1f1519",
+  muted: "#5e5459",
+  faint: "#6f656a",
+  line: "#ddd6d9",
+  accent: "#3c3a3d",
+  field: "#8a7e84",
   fontDisplay: "'Bodoni Moda', Georgia, serif",
 };
 
-export const FONT_MONO = "'Helvetica Neue', Helvetica, Arial, sans-serif";
+export const FONT_MONO = "'Instrument Sans', Arial, sans-serif";
 export const FONT_DISPLAY = "'Bodoni Moda', Georgia, serif";
-export const FONT_EDITORIAL = "'Cormorant Garamond', Georgia, serif";
+export const FONT_EDITORIAL = "'Bodoni Moda', Georgia, serif";
 
 export const MAIN_LABEL: Record<FamilyKey, string> = {
   inverno: "INVERNO",
