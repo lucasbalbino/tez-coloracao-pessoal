@@ -39,7 +39,7 @@ export function Cover({ post, T, ratio, sizes, credit = false, style }: {
           href={post.cover.url}
           target="_blank"
           rel="noreferrer"
-          style={{ position: "absolute", right: 0, bottom: 0, fontFamily: FONT_MONO, fontSize: 10, color: T.muted, background: T.surface, padding: "5px 9px", textDecoration: "none" }}
+          style={{ position: "absolute", right: 0, bottom: 0, fontFamily: FONT_MONO, fontSize: 15, color: T.muted, background: T.surface, padding: "5px 9px", textDecoration: "none" }}
         >
           Foto: {post.cover.by} / Unsplash
         </a>
@@ -50,7 +50,6 @@ export function Cover({ post, T, ratio, sizes, credit = false, style }: {
 
 const heading = (wide: boolean): React.CSSProperties => ({
   fontFamily: FONT_DISPLAY,
-  fontStyle: "italic",
   fontWeight: "inherit",
   fontSize: wide ? 30 : 24,
   lineHeight: 1.08,
@@ -59,11 +58,11 @@ const heading = (wide: boolean): React.CSSProperties => ({
 });
 const prose = (wide: boolean): React.CSSProperties => ({
   fontFamily: FONT_MONO,
-  fontSize: wide ? 15.5 : 14,
+  fontSize: wide ? 16 : 15,
   lineHeight: wide ? 1.7 : 1.62,
   textWrap: "pretty",
 });
-const label = (T: Theme): React.CSSProperties => ({ fontFamily: FONT_MONO, fontSize: 9.5, letterSpacing: ".14em", color: T.muted });
+const label = (T: Theme): React.CSSProperties => ({ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.muted });
 
 /** Parte 1: a história da linha, igual para todo mundo. */
 export function EditionBody({ post, T, wide = false }: { post: Post; T: Theme; wide?: boolean }) {
@@ -77,7 +76,7 @@ export function EditionBody({ post, T, wide = false }: { post: Post; T: Theme; w
           ))}
         </section>
       ))}
-      <details style={{ fontFamily: FONT_MONO, fontSize: 12, lineHeight: 1.7, color: T.muted }}>
+      <details style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.7, color: T.muted }}>
         <summary style={{ cursor: "pointer" }}>De onde tiramos</summary>
         <ul style={{ margin: "6px 0 0", paddingLeft: 18 }}>
           {post.sources.map((s) => (
@@ -158,7 +157,7 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
       <h2 style={{ ...heading(wide), color: T.ink, margin: "10px 0 0" }}>
         {verdictOf(fit.good.length, usable)} com {s.label}
       </h2>
-      <p style={{ fontFamily: FONT_EDITORIAL, fontStyle: "italic", fontSize: wide ? 21 : 19, lineHeight: 1.35, color: T.muted, margin: "8px 0 0" }}>
+      <p style={{ fontFamily: FONT_EDITORIAL, fontSize: wide ? 21 : 19, lineHeight: 1.35, color: T.muted, margin: "8px 0 0" }}>
         {fit.good.length === 0 ? "Nenhum" : fit.good.length} dos {total} tons {fit.good.length > 1 ? "são indicados" : "é indicado"} para você.
       </p>
       <p style={{ ...prose(wide), color: T.ink, margin: "16px 0 0" }}>
@@ -169,8 +168,8 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
       <div style={{ marginTop: 22 }}>
         {groups.filter(([, list]) => list.length).map(([name, list]) => (
           <div key={name} style={{ borderTop: `1px solid ${T.line}`, padding: "13px 0", display: "grid", gridTemplateColumns: wide ? "120px 1fr" : "1fr", gap: wide ? 16 : 7 }}>
-            <div style={{ fontFamily: FONT_MONO, fontSize: 12.5, lineHeight: 1.9, color: T.muted }}>{name}</div>
-            <div style={{ display: "flex", flexWrap: "wrap", columnGap: 16, rowGap: 2, fontFamily: FONT_MONO, fontSize: 12.5, lineHeight: 1.9, color: T.ink }}>
+            <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.9, color: T.muted }}>{name}</div>
+            <div style={{ display: "flex", flexWrap: "wrap", columnGap: 16, rowGap: 2, fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.9, color: T.ink }}>
               {list.map((p) => <Tone key={p.id} p={p} T={T} />)}
             </div>
           </div>
@@ -193,7 +192,7 @@ export function EditionProducts({ post, season, T, ct, wide = false, onGoToPick,
         <h2 style={{ ...label(T), fontWeight: "inherit", margin: 0, whiteSpace: "nowrap" }}>PRODUTOS DESTA EDIÇÃO</h2>
         <span style={{ flex: 1, height: 1, background: T.line }} />
       </div>
-      <p style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: T.muted, margin: "10px 0 16px" }}>
+      <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "10px 0 16px" }}>
         {!season ? (
           <>
             Alguns tons da linha.{" "}

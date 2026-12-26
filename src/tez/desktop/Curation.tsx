@@ -32,20 +32,20 @@ export function Curation({
   if (open) {
     return (
       <div style={CONTENT_WRAP}>
-        <BackLink onClick={onClosePost} T={T}>
+        <BackLink onClick={onClosePost}>
           ← TODAS AS EDIÇÕES
         </BackLink>
 
         <Cover post={open} T={T} ratio="21 / 8" sizes="1240px" credit style={{ marginTop: 20, border: `1px solid ${T.line}` }} />
 
         <article style={{ maxWidth: 720, margin: "36px auto 0" }}>
-          <Eyebrow color={T.accent} size={9.5} track=".14em">
+          <Eyebrow color={T.accent} track=".14em">
             {postMeta(open)}
           </Eyebrow>
           <Display font={fd} size={52} style={{ marginTop: 11 }}>
             {open.title}
           </Display>
-          <div style={{ fontFamily: FONT_EDITORIAL, fontSize: 26, fontStyle: "italic", color: T.muted, marginTop: 14, lineHeight: 1.35, textWrap: "pretty" }}>
+          <div style={{ fontFamily: FONT_EDITORIAL, fontSize: 26, color: T.muted, marginTop: 14, lineHeight: 1.35, textWrap: "pretty" }}>
             {open.dek}
           </div>
           <div style={{ height: 1, background: T.ink, margin: "24px 0" }} />
@@ -69,13 +69,13 @@ export function Curation({
           <div key={p.id} onClick={() => onOpenPost(p.id)} style={{ border: `1px solid ${T.line}`, cursor: "pointer" }}>
             <Cover post={p} T={T} ratio="16 / 9" sizes="400px" style={{ borderBottom: `1px solid ${T.line}` }} />
             <div style={{ padding: "20px 22px 22px" }}>
-              <Eyebrow color={T.accent} size={8.5} track=".12em">
+              <Eyebrow color={T.accent} track=".12em">
                 {postMeta(p)}
               </Eyebrow>
               <Display font={fd} size={28} style={{ marginTop: 8, lineHeight: 1.02, letterSpacing: "normal" }}>
                 {p.title}
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 13.5, color: T.muted, marginTop: 9, lineHeight: 1.45, textWrap: "pretty" }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 9, lineHeight: 1.45, textWrap: "pretty" }}>
                 {p.dek}
               </div>
             </div>

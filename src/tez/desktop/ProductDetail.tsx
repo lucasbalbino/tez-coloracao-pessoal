@@ -25,7 +25,7 @@ function verdictFor(score: number): string {
 function MetaRow({ label, T, children }: { label: string; T: Theme; children: React.ReactNode }) {
   return (
     <div style={{ display: "flex", gap: 14 }}>
-      <span style={{ fontFamily: FONT_MONO, fontSize: 9, letterSpacing: ".12em", color: T.muted, width: 52, flexShrink: 0, paddingTop: 3 }}>
+      <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 66, flexShrink: 0, paddingTop: 3 }}>
         {label}
       </span>
       <div style={{ flex: 1, minWidth: 0 }}>{children}</div>
@@ -63,11 +63,11 @@ export function ProductDetail({
 
   return (
     <div style={CONTENT_WRAP}>
-      <BackLink onClick={onBack} T={T}>
+      <BackLink onClick={onBack}>
         ← VOLTAR
       </BackLink>
 
-      <div style={{ marginTop: 22, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 52, alignItems: "start" }}>
+      <div style={{ marginTop: 22, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "clamp(28px, 4vw, 52px)", alignItems: "start" }}>
         {/* ── ficha do produto ── */}
         <div>
           <div
@@ -83,7 +83,7 @@ export function ProductDetail({
               justifyContent: "center",
             }}
           >
-            <span style={{ fontFamily: FONT_MONO, fontSize: 10, letterSpacing: ".14em", color: T.muted, background: T.surface, padding: "6px 10px" }}>
+            <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.muted, background: T.surface, padding: "6px 10px" }}>
               {p.category}
             </span>
             <ProductPhoto product={p} px={800} background={T.surface} />
@@ -92,14 +92,14 @@ export function ProductDetail({
           <div style={{ display: "flex", alignItems: "flex-start", gap: 16, marginTop: 22 }}>
             <span style={{ width: 44, height: 44, background: p.shade, border: `1px solid ${T.ink}`, flexShrink: 0 }} />
             <div style={{ flex: 1, minWidth: 0 }}>
-              <Eyebrow color={T.muted} size={10} track=".12em" style={{ textTransform: "uppercase" }}>
+              <Eyebrow color={T.muted} track=".12em" style={{ textTransform: "uppercase" }}>
                 {p.brand} · {p.line}
               </Eyebrow>
               <Display font={fd} size={38} style={{ marginTop: 6, letterSpacing: "-.01em" }}>
                 {p.name}
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 14, color: T.ink, marginTop: 8 }}>{p.color}</div>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 11, color: T.muted, marginTop: 3 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.ink, marginTop: 8 }}>{p.color}</div>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 3 }}>
                 {p.shade.toUpperCase()}
               </div>
             </div>
@@ -114,7 +114,7 @@ export function ProductDetail({
               <Display font={fd} size={19} style={{ lineHeight: 1.05, letterSpacing: "normal" }}>
                 <SearchLink term={p.brand} />
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: T.muted, marginTop: 4 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 4 }}>
                 {BRAND_INFO[p.brand] || ""}
               </div>
             </MetaRow>
@@ -123,7 +123,7 @@ export function ProductDetail({
                 <Display font={fd} size={19} style={{ lineHeight: 1.05, letterSpacing: "normal" }}>
                   <SearchLink term={p.line} />
                 </Display>
-                <span style={{ fontFamily: FONT_MONO, fontSize: 10, letterSpacing: ".1em", color: T.muted, textAlign: "right" }}>
+                <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", color: T.muted, textAlign: "right" }}>
                   {p.category}
                 </span>
               </div>
@@ -135,37 +135,37 @@ export function ProductDetail({
         <div style={{ position: "sticky", top: STICKY_TOP }}>
           {locked ? (
             <div onClick={onGoToPick} style={{ border: `1px solid ${T.line}`, padding: "26px 24px", cursor: "pointer" }}>
-              <Eyebrow color={T.muted} size={9} track=".14em">
+              <Eyebrow color={T.muted} track=".14em">
                 COMPATIBILIDADE
               </Eyebrow>
               <Display font={fd} size={28} style={{ lineHeight: 1.08, marginTop: 11, letterSpacing: "normal" }}>
                 escolha sua cartela para ver o quanto combina com você
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: T.muted, marginTop: 11 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 11 }}>
                 Sem uma cartela selecionada não dá para medir a compatibilidade com a sua coloração.
               </div>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 11, letterSpacing: ".14em", color: T.accent, marginTop: 18 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.accent, marginTop: 18 }}>
                 ESCOLHER CARTELA →
               </div>
             </div>
           ) : (
             <div style={{ border: `1px solid ${T.line}`, padding: 22 }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <Eyebrow color={T.muted} size={9} track=".14em">
+                <Eyebrow color={T.muted} track=".14em">
                   COMPATIBILIDADE
                 </Eyebrow>
-                <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: FONT_MONO, fontSize: 9, letterSpacing: ".14em", color: T.seasonInkText }}>
+                <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.seasonInkText }}>
                   <SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} />
                   {seasonLabel}
                 </span>
               </div>
 
               <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 10 }}>
-                <span style={{ fontFamily: fd, fontStyle: "italic", fontSize: 96, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>
+                <span style={{ fontFamily: fd, fontSize: 96, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>
                   {score}
                 </span>
                 <span style={{ fontFamily: FONT_MONO, fontSize: 26, color: T.seasonInkText }}>%</span>
-                <span style={{ marginLeft: "auto", fontFamily: FONT_MONO, fontSize: 11, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>
+                <span style={{ marginLeft: "auto", fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>
                   {verdictFor(score)}
                 </span>
               </div>
@@ -174,20 +174,20 @@ export function ProductDetail({
                 <div style={{ height: 9, width: `${score}%`, background: resAcc }} />
               </div>
 
-              <div style={{ fontFamily: FONT_MONO, fontSize: 14, lineHeight: 1.55, color: T.ink, marginTop: 15 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 15 }}>
                 {analysis!.prose}
               </div>
 
               <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
                 {analysis!.axes.map((a) => (
                   <div key={a.k} style={{ flex: 1, border: `1px solid ${T.line}`, padding: 12 }}>
-                    <Eyebrow color={T.muted} size={8.5} track=".12em">
+                    <Eyebrow color={T.muted} track="normal">
                       {a.k}
                     </Eyebrow>
                     <Display font={fd} size={20} style={{ marginTop: 5, letterSpacing: "normal" }}>
                       {a.v}
                     </Display>
-                    <div style={{ fontFamily: FONT_MONO, fontSize: 9, letterSpacing: ".1em", textTransform: "uppercase", color: a.ok ? T.seasonAccentText : T.muted }}>
+                    <div style={{ fontFamily: FONT_MONO, fontSize: 13, marginTop: 4, color: a.ok ? T.seasonAccentText : T.muted }}>
                       {a.ok ? "✓ alinha" : "✕ destoa"}
                     </div>
                   </div>
@@ -196,7 +196,7 @@ export function ProductDetail({
             </div>
           )}
 
-          <Eyebrow color={T.muted} size={9.5} track=".14em" style={{ margin: "22px 0 8px" }}>
+          <Eyebrow color={T.muted} track=".14em" style={{ margin: "22px 0 8px" }}>
             {st.season ? "OUTRAS ESTAÇÕES COMPATÍVEIS" : "ESTAÇÕES COMPATÍVEIS"}
           </Eyebrow>
           <div style={{ border: `1px solid ${T.line}` }}>
@@ -214,15 +214,15 @@ export function ProductDetail({
                     background: mine ? `${T.seasonInk}12` : "transparent",
                   }}
                 >
-                  <span style={{ fontFamily: FONT_MONO, fontSize: 10, color: T.muted }}>{("0" + (i + 1)).slice(-2)}</span>
+                  <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted }}>{("0" + (i + 1)).slice(-2)}</span>
                   <IconEl main={r.rawMain as FamilyKey} mod={META[r.key].mod} px={20} color={r.accent} />
-                  <div style={{ flex: 1, minWidth: 0, fontFamily: fd, fontStyle: "italic", fontSize: 18, color: mine ? T.seasonInkText : T.ink }}>
+                  <div style={{ flex: 1, minWidth: 0, fontFamily: fd, fontSize: 18, color: mine ? T.seasonInkText : T.ink }}>
                     {r.label}
                   </div>
                   <div style={{ height: 4, width: 64, background: T.line, flexShrink: 0 }}>
                     <div style={{ height: 4, width: `${r.score}%`, background: mine ? T.seasonInk : r.accent }} />
                   </div>
-                  <span style={{ fontFamily: FONT_MONO, fontSize: 14, color: mine ? T.seasonInkText : T.muted, fontWeight: 700, letterSpacing: ".02em" }}>
+                  <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: mine ? T.seasonInkText : T.muted, fontWeight: 700, letterSpacing: ".02em" }}>
                     {r.score}
                   </span>
                 </div>
@@ -233,7 +233,7 @@ export function ProductDetail({
       </div>
 
       <div style={{ marginTop: 50 }}>
-        <Eyebrow color={T.muted} size={9.5} track=".14em" style={{ marginBottom: 12 }}>
+        <Eyebrow color={T.muted} track=".14em" style={{ marginBottom: 12 }}>
           CORES PARECIDAS
         </Eyebrow>
         <div style={gridProducts(4)}>
