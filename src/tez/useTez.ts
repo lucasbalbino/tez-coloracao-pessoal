@@ -14,7 +14,6 @@ import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, 
 
 export type Screen = "welcome" | "pick" | "app" | "gate" | "privacy" | "notfound";
 export type Tab = "home" | "search" | "curation" | "account";
-export type SearchMode = "texto" | "foto";
 
 export interface AppState {
   screen: Screen;
@@ -25,7 +24,6 @@ export interface AppState {
   /** Para onde voltar depois da roda de estações. */
   returnTo: string | null;
   tab: Tab;
-  searchMode: SearchMode;
   searchQuery: string;
   /** Busca feita (está na URL); vazia quando ainda não houve busca. */
   submittedQuery: string;
@@ -64,7 +62,6 @@ export const INITIAL: AppState = {
   entered: false,
   returnTo: null,
   tab: "home",
-  searchMode: "texto",
   searchQuery: "",
   submittedQuery: "",
   openPost: null,
@@ -90,10 +87,7 @@ export interface TezActions {
   openCartelaFn: () => void;
   closeCartela: () => void;
   setTab: (t: Tab) => void;
-  setMode: (m: SearchMode) => void;
   doSearch: (name?: string) => void;
-  scan: () => void;
-  clearSearch: () => void;
   openProductFn: (id: string) => void;
   closeProduct: () => void;
   openPostFn: (id: string) => void;
@@ -127,7 +121,8 @@ export interface Tez {
   logoSeason: string[] | null;
   actions: TezActions;
   chooseSkip: () => void;
-  pick: (k: string) => void;
+  /** `null` limpa a escolha. */
+  pick: (k: string | null) => void;
   confirm: () => void;
 }
 
@@ -282,7 +277,7 @@ export function useTez(): Tez {
     set({ returnTo: keep ? currentUrl() : null, pendingSeason: st.season });
     navigate(PATHS.pick);
   };
-  const pick = (k: string) => set({ pendingSeason: k, stationMore: false });
+  const pick = (k: string | null) => set({ pendingSeason: k, stationMore: false });
   const confirm = () => {
     if (!st.pendingSeason) return;
     set({ season: st.pendingSeason });
@@ -293,14 +288,7 @@ export function useTez(): Tez {
     if (st.account && st.season) pushSeason(st.account, st.season);
   };
   const setTab = (t: Tab) => navigate(TAB_PATH[t]);
-  const setMode = (m: SearchMode) => set({ searchMode: m });
   const doSearch = (name?: string) => navigate(PATHS.search(typeof name === "string" ? name : st.searchQuery));
-  // Sem câmera ainda: a aba só aparece quando FEATURES.barcode for ligada.
-  const scan = () => {};
-  const clearSearch = () => {
-    set({ searchQuery: "" });
-    navigate(PATHS.search());
-  };
   const openProductFn = (id: string) => navigate(PATHS.product(id));
   const closeProduct = () => goBack(PATHS.search());
   const openPostFn = (id: string) => navigate(PATHS.post(id));
@@ -347,7 +335,7 @@ export function useTez(): Tez {
   const onQuery = (e: React.ChangeEvent<HTMLInputElement>) => set({ searchQuery: e.target.value });
 
   const actions: TezActions = {
-    goToPick, openCartelaFn, closeCartela, setTab, setMode, doSearch, scan, clearSearch,
+    goToPick, openCartelaFn, closeCartela, setTab, doSearch,
     openProductFn, closeProduct, openPostFn, closePost, toggleNotif, openLatest, goSearchTab, logout, onQuery,
     openEdit, setEdit, cancelEdit, saveEdit, dismissSaved,
     loginGoogle, loginEmail, resetAuth, removeAccount, retrySeason,
@@ -367,7 +355,7 @@ export function profileOf(st: AppState) {
 /** Validação do rascunho - devolve só os campos com problema. */
 export function editErrors(d: EditDraft): { name?: string } {
   const name = d.name.trim();
-  if (!name) return { name: "Diga como quer ser chamada." };
+  if (!name) return { name: "Diga como a gente deve chamar você." };
   if (name.length > 80) return { name: "Use até 80 caracteres." };
   return {};
 }

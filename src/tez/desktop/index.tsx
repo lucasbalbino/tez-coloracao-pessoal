@@ -3,7 +3,8 @@
 import React from "react";
 import type { Tez } from "../useTez";
 import { Welcome } from "./Splash";
-import { Pick } from "./Pick";
+import { PickSeason } from "../PickSeason";
+import { useWide } from "./wide";
 import { Nav } from "./Nav";
 import { Home } from "./Home";
 import { Search } from "./Search";
@@ -17,12 +18,13 @@ import { NotFound } from "../Notice";
 
 export function Desktop(tez: Tez) {
   const { st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
-  const root: React.CSSProperties = { minHeight: "100vh", background: T.bg, color: T.ink, fontFamily: fm };
+  const wide = useWide();
+  const root: React.CSSProperties = { minHeight: "100vh", background: T.bg, color: T.ink, fontFamily: fm, fontOpticalSizing: "none", fontVariationSettings: "'opsz' 28" };
 
   if (st.screen === "welcome") {
     return (
       <div style={root}>
-        <Welcome st={st} T={T} fd={fd} actions={actions} />
+        <Welcome st={st} T={T} actions={actions} />
       </div>
     );
   }
@@ -30,7 +32,7 @@ export function Desktop(tez: Tez) {
   if (st.screen === "pick") {
     return (
       <div style={root}>
-        <Pick st={st} T={T} fd={fd} onPick={tez.pick} onSkip={tez.chooseSkip} onConfirm={tez.confirm} />
+        <PickSeason {...tez} layout={wide ? "desktop" : "tablet"} />
       </div>
     );
   }
@@ -104,6 +106,7 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
         seasonLabel={seasonLabel}
         onBack={actions.closeCartela}
         onSwap={actions.goToPick}
+        onProducts={actions.goSearchTab}
       />
     );
   }
@@ -117,11 +120,8 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
           fd={fd}
           ct={ct}
           onGoToPick={actions.goToPick}
-          onMode={actions.setMode}
           onQuery={actions.onQuery}
           onSearch={() => actions.doSearch()}
-          onScan={actions.scan}
-          onClear={actions.clearSearch}
           onOpenProduct={actions.openProductFn}
         />
       );
@@ -157,14 +157,7 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
       );
     default:
       return (
-        <Home
-          st={st}
-          T={T}
-          fd={fd}
-          onGoToPick={actions.goToPick}
-          onGoSearch={actions.goSearchTab}
-          onOpenLatest={actions.openLatest}
-        />
+        <Home st={st} T={T} fd={fd} ct={ct} actions={actions} />
       );
   }
 }
