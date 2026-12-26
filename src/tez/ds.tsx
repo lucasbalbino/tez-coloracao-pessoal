@@ -5,6 +5,8 @@ import React from "react";
 
 import { FONT_MONO, INST } from "./data";
 
+import { LogoLoader } from "./LogoMotion";
+
 export { Logo, FanSymbol } from "./Logo";
 
 // ── QuietButton ──────────────────────────────────────────────────────────────
@@ -27,10 +29,12 @@ type ButtonProps = {
   variant?: "primary" | "emphasis" | "text";
   size?: "sm" | "md" | "lg";
   full?: boolean;
+  /** Esperando resposta: trava o botão e mostra o leque no lugar do texto. */
+  busy?: boolean;
   children: React.ReactNode;
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
-export function Button({ variant = "primary", size = "md", full = false, disabled = false, children, style, ...rest }: ButtonProps) {
+export function Button({ variant = "primary", size = "md", full = false, disabled = false, busy = false, children, style, ...rest }: ButtonProps) {
   const pad = size === "sm" ? "11px 22px" : size === "lg" ? "18px 34px" : "15px 28px";
   const base: React.CSSProperties = {
     display: full ? "block" : "inline-block",
@@ -43,8 +47,8 @@ export function Button({ variant = "primary", size = "md", full = false, disable
     textTransform: "uppercase",
     borderRadius: 30,
     padding: pad,
-    cursor: disabled ? "not-allowed" : "pointer",
-    opacity: disabled ? 0.4 : 1,
+    cursor: busy ? "progress" : disabled ? "not-allowed" : "pointer",
+    opacity: disabled && !busy ? 0.4 : 1,
     border: "1px solid transparent",
     transition: "background .18s ease, color .18s ease, border-color .18s ease",
     userSelect: "none",
@@ -60,8 +64,16 @@ export function Button({ variant = "primary", size = "md", full = false, disable
     },
   };
   return (
-    <button style={{ ...base, ...variants[variant], ...style }} disabled={disabled} {...rest}>
-      {children}
+    <button style={{ ...base, ...variants[variant], ...style }} disabled={disabled || busy} aria-busy={busy || undefined} {...rest}>
+      {busy ? (
+        // O texto fica no lugar, invisível, para o botão não mudar de tamanho.
+        <span style={{ position: "relative", display: "inline-block" }}>
+          <span style={{ opacity: 0 }}>{children}</span>
+          <span style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <LogoLoader size={26} label="" invert={variant === "emphasis"} style={{ margin: "-6px 0" }} />
+          </span>
+        </span>
+      ) : children}
     </button>
   );
 }

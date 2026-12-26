@@ -17,6 +17,7 @@ import { Logo, Button, QuietButton } from "./tez/ds";
 import { SeasonIconEl } from "./tez/icons";
 import { PickSeason } from "./tez/PickSeason";
 import { EntryFan } from "./tez/EntryFan";
+import { Opening } from "./tez/Opening";
 import { SearchBox } from "./tez/SearchBox";
 import { daily } from "./tez/daily";
 import { ProductCard } from "./tez/ProductCard";
@@ -32,7 +33,7 @@ import { byScore, searchProducts, similarTo, suggestions, homePicks } from "./te
 import { Privacy } from "./tez/Privacy";
 import { NoResults, NotFound } from "./tez/Notice";
 import { AccountExit, EntryIntro, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
-import { useTez, profileOf, editErrors, NOTIF_DEFS, SUPPORT_ROWS } from "./tez/useTez";
+import { useTez, profileOf, editErrors, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
 import { useIsDesktop } from "./tez/useIsDesktop";
 import { Desktop } from "./tez/desktop";
 
@@ -40,6 +41,14 @@ const stripe = (line: string, gap = 9) => `repeating-linear-gradient(135deg, ${l
 
 export default function App() {
   const tez = useTez();
+  return (
+    <Opening season={tez.logoSeason}>
+      <Site {...tez} />
+    </Opening>
+  );
+}
+
+function Site(tez: Tez) {
   const isDesktop = useIsDesktop();
   const { st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
 
@@ -623,7 +632,7 @@ function EditAccount({ st, T, fd, fm, actions }: any) {
         style={{ position: "sticky", bottom: 0, display: "flex", alignItems: "center", gap: 10, padding: "12px 16px", background: T.bg, borderTop: `1px solid ${T.line}` }}
       >
         <Button variant="text" onClick={actions.cancelEdit}>cancelar</Button>
-        <Button variant="emphasis" style={{ flex: 1 }} disabled={!changed} onClick={actions.saveEdit}>salvar alterações</Button>
+        <Button variant="emphasis" style={{ flex: 1 }} disabled={!changed} busy={st.saving} onClick={actions.saveEdit}>salvar alterações</Button>
       </div>
     </div>
   );

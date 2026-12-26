@@ -64,35 +64,10 @@ body {
     transform: none;
   }
 }
-@keyframes tezShimmer {
+/* O leque das fotos espera um instante: o que carrega rápido não pisca. */
+@keyframes tezWait {
   from {
-    transform: translateX(-100%);
-  }
-  to {
-    transform: translateX(100%);
-  }
-}
-/* Lugar da foto enquanto ela carrega. */
-.tez-skeleton {
-  overflow: hidden;
-}
-.tez-skeleton::before,
-.tez-skeleton::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-}
-.tez-skeleton::before {
-  background: rgba(31, 21, 25, 0.06);
-}
-.tez-skeleton::after {
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
-  animation: tezShimmer 1.3s ease-in-out infinite;
-}
-@media (prefers-reduced-motion: reduce) {
-  .tez-skeleton::after {
-    animation: none;
-    background: none;
+    opacity: 0;
   }
 }
 
