@@ -1,8 +1,9 @@
-// Tez - a foto do produto, com skeleton enquanto carrega. O servidor das fotos
+// Tez - a foto do produto, com o leque enquanto carrega. O servidor das fotos
 // leva mais de um segundo na primeira vez, por isso elas também são adiantadas.
 import React, { useState } from "react";
 import type { Product } from "./catalog";
 import { PHOTOS } from "./photos";
+import { PhotoLoader } from "./PhotoLoader";
 
 type Size = 400 | 800;
 
@@ -17,16 +18,16 @@ export function preloadPhoto(product: Product, px: Size) {
   img.src = src;
 }
 
-function Layer({ src, alt, background, skeleton }: { src: string; alt: string; background: string; skeleton: boolean }) {
+function Layer({ src, alt, background, loader }: { src: string; alt: string; background: string; loader: boolean }) {
   const [status, setStatus] = useState<"loading" | "ok" | "error">("loading");
   // Sem foto, fica o fundo listrado que está por baixo.
   if (status === "error") return null;
   const cover: React.CSSProperties = { position: "absolute", inset: 0, width: "100%", height: "100%" };
   return (
     <>
-      {skeleton && status === "loading" && <span aria-hidden="true" className="tez-skeleton" style={{ ...cover, backgroundColor: background }} />}
+      {loader && status === "loading" && <PhotoLoader background={background} />}
       <img
-        // A que já está no cache aparece direto, sem piscar o skeleton.
+        // A que já está no cache aparece direto, sem piscar o leque.
         ref={(el) => {
           if (el?.complete && el.naturalWidth && status === "loading") setStatus("ok");
         }}
@@ -49,9 +50,9 @@ export function ProductPhoto({ product, px, background }: { product: Product; px
   const alt = `${product.line} ${product.name}`;
   return (
     <>
-      <Layer key={url(400)} src={url(400)} alt={alt} background={background} skeleton />
+      <Layer key={url(400)} src={url(400)} alt={alt} background={background} loader />
       {/* Na ficha, a foto do cartão já está pronta e segura o lugar da maior. */}
-      {px === 800 && <Layer key={url(800)} src={url(800)} alt="" background={background} skeleton={false} />}
+      {px === 800 && <Layer key={url(800)} src={url(800)} alt="" background={background} loader={false} />}
     </>
   );
 }

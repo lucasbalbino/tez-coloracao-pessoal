@@ -65,3 +65,20 @@ export function getNext(): string | null {
     return null;
   }
 }
+
+// A abertura do logo toca uma vez por visita (por aba).
+const OPENING = "tez:opening";
+export function openingSeen(): boolean {
+  try {
+    return sessionStorage.getItem(OPENING) === "1";
+  } catch {
+    return false;
+  }
+}
+export function markOpeningSeen() {
+  try {
+    sessionStorage.setItem(OPENING, "1");
+  } catch {
+    /* sem armazenamento */
+  }
+}

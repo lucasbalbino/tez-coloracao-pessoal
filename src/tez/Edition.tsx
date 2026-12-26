@@ -1,12 +1,13 @@
 // Tez - uma edição da curadoria, comum ao mobile e ao desktop: a história da
 // linha, a leitura para a cartela da pessoa e os produtos. `wide` é o desktop.
-import React, { useMemo } from "react";
+import React, { useMemo, useState } from "react";
 import { FONT_DISPLAY, FONT_EDITORIAL, FONT_MONO, SEASON_BY_KEY } from "./data";
 import { PRODUCT_BY_ID, type Product } from "./catalog";
 import { parseNote, type Post } from "./posts";
 import { scoreOf, type CardTheme, type Theme } from "./logic";
 import { editionProducts, lineFit } from "./search";
 import { linkTo, PATHS } from "./route";
+import { PhotoLoader } from "./PhotoLoader";
 import { ProductCard } from "./ProductCard";
 import { Button } from "./ds";
 
@@ -14,6 +15,7 @@ import { Button } from "./ds";
 export function Cover({ post, T, ratio, sizes, credit = false, style }: {
   post: Post; T: Theme; ratio: string; sizes: string; credit?: boolean; style?: React.CSSProperties;
 }) {
+  const [status, setStatus] = useState<"loading" | "ok" | "error">("loading");
   const src = (w: number) => `/curadoria/${post.cover.file}-${w}.webp`;
   return (
     <div
@@ -26,13 +28,19 @@ export function Cover({ post, T, ratio, sizes, credit = false, style }: {
         ...style,
       }}
     >
+      {status === "loading" && <PhotoLoader background={T.surface} />}
       <img
+        // A que já está no cache aparece direto, sem piscar o leque.
+        ref={(el) => {
+          if (el?.complete && el.naturalWidth && status === "loading") setStatus("ok");
+        }}
         src={src(1600)}
         srcSet={`${src(800)} 800w, ${src(1600)} 1600w`}
         sizes={sizes}
         alt={post.cover.alt}
-        onError={(e) => (e.currentTarget.style.display = "none")}
-        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
+        onLoad={() => setStatus("ok")}
+        onError={() => setStatus("error")}
+        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", display: status === "error" ? "none" : undefined }}
       />
       {credit && (
         <a

@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { FONT_MONO } from "./data";
 import { FEATURES } from "./features";
 import { Button } from "./ds";
+import { LogoLoader } from "./LogoMotion";
 import { PrivacyLink } from "./Privacy";
 import type { Theme } from "./logic";
 import type { Tez } from "./useTez";
@@ -45,7 +46,7 @@ export function LoginForm({ st, T, actions }: Part) {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
       {st.auth === "error" && <ErrorText>Não foi possível entrar. Tente de novo em alguns minutos.</ErrorText>}
-      <Button variant="emphasis" full disabled={busy} onClick={actions.loginGoogle}>continuar com Google</Button>
+      <Button variant="emphasis" full busy={busy} onClick={actions.loginGoogle}>continuar com Google</Button>
       {FEATURES.emailLogin && (
         <form
           onSubmit={(e) => {
@@ -66,7 +67,7 @@ export function LoginForm({ st, T, actions }: Part) {
               style={{ width: "100%", border: "none", borderBottom: `1px solid ${T.field}`, background: "transparent", padding: "10px 0", fontFamily: FONT_MONO, fontSize: 16, color: T.ink, outline: "none" }}
             />
           </label>
-          <Button variant="primary" full type="submit" disabled={busy}>enviar link</Button>
+          <Button variant="primary" full type="submit" busy={busy}>enviar link</Button>
         </form>
       )}
       <p style={text(T)}>
@@ -86,7 +87,7 @@ export function Gate({ st, T }: Pick<Part, "st" | "T">) {
           <Button variant="primary" onClick={() => window.location.reload()}>tentar de novo</Button>
         </>
       ) : (
-        <p role="status" style={text(T)}>Carregando…</p>
+        <LogoLoader size={96} season={st.season ? T.swatches : null} />
       )}
     </div>
   );
@@ -116,7 +117,7 @@ export function AccountExit({ st, T, actions }: Part) {
       </p>
       {st.saveError && <ErrorText>Não foi possível excluir. Tente de novo.</ErrorText>}
       <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-        <Button variant="primary" disabled={st.saving} style={{ color: ERR, borderColor: ERR }} onClick={actions.removeAccount}>excluir de vez</Button>
+        <Button variant="primary" busy={st.saving} style={{ color: ERR, borderColor: ERR }} onClick={actions.removeAccount}>excluir de vez</Button>
         <Button variant="text" disabled={st.saving} onClick={() => setAsking(false)}>cancelar</Button>
       </div>
     </div>

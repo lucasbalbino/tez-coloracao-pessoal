@@ -139,7 +139,7 @@ export function EditAccount({
           <Button variant="text" onClick={onCancel}>
             cancelar
           </Button>
-          <Button variant="emphasis" disabled={!changed} onClick={onSave}>
+          <Button variant="emphasis" disabled={!changed} busy={st.saving} onClick={onSave}>
             salvar alterações
           </Button>
         </div>
