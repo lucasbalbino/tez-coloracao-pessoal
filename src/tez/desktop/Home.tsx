@@ -8,7 +8,7 @@ import { scoreOf, type CardTheme, type Theme } from "../logic";
 import { Button } from "../ds";
 import { ProductCard } from "../ProductCard";
 import { SearchBox } from "../SearchBox";
-import { suggestions } from "../search";
+import { homePicks } from "../search";
 import { daily } from "../daily";
 import type { AppState, TezActions } from "../useTez";
 import { useWide } from "./wide";
@@ -46,7 +46,7 @@ export function Home({ st, T, fd, ct, actions }: { st: AppState; T: Theme; fd: s
 
       <Display font={fd} size={34} style={{ margin: "56px 0 20px" }}>{st.season ? "para a sua cartela" : "do catálogo"}</Display>
       <div style={gridProducts(4)}>
-        {suggestions(st.season, 4).map((p) => (
+        {homePicks(st.season, 4).map((p) => (
           <ProductCard key={p.id} product={p} score={scoreOf(p, st.season)} locked={!st.season} theme={ct} onOpen={() => actions.openProductFn(p.id)} />
         ))}
       </div>

@@ -7,7 +7,7 @@ import type { Theme } from "./logic";
 import { goBack, linkTo, PATHS } from "./route";
 
 const CONTACT = "tez.coloracaopessoal@gmail.com";
-const UPDATED = "24 de dezembro de 2026";
+const UPDATED = "26 de dezembro de 2026";
 
 type Item = string | [title: string, text: string];
 interface Section {
@@ -45,14 +45,14 @@ const SECTIONS: Section[] = [
       ["Manter a sua conta", "Reconhecer você no login e mostrar a sua cartela em qualquer aparelho. Tratamos esses dados para prestar o serviço que você pediu ao criar a conta."],
       ["Manter o site seguro", "Identificar falhas e acessos indevidos. Tratamos esses dados com base no nosso interesse legítimo em proteger o serviço e quem o usa."],
     ],
-    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada e esta política abrem sem ela. A foto de perfil chega junto com o login, mas não é exibida no site nem usada para analisar as suas cores.",
+    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada e esta política abrem sem ela. A foto de perfil aparece só para você, na sua conta e no topo do site, e não é usada para analisar as suas cores.",
   },
   {
     title: "quem mais recebe dados",
     items: [
       ["Supabase", "Guarda as contas e as cartelas. O banco de dados fica em São Paulo."],
       ["Cloudflare", "Entrega as páginas do site até você."],
-      ["Google", "Faz o login e fornece as fontes de texto do site. Por causa das fontes, recebe o seu endereço IP já na tela de entrada, antes do login."],
+      ["Google", "Faz o login, fornece as fontes de texto do site e entrega a sua foto de perfil. Por causa das fontes, recebe o seu endereço IP já na tela de entrada, antes do login."],
       ["Kiko Milano", "As fotos dos batons são carregadas do site da marca, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
     ],
     after: "Essas empresas atuam em vários países, por isso parte dos dados pode ser tratada fora do Brasil. Também podemos entregar dados quando a lei ou uma ordem judicial exigir.",

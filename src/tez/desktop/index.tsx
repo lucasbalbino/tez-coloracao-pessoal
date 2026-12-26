@@ -1,7 +1,7 @@
 // Tez desktop - a casca larga. Mesma máquina de estados do mobile (useTez),
 // outro layout: telas divididas na entrada e navegação no topo dentro do app.
 import React from "react";
-import type { Tez } from "../useTez";
+import { profileOf, type Tez } from "../useTez";
 import { Welcome } from "./Splash";
 import { PickSeason } from "../PickSeason";
 import { useWide } from "./wide";
@@ -68,6 +68,7 @@ export function Desktop(tez: Tez) {
         season={st.season}
         seasonLabel={seasonLabel}
         logoSeason={logoSeason}
+        photo={profileOf(st).photo}
         T={T}
         fd={fd}
         onGoToPick={actions.goToPick}

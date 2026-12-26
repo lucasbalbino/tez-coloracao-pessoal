@@ -9,6 +9,8 @@ export interface Account {
   id: string;
   email: string;
   name: string;
+  /** Link da foto no Google, que vem com o login. A imagem não é copiada. */
+  photo: string;
   season: string | null;
 }
 
@@ -22,6 +24,12 @@ const db = () =>
   (client ??= import("@supabase/supabase-js").then(({ createClient }) =>
     createClient(import.meta.env.VITE_SUPABASE_URL, import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY),
   ));
+
+/** A foto do Google, no tamanho em que aparece no site; vazia se não vier uma. */
+export function photoOf(meta: Record<string, unknown>): string {
+  const url = meta.avatar_url ?? meta.picture;
+  return typeof url === "string" && url.startsWith("https://") ? url.replace(/=s\d+-c$/, "=s192-c") : "";
+}
 
 const backToSite = () => window.location.origin + PATHS.account;
 
@@ -73,6 +81,7 @@ export function watchAccount(cb: (a: Account | null | "error") => void): () => v
       id: user.id,
       email: user.email ?? "",
       name: data?.name ?? (typeof googleName === "string" ? googleName.trim().slice(0, 80) : ""),
+      photo: photoOf(user.user_metadata),
       season: data?.season && Object.hasOwn(SEASON_BY_KEY, data.season) ? data.season : null,
     });
   };
