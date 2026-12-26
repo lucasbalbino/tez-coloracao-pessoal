@@ -54,7 +54,7 @@ export function Nav({
       }}
     >
       <div style={{ display: "flex", alignItems: "center" }}>
-        <Logo size={34} season={logoSeason} />
+        <Logo size={44} season={logoSeason} />
       </div>
 
       <div style={{ display: "flex", alignItems: "stretch", gap: 34, marginLeft: 40 }}>

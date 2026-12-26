@@ -116,7 +116,7 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", minHeight: 0 }}>
       <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", padding: "13px 16px 11px", borderBottom: `1px solid ${T.line}`, flexShrink: 0 }}>
-        <Logo size={30} season={logoSeason} />
+        <Logo size={40} season={logoSeason} />
         {hasSeason ? (
           <div onClick={actions.openCartelaFn} style={{ textAlign: "right", cursor: "pointer" }}>
             <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>SUA CARTELA ›</div>

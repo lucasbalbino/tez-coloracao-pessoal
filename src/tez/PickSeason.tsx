@@ -67,7 +67,7 @@ export function PickSeason({ st, T, layout, pick, chooseSkip, confirm }: Props) 
   return (
     <div style={{ flex: 1, minHeight: phone ? 0 : "100vh", overflow: phone ? "auto" : undefined, background: T.bg, color: T.ink, fontFamily: FONT_MONO }}>
       <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: `10px ${phone ? 16 : wide ? 48 : 28}px`, borderBottom: `1px solid ${T.line}` }}>
-        <Logo size={phone ? 30 : 34} />
+        <Logo size={phone ? 40 : 44} />
         <button type="button" onClick={chooseSkip} style={{ border: 0, background: "none", minHeight: 44, padding: 0, font: "inherit", fontSize: 13, letterSpacing: ".1em", color: T.muted, textDecoration: "underline", textUnderlineOffset: 4, cursor: "pointer" }}>
           {st.season ? "MANTER A ATUAL" : "ENTRAR SEM SELECIONAR"}
         </button>
