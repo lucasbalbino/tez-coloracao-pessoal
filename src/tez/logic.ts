@@ -16,20 +16,6 @@ export function mix(a: string, b: string, t: number): string {
   const A = rgb(a), B = rgb(b);
   return hex(A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t);
 }
-function lum(h: string): number {
-  const [r, g, b] = rgb(h);
-  return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-}
-// darken a cartela color until it holds white text / reads on a light ground
-function readable(h: string): string {
-  let c = h, g = 0;
-  while (lum(c) > 0.5 && g++ < 10) c = mix(c, "#1b1a18", 0.26);
-  return c;
-}
-export function inkFor(h: string): string {
-  const [r, g, b] = rgb(h);
-  return 0.299 * r + 0.587 * g + 0.114 * b > 150 ? "#1b1a18" : "#ffffff";
-}
 
 function relLum(h: string): number {
   const [r, g, b] = rgb(h).map((v) => {
@@ -63,6 +49,8 @@ export interface Theme {
   faint: string;
   line: string;
   accent: string;
+  /** Contorno de campo de texto e de opção desligada. */
+  field: string;
   btnBg: string;
   btnFg: string;
   seasonInk: string;
@@ -74,40 +62,22 @@ export interface Theme {
   fontDisplay: string;
 }
 
-// Chrome is ALWAYS institutional. The season only supplies identity tokens
-// (seasonInk for the user's own labels/score) ; the score reads the season key (color.ts).
+// A moldura é sempre institucional: a cartela só entra na identidade da pessoa
+// (nome da cartela, notas e barras) e no leque do logo.
 export function makeTheme(seasonKey: string | null): Theme {
-  const I = INST;
+  const base = { ...INST, btnBg: INST.accent, btnFg: "#ffffff" };
   if (!seasonKey) {
-    return {
-      ...I,
-      seasonInk: I.ink,
-      seasonAccent: I.accent,
-      seasonInkText: I.ink,
-      seasonAccentText: I.accent,
-      btnBg: I.ink,
-      btnFg: I.bg,
-      swatches: [],
-    };
+    return { ...base, seasonInk: INST.ink, seasonAccent: INST.accent, seasonInkText: INST.ink, seasonAccentText: INST.accent, swatches: [] };
   }
   const s = SEASON_BY_KEY[seasonKey];
-  const acc = readable(s.accent);
-  const bg = mix(I.bg, s.accent, 0.07);
+  // O fundo mais escuro em que cada um aparece: a linha da própria cartela no
+  // ranking e o cartão de produto.
   return {
-    ...I,
-    bg,
-    surface: mix(I.surface, s.accent, 0.035),
-    sunken: mix(I.sunken, s.accent, 0.06),
-    line: mix(I.line, s.accent, 0.2),
-    accent: acc,
-    btnBg: acc,
-    btnFg: "#ffffff",
+    ...base,
     seasonInk: s.famInk,
     seasonAccent: s.accent,
-    // O fundo mais escuro em que cada um aparece: a linha da própria cartela no
-    // ranking e a ficha do produto.
-    seasonInkText: legible(s.famInk, mix(bg, s.famInk, 0.07)),
-    seasonAccentText: legible(s.accent, bg),
+    seasonInkText: legible(s.famInk, mix(INST.surface, s.famInk, 0.07)),
+    seasonAccentText: legible(s.accent, INST.surface),
     swatches: s.swatches,
   };
 }
@@ -117,7 +87,7 @@ export function scoreOf(p: Product, season: string | null): number {
   return season ? scoreAxes(axesOf(p.shade), season) : 0;
 }
 
-const AXIS_LABEL: Record<AxisKey, string> = { temp: "TEMPERATURA", light: "PROFUNDIDADE", chroma: "INTENSIDADE" };
+const AXIS_LABEL: Record<AxisKey, string> = { temp: "Temperatura", light: "Profundidade", chroma: "Intensidade" };
 
 function wordsFor(p: Product): Record<AxisKey, string> {
   const { temp, light, chroma } = axesOf(p.shade);

@@ -3,7 +3,7 @@
 import React from "react";
 import { FONT_MONO } from "../data";
 import { mix, type Theme } from "../logic";
-import { FanSymbol, Button } from "../ds";
+import { FanSymbol, Button, QuietButton } from "../ds";
 import { SeasonIconEl } from "../icons";
 import { FEATURES } from "../features";
 import { profileOf, NOTIF_DEFS, SUPPORT_ROWS, type AppState, type EditDraft, type TezActions } from "../useTez";
@@ -91,17 +91,17 @@ export function Account({
           <FanSymbol size={56} tone="mono" />
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <Eyebrow color={T.muted} size={9}>
+          <Eyebrow color={T.muted}>
             SUA CONTA
           </Eyebrow>
           <Display font={fd} size={38} style={{ marginTop: 6, letterSpacing: "-.01em" }}>
             {profile.name || "olá!"}
           </Display>
-          <div style={{ fontFamily: FONT_MONO, fontSize: 13, color: T.muted, marginTop: 5 }}>{profile.email}</div>
+          <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 5 }}>{profile.email}</div>
         </div>
       </div>
 
-      <div style={{ marginTop: 34, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 52, alignItems: "start" }}>
+      <div style={{ marginTop: 34, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "clamp(28px, 4vw, 52px)", alignItems: "start" }}>
         <div>
           <div
             onClick={onCartelaTap}
@@ -109,10 +109,10 @@ export function Account({
           >
             {st.season && <SeasonIconEl seasonKey={st.season} px={16} color={T.seasonInk} />}
             <div style={{ flex: 1, minWidth: 0 }}>
-              <Eyebrow color={T.muted} size={8.5} track=".14em">
+              <Eyebrow color={T.muted} track=".14em">
                 SUA CARTELA
               </Eyebrow>
-              <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 23, lineHeight: 1.05, color: T.seasonInk, marginTop: 4, textWrap: "pretty" }}>
+              <div style={{ fontFamily: fd, fontSize: 23, lineHeight: 1.05, color: T.seasonInkText, marginTop: 4, textWrap: "pretty" }}>
                 {st.season ? seasonLabel : "escolher cartela"}
               </div>
             </div>
@@ -120,7 +120,7 @@ export function Account({
           </div>
 
           <div style={{ marginTop: 30 }}>
-            <Eyebrow color={T.muted} size={9.5}>
+            <Eyebrow color={T.muted}>
               DADOS PESSOAIS
             </Eyebrow>
             {st.editSaved && (
@@ -135,19 +135,17 @@ export function Account({
                   padding: "12px 14px",
                 }}
               >
-                <span style={{ fontFamily: FONT_MONO, fontSize: 13, color: T.accent }}>✓</span>
-                <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 13, color: T.ink, textWrap: "pretty" }}>
+                <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.accent }}>✓</span>
+                <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 15, color: T.ink, textWrap: "pretty" }}>
                   Dados atualizados.
                 </span>
-                <span onClick={onDismissSaved} style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.faint, cursor: "pointer" }}>
-                  ×
-                </span>
+                <QuietButton onClick={onDismissSaved} aria-label="Fechar aviso" style={{ minWidth: 44, margin: "-14px -14px -14px 0", fontSize: 18 }}>×</QuietButton>
               </div>
             )}
             <div style={{ marginTop: 8, borderTop: `1px solid ${T.line}` }}>
               {rows.map((r) => (
                 <div key={r.k} style={{ display: "flex", alignItems: "baseline", gap: 16, padding: "15px 0", borderBottom: `1px solid ${T.line}` }}>
-                  <span style={{ fontFamily: FONT_MONO, fontSize: 8.5, letterSpacing: ".12em", color: T.muted, width: 96, flexShrink: 0 }}>
+                  <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 96, flexShrink: 0 }}>
                     {r.k}
                   </span>
                   <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 15, color: T.ink, textWrap: "pretty" }}>
@@ -164,7 +162,7 @@ export function Account({
 
         <div>
           {FEATURES.newsletter && <>
-          <Eyebrow color={T.muted} size={9.5}>
+          <Eyebrow color={T.muted}>
             NOTIFICAÇÕES
           </Eyebrow>
           <div style={{ marginTop: 12, borderTop: `1px solid ${T.line}` }}>
@@ -173,10 +171,10 @@ export function Account({
               return (
                 <div key={n.id} style={{ display: "flex", alignItems: "center", gap: 16, padding: "16px 0", borderBottom: `1px solid ${T.line}` }}>
                   <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 19, lineHeight: 1.1, color: T.ink, textWrap: "pretty" }}>
+                    <div style={{ fontFamily: fd, fontSize: 19, lineHeight: 1.1, color: T.ink, textWrap: "pretty" }}>
                       {n.label}
                     </div>
-                    <div style={{ fontFamily: FONT_MONO, fontSize: 12.5, color: T.muted, marginTop: 4, lineHeight: 1.4, textWrap: "pretty" }}>
+                    <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 4, lineHeight: 1.4, textWrap: "pretty" }}>
                       {n.desc}
                     </div>
                   </div>
@@ -193,16 +191,16 @@ export function Account({
             {FEATURES.support && <div style={{ borderTop: `1px solid ${T.line}` }}>
               {SUPPORT_ROWS.map((r) => (
                 <div key={r} style={{ display: "flex", alignItems: "center", padding: "15px 0", borderBottom: `1px solid ${T.line}`, cursor: "pointer" }}>
-                  <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 14, color: T.ink }}>{r}</span>
-                  <span style={{ fontFamily: FONT_MONO, fontSize: 14, color: T.faint }}>›</span>
+                  <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 15, color: T.ink }}>{r}</span>
+                  <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.faint }}>›</span>
                 </div>
               ))}
             </div>}
             <div style={{ marginTop: FEATURES.support ? 26 : 0 }}>
               <AccountExit st={st} T={T} actions={actions} />
             </div>
-            <Eyebrow color={T.faint} size={9} track=".14em" style={{ marginTop: 20 }}>
-              TEZ · COLORAÇÃO PESSOAL · V1.0 · DESKTOP
+            <Eyebrow color={T.faint} track=".14em" style={{ marginTop: 20 }}>
+              TEZ · COLORAÇÃO PESSOAL
             </Eyebrow>
           </div>
         </div>

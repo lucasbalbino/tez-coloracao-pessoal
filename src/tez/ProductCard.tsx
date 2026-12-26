@@ -1,6 +1,7 @@
 // Tez - ProductCard, ported from ProductCard.dc.html.
 import React from "react";
 import type { Product } from "./catalog";
+import { FONT_DISPLAY, FONT_MONO } from "./data";
 import type { CardTheme } from "./logic";
 import { ProductPhoto, preloadPhoto } from "./ProductPhoto";
 
@@ -25,7 +26,7 @@ export function ProductCard({
   const accentText = theme.accentText || accent;
   const line = theme.line || "rgba(0,0,0,.14)";
   const muted = theme.muted || "rgba(0,0,0,.5)";
-  const fontDisplay = theme.fontDisplay || "'Bodoni Moda', Georgia, serif";
+  const fontDisplay = theme.fontDisplay || FONT_DISPLAY;
   const shade = product.shade || accent;
 
   let verdict = "evite";
@@ -35,7 +36,7 @@ export function ProductCard({
   else if (score >= 40) verdict = "arriscado";
 
   const stripe = `repeating-linear-gradient(135deg, ${line} 0 1px, transparent 1px 9px)`;
-  const mono = "'Helvetica Neue', Helvetica, Arial, sans-serif";
+  const mono = FONT_MONO;
 
   return (
     <div
@@ -71,7 +72,7 @@ export function ProductCard({
         <span
           style={{
             fontFamily: mono,
-            fontSize: 9,
+            fontSize: 13,
             letterSpacing: ".14em",
             textTransform: "uppercase",
             color: muted,
@@ -99,20 +100,20 @@ export function ProductCard({
         />
       </div>
       <div style={{ padding: "11px 12px 13px", display: "flex", flexDirection: "column", gap: 6 }}>
-        <div style={{ fontFamily: mono, fontSize: 9, letterSpacing: ".1em", textTransform: "uppercase", color: muted, lineHeight: 1.2 }}>
+        <div style={{ fontFamily: mono, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: muted, lineHeight: 1.2 }}>
           {product.brand} · {product.line}
         </div>
-        <div style={{ fontFamily: fontDisplay, fontStyle: "italic", fontSize: 19, lineHeight: 1.05, color: ink, letterSpacing: "-.01em", textWrap: "pretty" }}>
+        <div style={{ fontFamily: fontDisplay, fontSize: 19, lineHeight: 1.05, color: ink, letterSpacing: "-.01em", textWrap: "pretty" }}>
           {product.name}
         </div>
         {!locked && (
           <>
-            <div style={{ display: "flex", alignItems: "baseline", gap: 4, marginTop: 2 }}>
-              <span style={{ fontFamily: fontDisplay, fontStyle: "italic", fontSize: 30, lineHeight: 0.9, color: accentText, fontWeight: 600, letterSpacing: "-.02em" }}>
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "4px 6px", marginTop: 2 }}>
+              <span style={{ fontFamily: fontDisplay, fontSize: 30, lineHeight: 0.9, color: accentText, fontWeight: 600, letterSpacing: "-.02em" }}>
                 {score}
               </span>
-              <span style={{ fontFamily: mono, fontSize: 11, color: accentText }}>%</span>
-              <span style={{ marginLeft: "auto", fontFamily: mono, fontSize: 8.5, letterSpacing: ".08em", textTransform: "uppercase", color: muted, alignSelf: "flex-end" }}>
+              <span style={{ fontFamily: mono, fontSize: 15, color: accentText }}>%</span>
+              <span style={{ fontFamily: mono, fontSize: 13, letterSpacing: ".04em", textTransform: "uppercase", color: muted }}>
                 {verdict}
               </span>
             </div>
@@ -122,7 +123,7 @@ export function ProductCard({
           </>
         )}
         {locked && (
-          <div style={{ fontFamily: fontDisplay, fontStyle: "italic", fontSize: 15, lineHeight: 1.1, color: accentText, marginTop: 2, textWrap: "pretty" }}>
+          <div style={{ fontFamily: fontDisplay, fontSize: 18, lineHeight: 1.1, color: accentText, marginTop: 2, textWrap: "pretty" }}>
             escolha sua cartela para o score
           </div>
         )}
@@ -135,10 +136,10 @@ export function ProductCard({
             paddingTop: 8,
             borderTop: `1px solid ${line}`,
             fontFamily: mono,
-            fontSize: 9,
+            fontSize: 13,
             letterSpacing: ".12em",
             textTransform: "uppercase",
-            color: accentText,
+            color: ink,
           }}
         >
           <span>ver análise</span>

@@ -1,143 +1,178 @@
-// Tez - the seasons wheel, ported from Tez.dc.html buildWheel().
-// Four families around the rim, three sub-seasons per family as color blades;
-// the centre plots the four shared variations + the Quente/Frio axis.
-import React from "react";
-import { SEASON_BY_KEY, MAIN_LABEL, META, FAM_ACCENT, WHEEL_FAMS } from "./data";
-import { inkFor, type Theme } from "./logic";
-import { iconInner } from "./icons";
+// Tez - a roda das estações. Gira por arraste, toque ou setas; a cartela
+// escolhida sobe ao topo. Estações por fora, variações por dentro. Cada nome de
+// variação aparece uma vez, na divisa das duas cartelas que o usam, e desliza
+// para a escolhida; só quente e frio se repetem, porque ficam em lados opostos.
+import React, { useEffect, useRef, useState } from "react";
+import { FONT_DISPLAY, FONT_MONO, MAIN_LABEL, META, SEASON_BY_KEY, WHEEL_FAMS } from "./data";
+import type { Theme } from "./logic";
+import { IconEl } from "./icons";
 
-const R = React.createElement;
-const FMV = "'Helvetica Neue',Helvetica,Arial,sans-serif";
+const KEYS = WHEEL_FAMS.flatMap((f) => f.keys);
+const STEP = 30;
+const TURN_MS = 620;
+/** Vizinhas que dividem o mesmo nome: [antes, depois, nome]. */
+const SHARED: [number, number, string][] = [[2, 3, "claro"], [5, 6, "suave"], [8, 9, "profundo"], [11, 0, "brilhante"]];
+const SOLO: [number, string][] = [[1, "quente"], [4, "frio"], [7, "quente"], [10, "frio"]];
 
-export function Wheel({
-  theme,
-  pendingSeason,
-  onPick,
-}: {
-  theme: Theme;
-  pendingSeason: string | null;
-  onPick: (key: string) => void;
-}) {
-  const cx = 200, cy = 200, rIn = 106, rColor = 148, rBand1 = 152, rBand2 = 182;
+const wrap = (i: number) => ((i % 12) + 12) % 12;
+const shortest = (d: number) => ((((d % 360) + 540) % 360) + 360) % 360 - 180;
+const pt = (r: number, a: number) => {
+  const t = (a * Math.PI) / 180;
+  return `${(r * Math.sin(t)).toFixed(1)} ${(-r * Math.cos(t)).toFixed(1)}`;
+};
+const band = (ri: number, ro: number, a: number) =>
+  `M${pt(ri, -a)}L${pt(ro, -a)}A${ro} ${ro} 0 0 1 ${pt(ro, a)}L${pt(ri, a)}A${ri} ${ri} 0 0 0 ${pt(ri, -a)}Z`;
+const arc = (r: number) => `M${pt(r, -40)}A${r} ${r} 0 0 1 ${pt(r, 40)}`;
+
+/** O giro. `prev` e `next` são das setas, que ficam fora da roda. */
+export function useWheel(selected: string | null, onPick: (key: string) => void) {
+  const sel = selected ? KEYS.indexOf(selected) : -1;
+  const [rot, setRot] = useState(sel < 0 ? -STEP : -STEP * sel);
+  const now = useRef(rot);
+  const raf = useRef(0);
+  const drag = useRef<{ angle: number; moved: number } | null>(null);
+  const turn = (r: number) => {
+    now.current = r;
+    setRot(r);
+  };
+  useEffect(() => () => cancelAnimationFrame(raf.current), []);
+
+  const go = (i: number) => {
+    const from = now.current, to = from + shortest(-STEP * i - from);
+    cancelAnimationFrame(raf.current);
+    onPick(KEYS[wrap(i)]);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return turn(to);
+    const t0 = performance.now();
+    const frame = (t: number) => {
+      const k = Math.min(1, Math.max(0, (t - t0) / TURN_MS));
+      turn(from + (to - from) * (1 - (1 - k) ** 4));
+      if (k < 1) raf.current = requestAnimationFrame(frame);
+    };
+    raf.current = requestAnimationFrame(frame);
+  };
+
+  const at = (e: React.PointerEvent) => {
+    const b = e.currentTarget.getBoundingClientRect();
+    const x = e.clientX - b.left - b.width / 2, y = e.clientY - b.top - b.height / 2;
+    return { angle: (Math.atan2(x, -y) * 180) / Math.PI, far: Math.hypot(x, y) / b.width };
+  };
+  const end = (e: React.PointerEvent) => {
+    const g = drag.current;
+    drag.current = null;
+    if (!g) return;
+    // Menos de 3 graus é toque: escolhe a fatia tocada.
+    go(Math.round((g.moved < 3 ? at(e).angle - now.current : -now.current) / STEP));
+  };
+  const top = () => Math.round(-now.current / STEP);
+  return {
+    rot,
+    sel,
+    // Sem escolha, a primeira seta fica com a cartela que está no topo.
+    prev: () => go(sel < 0 ? top() : sel - 1),
+    next: () => go(sel < 0 ? top() : sel + 1),
+    bind: {
+      onPointerDown: (e: React.PointerEvent) => {
+        const p = at(e);
+        if (p.far < 0.2) return; // o miolo não escolhe nada
+        cancelAnimationFrame(raf.current);
+        drag.current = { angle: p.angle, moved: 0 };
+        e.currentTarget.setPointerCapture(e.pointerId);
+      },
+      onPointerMove: (e: React.PointerEvent) => {
+        const g = drag.current;
+        if (!g) return;
+        const { angle } = at(e), d = shortest(angle - g.angle);
+        g.angle = angle;
+        g.moved += Math.abs(d);
+        turn(now.current + d);
+        const key = KEYS[wrap(top())];
+        if (g.moved >= 3 && key !== selected) onPick(key);
+      },
+      onPointerUp: end,
+      onPointerCancel: () => {
+        if (drag.current) go(top());
+        drag.current = null;
+      },
+    },
+  };
+}
+
+export function Wheel({ wheel, theme, onClear }: { wheel: ReturnType<typeof useWheel>; theme: Theme; onClear: () => void }) {
+  const { rot, sel, bind } = wheel;
   const T = theme;
-  const surface = T.surface;
-  const sel = pendingSeason;
-  const selFamily = sel ? SEASON_BY_KEY[sel].main : null;
-
-  const polar = (rad: number, deg: number): [number, number] => {
-    const a = ((deg - 90) * Math.PI) / 180;
-    return [cx + rad * Math.cos(a), cy + rad * Math.sin(a)];
-  };
-  const ringPath = (ro: number, ri: number, a0: number, a1: number) => {
-    const p0 = polar(ro, a0), p1 = polar(ro, a1), p2 = polar(ri, a1), p3 = polar(ri, a0);
-    const lg = a1 - a0 <= 180 ? 0 : 1;
-    return "M" + p0[0] + " " + p0[1] + " A" + ro + " " + ro + " 0 " + lg + " 1 " + p1[0] + " " + p1[1] + " L" + p2[0] + " " + p2[1] + " A" + ri + " " + ri + " 0 " + lg + " 0 " + p3[0] + " " + p3[1] + " Z";
-  };
-  const span = 86, gap = 1.6, segArc = (span - 2 * gap) / 3;
-  const bands: React.ReactNode[] = [];
-  const segs: React.ReactNode[] = [];
-  const icons: React.ReactNode[] = [];
-  const labels: React.ReactNode[] = [];
-
-  WHEEL_FAMS.forEach((F, f) => {
-    const fs = f * 90 - 43;
-    const fam = MAIN_LABEL[F.main];
-    const cAng = fs + span / 2;
-    const rev = cAng > 90 && cAng <= 270;
-    const rArc = rev ? rBand2 - 6 : rBand1 + 22;
-    const a0f = fs + 5, a1f = fs + span - 5;
-    const ps = polar(rArc, rev ? a1f : a0f), pe = polar(rArc, rev ? a0f : a1f), sweep = rev ? 0 : 1;
-    const pathD = "M" + ps[0].toFixed(2) + " " + ps[1].toFixed(2) + " A" + rArc + " " + rArc + " 0 0 " + sweep + " " + pe[0].toFixed(2) + " " + pe[1].toFixed(2);
-    const pid = "famarc" + f;
-    labels.push(
-      R("g", { key: "lg" + f },
-        R("defs", null, R("path", { id: pid, d: pathD, fill: "none" })),
-        R("text", { textAnchor: "middle", fill: T.ink, style: { fontFamily: FMV, fontSize: 11, fontWeight: F.main === selFamily ? 700 : 400, letterSpacing: ".06em" } },
-          R("textPath", { href: "#" + pid, startOffset: "50%" }, fam)),
-      ),
-    );
-    F.keys.forEach((key, j) => {
-      const s = SEASON_BY_KEY[key];
-      const mod = META[key].mod;
-      const a0 = fs + gap + j * (segArc + gap), a1 = a0 + segArc, mid = (a0 + a1) / 2;
-      const isSel = sel === key;
-      const br = ((mid - 90) * Math.PI) / 180;
-      const dx = isSel ? Math.cos(br) * 4 : 0, dy = isSel ? Math.sin(br) * 4 : 0;
-      const acc = s.accent;
-      const c = polar((rIn + rColor) / 2, mid);
-      segs.push(
-        R("path", {
-          key: "s" + key,
-          d: ringPath(rColor, rIn, a0, a1),
-          fill: acc,
-          stroke: isSel ? T.ink : surface,
-          strokeWidth: isSel ? 3 : 2,
-          transform: "translate(" + dx + "," + dy + ")",
-          style: { cursor: "pointer", transition: "transform .14s ease" },
-          onClick: () => onPick(key),
-        }),
-      );
-      if (isSel) {
-        icons.push(
-          R("svg", {
-            key: "ic" + key,
-            x: c[0] - 13,
-            y: c[1] - 13,
-            width: 26,
-            height: 26,
-            viewBox: "0 0 100 100",
-            transform: "translate(" + dx + "," + dy + ")",
-            style: { color: inkFor(acc), pointerEvents: "none" },
-            dangerouslySetInnerHTML: { __html: iconInner(s.main, mod) },
-          }),
-        );
-      }
-    });
-  });
-
-  const hole = rIn - 3;
-  const centerKids: React.ReactNode[] = [R("circle", { key: "hole", cx, cy, r: hole, fill: T.bg })];
-  const tick = (x1: number, y1: number, x2: number, y2: number, k: string) =>
-    R("line", { key: k, x1, y1, x2, y2, stroke: T.ink, strokeWidth: 1, strokeLinecap: "round", opacity: 0.3 });
-  centerKids.push(tick(cx, cy - hole + 4, cx, cy - 22, "tkT"));
-  centerKids.push(tick(cx, cy + hole - 4, cx, cy + 28, "tkB"));
-  centerKids.push(tick(cx - hole + 4, cy, cx - 48, cy, "tkL"));
-  centerKids.push(tick(cx + hole - 4, cy, cx + 48, cy, "tkR"));
-
-  const selPuro = sel && META[sel].mod === "puro";
-  const selWarm = selPuro && /Quente/.test(META[sel!].t);
-  const selCool = selPuro && /Fria/.test(META[sel!].t);
-  centerKids.push(
-    R("text", { key: "puraT", x: cx, y: cy + 5, textAnchor: "middle", fill: T.ink, style: { fontFamily: FMV, fontSize: 10.5, letterSpacing: ".02em" } },
-      R("tspan", { style: { fontWeight: selWarm ? 700 : 400 } }, "QUENTE"),
-      R("tspan", { style: { fontWeight: 400 } }, " / "),
-      R("tspan", { style: { fontWeight: selCool ? 700 : 400 } }, "FRIO")),
+  const uid = React.useId();
+  const season = sel < 0 ? null : SEASON_BY_KEY[KEYS[sel]];
+  const slide = (deg: number): React.CSSProperties => ({ transform: `rotate(${deg}deg)`, transition: `transform ${TURN_MS}ms cubic-bezier(.16, 1, .3, 1)` });
+  const name = (text: string, bold: boolean) => (
+    <text fill={T.ink} fontSize="13.6" fontWeight={bold ? 700 : 400} textAnchor="middle">
+      <textPath href={`#${uid}in`} startOffset="50%">{text}</textPath>
+    </text>
   );
+  return (
+    <div {...bind} style={{ position: "relative", width: "100%", aspectRatio: "1 / 1", touchAction: "none", cursor: "grab", userSelect: "none", fontFamily: FONT_MONO }}>
+      <svg viewBox="-192 -192 384 384" width="100%" height="100%" style={{ display: "block" }} role="img" aria-label="Roda das doze estações">
+        <defs>
+          <path id={`${uid}in`} d={arc(102)} />
+          <path id={`${uid}out`} d={arc(179)} />
+        </defs>
+        <g transform={`rotate(${rot.toFixed(2)})`}>
+          {KEYS.map((key, i) => (
+            <g key={key} transform={`rotate(${i * STEP})`}>
+              <g className="tez-slice" style={{ transform: `translateY(${i === sel ? -9 : 0}px)` }}>
+                {SEASON_BY_KEY[key].swatches.map((c, j) => <path key={c} d={band(118 + j * 11.5, 129.9 + j * 11.5, 14.2)} fill={c} />)}
+              </g>
+            </g>
+          ))}
+          {SHARED.map(([a, b, label]) => (
+            <g key={label} transform={`rotate(${a * STEP + STEP / 2})`}>
+              <g className="tez-slide" style={slide(sel === a ? -STEP / 2 : sel === b ? STEP / 2 : 0)}>
+                {name(label === "claro" && sel === a ? "clara" : label, sel === a || sel === b)}
+              </g>
+            </g>
+          ))}
+          {SOLO.map(([i, label]) => <g key={i} transform={`rotate(${i * STEP})`}>{name(label, i === sel)}</g>)}
+          {WHEEL_FAMS.map((f, i) => {
+            const mine = season?.main === f.main;
+            return (
+              <g key={f.main} transform={`rotate(${STEP + 90 * i})`}>
+                <g className="tez-slide" style={slide(mine ? ((sel % 3) - 1) * STEP : 0)}>
+                  <text fill={T.ink} fontSize="14" fontWeight={mine ? 700 : 400} letterSpacing="2.4" textAnchor="middle">
+                    <textPath href={`#${uid}out`} startOffset="50%">{MAIN_LABEL[f.main]}</textPath>
+                  </text>
+                </g>
+              </g>
+            );
+          })}
+        </g>
+      </svg>
+      <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6, pointerEvents: "none", textAlign: "center" }}>
+        {season ? (
+          <>
+            <IconEl main={season.main} mod={META[season.key].mod} px={56} color={T.ink} />
+            <button
+              type="button"
+              onPointerDown={(e) => e.stopPropagation()}
+              onClick={onClear}
+              style={{ pointerEvents: "auto", minHeight: 44, padding: "0 14px", border: 0, background: "transparent", color: T.muted, font: "inherit", fontSize: 13, letterSpacing: ".1em", textDecoration: "underline", textUnderlineOffset: 4, cursor: "pointer" }}
+            >
+              LIMPAR
+            </button>
+          </>
+        ) : (
+          <span style={{ fontFamily: FONT_DISPLAY, fontSize: "clamp(25px, 3vw, 38px)", lineHeight: 1.08, color: T.ink }}>gire a roda<br />ou toque<br />numa cor</span>
+        )}
+      </div>
+    </div>
+  );
+}
 
-  const claroLabel = selFamily === "primavera" ? "CLARA" : "CLARO";
-  const selMod = sel ? META[sel].mod : null;
-  ([[45, claroLabel, "claro"], [135, "SUAVE", "suave"], [225, "PROFUNDO", "profundo"], [315, "BRILHANTE", "brilhante"]] as [number, string, string][]).forEach((d, i) => {
-    const p = polar(62, d[0]);
-    centerKids.push(
-      R("text", { key: "dv" + i, x: p[0], y: p[1] + 4, textAnchor: "middle", fill: T.ink, style: { fontFamily: FMV, fontWeight: selMod === d[2] ? 700 : 400, fontSize: 10.5, letterSpacing: ".02em" } }, d[1]),
-    );
-  });
-
-  const extArcs: React.ReactNode[] = [];
-  WHEEL_FAMS.forEach((F, f) => {
-    const fs = f * 90 - 43;
-    const a0 = fs + gap, a1 = fs + span - gap;
-    const rArcPos = rColor + 10;
-    const p0 = polar(rArcPos, a0), p1 = polar(rArcPos, a1);
-    const pathD = "M" + p0[0].toFixed(2) + " " + p0[1].toFixed(2) + " A" + rArcPos + " " + rArcPos + " 0 0 1 " + p1[0].toFixed(2) + " " + p1[1].toFixed(2);
-    extArcs.push(R("path", { key: "arc" + f, d: pathD, stroke: T.ink, strokeWidth: 1, fill: "none", opacity: 0.3, strokeLinecap: "round" }));
-  });
-
-  const bladesEl = R("g", { key: "blades", className: "tez-blades", style: sel ? undefined : { animation: "tezPulse 2.6s ease-in-out infinite" } }, segs);
-
-  return R(
-    "svg",
-    { viewBox: "0 0 400 400", width: "100%", height: "100%", style: { display: "block" }, role: "img", "aria-label": "Roda das estações" },
-    bands, bladesEl, icons, centerKids, labels, extArcs,
+/** As setas da roda. */
+export function WheelArrow({ dir, T, onClick }: { dir: "prev" | "next"; T: Theme; onClick: () => void }) {
+  return (
+    <button type="button" aria-label={dir === "prev" ? "Variação anterior" : "Próxima variação"} onClick={onClick} style={{ width: 48, height: 48, borderRadius: "50%", border: `1px solid ${T.accent}`, background: T.bg, color: T.ink, padding: 0, cursor: "pointer", flexShrink: 0 }}>
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true" style={{ display: "block", margin: "auto" }}>
+        <path d={dir === "prev" ? "M11 3L5 9l6 6" : "M7 3l6 6-6 6"} />
+      </svg>
+    </button>
   );
 }

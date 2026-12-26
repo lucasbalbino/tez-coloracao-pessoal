@@ -44,11 +44,11 @@ export function EditAccount({
     };
   }, [onCancel]);
 
-  const labelStyle: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 9, letterSpacing: ".16em", color: T.muted };
+  const labelStyle: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".16em", color: T.muted };
   const input = (err?: string): React.CSSProperties => ({
     width: "100%",
     border: "none",
-    borderBottom: `1px solid ${err ? ERR : T.line}`,
+    borderBottom: `1px solid ${err ? ERR : T.field}`,
     background: "transparent",
     padding: "10px 0",
     fontFamily: FONT_MONO,
@@ -56,7 +56,7 @@ export function EditAccount({
     color: T.ink,
     outline: "none",
   });
-  const errStyle: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 11.5, color: ERR, marginTop: 7, textWrap: "pretty" };
+  const errStyle: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, color: ERR, marginTop: 7, textWrap: "pretty" };
 
   return (
     <div
@@ -65,7 +65,7 @@ export function EditAccount({
         position: "fixed",
         inset: 0,
         zIndex: 60,
-        background: "rgba(27,26,24,.42)",
+        background: "rgba(31,21,25,.42)",
         display: "flex",
         alignItems: "flex-start",
         justifyContent: "center",
@@ -88,20 +88,20 @@ export function EditAccount({
       >
         <div style={{ display: "flex", alignItems: "flex-start", gap: 24, padding: "30px 36px 24px", borderBottom: `1px solid ${T.line}` }}>
           <div style={{ flex: 1, minWidth: 0 }}>
-            <Eyebrow color={T.muted} size={9.5}>
+            <Eyebrow color={T.muted}>
               SUA CONTA
             </Eyebrow>
             <Display font={fd} size={34} style={{ marginTop: 7 }}>
               editar dados
             </Display>
-            <p style={{ fontFamily: FONT_MONO, fontSize: 13.5, lineHeight: 1.5, color: T.muted, margin: "10px 0 0", maxWidth: "48ch", textWrap: "pretty" }}>
-              Ajuste como quer ser chamada.
+            <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "10px 0 0", maxWidth: "48ch", textWrap: "pretty" }}>
+              Ajuste como a gente deve chamar você.
             </p>
           </div>
           <button
             onClick={onCancel}
             aria-label="Fechar"
-            style={{ border: "none", background: "transparent", fontFamily: FONT_MONO, fontSize: 20, lineHeight: 1, color: T.faint, cursor: "pointer", padding: 4 }}
+            style={{ border: "none", background: "transparent", fontFamily: FONT_MONO, fontSize: 20, lineHeight: 1, color: T.faint, cursor: "pointer", padding: 0, width: 44, height: 44, margin: "-12px -14px 0 0" }}
           >
             ×
           </button>
@@ -115,7 +115,7 @@ export function EditAccount({
                 autoFocus
                 value={draft.name}
                 onChange={(e) => onChange({ name: e.target.value })}
-                placeholder="como quer ser chamada"
+                placeholder="seu nome ou apelido"
                 aria-invalid={!!show("name")}
                 style={input(show("name"))}
               />
@@ -127,7 +127,7 @@ export function EditAccount({
               <div style={{ borderBottom: `1px solid ${T.line}`, padding: "10px 0", fontFamily: FONT_MONO, fontSize: 16, color: T.faint }}>
                 {profile.email}
               </div>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 11.5, color: T.faint, marginTop: 7, textWrap: "pretty" }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.faint, marginTop: 7, textWrap: "pretty" }}>
                 O e-mail identifica a sua conta e não pode ser alterado por aqui.
               </div>
             </div>

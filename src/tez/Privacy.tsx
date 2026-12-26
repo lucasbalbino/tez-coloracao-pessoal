@@ -2,6 +2,7 @@
 // o que o código faz hoje: mudou o que é guardado ou quem recebe, muda aqui.
 import React from "react";
 import { FONT_MONO } from "./data";
+import { QuietButton } from "./ds";
 import type { Theme } from "./logic";
 import { goBack, linkTo, PATHS } from "./route";
 
@@ -93,23 +94,18 @@ const SECTIONS: Section[] = [
 ];
 
 export function Privacy({ T, fd }: { T: Theme; fd: string }) {
-  const p: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 14.5, lineHeight: 1.6, color: T.ink, margin: "10px 0 0", textWrap: "pretty" };
+  const p: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: "10px 0 0", textWrap: "pretty" };
   return (
     <main style={{ flex: 1, minHeight: 0, overflow: "auto", color: T.ink }}>
       <article style={{ maxWidth: 680, margin: "0 auto", padding: "24px 20px 64px" }}>
-        <button
-          onClick={() => goBack(PATHS.welcome)}
-          style={{ background: "none", border: "none", padding: "8px 0", fontFamily: FONT_MONO, fontSize: 11, letterSpacing: ".14em", color: T.muted, cursor: "pointer" }}
-        >
-          ← VOLTAR
-        </button>
-        <h1 style={{ fontFamily: fd, fontStyle: "italic", fontWeight: 400, fontSize: 40, lineHeight: 1.02, letterSpacing: "-.02em", margin: "18px 0 0", textWrap: "balance" }}>
+        <QuietButton onClick={() => goBack(PATHS.welcome)} style={{ margin: "-6px 0", letterSpacing: ".14em" }}>← VOLTAR</QuietButton>
+        <h1 style={{ fontFamily: fd, fontWeight: 400, fontSize: 40, lineHeight: 1.02, letterSpacing: "-.02em", margin: "18px 0 0", textWrap: "balance" }}>
           política de privacidade
         </h1>
-        <p style={{ ...p, fontSize: 13, color: T.muted }}>Atualizada em {UPDATED}.</p>
+        <p style={{ ...p, fontSize: 15, color: T.muted }}>Atualizada em {UPDATED}.</p>
         {SECTIONS.map((s) => (
           <section key={s.title} style={{ marginTop: 34 }}>
-            <h2 style={{ fontFamily: fd, fontStyle: "italic", fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>{s.title}</h2>
+            <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>{s.title}</h2>
             {s.body?.map((t) => <p key={t} style={p}>{t}</p>)}
             {s.items && (
               <ul style={{ margin: 0, paddingLeft: 18 }}>
@@ -124,7 +120,7 @@ export function Privacy({ T, fd }: { T: Theme; fd: string }) {
           </section>
         ))}
         <section style={{ marginTop: 34 }}>
-          <h2 style={{ fontFamily: fd, fontStyle: "italic", fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>fale com a gente</h2>
+          <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>fale com a gente</h2>
           <p style={p}>
             <a href={`mailto:${CONTACT}`} style={{ color: "inherit", overflowWrap: "anywhere" }}>{CONTACT}</a>
           </p>
@@ -134,7 +130,7 @@ export function Privacy({ T, fd }: { T: Theme; fd: string }) {
   );
 }
 
-/** Aparece só na página Conta. */
-export function PrivacyLink() {
-  return <a {...linkTo(PATHS.privacy)} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>Política de privacidade</a>;
+/** Aparece na entrada, antes do login, e na página Conta. */
+export function PrivacyLink({ children = "Política de privacidade" }: { children?: React.ReactNode }) {
+  return <a {...linkTo(PATHS.privacy)} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>{children}</a>;
 }

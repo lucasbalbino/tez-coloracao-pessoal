@@ -47,9 +47,11 @@ tem o login, e a política de privacidade abrem sem conta.
 - `src/tez/useTez.ts` - estado e ações, comuns ao mobile (`src/App.tsx`) e ao desktop (`src/tez/desktop/`).
 - `src/tez/storage.ts` - o que fica no navegador: preferências e o destino depois do login.
 - `src/tez/backend.ts` - conta e perfil no Supabase. A cartela vem sempre da conta.
-- `src/tez/features.ts` - o que está ligado. Código de barras, notificações e suporte
-  têm layout pronto, mas ficam ocultos até funcionarem.
-- `src/tez/data.ts` - as estações.
+- `src/tez/features.ts` - o que está ligado. Notificações e suporte têm layout pronto, mas
+  ficam ocultos até funcionarem. Foto e código de barras aparecem na busca como "em breve".
+- `src/tez/daily.ts` - o título do Início, um por dia.
+- `src/tez/Wheel.tsx` e `src/tez/PickSeason.tsx` - a roda e a tela de escolha da cartela.
+- `src/tez/data.ts` - as estações e as cores da marca (`INST`).
 - `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.
 - `src/tez/posts.ts` - as edições da curadoria: uma resenha por linha, com uma nota para cada cartela.
   As capas ficam em `public/curadoria/` (Unsplash, uso livre).

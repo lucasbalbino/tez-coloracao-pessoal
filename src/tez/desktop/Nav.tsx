@@ -68,7 +68,7 @@ export function Nav({
                 height: NAV_HEIGHT,
                 cursor: "pointer",
                 fontFamily: FONT_MONO,
-                fontSize: 11,
+                fontSize: 13,
                 letterSpacing: ".16em",
                 textTransform: "uppercase",
                 color: active ? T.ink : T.muted,
@@ -86,19 +86,19 @@ export function Nav({
           {...linkTo(season ? PATHS.cartela : PATHS.pick)}
           // Sem cartela, a roda precisa lembrar de onde a pessoa veio.
           {...(season ? {} : { onClick: (e: React.MouseEvent) => { e.preventDefault(); onGoToPick(); } })}
-          style={{ color: "inherit", textDecoration: "none", display: "flex", alignItems: "center", gap: 10, cursor: "pointer" }}
+          style={{ color: "inherit", textDecoration: "none", display: "flex", alignItems: "center", gap: 10, minHeight: 44, cursor: "pointer" }}
         >
           {season && <SeasonIconEl seasonKey={season} px={16} color={T.seasonInk} />}
           <div style={{ minWidth: 0 }}>
-            <Eyebrow color={T.muted} size={8}>
+            <Eyebrow color={T.muted}>
               SUA CARTELA
             </Eyebrow>
             {season ? (
-              <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 15, lineHeight: 1.1, color: T.seasonInk, textWrap: "pretty" }}>
+              <div style={{ fontFamily: fd, fontSize: 18, lineHeight: 1.1, color: T.seasonInkText, textWrap: "pretty" }}>
                 {seasonLabel}
               </div>
             ) : (
-              <div style={{ fontFamily: FONT_MONO, fontSize: 12, letterSpacing: ".1em", textTransform: "uppercase", color: T.accent, marginTop: 2 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.accent, marginTop: 2 }}>
                 escolher →
               </div>
             )}

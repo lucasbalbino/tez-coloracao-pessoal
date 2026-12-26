@@ -1,141 +1,56 @@
-// Tez desktop - Início. Manchete editorial, o convite à cartela quando ela
-// ainda não foi escolhida, e dois cartões lado a lado: busca e última edição.
+// Tez desktop - Início. O título do dia e a busca no topo, a última edição da
+// curadoria e quatro produtos que combinam com a cartela.
 import React from "react";
 import { FONT_MONO } from "../data";
 import { POSTS, postMeta } from "../posts";
 import { Cover } from "../Edition";
-import type { Theme } from "../logic";
-import { FEATURES } from "../features";
-import { ProductPhoto } from "../ProductPhoto";
-import { linkTo, PATHS } from "../route";
+import { scoreOf, type CardTheme, type Theme } from "../logic";
+import { Button } from "../ds";
+import { ProductCard } from "../ProductCard";
+import { SearchBox } from "../SearchBox";
 import { suggestions } from "../search";
-import type { AppState } from "../useTez";
-import { CONTENT_WRAP, Display, Eyebrow } from "./parts";
+import { daily } from "../daily";
+import type { AppState, TezActions } from "../useTez";
+import { useWide } from "./wide";
+import { CONTENT_WRAP, Display, Eyebrow, gridProducts } from "./parts";
 
-export function Home({
-  st,
-  T,
-  fd,
-  onGoToPick,
-  onGoSearch,
-  onOpenLatest,
-}: {
-  st: AppState;
-  T: Theme;
-  fd: string;
-  onGoToPick: () => void;
-  onGoSearch: () => void;
-  onOpenLatest: () => void;
-}) {
+export function Home({ st, T, fd, ct, actions }: { st: AppState; T: Theme; fd: string; ct: CardTheme; actions: TezActions }) {
   const latest = POSTS[0];
-  const picks = suggestions(st.season, 4);
-
+  const today = daily();
+  const wide = useWide();
   return (
     <div style={CONTENT_WRAP}>
-      <div style={{ maxWidth: 900 }}>
-        <Eyebrow color={T.muted}>BEM-VINDA DE VOLTA</Eyebrow>
-        <Display font={fd} size={66} style={{ marginTop: 12 }}>
-          a maquiagem que combina com você.
-        </Display>
-      </div>
+      <Eyebrow color={T.muted} track=".14em">{today.date}</Eyebrow>
+      <Display font={fd} size={wide ? 68 : 52} style={{ margin: "12px 0 24px", lineHeight: 1.04, maxWidth: 900 }}>{today.title}</Display>
+      <SearchBox T={T} compact={false} value={st.searchQuery} onChange={actions.onQuery} onSearch={() => actions.doSearch()} />
 
       {!st.season && (
-        <div
-          onClick={onGoToPick}
-          style={{
-            marginTop: 30,
-            border: `1px solid ${T.line}`,
-            padding: "20px 24px",
-            cursor: "pointer",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            gap: 16,
-          }}
-        >
+        <div onClick={actions.goToPick} style={{ marginTop: 34, border: `1px solid ${T.line}`, padding: "20px 24px", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
           <div style={{ minWidth: 0 }}>
-            <Eyebrow color={T.muted} size={9} track=".14em">
-              SUA PALETA PESSOAL
-            </Eyebrow>
-            <Display font={fd} size={26} style={{ lineHeight: 1.05, marginTop: 6 }}>
-              descubra a cartela que já é sua
-            </Display>
+            <Eyebrow color={T.muted} track=".14em">SUA PALETA PESSOAL</Eyebrow>
+            <Display font={fd} size={28} style={{ lineHeight: 1.05, marginTop: 6 }}>descubra a cartela que já é sua</Display>
           </div>
           <span style={{ fontFamily: FONT_MONO, fontSize: 20, color: T.accent, flexShrink: 0 }}>→</span>
         </div>
       )}
 
-      <div style={{ marginTop: 40, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24, alignItems: "start" }}>
-        <div
-          onClick={onGoSearch}
-          style={{
-            border: `1px solid ${T.line}`,
-            padding: "26px 24px",
-            cursor: "pointer",
-            display: "flex",
-            flexDirection: "column",
-            minHeight: "100%",
-          }}
-        >
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
-            <Eyebrow color={T.muted} size={9}>
-              BUSCA
-            </Eyebrow>
-            <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.accent }}>↗</span>
-          </div>
-          <Display font={fd} size={34} style={{ marginTop: 12, letterSpacing: "normal" }}>
-            busque um produto
-          </Display>
-          <div style={{ fontFamily: FONT_MONO, fontSize: 13.5, color: T.muted, marginTop: 10, lineHeight: 1.5 }}>
-            {FEATURES.barcode ? "Pela foto do código de barras ou pelo nome" : "Pela marca, linha ou nome"} - receba o score com a sua paleta.
-          </div>
-          {/* Cada miniatura abre o próprio produto; o resto do cartão abre a busca. */}
-          <div onClick={(e) => e.stopPropagation()} style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 10, margin: "24px 0" }}>
-            {picks.map((p) => (
-              <a
-                key={p.id}
-                {...linkTo(PATHS.product(p.id))}
-                title={`${p.line} ${p.name}`}
-                style={{ position: "relative", aspectRatio: "1 / 1", border: `1px solid ${T.line}`, background: T.surface, overflow: "hidden" }}
-              >
-                <ProductPhoto product={p} px={400} background={T.surface} />
-                <span aria-hidden="true" style={{ position: "absolute", left: 8, bottom: 0, width: 16, height: 16, background: p.shade, border: `1px solid ${T.ink}`, borderBottom: "none" }} />
-              </a>
-            ))}
-          </div>
-          <div
-            style={{
-              marginTop: "auto",
-              border: `1px solid ${T.line}`,
-              padding: "14px 16px",
-              display: "flex",
-              justifyContent: "space-between",
-              alignItems: "center",
-            }}
-          >
-            <span style={{ fontFamily: FONT_MONO, fontSize: 13, color: T.muted }}>marca, linha ou produto…</span>
-            <span style={{ fontFamily: FONT_MONO, fontSize: 11, letterSpacing: ".1em", color: T.accent }}>buscar</span>
-          </div>
-        </div>
-
-        <div onClick={onOpenLatest} style={{ border: `1px solid ${T.line}`, cursor: "pointer" }}>
-          <Cover post={latest} T={T} ratio="16 / 9" sizes="600px" style={{ borderBottom: `1px solid ${T.line}` }} />
-          <div style={{ padding: "20px 22px 22px" }}>
-            <Eyebrow color={T.accent} size={9} track=".14em">
-              CURADORIA · {postMeta(latest)}
-            </Eyebrow>
-            <Display font={fd} size={30} style={{ marginTop: 9, lineHeight: 1.02, letterSpacing: "normal" }}>
-              {latest.title}
-            </Display>
-            <div style={{ fontFamily: FONT_MONO, fontSize: 13.5, color: T.muted, marginTop: 9, lineHeight: 1.5 }}>
-              {latest.dek}
-            </div>
-            <div style={{ fontFamily: FONT_MONO, fontSize: 11, letterSpacing: ".06em", color: T.accent, marginTop: 16 }}>
-              ler edição →
-            </div>
-          </div>
+      <div onClick={actions.openLatest} style={{ marginTop: 48, border: `1px solid ${T.line}`, cursor: "pointer", display: "grid", gridTemplateColumns: "1fr 1fr" }}>
+        <Cover post={latest} T={T} ratio="auto" sizes="50vw" style={{ minHeight: wide ? 330 : 270 }} />
+        <div style={{ padding: wide ? "44px 40px" : "28px 26px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
+          <Eyebrow color={T.muted} track=".12em">CURADORIA · {postMeta(latest)}</Eyebrow>
+          <Display font={fd} size={36} style={{ marginTop: 12, lineHeight: 1.04 }}>{latest.title}</Display>
+          <div style={{ fontFamily: FONT_MONO, fontSize: 16, color: T.muted, marginTop: 12, lineHeight: 1.5 }}>{latest.dek}</div>
+          <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.accent, marginTop: 16 }}>ler edição →</div>
         </div>
       </div>
+
+      <Display font={fd} size={34} style={{ margin: "56px 0 20px" }}>{st.season ? "para a sua cartela" : "do catálogo"}</Display>
+      <div style={gridProducts(4)}>
+        {suggestions(st.season, 4).map((p) => (
+          <ProductCard key={p.id} product={p} score={scoreOf(p, st.season)} locked={!st.season} theme={ct} onOpen={() => actions.openProductFn(p.id)} />
+        ))}
+      </div>
+      <div style={{ marginTop: 26, textAlign: "center" }}><Button variant="primary" onClick={actions.goSearchTab}>ver mais →</Button></div>
     </div>
   );
 }

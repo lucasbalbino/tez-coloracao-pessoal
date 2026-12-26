@@ -2,7 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { PRODUCTS, PRODUCT_BY_ID } from "./catalog";
-import { SEASONS, SWATCH_NAME } from "./data";
+import { daily, TITLES } from "./daily";
+import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
 import { contrast, makeTheme, mix, ranking, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
@@ -138,4 +139,26 @@ test("a nota é legível nas doze cartelas", () => {
     for (const ground of [T.surface, T.bg]) assert.ok(contrast(T.seasonAccentText, ground) >= 4.5, key);
     for (const ground of [T.bg, mix(T.bg, T.seasonInk, 0.07)]) assert.ok(contrast(T.seasonInkText, ground) >= 4.5, key);
   }
+});
+
+test("a moldura é a mesma em todas as cartelas", () => {
+  for (const { key } of SEASONS) {
+    const T = makeTheme(key);
+    for (const k of ["bg", "surface", "sunken", "ink", "muted", "line", "accent"] as const) assert.equal(T[k], INST[k], key);
+    assert.equal(T.btnBg, INST.accent);
+  }
+});
+
+test("textos e botões da marca têm contraste AA", () => {
+  for (const c of [INST.ink, INST.muted, INST.faint, INST.accent]) {
+    for (const ground of [INST.bg, INST.surface]) assert.ok(contrast(c, ground) >= 4.5, c);
+  }
+  assert.ok(contrast(INST.field, INST.bg) >= 3);
+});
+
+test("o título do Início muda a cada dia e se repete depois do último", () => {
+  const at = (d: number, h = 12) => daily(new Date(2026, 11, d, h)).title;
+  assert.equal(at(1, 0), at(1, 23));
+  assert.equal(new Set(TITLES.map((_, i) => at(1 + i))).size, TITLES.length);
+  assert.equal(at(1), at(1 + TITLES.length));
 });

@@ -8,8 +8,8 @@ import { navigate, PATHS } from "./route";
 export function NotFound({ T, fd }: { T: Theme; fd: string }) {
   return (
     <div style={{ padding: "64px 16px", textAlign: "center" }}>
-      <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 38, lineHeight: 1.02, textWrap: "pretty" }}>página não encontrada</div>
-      <p style={{ fontFamily: FONT_MONO, fontSize: 14, lineHeight: 1.5, color: T.muted, margin: "14px 0 26px" }}>
+      <div style={{ fontFamily: fd, fontSize: 38, lineHeight: 1.02, textWrap: "pretty" }}>página não encontrada</div>
+      <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "14px 0 26px" }}>
         O endereço pode ter mudado ou o produto saiu do catálogo.
       </p>
       <Button variant="emphasis" onClick={() => navigate(PATHS.home)}>ir para o início</Button>
@@ -21,8 +21,8 @@ export function NotFound({ T, fd }: { T: Theme; fd: string }) {
 export function NoResults({ query, T, fd }: { query: string; T: Theme; fd: string }) {
   return (
     <div role="status" style={{ border: `1px solid ${T.line}`, padding: "22px 18px" }}>
-      <div style={{ fontFamily: fd, fontStyle: "italic", fontSize: 24, lineHeight: 1.1, overflowWrap: "anywhere" }}>não encontramos “{query}”</div>
-      <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.5, color: T.muted, marginTop: 8 }}>
+      <div style={{ fontFamily: fd, fontSize: 24, lineHeight: 1.1, overflowWrap: "anywhere" }}>não encontramos “{query}”</div>
+      <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 8 }}>
         Por enquanto temos só batons. Tente o nome do tom ou a cor, como “malva” ou “vermelho”.
       </div>
     </div>
