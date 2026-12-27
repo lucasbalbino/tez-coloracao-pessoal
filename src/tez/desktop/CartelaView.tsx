@@ -1,5 +1,5 @@
 // Tez desktop - a cartela da pessoa. Texto editorial à esquerda, a paleta
-// numa ficha fixa à direita, com o nome e o hexadecimal dos quatro tons-chave.
+// numa ficha fixa à direita: os quatro tons-chave e a roda com as vizinhas.
 import React from "react";
 import { SEASON_BY_KEY, META, SEASON_INFO, SWATCH_NAME, FONT_EDITORIAL, FONT_MONO } from "../data";
 import { STORIES } from "../stories";
@@ -7,7 +7,10 @@ import type { CardTheme, Theme } from "../logic";
 import { Button, QuietButton } from "../ds";
 import { SeasonIconEl } from "../icons";
 import { TrainEye } from "../TrainEye";
-import type { AppState } from "../useTez";
+import { Neighbors } from "../Neighbors";
+import { ShareCartela } from "../ShareCartela";
+import { useStickyTop } from "../useStickyTop";
+import { profileOf, type AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, Pills } from "./parts";
 
 export function CartelaView({
@@ -35,6 +38,8 @@ export function CartelaView({
   const meta = META[s.key];
   const info = SEASON_INFO[s.key];
   const story = STORIES[s.key];
+  const { name, photo } = profileOf(st);
+  const aside = useStickyTop<HTMLDivElement>(STICKY_TOP);
 
   return (
     <div style={CONTENT_WRAP}>
@@ -53,8 +58,9 @@ export function CartelaView({
               {seasonLabel}
             </Display>
           </div>
-          <div style={{ marginTop: 26 }}>
+          <div style={{ marginTop: 26, display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
             <Pills items={[meta.t, meta.v, meta.i]} T={T} />
+            <ShareCartela season={s.key} name={name} photo={photo} T={T} />
           </div>
           <p style={{ fontFamily: FONT_EDITORIAL, fontSize: 34, lineHeight: 1.18, color: T.ink, margin: "44px 0 0", textWrap: "pretty" }}>
             {story.lead}
@@ -82,9 +88,10 @@ export function CartelaView({
         </div>
 
         <div
+          ref={aside.ref}
           style={{
             position: "sticky",
-            top: STICKY_TOP,
+            top: aside.top,
             border: `1px solid ${T.line}`,
             background: T.surface,
             padding: "clamp(20px, 2.4vw, 28px)",
@@ -110,6 +117,7 @@ export function CartelaView({
               </div>
             ))}
           </div>
+          <Neighbors key={s.key} season={s.key} T={T} />
         </div>
       </div>
     </div>

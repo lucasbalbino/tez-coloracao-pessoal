@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
-import { PRODUCTS, PRODUCT_BY_ID } from "./catalog";
+import { BRAND_INFO, PRODUCTS, PRODUCT_BY_ID } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
@@ -9,9 +9,12 @@ import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE }
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { COLOR_GROUPS, editionProducts, homePicks, suggestions, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
+import { COLOR_GROUPS, editionProducts, homePicks, suggestions, didYouMean, brandPicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
+import { neighborsOf, relationOf } from "./relations";
+import { firstPerson } from "./shareStory";
+import { birthdayText, editErrors, today } from "./profile";
 import { parseSaved } from "./storage";
 
 test("catálogo sem códigos repetidos e com cores válidas", () => {
@@ -47,6 +50,19 @@ test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317"]);
   assert.deepEqual(searchProducts("ruby woo mac"), []);
   assert.deepEqual(searchProducts("  "), []);
+});
+
+test("você quis dizer: acha marca, linha e tom com erro de digitação, e só quando a busca não acha", () => {
+  for (const [typed, expected] of [
+    ["quico", "Kiko Milano"], ["kiko milao", "Kiko Milano"], ["berinice", "Quem Disse, Berenice?"], ["quemdisseberenice", "Quem Disse, Berenice?"],
+    ["velvt", "Velvet Passion"], ["velvetpassion", "Velvet Passion"], ["kiko velvt", "Velvet Passion"], ["instamate", "Instamatte"],
+    ["capuccino", "Cappuccino"], ["magneta", "Magenta"], ["pesego", "pêssego"],
+  ]) assert.equal(didYouMean(typed)[0], expected, typed);
+  for (const typed of ["", "ki", "kiko", "Velvet Passion", "ruby woo mac", "maybelline", "xyz"]) assert.deepEqual(didYouMean(typed), [], typed);
+  // Toda sugestão precisa levar a algum resultado.
+  for (const p of PRODUCTS)
+    for (const w of [p.brand, p.line, p.name, p.color])
+      for (const s of didYouMean(w.slice(0, -2) + "x")) assert.ok(searchProducts(s).length, s);
 });
 
 test("clicar na marca ou na linha acha todos os produtos dela", () => {
@@ -262,4 +278,40 @@ test("as 12 cartelas têm um par para treinar o olhar, com a maior diferença en
       .map((s) => Math.max(...s) - Math.min(...s));
     assert.equal(good - off, Math.max(...gaps), key);
   }
+});
+
+test("cada cartela tem duas vizinhas, e a relação com qualquer outra diz o que muda", () => {
+  assert.deepEqual(neighborsOf("inv-bri"), ["inv-pur", "pri-bri"]);
+  for (const { key: a } of SEASONS)
+    for (const { key: b } of SEASONS) {
+      if (a === b) continue;
+      const near = neighborsOf(a).includes(b);
+      assert.equal(near, neighborsOf(b).includes(a), `${a} ${b}`);
+      const { place, text } = relationOf(a, b);
+      assert.equal(place.startsWith("Vizinha"), near, `${a} ${b}`);
+      assert.match(text, /mais (quente|fria|clara|escura|viva|suave)/, `${a} ${b}`);
+    }
+  assert.equal(relationOf("pri-cla", "ver-cla").text, "Tem a mesma profundidade e intensidade, mas é mais fria.");
+});
+
+test("a frase do story sai em primeira pessoa nas doze cartelas", () => {
+  for (const [key, { lead }] of Object.entries(STORIES)) assert.match(firstPerson(lead), /^(Sou|Tenho|Carrego) /, key);
+});
+
+test("o aniversário é opcional, não pode ser no futuro e não muda de dia com o fuso", () => {
+  const draft = { name: "Ana", birthday: "", ownPhoto: "" };
+  assert.deepEqual(editErrors(draft), {});
+  assert.deepEqual(editErrors({ ...draft, birthday: today() }), {});
+  for (const birthday of ["1899-12-31", "2999-01-01"]) assert.ok(editErrors({ ...draft, birthday }).birthday, birthday);
+  assert.equal(birthdayText("1994-03-01"), "1 de março de 1994");
+  assert.equal(today(new Date(2026, 0, 5, 23, 59)), "2026-01-05");
+});
+
+test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparece", () => {
+  const all = Object.keys(BRAND_INFO);
+  const list = brandPicks("");
+  assert.equal(new Set(list).size, Math.min(5, all.length));
+  assert.ok(list.every((b) => all.includes(b)));
+  assert.deepEqual(brandPicks(""), list);
+  for (const b of all) assert.deepEqual(brandPicks(b, 1), [b]);
 });

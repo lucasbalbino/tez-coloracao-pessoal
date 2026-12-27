@@ -3,11 +3,11 @@
 // variação aparece uma vez, na divisa das duas cartelas que o usam, e desliza
 // para a escolhida; só quente e frio se repetem, porque ficam em lados opostos.
 import React, { useEffect, useRef, useState } from "react";
-import { FONT_DISPLAY, FONT_MONO, MAIN_LABEL, META, SEASON_BY_KEY, WHEEL_FAMS } from "./data";
+import { FONT_DISPLAY, FONT_MONO, MAIN_LABEL, META, SEASON_BY_KEY, WHEEL_FAMS, WHEEL_KEYS } from "./data";
 import type { Theme } from "./logic";
 import { IconEl } from "./icons";
 
-const KEYS = WHEEL_FAMS.flatMap((f) => f.keys);
+const KEYS = WHEEL_KEYS;
 const STEP = 30;
 const TURN_MS = 620;
 /** Vizinhas que dividem o mesmo nome: [antes, depois, nome]. */
@@ -97,9 +97,13 @@ export function useWheel(selected: string | null, onPick: (key: string) => void)
   };
 }
 
-export function Wheel({ wheel, theme, onClear }: { wheel: ReturnType<typeof useWheel>; theme: Theme; onClear: () => void }) {
-  const { rot, sel, bind } = wheel;
-  const T = theme;
+/**
+ * O desenho da roda, com a cartela `sel` em destaque. `lit` apaga as que não
+ * estão na lista; `onSlice` torna as outras fatias clicáveis.
+ */
+export function WheelDisc({ sel, rot, T, label, lit, onSlice }: {
+  sel: number; rot: number; T: Theme; label: string; lit?: string[]; onSlice?: (key: string) => void;
+}) {
   const uid = React.useId();
   const season = sel < 0 ? null : SEASON_BY_KEY[KEYS[sel]];
   const slide = (deg: number): React.CSSProperties => ({ transform: `rotate(${deg}deg)`, transition: `transform ${TURN_MS}ms cubic-bezier(.16, 1, .3, 1)` });
@@ -108,43 +112,61 @@ export function Wheel({ wheel, theme, onClear }: { wheel: ReturnType<typeof useW
       <textPath href={`#${uid}in`} startOffset="50%">{text}</textPath>
     </text>
   );
+  const press = (key: string) => ({
+    role: "button", tabIndex: 0, className: "tez-slice-btn", "aria-label": SEASON_BY_KEY[key].label, "aria-pressed": !!lit?.includes(key),
+    onClick: () => onSlice!(key),
+    onKeyDown: (e: React.KeyboardEvent) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      e.preventDefault();
+      onSlice!(key);
+    },
+  });
+  return (
+    <svg viewBox="-192 -192 384 384" width="100%" height="100%" style={{ display: "block" }} role={onSlice ? "group" : "img"} aria-label={label}>
+      <defs>
+        <path id={`${uid}in`} d={arc(102)} />
+        <path id={`${uid}out`} d={arc(179)} />
+      </defs>
+      <g transform={`rotate(${rot.toFixed(2)})`}>
+        {KEYS.map((key, i) => (
+          <g key={key} transform={`rotate(${i * STEP})`} {...(onSlice && i !== sel ? press(key) : {})}>
+            <g className="tez-slice" style={{ transform: `translateY(${i === sel ? -9 : 0}px)`, opacity: !lit || lit.includes(key) ? 1 : 0.28 }}>
+              {SEASON_BY_KEY[key].swatches.map((c, j) => <path key={c} d={band(118 + j * 11.5, 129.9 + j * 11.5, 14.2)} fill={c} />)}
+            </g>
+          </g>
+        ))}
+        {SHARED.map(([a, b, label]) => (
+          <g key={label} transform={`rotate(${a * STEP + STEP / 2})`}>
+            <g className="tez-slide" style={slide(sel === a ? -STEP / 2 : sel === b ? STEP / 2 : 0)}>
+              {name(label === "claro" && sel === a ? "clara" : label, sel === a || sel === b)}
+            </g>
+          </g>
+        ))}
+        {SOLO.map(([i, label]) => <g key={i} transform={`rotate(${i * STEP})`}>{name(label, i === sel)}</g>)}
+        {WHEEL_FAMS.map((f, i) => {
+          const mine = season?.main === f.main;
+          return (
+            <g key={f.main} transform={`rotate(${STEP + 90 * i})`}>
+              <g className="tez-slide" style={slide(mine ? ((sel % 3) - 1) * STEP : 0)}>
+                <text fill={T.ink} fontSize="14" fontWeight={mine ? 700 : 400} letterSpacing="2.4" textAnchor="middle">
+                  <textPath href={`#${uid}out`} startOffset="50%">{MAIN_LABEL[f.main]}</textPath>
+                </text>
+              </g>
+            </g>
+          );
+        })}
+      </g>
+    </svg>
+  );
+}
+
+export function Wheel({ wheel, theme, onClear }: { wheel: ReturnType<typeof useWheel>; theme: Theme; onClear: () => void }) {
+  const { rot, sel, bind } = wheel;
+  const T = theme;
+  const season = sel < 0 ? null : SEASON_BY_KEY[KEYS[sel]];
   return (
     <div {...bind} style={{ position: "relative", width: "100%", aspectRatio: "1 / 1", touchAction: "none", cursor: "grab", userSelect: "none", fontFamily: FONT_MONO }}>
-      <svg viewBox="-192 -192 384 384" width="100%" height="100%" style={{ display: "block" }} role="img" aria-label="Roda das doze estações">
-        <defs>
-          <path id={`${uid}in`} d={arc(102)} />
-          <path id={`${uid}out`} d={arc(179)} />
-        </defs>
-        <g transform={`rotate(${rot.toFixed(2)})`}>
-          {KEYS.map((key, i) => (
-            <g key={key} transform={`rotate(${i * STEP})`}>
-              <g className="tez-slice" style={{ transform: `translateY(${i === sel ? -9 : 0}px)` }}>
-                {SEASON_BY_KEY[key].swatches.map((c, j) => <path key={c} d={band(118 + j * 11.5, 129.9 + j * 11.5, 14.2)} fill={c} />)}
-              </g>
-            </g>
-          ))}
-          {SHARED.map(([a, b, label]) => (
-            <g key={label} transform={`rotate(${a * STEP + STEP / 2})`}>
-              <g className="tez-slide" style={slide(sel === a ? -STEP / 2 : sel === b ? STEP / 2 : 0)}>
-                {name(label === "claro" && sel === a ? "clara" : label, sel === a || sel === b)}
-              </g>
-            </g>
-          ))}
-          {SOLO.map(([i, label]) => <g key={i} transform={`rotate(${i * STEP})`}>{name(label, i === sel)}</g>)}
-          {WHEEL_FAMS.map((f, i) => {
-            const mine = season?.main === f.main;
-            return (
-              <g key={f.main} transform={`rotate(${STEP + 90 * i})`}>
-                <g className="tez-slide" style={slide(mine ? ((sel % 3) - 1) * STEP : 0)}>
-                  <text fill={T.ink} fontSize="14" fontWeight={mine ? 700 : 400} letterSpacing="2.4" textAnchor="middle">
-                    <textPath href={`#${uid}out`} startOffset="50%">{MAIN_LABEL[f.main]}</textPath>
-                  </text>
-                </g>
-              </g>
-            );
-          })}
-        </g>
-      </svg>
+      <WheelDisc sel={sel} rot={rot} T={T} label="Roda das doze estações" />
       <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6, pointerEvents: "none", textAlign: "center" }}>
         {season ? (
           <>

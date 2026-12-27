@@ -5,7 +5,7 @@ import React from "react";
 import { FONT_MONO, FONT_EDITORIAL } from "../data";
 import { POSTS, postMeta } from "../posts";
 import type { CardTheme, Theme } from "../logic";
-import { Cover, EditionBody, EditionForSeason, EditionProducts } from "../Edition";
+import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts } from "../Edition";
 import type { AppState } from "../useTez";
 import { fluidGrid } from "../space";
 import { useWide } from "./wide";
@@ -55,6 +55,7 @@ export function Curation({
           <div style={{ fontFamily: FONT_EDITORIAL, fontSize: 26, color: T.muted, marginTop: 22, lineHeight: 1.35, textWrap: "pretty" }}>
             {open.dek}
           </div>
+          <Byline author={open.author} T={T} style={{ marginTop: 26 }} />
           <div style={{ height: 1, background: T.ink, margin: "40px 0" }} />
           <EditionBody post={open} T={T} wide />
           <EditionForSeason post={open} season={st.season} T={T} wide onGoToPick={onGoToPick} />

@@ -7,6 +7,7 @@ import { ProductCard } from "../ProductCard";
 import { ProductRow } from "../ProductRow";
 import { SearchBox } from "../SearchBox";
 import { ColorFilter } from "../ColorFilter";
+import { BrandFilter } from "../BrandFilter";
 import { byScore, ofColor, searchProducts, similarTo, suggestions } from "../search";
 import { NoResults } from "../Notice";
 import { afterLabel, section, cardGrid } from "../space";
@@ -29,7 +30,7 @@ export function Search({
   ct: CardTheme;
   onGoToPick: () => void;
   onQuery: (e: React.ChangeEvent<HTMLInputElement>) => void;
-  onSearch: () => void;
+  onSearch: (term?: string) => void;
   onOpenProduct: (id: string) => void;
 }) {
   const results = byScore(st.color ? ofColor(st.color) : searchProducts(st.submittedQuery), st.season);
@@ -71,8 +72,9 @@ export function Search({
           </div>
         )}
 
-        <div style={{ marginTop: 32 }}><SearchBox T={T} compact={false} value={st.searchQuery} onChange={onQuery} onSearch={onSearch} /></div>
+        <div style={{ marginTop: 32 }}><SearchBox T={T} compact={false} value={st.searchQuery} searched={st.submittedQuery} onChange={onQuery} onSearch={onSearch} /></div>
         <ColorFilter active={st.color} T={T} />
+        <BrandFilter query={st.submittedQuery} T={T} />
       </div>
 
       {st.submittedQuery && !results.length && (

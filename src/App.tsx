@@ -13,13 +13,15 @@ import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
 import { analyze, describe, scoreOf, mix } from "./tez/logic";
 import { Avatar } from "./tez/Avatar";
 import { SeasonRanking } from "./tez/SeasonRanking";
-import { Logo, Button, QuietButton } from "./tez/ds";
+import { Button, QuietButton } from "./tez/ds";
+import { LogoLink } from "./tez/LogoLink";
 import { SeasonIconEl } from "./tez/icons";
 import { PickSeason } from "./tez/PickSeason";
 import { EntryFan } from "./tez/EntryFan";
 import { Opening } from "./tez/Opening";
 import { SearchBox } from "./tez/SearchBox";
 import { ColorFilter } from "./tez/ColorFilter";
+import { BrandFilter } from "./tez/BrandFilter";
 import { daily } from "./tez/daily";
 import { ProductCard } from "./tez/ProductCard";
 import { ProductRow } from "./tez/ProductRow";
@@ -29,8 +31,10 @@ import { ScoreGuide } from "./tez/ScoreGuide";
 import { SearchLink } from "./tez/SearchLink";
 import { STORIES } from "./tez/stories";
 import { TrainEye } from "./tez/TrainEye";
+import { Neighbors } from "./tez/Neighbors";
+import { ShareCartela } from "./tez/ShareCartela";
 import { AppShell } from "./tez/Shell";
-import { Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edition";
+import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edition";
 import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
@@ -39,8 +43,10 @@ import { Copyright } from "./tez/LegalPage";
 import { Privacy } from "./tez/Privacy";
 import { Terms } from "./tez/Terms";
 import { NoResults, NotFound } from "./tez/Notice";
-import { AccountExit, EntryIntro, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
-import { useTez, profileOf, editErrors, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
+import { AccountExit, EntryIntro, Gate, LegalLinks, LoginForm, SeasonSaveError } from "./tez/AccountParts";
+import { EditFields } from "./tez/EditFields";
+import { useTez, profileOf, editChanged, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
+import { birthdayText } from "./tez/profile";
 import { useIsDesktop } from "./tez/useIsDesktop";
 import { Desktop } from "./tez/desktop";
 import { afterLabel, cardGrid, GUTTER, section } from "./tez/space";
@@ -135,7 +141,7 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", minHeight: 0 }}>
       <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", padding: `15px ${GUTTER}px 13px`, borderBottom: `1px solid ${T.line}`, flexShrink: 0 }}>
-        <Logo size={40} season={logoSeason} />
+        <LogoLink size={40} season={logoSeason} />
         {hasSeason ? (
           <div onClick={actions.openCartelaFn} style={{ textAlign: "right", cursor: "pointer" }}>
             <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>SUA CARTELA ›</div>
@@ -154,7 +160,7 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
 
       <SeasonSaveError st={st} T={T} actions={actions} />
       {/* A key devolve a rolagem ao topo quando a tela muda. */}
-      <div key={[st.tab, st.openProduct, st.openPost, st.openCartela].join()} style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
+      <div key={[st.tab, st.openProduct, st.openPost, st.openCartela, !!st.edit].join()} style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
         {body}
       </div>
 
@@ -205,7 +211,7 @@ function Home({ st, T, fd, fm, ct, actions }: any) {
       <div style={{ padding: `32px ${GUTTER}px 0` }}>
         <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>{today.date}</div>
         <h1 style={{ fontFamily: fd, fontWeight: 400, fontSize: 38, lineHeight: 1.04, letterSpacing: "-.015em", margin: "12px 0 24px", minHeight: 80, textWrap: "pretty" }}>{today.title}</h1>
-        <SearchBox T={T} compact value={st.searchQuery} onChange={actions.onQuery} onSearch={() => actions.doSearch()} />
+        <SearchBox T={T} compact value={st.searchQuery} onChange={actions.onQuery} onSearch={actions.doSearch} />
       </div>
       {!st.season && (
         <div onClick={actions.goToPick} style={{ margin: `32px ${GUTTER}px 0`, border: `1px solid ${T.line}`, padding: "20px 18px", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
@@ -252,8 +258,9 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
         </div>
       )}
 
-      <div style={{ marginTop: 24 }}><SearchBox T={T} compact value={st.searchQuery} onChange={actions.onQuery} onSearch={() => actions.doSearch()} /></div>
+      <div style={{ marginTop: 24 }}><SearchBox T={T} compact value={st.searchQuery} searched={st.submittedQuery} onChange={actions.onQuery} onSearch={actions.doSearch} /></div>
       <ColorFilter active={st.color} T={T} />
+      <BrandFilter query={st.submittedQuery} T={T} />
 
       {st.submittedQuery && !results.length && <div style={{ marginTop: 32 }}><NoResults query={st.submittedQuery} T={T} fd={fd} /></div>}
       {results.length > 0 && (
@@ -301,6 +308,7 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
           <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.accent }}>{postMeta(po)}</div>
           <h1 style={{ fontFamily: fd, fontWeight: "inherit", fontSize: 36, lineHeight: 1, margin: "12px 0 0", letterSpacing: "-.02em", textWrap: "pretty" }}>{po.title}</h1>
           <div style={{ fontFamily: FONT_EDITORIAL, fontSize: 21, color: T.muted, marginTop: 16, lineHeight: 1.35 }}>{po.dek}</div>
+          <Byline author={po.author} T={T} style={{ marginTop: 20 }} />
           <div style={{ height: 1, background: T.ink, margin: "28px 0" }} />
           <EditionBody post={po} T={T} />
           <EditionForSeason post={po} season={st.season} T={T} onGoToPick={actions.goToPick} />
@@ -438,6 +446,7 @@ function CartelaView({ st, T, fd, fm, ct, seasonLabel, onBack, onSwap, onProduct
   const m = META[st.season];
   const info = SEASON_INFO[st.season];
   const story = STORIES[st.season];
+  const { name, photo } = profileOf(st);
   const pillStyle: React.CSSProperties = { fontFamily: fm, fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: T.muted, border: `1px solid ${T.line}`, padding: "5px 9px" };
   return (
     <div>
@@ -453,6 +462,7 @@ function CartelaView({ st, T, fd, fm, ct, seasonLabel, onBack, onSwap, onProduct
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 20 }}>
           {[m.t, m.v, m.i].map((pl, i) => <span key={i} style={pillStyle}>{pl}</span>)}
         </div>
+        <div style={{ marginTop: 20 }}><ShareCartela season={st.season} name={name} photo={photo} T={T} /></div>
         <p style={{ fontFamily: FONT_EDITORIAL, fontSize: 25, lineHeight: 1.2, color: T.ink, margin: "32px 0 0", textWrap: "pretty" }}>{story.lead}</p>
         {story.paras.map((para) => <p key={para} style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.65, color: T.ink, margin: "18px 0 0", textWrap: "pretty" }}>{para}</p>)}
         <div style={{ marginTop: 40, paddingTop: 32, borderTop: `1px solid ${T.line}` }}>
@@ -477,6 +487,7 @@ function CartelaView({ st, T, fd, fm, ct, seasonLabel, onBack, onSwap, onProduct
               </div>
             ))}
           </div>
+          <Neighbors key={st.season} season={st.season} T={T} />
         </div>
         <div style={{ marginTop: 44 }}><Button variant="emphasis" full onClick={onProducts}>ver produtos para mim →</Button></div>
         <div style={{ marginTop: 28, textAlign: "center" }}>
@@ -493,6 +504,7 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
   const accountRows = [
     { k: "NOME", v: profile.name },
     { k: "E-MAIL", v: profile.email },
+    { k: "ANIVERSÁRIO", v: profile.birthday ? birthdayText(profile.birthday) : "não informado" },
   ];
   const offTrack = mix(T.line, T.ink, 0.3);
   const track = (on: boolean): React.CSSProperties => ({ width: 46, height: 26, borderRadius: 30, border: "none", padding: 0, position: "relative", cursor: "pointer", flexShrink: 0, background: on ? T.ink : offTrack, transition: "background .18s ease" });
@@ -536,8 +548,8 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
         <div style={{ marginTop: afterLabel(), borderTop: `1px solid ${T.line}` }}>
           {accountRows.map((r) => (
             <div key={r.k} style={{ display: "flex", alignItems: "baseline", gap: 12, padding: "16px 0", borderBottom: `1px solid ${T.line}` }}>
-              <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 78, flexShrink: 0 }}>{r.k}</span>
-              <span style={{ flex: 1, minWidth: 0, fontFamily: fm, fontSize: 15, color: T.ink, textWrap: "pretty" }}>{r.v}</span>
+              <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 112, flexShrink: 0 }}>{r.k}</span>
+              <span style={{ flex: 1, minWidth: 0, fontFamily: fm, fontSize: 15, color: T.ink, overflowWrap: "anywhere" }}>{r.v}</span>
             </div>
           ))}
         </div>
@@ -545,6 +557,8 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
           <Button variant="text" onClick={actions.openEdit} style={{ marginLeft: -10 }}>editar dados →</Button>
         </div>
       </div>
+
+      <div style={{ padding: `32px ${GUTTER}px 0` }}><LegalLinks T={T} /></div>
 
       {FEATURES.newsletter && <div style={{ padding: `36px ${GUTTER}px 0` }}>
         <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>NOTIFICAÇÕES</div>
@@ -583,29 +597,8 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
 }
 
 // ── Editar dados ────────────────────────────────────────────────────────────────
-// Só o nome. O e-mail fica visível mas travado: é a chave da conta.
-// Erros só aparecem depois da primeira tentativa de salvar (st.editTried).
+// Os campos estão em EditFields.tsx.
 function EditAccount({ st, T, fd, fm, actions }: any) {
-  const draft = st.edit;
-  const errs = editErrors(draft);
-  const show = (k: "name") => (st.editTried ? errs[k] : undefined);
-  const profile = profileOf(st);
-  const changed = draft.name.trim() !== profile.name && !st.saving;
-
-  const field = (err?: string): React.CSSProperties => ({
-    width: "100%",
-    border: "none",
-    borderBottom: `1px solid ${err ? "#a3423c" : T.field}`,
-    background: "transparent",
-    padding: "9px 0",
-    fontFamily: fm,
-    fontSize: 16,
-    color: T.ink,
-    outline: "none",
-  });
-  const labelStyle: React.CSSProperties = { fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted };
-  const errStyle: React.CSSProperties = { fontFamily: fm, fontSize: 15, color: "#a3423c", marginTop: 6, textWrap: "pretty" };
-
   return (
     <div style={{ display: "flex", flexDirection: "column", minHeight: "100%" }}>
       <div style={{ flex: 1, padding: `24px ${GUTTER}px 24px` }}>
@@ -614,33 +607,11 @@ function EditAccount({ st, T, fd, fm, actions }: any) {
           <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>SUA CONTA</div>
           <div style={{ fontFamily: fd, fontSize: 31, lineHeight: 1, letterSpacing: "-.02em", marginTop: 12, textWrap: "pretty" }}>editar dados</div>
           <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "14px 0 0", maxWidth: "34ch", textWrap: "pretty" }}>
-            Ajuste como a gente deve chamar você.
+            A sua foto, como a gente deve chamar você e o seu aniversário.
           </p>
         </div>
 
-        <div style={{ marginTop: 36, display: "flex", flexDirection: "column", gap: 28 }}>
-          <label style={{ display: "block" }}>
-            <span style={labelStyle}>NOME</span>
-            <input
-              value={draft.name}
-              onChange={(e) => actions.setEdit({ name: e.target.value })}
-              placeholder="seu nome ou apelido"
-              aria-invalid={!!show("name")}
-              style={field(show("name"))}
-            />
-            {show("name") && <div style={errStyle}>{show("name")}</div>}
-          </label>
-
-          <div>
-            <span style={labelStyle}>E-MAIL</span>
-            <div style={{ borderBottom: `1px solid ${T.line}`, padding: "9px 0", fontFamily: fm, fontSize: 16, color: T.faint }}>{profile.email}</div>
-            <div style={{ fontFamily: fm, fontSize: 15, color: T.faint, marginTop: 6, textWrap: "pretty" }}>
-              O e-mail identifica a sua conta e não pode ser alterado por aqui.
-            </div>
-          </div>
-        </div>
-
-        {st.saveError && <div style={{ marginTop: 24 }}><ErrorText>Não foi possível salvar. Tente de novo.</ErrorText></div>}
+        <div style={{ marginTop: 32 }}><EditFields st={st} T={T} onChange={actions.setEdit} /></div>
         <div style={{ height: 24 }} />
       </div>
 
@@ -649,7 +620,7 @@ function EditAccount({ st, T, fd, fm, actions }: any) {
         style={{ position: "sticky", bottom: 0, display: "flex", alignItems: "center", gap: 10, padding: `14px ${GUTTER}px`, background: T.bg, borderTop: `1px solid ${T.line}` }}
       >
         <Button variant="text" onClick={actions.cancelEdit}>cancelar</Button>
-        <Button variant="emphasis" style={{ flex: 1 }} disabled={!changed} busy={st.saving} onClick={actions.saveEdit}>salvar alterações</Button>
+        <Button variant="emphasis" style={{ flex: 1 }} disabled={!editChanged(st) || st.saving} busy={st.saving} onClick={actions.saveEdit}>salvar alterações</Button>
       </div>
     </div>
   );

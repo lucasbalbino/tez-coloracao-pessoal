@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from "react";
 import { FONT_DISPLAY, FONT_EDITORIAL, FONT_MONO, SEASON_BY_KEY } from "./data";
 import { PRODUCT_BY_ID, type Product } from "./catalog";
-import { parseNote, type Post } from "./posts";
+import { parseNote, type Author, type Post } from "./posts";
 import { scoreOf, type CardTheme, type Theme } from "./logic";
 import { editionProducts, lineFit } from "./search";
 import { linkTo, PATHS } from "./route";
@@ -72,6 +72,22 @@ const prose = (wide: boolean): React.CSSProperties => ({
   textWrap: "pretty",
 });
 const label = (T: Theme): React.CSSProperties => ({ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.muted });
+
+/** Quem assina a edição, com o selo de verificado. */
+export function Byline({ author, T, style }: { author: Author; T: Theme; style?: React.CSSProperties }) {
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: 6, fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.4, color: T.muted, ...style }}>
+      <span>Por <span style={{ fontWeight: 600, color: T.ink }}>{author.name}</span></span>
+      {author.verified && (
+        <svg role="img" aria-label="Autoria verificada" viewBox="0 0 24 24" width="18" height="18" style={{ flexShrink: 0 }}>
+          <title>Autoria verificada</title>
+          <path fill={T.accent} d="M12 1.6l2.6 2 3.2-.4 1.3 3 3 1.300-.4 3.200 2 2.600-2 2.600.4 3.200-3 1.300-1.300 3-3.200-.4-2.600 2-2.600-2-3.200.4-1.300-3-3-1.300.4-3.200-2-2.600 2-2.600-.4-3.200 3-1.300 1.300-3 3.200.4z" />
+          <path fill="none" stroke={T.bg} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" d="M7.800 13.400l3 2.900 5.500-5.900" />
+        </svg>
+      )}
+    </div>
+  );
+}
 
 /** Parte 1: a história da linha, igual para todo mundo. */
 export function EditionBody({ post, T, wide = false }: { post: Post; T: Theme; wide?: boolean }) {

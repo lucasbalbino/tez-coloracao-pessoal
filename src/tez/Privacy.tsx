@@ -13,7 +13,7 @@ const SECTIONS: LegalSection[] = [
       "Para usar o Tez é preciso ter uma conta, criada com o login do Google.",
       "Guardamos o necessário para reconhecer você e lembrar da sua cartela.",
       "Não vendemos os seus dados, não mostramos anúncios e não usamos ferramentas de rastreamento.",
-      "Você pode pedir a exclusão da sua conta quando quiser, pelo e-mail no fim desta página.",
+      "Você pode excluir a sua conta quando quiser, na página Conta.",
     ],
   },
   {
@@ -24,7 +24,7 @@ const SECTIONS: LegalSection[] = [
     title: "o que guardamos",
     items: [
       ["Dados do Google", "No login, o Google nos envia o seu nome, o seu e-mail, o link da sua foto de perfil e o código que identifica a sua conta Google. Não recebemos a sua senha."],
-      ["Dados do Tez", "A cartela que você escolher, o nome que preferir usar aqui e as datas de criação e de acesso da conta."],
+      ["Dados do Tez", "A cartela que você escolher, o nome que preferir usar aqui, as datas de criação e de acesso da conta e, se você quiser informar, a data do seu aniversário e uma foto de perfil. A foto é reduzida no seu aparelho antes de ser enviada."],
       ["Registros técnicos", "Os serviços que mantêm o site no ar registram dados como endereço IP, tipo de navegador e horário de acesso, para funcionar e se proteger de abusos."],
     ],
   },
@@ -34,12 +34,12 @@ const SECTIONS: LegalSection[] = [
       ["Manter a sua conta", "Reconhecer você no login e mostrar a sua cartela em qualquer aparelho. Tratamos esses dados para prestar o serviço que você pediu ao criar a conta."],
       ["Manter o site seguro", "Identificar falhas e acessos indevidos. Tratamos esses dados com base no nosso interesse legítimo em proteger o serviço e quem o usa."],
     ],
-    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada, os termos de uso e esta política abrem sem ela. A foto de perfil aparece só para você, na sua conta e no topo do site, e não é usada para analisar as suas cores.",
+    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada, os termos de uso e esta política abrem sem ela. A data de aniversário e a foto são opcionais e aparecem só para você. A foto não é usada para analisar as suas cores. A imagem de “compartilhar cartela”, com o seu nome e a sua foto, é criada no seu aparelho e só vai para onde você a enviar.",
   },
   {
     title: "quem mais recebe dados",
     items: [
-      ["Supabase", "Guarda as contas e as cartelas. O banco de dados fica em São Paulo."],
+      ["Supabase", "Guarda as contas, os perfis e as cartelas. O banco de dados fica em São Paulo."],
       ["Cloudflare", "Entrega as páginas do site até você."],
       ["Google", "Faz o login, fornece as fontes de texto do site e entrega a sua foto de perfil. Por causa das fontes, recebe o seu endereço IP já na tela de entrada, antes do login."],
       ["Kiko Milano", "As fotos dos batons são carregadas do site da marca, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
@@ -58,7 +58,7 @@ const SECTIONS: LegalSection[] = [
   {
     title: "por quanto tempo",
     body: [
-      "Os dados da conta ficam guardados enquanto ela existir. Quando a conta é excluída, apagamos do nosso banco o nome, o e-mail, o link da foto e a cartela. Não dá para desfazer, e para voltar a usar o Tez será preciso criar outra conta.",
+      "Os dados da conta ficam guardados enquanto ela existir. Quando a conta é excluída, apagamos do nosso banco o nome, o e-mail, a data de aniversário, a foto, o link da foto do Google e a cartela. Não dá para desfazer, e para voltar a usar o Tez será preciso criar outra conta.",
       "Os registros técnicos podem permanecer por mais algum tempo, conforme os prazos dos serviços citados acima.",
     ],
   },
@@ -71,7 +71,7 @@ const SECTIONS: LegalSection[] = [
       "Pedir a exclusão dos seus dados ou se opor a um uso.",
       "Saber com quem os dados foram compartilhados.",
     ],
-    after: "O nome e a cartela podem ser alterados no próprio site. Para excluir a conta e para o restante, escreva para nós. Se a resposta não resolver, você pode procurar a Agência Nacional de Proteção de Dados (ANPD).",
+    after: "O nome, a foto, a data de aniversário e a cartela podem ser alterados no próprio site, e a conta pode ser excluída na página Conta. Para o restante, escreva para nós. Se a resposta não resolver, você pode procurar a Agência Nacional de Proteção de Dados (ANPD).",
   },
   {
     title: "crianças e adolescentes",

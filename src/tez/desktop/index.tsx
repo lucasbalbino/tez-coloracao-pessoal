@@ -133,7 +133,7 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
           ct={ct}
           onGoToPick={actions.goToPick}
           onQuery={actions.onQuery}
-          onSearch={() => actions.doSearch()}
+          onSearch={actions.doSearch}
           onOpenProduct={actions.openProductFn}
         />
       );

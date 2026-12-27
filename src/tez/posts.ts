@@ -12,8 +12,17 @@ export interface Section {
   paras: string[];
 }
 
+export interface Author {
+  name: string;
+  /** Mostra o selo ao lado do nome. */
+  verified: boolean;
+}
+
+const REDACAO: Author = { name: "Redação do Tez", verified: true };
+
 export interface Post {
   id: string;
+  author: Author;
   /** Prefixo dos produtos da linha em catalog.ts. */
   line: string;
   lineName: string;
@@ -31,6 +40,7 @@ export interface Post {
 export const POSTS: Post[] = [
   {
     id: "lmv",
+    author: REDACAO,
     line: "kiko-lmv",
     lineName: "Lasting Matte Veil",
     date: "24 DEZ 2026",
@@ -97,6 +107,7 @@ export const POSTS: Post[] = [
   },
   {
     id: "vp",
+    author: REDACAO,
     line: "kiko-vp",
     lineName: "Velvet Passion",
     date: "24 DEZ 2026",
@@ -162,6 +173,7 @@ export const POSTS: Post[] = [
   },
   {
     id: "sf",
+    author: REDACAO,
     line: "kiko-sf",
     lineName: "Smart Fusion",
     date: "24 DEZ 2026",

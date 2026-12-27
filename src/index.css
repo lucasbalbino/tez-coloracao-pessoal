@@ -95,14 +95,28 @@ body {
   }
 }
 
+.tez-dialog::backdrop { background: rgba(31, 21, 25, 0.42); }
+
 /* Roda das estações. */
-.tez-slice { transition: transform 0.25s ease; }
+.tez-slice { transition: transform 0.25s ease, opacity 0.25s ease; }
+.tez-slice-btn { cursor: pointer; }
+.tez-slice-btn:hover .tez-slice, .tez-slice-btn:focus-visible .tez-slice { opacity: 1 !important; }
+/* Logo com o cursor em cima: o leque fecha e estala de novo, em ciclo. Começa e
+   termina aberto, para parar sem salto (LogoLink.tsx). */
+.tez-logo-blade { animation: tezLogoFan 1.9s linear infinite; }
+@keyframes tezLogoFan {
+  0% { transform: none; animation-timing-function: cubic-bezier(0.5, 0, 0.3, 1); }
+  26%, 32% { transform: rotate(var(--shut)); animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  46% { transform: rotate(calc(var(--shut) * -0.09)); }
+  54% { transform: rotate(calc(var(--shut) * 0.03)); }
+  62%, 100% { transform: none; }
+}
 /* Leque da entrada: abre lâmina por lâmina e segue numa onda lenta. */
 .tez-fan-open { animation: tezFanOpen 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 45ms) backwards; }
 .tez-fan-wave { animation: tezFanWave 7s ease-in-out calc(1.9s + var(--i) * 260ms) infinite; }
 @keyframes tezFanOpen { from { transform: rotate(var(--from)); } }
 @keyframes tezFanWave { 0%, 24%, 100% { transform: none; } 12% { transform: translate(var(--x), var(--y)); } }
 @media (prefers-reduced-motion: reduce) {
-  .tez-fan-open, .tez-fan-wave { animation: none; }
+  .tez-fan-open, .tez-fan-wave, .tez-logo-blade { animation: none; }
   .tez-slice, .tez-slide { transition: none !important; }
 }

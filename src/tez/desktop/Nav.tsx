@@ -5,7 +5,7 @@ import React from "react";
 import { FONT_MONO } from "../data";
 import type { Theme } from "../logic";
 import { Avatar } from "../Avatar";
-import { Logo } from "../ds";
+import { LogoLink } from "../LogoLink";
 import { SeasonIconEl } from "../icons";
 import type { Tab } from "../useTez";
 import { linkTo, PATHS } from "../route";
@@ -53,9 +53,7 @@ export function Nav({
         zIndex: 20,
       }}
     >
-      <div style={{ display: "flex", alignItems: "center" }}>
-        <Logo size={44} season={logoSeason} />
-      </div>
+      <LogoLink size={44} season={logoSeason} />
 
       <div style={{ display: "flex", alignItems: "stretch", gap: "clamp(28px, 3vw, 40px)", marginLeft: "clamp(32px, 4vw, 56px)" }}>
         {TABS.map((t) => {

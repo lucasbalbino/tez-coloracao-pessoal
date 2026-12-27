@@ -70,7 +70,7 @@ function LegalLink({ to, children }: { to: string; children: React.ReactNode }) 
   return <a {...linkTo(to)} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>{children}</a>;
 }
 
-// Os dois aparecem na entrada, antes do login, na página Conta e um na página do outro.
+// Os dois aparecem na entrada, antes do login, e um na página do outro.
 export function PrivacyLink({ children = "Política de privacidade" }: { children?: React.ReactNode }) {
   return <LegalLink to={PATHS.privacy}>{children}</LegalLink>;
 }
