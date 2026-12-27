@@ -9,6 +9,7 @@ import { SeasonIconEl } from "../icons";
 import { LineTones, TryOn } from "../BuyingGuide";
 import { ProductCard } from "../ProductCard";
 import { ProductPhoto } from "../ProductPhoto";
+import { ScoreGuide } from "../ScoreGuide";
 import { SearchLink } from "../SearchLink";
 import { SeasonRanking } from "../SeasonRanking";
 import { similarTo } from "../search";
@@ -194,6 +195,7 @@ export function ProductDetail({
                   </div>
                 ))}
               </div>
+              <ScoreGuide T={T} />
             </div>
           )}
 

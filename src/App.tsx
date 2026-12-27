@@ -24,6 +24,7 @@ import { daily } from "./tez/daily";
 import { ProductCard } from "./tez/ProductCard";
 import { LineTones, TryOn } from "./tez/BuyingGuide";
 import { ProductPhoto } from "./tez/ProductPhoto";
+import { ScoreGuide } from "./tez/ScoreGuide";
 import { SearchLink } from "./tez/SearchLink";
 import { STORIES } from "./tez/stories";
 import { TrainEye } from "./tez/TrainEye";
@@ -406,6 +407,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
                 </div>
               ))}
             </div>
+            <ScoreGuide T={T} />
           </div>
         )}
 

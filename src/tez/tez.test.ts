@@ -12,7 +12,7 @@ import { needsAccount, parseRoute, PATHS } from "./route";
 import { COLOR_GROUPS, editionProducts, homePicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
-import { parseSaved } from "./storage";
+import { clearSaved, guideSeen, markGuideSeen, parseSaved, saveSaved } from "./storage";
 
 test("catálogo sem códigos repetidos e com cores válidas", () => {
   assert.equal(new Set(PRODUCTS.map((p) => p.id)).size, PRODUCTS.length);
@@ -256,5 +256,29 @@ test("as 12 cartelas têm um par para treinar o olhar, com a maior diferença en
       .filter((s) => Math.max(...s) >= GREAT && Math.min(...s) < USABLE)
       .map((s) => Math.max(...s) - Math.min(...s));
     assert.equal(good - off, Math.max(...gaps), key);
+  }
+});
+
+test("sair da conta apaga a cartela e o registro da explicação da nota; sem armazenamento, nada quebra", () => {
+  const had = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  const use = (value: unknown) => Object.defineProperty(globalThis, "localStorage", { value, configurable: true });
+  try {
+    const items = new Map<string, string>();
+    use({ getItem: (k: string) => items.get(k) ?? null, setItem: (k: string, v: string) => items.set(k, v), removeItem: (k: string) => items.delete(k) });
+    assert.equal(guideSeen(), false);
+    saveSaved({ season: "inv-bri", entered: true });
+    markGuideSeen();
+    assert.equal(guideSeen(), true);
+    clearSaved();
+    assert.equal(items.size, 0);
+
+    const blocked = () => { throw new Error("bloqueado"); };
+    use({ getItem: blocked, setItem: blocked, removeItem: blocked });
+    markGuideSeen();
+    clearSaved();
+    assert.equal(guideSeen(), false);
+  } finally {
+    if (had) Object.defineProperty(globalThis, "localStorage", had);
+    else delete (globalThis as { localStorage?: unknown }).localStorage;
   }
 });

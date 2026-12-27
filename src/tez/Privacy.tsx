@@ -63,7 +63,7 @@ const SECTIONS: Section[] = [
   },
   {
     title: "o que fica no seu navegador",
-    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, um registro de que você já entrou e, só durante o login, a página para onde você vai voltar. Sair da conta apaga tudo isso deste navegador."],
+    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, um registro de que você já entrou, outro de que já viu a explicação da nota e, só durante o login, a página para onde você vai voltar. Sair da conta apaga tudo isso deste navegador."],
   },
   {
     title: "por quanto tempo",
