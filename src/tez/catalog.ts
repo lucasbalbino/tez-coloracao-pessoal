@@ -11,6 +11,8 @@ export interface Line {
   name: string;
   category: string;
   desc: string;
+  /** O código é só da loja, não vem na embalagem: fica no id e fora do nome. */
+  bareNames?: boolean;
 }
 
 export interface Product {
@@ -18,7 +20,7 @@ export interface Product {
   brand: string;
   line: string;
   category: string;
-  /** Código e nome comercial, como na embalagem. */
+  /** Código e nome comercial, como na embalagem; só o nome se a linha for `bareNames`. */
   name: string;
   shade: string;
   /** Cor em português, para a busca e a ficha. */
@@ -32,6 +34,7 @@ export interface Product {
 
 export const BRAND_INFO: Record<string, string> = {
   "Kiko Milano": "Marca italiana de maquiagem, criada em Milão.",
+  "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
 };
 
 const LINES = {
@@ -53,21 +56,30 @@ const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão, cremoso e de acabamento matte.",
   },
+  "qdb-im": {
+    brand: "Quem Disse, Berenice?",
+    name: "Instamatte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e textura fina.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 type LineId = keyof typeof LINES;
 
-const shades = (line: LineId, shadeSource: Product["shadeSource"], rows: [string, string, string, string][]): Product[] =>
-  rows.map(([code, name, shade, color]) => ({
+const shades = (line: LineId, shadeSource: Product["shadeSource"], rows: [string, string, string, string][]): Product[] => {
+  const info: Line = LINES[line];
+  return rows.map(([code, name, shade, color]) => ({
     id: `${line}-${code}`,
-    brand: LINES[line].brand,
-    line: LINES[line].name,
-    category: LINES[line].category,
-    name: `${code} ${name}`,
+    brand: info.brand,
+    line: info.name,
+    category: info.category,
+    name: info.bareNames ? name : `${code} ${name}`,
     shade,
     color,
     shadeSource,
   }));
+};
 
 export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com em 24/12/2026.
@@ -130,6 +142,30 @@ export const PRODUCTS: Product[] = [
     ["344", "Intense Mauve", "#8d4657", "malva escuro"],
     ["345", "Lacquer Red", "#8f222b", "vermelho escuro"],
     ["346", "Intense Red", "#852a28", "vermelho escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
+  // Esgotados naquele dia: Morenali, Castanheli, Marronli, Goiabali, Roseirali,
+  // Amorli, Marsalili e Cerejali. Falta o Rosadoli: a página dele mostra as fotos
+  // do Lilali.
+  ...shades("qdb-im", "estimada", [
+    ["q56852", "Cacauli", "#ba7474", "nude rosado"],
+    ["q56844", "Rosetali", "#db797a", "rosa nude"],
+    ["q56858", "Begeli", "#d27d73", "nude rosado"],
+    ["q56862", "Carameli", "#c36758", "nude terracota"],
+    ["q56865", "Amendoli", "#ac5b46", "nude terracota"],
+    ["q56944", "Damascoli", "#be3d17", "laranja queimado"],
+    ["q56860", "Terracotali", "#a52c2a", "vermelho queimado"],
+    ["q56947", "Cafeli", "#94413b", "marrom avermelhado"],
+    ["q56962", "Vermeli", "#d70e30", "vermelho"],
+    ["q56943", "Vermelholi", "#b9162e", "vermelho cereja"],
+    ["q56850", "Vinheli", "#ae404d", "vermelho queimado"],
+    ["q56945", "Avelali", "#9f4048", "vinho"],
+    ["q56855", "Bordoli", "#5e303a", "vinho escuro"],
+    ["q57616", "Azaleiali", "#c25c74", "malva rosado"],
+    ["q56859", "Lilali", "#c46f96", "malva rosa"],
+    ["q56854", "Uvali", "#a03971", "ameixa"],
+    ["q56941", "Malvali", "#7e1442", "ameixa escuro"],
+    ["q56948", "Jabuticali", "#462f3b", "roxo escuro"],
   ]),
 ];
 

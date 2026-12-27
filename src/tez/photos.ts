@@ -1,12 +1,13 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano: para avaliação, com acesso restrito. Divulgar o site
-// com elas depende da autorização da marca (ver "Antes de divulgar" no README).
+// As fotos são da Kiko Milano e da Quem Disse, Berenice?: para avaliação, com acesso
+// restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
 const eva = (id: string) => (px: number) => `https://assets.joqhl8w6.on-eva.io/image/${px}/0/${id}.webp`;
 const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/shop/files/${file}&width=${px}`;
+const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -60,4 +61,22 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-vp-344": eva("0924ef0a-c846-45d7-f461-ee2d9b0d0a16"),
   "kiko-vp-345": eva("363c656e-f3f6-ee36-df1b-ee3449720e0f"),
   "kiko-vp-346": eva("edb1145b-945b-b97f-702a-ee367be910d1"),
+  "qdb-im-q56852": qdb("Q56852/c7ea037d-157c-47e7-8951-8dd5c1bd3aa6-q56852-batom-liquido-instamatte-cacauli-4ml-frontal.jpg"),
+  "qdb-im-q56844": qdb("Q56844/347e8bab-91ae-4959-9928-90833713cda6-q56844-batom-liquido-instamatte-rosetali-4ml-frontal.jpg"),
+  "qdb-im-q56858": qdb("Q56858/5e45c717-7fad-4426-8d2d-629de68a22ed-q56858-batom-liquido-instamatte-begeli-4ml-frontal.jpg"),
+  "qdb-im-q56862": qdb("Q56862/02c03f95-4826-410b-b2b8-c1fc7ba67db5-q56862-batom-liquido-instamatte-carameli-4ml-frontal.jpg"),
+  "qdb-im-q56865": qdb("Q56865/4184b6ea-b78f-4d90-a91c-03b11ffe0c1f-q56865-batom-liquido-instamatte-amendoli-4ml-frontal.jpg"),
+  "qdb-im-q56944": qdb("Q56944/ada4895f-703f-4a46-b13a-e2088fb19eb8-q56944-batom-liquido-instamatte-damascoli-4ml-frontal.jpg"),
+  "qdb-im-q56860": qdb("Q56860/098d90d4-99b0-4a39-b7e0-5f2ba42a8f87-q56860-batom-liquido-instamatte-terracotali-4ml-frontal.jpg"),
+  "qdb-im-q56947": qdb("Q56947/33d5a0b5-2bbe-4c7d-9c52-6b737f8a9549-qdb-08-24-56947-batom-liquido-instamatte-cafeli-4ml-frontal.jpg"),
+  "qdb-im-q56962": qdb("Q56962/d23a1f0b-e54b-4f0f-a8b1-e7bb902b49da-q56962-batom-liquido-instamatte-vermeli-4ml-frontal.jpg"),
+  "qdb-im-q56943": qdb("Q56943/7e93ac93-9030-41a4-b8c0-b9002c1d23fa-q56943-batom-liquido-instamatte-vermelholi-4ml-frontal.jpg"),
+  "qdb-im-q56850": qdb("Q56850/c11eaade-fdfd-48e6-ab8e-bfe9119c829e-q56850-batom-liquido-instamatte-vinheli-4ml-frontal.jpg"),
+  "qdb-im-q56945": qdb("Q56945/a5e0b0a3-6851-484a-89ec-43c23addcb9f-q56945-batom-liquido-instamatte-avelali-4ml-frontal.jpg"),
+  "qdb-im-q56855": qdb("Q56855/c7ad8347-f0b7-4f2e-92e3-1043bbbf43fd-q56855-batom-liquido-instamatte-bordoli-4ml-frontal.jpg"),
+  "qdb-im-q57616": qdb("Q57616/08ce7460-eddb-4bf4-8202-3702baf9fffd-q57616-batom-liquido-instamatte-azaleiali-4ml-frontal.jpg"),
+  "qdb-im-q56859": qdb("Q56859/e090d680-a8aa-4f5b-bc3b-b2fdbc49f54f-q56859-batom-liquido-instamatte-lilali-4ml-frontal.jpg"),
+  "qdb-im-q56854": qdb("Q56854/a0aef15e-3722-46e1-b751-55e1b99b5a97-q56854-batom-liquido-instamatte-uvali-4ml-frontal.jpg"),
+  "qdb-im-q56941": qdb("Q56941/c3756def-2cfb-4bce-b9ce-b4f32f01c7dd-q56941-batom-liquido-instamatte-malvali-4ml-frontal.jpg"),
+  "qdb-im-q56948": qdb("Q56948/a5449737-23ee-4aa8-881d-abcafc20a848-q56948-batom-liquido-instamatte-jabuticali-4ml-frontal.jpg"),
 };
