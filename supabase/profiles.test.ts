@@ -1,7 +1,7 @@
-// Roda a migração num Postgres em memória e confere quem acessa o quê.
+// Roda as migrações num Postgres em memória e confere quem acessa o quê.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { PGlite } from "@electric-sql/pglite";
 import { SEASONS } from "../src/tez/data";
 
@@ -23,7 +23,8 @@ async function setup() {
     alter default privileges in schema public grant execute on functions to anon, authenticated;
     insert into auth.users values ('${ANA}'), ('${BIA}');
   `);
-  await db.exec(readFileSync(new URL("./migrations/20261224000000_profiles.sql", import.meta.url), "utf8"));
+  const dir = new URL("./migrations/", import.meta.url);
+  for (const file of readdirSync(dir).sort()) await db.exec(readFileSync(new URL(file, dir), "utf8"));
   const as = async (uid: string | null, sql: string) => {
     await db.exec(`reset role; select set_config('request.uid', '${uid ?? ""}', false); set role ${uid ? "authenticated" : "anon"};`);
     try {
@@ -64,4 +65,15 @@ test("o banco aceita exatamente as estações do site", async () => {
   const { as } = await setup();
   for (const s of SEASONS) await as(ANA, `update profiles set season = '${s.key}'`);
   await assert.rejects(as(ANA, "update profiles set season = 'verao'"), /check constraint/);
+});
+
+test("aniversário e foto são opcionais, só da própria pessoa e com limites", async () => {
+  const { as } = await setup();
+  await as(ANA, "update profiles set birthday = '1994-03-12', photo = 'data:image/jpeg;base64,AAAA'");
+  assert.deepEqual((await as(ANA, "select birthday::text, photo from profiles")).rows, [{ birthday: "1994-03-12", photo: "data:image/jpeg;base64,AAAA" }]);
+  assert.deepEqual((await as(BIA, "select birthday, photo from profiles")).rows, [{ birthday: null, photo: null }]);
+  await as(ANA, "update profiles set birthday = null, photo = null");
+  await assert.rejects(as(ANA, "update profiles set birthday = '1800-01-01'"), /check constraint/);
+  await assert.rejects(as(ANA, "update profiles set photo = 'https://a.b/c.jpg'"), /check constraint/);
+  await assert.rejects(as(ANA, "update profiles set photo = 'data:image/jpeg;base64,' || repeat('A', 200000)"), /check constraint/);
 });

@@ -7,6 +7,7 @@ import { Button } from "./ds";
 import { LogoLoader } from "./LogoMotion";
 import { PrivacyLink, TermsLink } from "./LegalPage";
 import type { Theme } from "./logic";
+import { linkTo, PATHS } from "./route";
 import type { Tez } from "./useTez";
 
 export const ERR = "#a3423c";
@@ -74,7 +75,7 @@ export function LoginForm({ st, T, actions }: Part) {
         Ao entrar, você concorda com os <TermsLink>termos de uso</TermsLink> e confirma que leu a <PrivacyLink>política de privacidade</PrivacyLink>.
       </p>
       <p style={text(T)}>
-        Guardamos a sua cartela e os dados que o Google envia: nome, e-mail e link da foto. Você pode pedir a exclusão da conta quando quiser.
+        Guardamos a sua cartela e os dados que o Google envia: nome, e-mail e link da foto. Você pode excluir a conta quando quiser.
       </p>
     </div>
   );
@@ -96,17 +97,30 @@ export function Gate({ st, T }: Pick<Part, "st" | "T">) {
   );
 }
 
-/** Sair, ler as páginas legais ou excluir a conta (oculto em features.ts), que pede confirmação. */
+/** As páginas legais, em lista, como os dados pessoais. */
+export function LegalLinks({ T, wide = false }: { T: Theme; wide?: boolean }) {
+  return (
+    <>
+      <div style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>TERMOS E PRIVACIDADE</div>
+      <div style={{ marginTop: wide ? 16 : 14, borderTop: `1px solid ${T.line}` }}>
+        {[["Termos de uso", PATHS.terms], ["Política de privacidade", PATHS.privacy]].map(([name, to]) => (
+          <a key={to} {...linkTo(to)} style={{ display: "flex", alignItems: "baseline", gap: 16, padding: wide ? "19px 0" : "16px 0", borderBottom: `1px solid ${T.line}`, fontFamily: FONT_MONO, fontSize: 15, color: T.ink, textDecoration: "none" }}>
+            <span style={{ flex: 1, minWidth: 0 }}>{name}</span>
+            <span aria-hidden="true" style={{ color: T.accent }}>›</span>
+          </a>
+        ))}
+      </div>
+    </>
+  );
+}
+
+/** Sair ou excluir a conta (ver features.ts), que pede confirmação. */
 export function AccountExit({ st, T, actions }: Part) {
   const [asking, setAsking] = useState(false);
   if (!asking) {
     return (
       <div style={{ width: "100%" }}>
         <Button variant="primary" full onClick={actions.logout}>sair da conta ↦</Button>
-        <p style={{ ...text(T), marginTop: 24, display: "flex", flexWrap: "wrap", gap: "8px 24px" }}>
-          <TermsLink />
-          <PrivacyLink />
-        </p>
         {FEATURES.deleteAccount && (
           <div style={{ marginTop: 34, borderTop: `1px solid ${T.line}`, paddingTop: 18 }}>
             <p style={text(T)}>Excluir a conta apaga os seus dados e a sua cartela, sem volta.</p>

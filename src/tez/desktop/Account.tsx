@@ -1,5 +1,5 @@
 // Tez desktop - Conta. Cabeçalho com avatar e nome; abaixo, duas colunas:
-// cartela + dados pessoais à esquerda, notificações e suporte à direita.
+// cartela + dados pessoais à esquerda; páginas legais, sair e excluir à direita.
 import React from "react";
 import { FONT_MONO } from "../data";
 import { mix, type Theme } from "../logic";
@@ -7,8 +7,9 @@ import { Avatar } from "../Avatar";
 import { Button, QuietButton } from "../ds";
 import { SeasonIconEl } from "../icons";
 import { FEATURES } from "../features";
-import { profileOf, NOTIF_DEFS, SUPPORT_ROWS, type AppState, type EditDraft, type TezActions } from "../useTez";
-import { AccountExit } from "../AccountParts";
+import { birthdayText, type EditDraft } from "../profile";
+import { profileOf, NOTIF_DEFS, SUPPORT_ROWS, type AppState, type TezActions } from "../useTez";
+import { AccountExit, LegalLinks } from "../AccountParts";
 import { Copyright } from "../LegalPage";
 import { EditAccount } from "./EditAccount";
 import { CONTENT_WRAP, Display, Eyebrow } from "./parts";
@@ -44,6 +45,7 @@ export function Account({
   const rows = [
     { k: "NOME", v: profile.name },
     { k: "E-MAIL", v: profile.email },
+    { k: "ANIVERSÁRIO", v: profile.birthday ? birthdayText(profile.birthday) : "não informado" },
   ];
   const offTrack = mix(T.line, T.ink, 0.3);
   const track = (on: boolean): React.CSSProperties => ({
@@ -147,10 +149,10 @@ export function Account({
             <div style={{ marginTop: 16, borderTop: `1px solid ${T.line}` }}>
               {rows.map((r) => (
                 <div key={r.k} style={{ display: "flex", alignItems: "baseline", gap: 16, padding: "19px 0", borderBottom: `1px solid ${T.line}` }}>
-                  <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 96, flexShrink: 0 }}>
+                  <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 112, flexShrink: 0 }}>
                     {r.k}
                   </span>
-                  <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 15, color: T.ink, textWrap: "pretty" }}>
+                  <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 15, color: T.ink, overflowWrap: "anywhere" }}>
                     {r.v}
                   </span>
                 </div>
@@ -190,7 +192,7 @@ export function Account({
           </>}
 
           <div style={{ marginTop: FEATURES.newsletter ? 30 : 0 }}>
-            {FEATURES.support && <div style={{ borderTop: `1px solid ${T.line}` }}>
+            {FEATURES.support && <div style={{ borderTop: `1px solid ${T.line}`, marginBottom: 40 }}>
               {SUPPORT_ROWS.map((r) => (
                 <div key={r} style={{ display: "flex", alignItems: "center", padding: "15px 0", borderBottom: `1px solid ${T.line}`, cursor: "pointer" }}>
                   <span style={{ flex: 1, minWidth: 0, fontFamily: FONT_MONO, fontSize: 15, color: T.ink }}>{r}</span>
@@ -198,7 +200,8 @@ export function Account({
                 </div>
               ))}
             </div>}
-            <div style={{ marginTop: FEATURES.support ? 26 : 0 }}>
+            <LegalLinks T={T} wide />
+            <div style={{ marginTop: 40 }}>
               <AccountExit st={st} T={T} actions={actions} />
             </div>
             <Copyright T={T} style={{ marginTop: 32 }} />

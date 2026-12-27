@@ -26,18 +26,20 @@ npm run deploy
 
 - [ ] Autorização da Kiko Milano para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização da Quem Disse, Berenice? (Grupo Boticário) para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização das duas marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Revisão jurídica dos termos de uso e da política de privacidade.
 - [ ] Nome de quem detém os direitos do Tez.
-- [ ] Avaliar se o ECA Digital se aplica.
+- [ ] Avaliar se o ECA Digital se aplica (a conta agora guarda a data de aniversário).
 - [ ] Decidir a licença do repositório público.
 - [ ] Testar o login com uma segunda conta e em um celular.
 - [ ] Tirar o `noindex` de `index.html`.
 
 ## Login (Supabase)
 
-1. Crie um projeto e rode `supabase/migrations/20261224000000_profiles.sql` no SQL Editor.
+1. Crie um projeto e rode no SQL Editor os arquivos de `supabase/migrations/`, em ordem.
+   Um arquivo novo precisa ser rodado **antes** de publicar o site que depende dele.
 2. Em Authentication → URL Configuration, use o endereço do site como Site URL e libere
    `<endereço>/conta` e `http://localhost:3000/conta` como Redirect URLs.
 3. Em Authentication → Providers, ligue o Google com o Client ID e o Secret do Google Cloud.

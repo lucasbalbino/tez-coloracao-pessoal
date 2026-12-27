@@ -1,5 +1,5 @@
 // Tez - busca no catálogo e produtos próximos.
-import { PRODUCTS, type Product } from "./catalog";
+import { BRAND_INFO, PRODUCTS, type Product } from "./catalog";
 import { distance } from "./color";
 import { GREAT, scoreOf, USABLE } from "./logic";
 
@@ -15,6 +15,74 @@ export function searchProducts(query: string): Product[] {
     const text = normalize([p.name, p.brand, p.line, p.category, p.color].join(" "));
     return terms.every((t) => text.includes(t));
   });
+}
+
+// ── "Você quis dizer" ──────────────────────────────────────────────────────────
+const wordsOf = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter(Boolean);
+
+/** Grafias que soam igual em português viram uma só: "quico" e "kiko". */
+const sound = (w: string) =>
+  w.replace(/ph/g, "f").replace(/qu(?=[ei])/g, "k").replace(/c(?![ei])/g, "k").replace(/y/g, "i").replace(/w/g, "v").replace(/(.)\1+/g, "$1");
+
+/** Letras trocadas, a mais, a menos ou fora de ordem entre duas palavras. */
+function typos(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array<number>(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+  return d[a.length][b.length];
+}
+
+/** O quanto `typed` se afasta de `word`; infinito quando não se parecem. */
+function gap(typed: string, word: string): number {
+  if (word.includes(typed)) return 0;
+  const a = sound(typed), b = sound(word);
+  const max = a.length < 4 ? 0 : a.length < 6 ? 1 : a.length < 9 ? 2 : 3;
+  // Quem ainda está digitando errou só no começo da palavra.
+  const n = Math.min(typos(a, b), a.length >= 4 && b.length > a.length ? typos(a, b.slice(0, a.length)) + 0.5 : Infinity);
+  return n <= max ? n + 0.1 : Infinity;
+}
+
+/** O que dá para sugerir: marcas, linhas, tons e cores, com as palavras que os acompanham. */
+const TERMS = (() => {
+  const seen = new Map<string, { label: string; own: string[]; context: string[] }>();
+  const add = (label: string, context: string) => {
+    if (!seen.has(label)) seen.set(label, { label, own: wordsOf(label), context: wordsOf(context) });
+  };
+  for (const p of PRODUCTS) add(p.brand, p.category);
+  for (const p of PRODUCTS) add(p.line, `${p.brand} ${p.category}`);
+  for (const p of PRODUCTS) add(p.name.replace(/^\d+ /, ""), `${p.brand} ${p.line} ${p.category}`);
+  for (const p of PRODUCTS) add(p.color, p.category);
+  return [...seen.values()];
+})();
+
+/**
+ * Até `n` marcas, linhas, tons ou cores parecidos com o que foi digitado, do mais
+ * próximo ao mais distante. Vazio quando a busca já encontra alguma coisa.
+ */
+export function didYouMean(query: string, n = 3): string[] {
+  const typed = wordsOf(query);
+  const joined = typed.join("");
+  if (joined.length < 3 || searchProducts(query).length) return [];
+  const near = TERMS.map(({ label, own, context }) => {
+    let cost = 0, hits = 0;
+    for (const t of typed) {
+      const mine = Math.min(...own.map((w) => gap(t, w)));
+      const around = Math.min(Infinity, ...context.map((w) => gap(t, w)));
+      if (mine <= around) hits++;
+      cost += Math.min(mine, around);
+    }
+    // Tudo junto também vale: "velvetpassion".
+    const whole = gap(joined, own.join(""));
+    if (!hits) cost = Infinity;
+    if (whole < cost) [cost, hits] = [whole, own.length];
+    // Entre iguais, o nome com menos palavras que a pessoa não digitou.
+    return { label, cost: cost + 0.2 * Math.max(0, own.length - hits) };
+  }).filter((x) => x.cost < Infinity).sort((a, b) => a.cost - b.cost);
+  return near.filter((x) => x.cost <= near[0].cost + 0.5).slice(0, n).map((x) => x.label);
 }
 
 /**
@@ -64,6 +132,19 @@ export function homePicks(season: string | null, n: number): Product[] {
     drawn.set(key, list);
   }
   return byScore(list.slice(0, n), season);
+}
+
+let brandOrder: string[] | undefined;
+
+/**
+ * As marcas de "Explorar por marca": um sorteio de até `n`, que vale até a página
+ * ser recarregada. A marca da busca atual nunca fica de fora.
+ */
+export function brandPicks(query: string, n = 5): string[] {
+  brandOrder ??= shuffled(Object.keys(BRAND_INFO));
+  const list = brandOrder.slice(0, n);
+  const active = brandOrder.find((b) => normalize(b) === normalize(query));
+  return !active || list.includes(active) ? list : [...list.slice(0, n - 1), active];
 }
 
 /** Os de cor mais próxima de um produto. */

@@ -23,7 +23,7 @@ export function Home({ st, T, fd, ct, actions }: { st: AppState; T: Theme; fd: s
     <div style={CONTENT_WRAP}>
       <Eyebrow color={T.muted} track=".14em">{today.date}</Eyebrow>
       <Display font={fd} size={wide ? 68 : 52} style={{ margin: "18px 0 36px", lineHeight: 1.04, maxWidth: 900 }}>{today.title}</Display>
-      <SearchBox T={T} compact={false} value={st.searchQuery} onChange={actions.onQuery} onSearch={() => actions.doSearch()} />
+      <SearchBox T={T} compact={false} value={st.searchQuery} onChange={actions.onQuery} onSearch={actions.doSearch} />
 
       {!st.season && (
         <div onClick={actions.goToPick} style={{ marginTop: 48, border: `1px solid ${T.line}`, padding: "26px 28px", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16 }}>

@@ -10,7 +10,11 @@ export interface Account {
   email: string;
   name: string;
   /** Link da foto no Google, que vem com o login. A imagem não é copiada. */
-  photo: string;
+  googlePhoto: string;
+  /** A foto que a pessoa enviou, já reduzida (photo.ts); vale no lugar da do Google. */
+  ownPhoto: string;
+  /** AAAA-MM-DD; vazia se não informada. */
+  birthday: string;
   season: string | null;
 }
 
@@ -46,7 +50,7 @@ export async function signInWithEmail(email: string) {
   check(await (await db()).auth.signInWithOtp({ email, options: { emailRedirectTo: backToSite() } }));
 }
 
-export async function saveProfile(id: string, patch: { name?: string; season?: string }) {
+export async function saveProfile(id: string, patch: { name?: string; season?: string; birthday?: string | null; photo?: string | null }) {
   check(await (await db()).from("profiles").upsert({ id, ...patch }));
 }
 
@@ -70,7 +74,7 @@ export function watchAccount(cb: (a: Account | null | "error") => void): () => v
   let current: string | null | undefined;
 
   const load = async (supabase: SupabaseClient, user: { id: string; email?: string; user_metadata: Record<string, unknown> }) => {
-    const { data, error } = await supabase.from("profiles").select("name, season").eq("id", user.id).maybeSingle();
+    const { data, error } = await supabase.from("profiles").select("name, season, birthday, photo").eq("id", user.id).maybeSingle();
     if (stopped || current !== user.id) return;
     if (error) {
       current = undefined;
@@ -81,7 +85,9 @@ export function watchAccount(cb: (a: Account | null | "error") => void): () => v
       id: user.id,
       email: user.email ?? "",
       name: data?.name ?? (typeof googleName === "string" ? googleName.trim().slice(0, 80) : ""),
-      photo: photoOf(user.user_metadata),
+      googlePhoto: photoOf(user.user_metadata),
+      ownPhoto: data?.photo ?? "",
+      birthday: data?.birthday ?? "",
       season: data?.season && Object.hasOwn(SEASON_BY_KEY, data.season) ? data.season : null,
     });
   };

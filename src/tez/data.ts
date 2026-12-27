@@ -158,6 +158,9 @@ export const WHEEL_FAMS: WheelFam[] = [
   { main: "inverno", keys: ["inv-pro", "inv-pur", "inv-bri"] },
 ];
 
+/** As doze cartelas na ordem da roda, que é um círculo: a última é vizinha da primeira. */
+export const WHEEL_KEYS = WHEEL_FAMS.flatMap((f) => f.keys);
+
 export const SEASON_INFO: Record<string, { desc: string; more: string[] }> = {
   "inv-bri": { desc: "O inverno mais vibrante. Sua pele de subtom frio pede cores límpidas e saturadas, em alto contraste - como o rubi, a esmeralda e o azul-safira, que acendem o seu rosto num instante.", more: ["Prefira cores frias e nítidas, com boa distância entre o claro e o escuro. O contraste é a sua assinatura.", "Evite tons terrosos, empoeirados ou amarelados: eles abafam o brilho que é naturalmente seu."] },
   "inv-pur": { desc: "O frio em estado puro. Vermelhos e azuis reais, sem qualquer traço de calor - a sua pele responde à pureza da cor, não ao excesso de intensidade.", more: ["Prefira tons frios e saturados, do branco puro ao preto real.", "Evite alaranjados, dourados e beges quentes, que puxam a sua pele para o cansaço."] },

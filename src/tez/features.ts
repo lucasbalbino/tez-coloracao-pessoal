@@ -16,8 +16,8 @@ export const FEATURES: Record<
   barcode: false,
   /** Envio semanal da curadoria. */
   newsletter: false,
-  /** Privacidade, termos e ajuda - textos da fase 4. */
+  /** Central de ajuda - textos da fase 4. */
   support: false,
-  /** Botão "excluir conta". Oculto, a exclusão é pedida por e-mail (ver Privacy.tsx). */
-  deleteAccount: false,
+  /** Botão "excluir conta". Se for ocultado, a política volta a pedir um e-mail (Privacy.tsx). */
+  deleteAccount: true,
 };

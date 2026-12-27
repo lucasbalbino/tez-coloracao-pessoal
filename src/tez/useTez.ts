@@ -9,6 +9,7 @@ import { SEASON_BY_KEY, FONT_MONO } from "./data";
 import { POSTS } from "./posts";
 import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "./logic";
 import { deleteAccount, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
+import { editErrors, type EditDraft } from "./profile";
 import { clearSaved, loadSaved, saveSaved, getNext, setNext } from "./storage";
 import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
 
@@ -50,11 +51,6 @@ export interface AppState {
   editTried: boolean;
   /** Confirmação exibida na conta logo depois de salvar. */
   editSaved: boolean;
-}
-
-/** O que dá para editar na conta. */
-export interface EditDraft {
-  name: string;
 }
 
 export const INITIAL: AppState = {
@@ -303,18 +299,19 @@ export function useTez(): Tez {
   const openEdit = () =>
     set((s) => {
       const p = profileOf(s);
-      return { edit: { name: p.name }, editTried: false, editSaved: false, saveError: false };
+      return { edit: { name: p.name, birthday: p.birthday, ownPhoto: p.ownPhoto }, editTried: false, editSaved: false, saveError: false };
     });
   const setEdit = (patch: Partial<EditDraft>) =>
     set((s) => (s.edit ? { edit: { ...s.edit, ...patch } } : {}));
   const cancelEdit = () => set({ edit: null, editTried: false });
   const saveEdit = () => {
     if (!st.edit || !st.account || st.saving) return;
-    if (editErrors(st.edit).name) return set({ editTried: true });
+    if (Object.keys(editErrors(st.edit)).length) return set({ editTried: true });
+    const { birthday, ownPhoto } = st.edit;
     const name = st.edit.name.trim();
     set({ saving: true, saveError: false });
-    saveProfile(st.account.id, { name }).then(
-      () => set((s) => ({ saving: false, account: s.account && { ...s.account, name }, edit: null, editTried: false, editSaved: true })),
+    saveProfile(st.account.id, { name, birthday: birthday || null, photo: ownPhoto || null }).then(
+      () => set((s) => ({ saving: false, account: s.account && { ...s.account, name, birthday, ownPhoto }, edit: null, editTried: false, editSaved: true })),
       () => set({ saving: false, saveError: true }),
     );
   };
@@ -353,15 +350,14 @@ export function useTez(): Tez {
 
 /** Perfil exibido na conta. Compartilhado por mobile e desktop. */
 export function profileOf(st: AppState) {
-  return { name: st.account?.name ?? "", email: st.account?.email ?? "", photo: st.account?.photo ?? "" };
+  const { name = "", email = "", birthday = "", ownPhoto = "", googlePhoto = "" } = st.account ?? {};
+  return { name, email, birthday, ownPhoto, googlePhoto, photo: ownPhoto || googlePhoto };
 }
 
-/** Validação do rascunho - devolve só os campos com problema. */
-export function editErrors(d: EditDraft): { name?: string } {
-  const name = d.name.trim();
-  if (!name) return { name: "Diga como a gente deve chamar você." };
-  if (name.length > 80) return { name: "Use até 80 caracteres." };
-  return {};
+/** O rascunho tem algo a salvar. */
+export function editChanged(st: AppState): boolean {
+  const p = profileOf(st), d = st.edit;
+  return !!d && (d.name.trim() !== p.name || d.birthday !== p.birthday || d.ownPhoto !== p.ownPhoto);
 }
 
 /** Definição das notificações oferecidas na conta. */
@@ -369,4 +365,4 @@ export const NOTIF_DEFS = [
   { id: "curadoria", label: "curadoria semanal", desc: "A edição de sexta com resenhas e produtos para a sua cartela." },
 ];
 
-export const SUPPORT_ROWS = ["Privacidade", "Termos de uso", "Central de ajuda"];
+export const SUPPORT_ROWS = ["Central de ajuda"];

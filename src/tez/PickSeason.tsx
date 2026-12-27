@@ -4,7 +4,8 @@ import React from "react";
 import { FONT_DISPLAY, FONT_MONO, META, SEASON_BY_KEY, SEASON_INFO, SEASONS } from "./data";
 import type { Theme } from "./logic";
 import type { Tez } from "./useTez";
-import { Button, Logo } from "./ds";
+import { Button } from "./ds";
+import { LogoLink } from "./LogoLink";
 import { GUTTER } from "./space";
 import { useWheel, Wheel, WheelArrow } from "./Wheel";
 
@@ -68,7 +69,7 @@ export function PickSeason({ st, T, layout, pick, chooseSkip, confirm }: Props) 
   return (
     <div style={{ flex: 1, minHeight: phone ? 0 : "100vh", overflow: phone ? "auto" : undefined, background: T.bg, color: T.ink, fontFamily: FONT_MONO }}>
       <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: `10px ${phone ? GUTTER : wide ? 48 : 28}px`, borderBottom: `1px solid ${T.line}` }}>
-        <Logo size={phone ? 40 : 44} />
+        <LogoLink size={phone ? 40 : 44} />
         <button type="button" onClick={chooseSkip} style={{ border: 0, background: "none", minHeight: 44, padding: 0, font: "inherit", fontSize: 13, letterSpacing: ".1em", color: T.muted, textDecoration: "underline", textUnderlineOffset: 4, cursor: "pointer" }}>
           {st.season ? "MANTER A ATUAL" : "ENTRAR SEM SELECIONAR"}
         </button>
