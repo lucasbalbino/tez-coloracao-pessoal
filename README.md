@@ -25,6 +25,7 @@ npm run deploy
 ## Antes de divulgar
 
 - [ ] Autorização da Kiko Milano para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização da Quem Disse, Berenice? (Grupo Boticário) para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Testar o login com uma segunda conta e em um celular.
@@ -53,7 +54,7 @@ tem o login, e a política de privacidade abrem sem conta.
 - `src/tez/Wheel.tsx` e `src/tez/PickSeason.tsx` - a roda e a tela de escolha da cartela.
 - `src/tez/data.ts` - as estações e as cores da marca (`INST`).
 - `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.
-- `src/tez/posts.ts` - as edições da curadoria: uma resenha por linha, com uma nota para cada cartela.
+- `src/tez/posts.ts` - as edições da curadoria: no máximo uma resenha por linha, com uma nota para cada cartela.
   As capas ficam em `public/curadoria/` (Unsplash, uso livre).
 - `src/tez/tips.ts` - as 20 dicas de batom sorteadas na página do produto.
 - `src/tez/catalog.ts` - os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no

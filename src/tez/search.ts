@@ -26,8 +26,8 @@ export const COLOR_GROUPS = {
   rosados: ["malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
   corais: ["coral", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego"],
   marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe"],
-  vermelhos: ["vermelho", "vermelho rosado", "vermelho queimado", "vermelho alaranjado", "vermelho cereja", "vermelho escuro"],
-  vinhos: ["vinho", "ameixa", "roxo amora"],
+  vermelhos: ["vermelho", "vermelho rosado", "vermelho queimado", "vermelho alaranjado", "vermelho cereja", "vermelho escuro", "laranja queimado"],
+  vinhos: ["vinho", "vinho escuro", "ameixa", "ameixa escuro", "roxo amora", "roxo escuro"],
 };
 export type ColorGroup = keyof typeof COLOR_GROUPS;
 
