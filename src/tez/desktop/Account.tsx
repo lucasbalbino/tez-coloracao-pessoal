@@ -9,6 +9,7 @@ import { SeasonIconEl } from "../icons";
 import { FEATURES } from "../features";
 import { profileOf, NOTIF_DEFS, SUPPORT_ROWS, type AppState, type EditDraft, type TezActions } from "../useTez";
 import { AccountExit } from "../AccountParts";
+import { Copyright } from "../LegalPage";
 import { EditAccount } from "./EditAccount";
 import { CONTENT_WRAP, Display, Eyebrow } from "./parts";
 
@@ -200,9 +201,7 @@ export function Account({
             <div style={{ marginTop: FEATURES.support ? 26 : 0 }}>
               <AccountExit st={st} T={T} actions={actions} />
             </div>
-            <Eyebrow color={T.faint} track=".14em" style={{ marginTop: 20 }}>
-              TEZ · COLORAÇÃO PESSOAL
-            </Eyebrow>
+            <Copyright T={T} style={{ marginTop: 18 }} />
           </div>
         </div>
       </div>

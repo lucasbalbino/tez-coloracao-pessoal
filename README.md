@@ -28,6 +28,10 @@ npm run deploy
 - [ ] Autorização da Quem Disse, Berenice? (Grupo Boticário) para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
+- [ ] Revisão jurídica dos termos de uso e da política de privacidade.
+- [ ] Nome de quem detém os direitos do Tez.
+- [ ] Avaliar se o ECA Digital se aplica.
+- [ ] Decidir a licença do repositório público.
 - [ ] Testar o login com uma segunda conta e em um celular.
 - [ ] Tirar o `noindex` de `index.html`.
 
@@ -40,7 +44,7 @@ npm run deploy
 4. Copie `.env.example` para `.env.local`, preencha a URL e a chave *publishable*, e publique de novo.
 
 Os valores entram no site durante o `npm run build`, que falha sem eles: só a entrada, que
-tem o login, e a política de privacidade abrem sem conta.
+tem o login, os termos de uso e a política de privacidade abrem sem conta.
 
 ## Como está organizado
 

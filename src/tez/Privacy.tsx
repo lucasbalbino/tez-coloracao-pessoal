@@ -1,23 +1,12 @@
 // Tez - política de privacidade, igual no mobile e no desktop. O texto descreve
 // o que o código faz hoje: mudou o que é guardado ou quem recebe, muda aqui.
 import React from "react";
-import { FONT_MONO } from "./data";
-import { QuietButton } from "./ds";
+import { LegalPage, TermsLink, type LegalSection } from "./LegalPage";
 import type { Theme } from "./logic";
-import { goBack, linkTo, PATHS } from "./route";
 
-const CONTACT = "tez.coloracaopessoal@gmail.com";
-const UPDATED = "27 de dezembro de 2026";
+const UPDATED = "Atualizada em 27 de dezembro de 2026.";
 
-type Item = string | [title: string, text: string];
-interface Section {
-  title: string;
-  body?: string[];
-  items?: Item[];
-  after?: string;
-}
-
-const SECTIONS: Section[] = [
+const SECTIONS: LegalSection[] = [
   {
     title: "em resumo",
     items: [
@@ -45,7 +34,7 @@ const SECTIONS: Section[] = [
       ["Manter a sua conta", "Reconhecer você no login e mostrar a sua cartela em qualquer aparelho. Tratamos esses dados para prestar o serviço que você pediu ao criar a conta."],
       ["Manter o site seguro", "Identificar falhas e acessos indevidos. Tratamos esses dados com base no nosso interesse legítimo em proteger o serviço e quem o usa."],
     ],
-    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada e esta política abrem sem ela. A foto de perfil aparece só para você, na sua conta e no topo do site, e não é usada para analisar as suas cores.",
+    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada, os termos de uso e esta política abrem sem ela. A foto de perfil aparece só para você, na sua conta e no topo do site, e não é usada para analisar as suas cores.",
   },
   {
     title: "quem mais recebe dados",
@@ -82,7 +71,7 @@ const SECTIONS: Section[] = [
       "Pedir a exclusão dos seus dados ou se opor a um uso.",
       "Saber com quem os dados foram compartilhados.",
     ],
-    after: "O nome e a cartela podem ser alterados no próprio site. Para excluir a conta e para o restante, escreva para nós. Se a resposta não resolver, você pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).",
+    after: "O nome e a cartela podem ser alterados no próprio site. Para excluir a conta e para o restante, escreva para nós. Se a resposta não resolver, você pode procurar a Agência Nacional de Proteção de Dados (ANPD).",
   },
   {
     title: "crianças e adolescentes",
@@ -95,43 +84,5 @@ const SECTIONS: Section[] = [
 ];
 
 export function Privacy({ T, fd }: { T: Theme; fd: string }) {
-  const p: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: "10px 0 0", textWrap: "pretty" };
-  return (
-    <main style={{ flex: 1, minHeight: 0, overflow: "auto", color: T.ink }}>
-      <article style={{ maxWidth: 680, margin: "0 auto", padding: "24px 20px 64px" }}>
-        <QuietButton onClick={() => goBack(PATHS.welcome)} style={{ margin: "-6px 0", letterSpacing: ".14em" }}>← VOLTAR</QuietButton>
-        <h1 style={{ fontFamily: fd, fontWeight: 400, fontSize: 40, lineHeight: 1.02, letterSpacing: "-.02em", margin: "18px 0 0", textWrap: "balance" }}>
-          política de privacidade
-        </h1>
-        <p style={{ ...p, fontSize: 15, color: T.muted }}>Atualizada em {UPDATED}.</p>
-        {SECTIONS.map((s) => (
-          <section key={s.title} style={{ marginTop: 34 }}>
-            <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>{s.title}</h2>
-            {s.body?.map((t) => <p key={t} style={p}>{t}</p>)}
-            {s.items && (
-              <ul style={{ margin: 0, paddingLeft: 18 }}>
-                {s.items.map((i) => (
-                  <li key={typeof i === "string" ? i : i[0]} style={p}>
-                    {typeof i === "string" ? i : <><strong style={{ fontWeight: 600 }}>{i[0]}.</strong> {i[1]}</>}
-                  </li>
-                ))}
-              </ul>
-            )}
-            {s.after && <p style={p}>{s.after}</p>}
-          </section>
-        ))}
-        <section style={{ marginTop: 34 }}>
-          <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>fale com a gente</h2>
-          <p style={p}>
-            <a href={`mailto:${CONTACT}`} style={{ color: "inherit", overflowWrap: "anywhere" }}>{CONTACT}</a>
-          </p>
-        </section>
-      </article>
-    </main>
-  );
-}
-
-/** Aparece na entrada, antes do login, e na página Conta. */
-export function PrivacyLink({ children = "Política de privacidade" }: { children?: React.ReactNode }) {
-  return <a {...linkTo(PATHS.privacy)} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>{children}</a>;
+  return <LegalPage T={T} fd={fd} title="política de privacidade" updated={UPDATED} sections={SECTIONS} other={<TermsLink />} />;
 }

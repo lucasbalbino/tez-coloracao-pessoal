@@ -12,7 +12,7 @@ import { deleteAccount, loginFailed, saveProfile, signInWithEmail, signInWithGoo
 import { clearSaved, loadSaved, saveSaved, getNext, setNext } from "./storage";
 import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
 
-export type Screen = "welcome" | "pick" | "app" | "gate" | "privacy" | "notfound";
+export type Screen = "welcome" | "pick" | "app" | "gate" | "privacy" | "terms" | "notfound";
 export type Tab = "home" | "search" | "curation" | "account";
 
 export interface AppState {
@@ -143,6 +143,7 @@ function viewOf(r: Route): Partial<AppState> {
     case "pick": return { screen: "pick" };
     case "notfound": return { screen: "notfound" };
     case "privacy": return { screen: "privacy" };
+    case "terms": return { screen: "terms" };
     case "home": return { screen: "app", tab: "home" };
     case "cartela": return { screen: "app", tab: "home", openCartela: true };
     case "search": return { screen: "app", tab: "search", submittedQuery: r.q, color: r.color ?? null };
@@ -173,7 +174,7 @@ function isGated(r: Route, s: AppState): boolean {
 function titleOf(r: Route): string {
   const page: Partial<Record<Route["name"], string>> = {
     pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", curation: "Curadoria",
-    account: "Conta", privacy: "Política de privacidade", notfound: "Página não encontrada",
+    account: "Conta", privacy: "Política de privacidade", terms: "Termos de uso", notfound: "Página não encontrada",
   };
   const t =
     r.name === "product" ? PRODUCT_BY_ID[r.id].name

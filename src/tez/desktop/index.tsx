@@ -14,6 +14,7 @@ import { CartelaView } from "./CartelaView";
 import { Account } from "./Account";
 import { Gate, SeasonSaveError } from "../AccountParts";
 import { Privacy } from "../Privacy";
+import { Terms } from "../Terms";
 import { NotFound } from "../Notice";
 
 export function Desktop(tez: Tez) {
@@ -49,6 +50,14 @@ export function Desktop(tez: Tez) {
     return (
       <div style={root}>
         <Privacy T={T} fd={fd} />
+      </div>
+    );
+  }
+
+  if (st.screen === "terms") {
+    return (
+      <div style={root}>
+        <Terms T={T} fd={fd} />
       </div>
     );
   }
