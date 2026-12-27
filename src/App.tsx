@@ -19,6 +19,7 @@ import { PickSeason } from "./tez/PickSeason";
 import { EntryFan } from "./tez/EntryFan";
 import { Opening } from "./tez/Opening";
 import { SearchBox } from "./tez/SearchBox";
+import { ColorFilter } from "./tez/ColorFilter";
 import { daily } from "./tez/daily";
 import { ProductCard } from "./tez/ProductCard";
 import { LineTones, TryOn } from "./tez/BuyingGuide";
@@ -30,7 +31,7 @@ import { Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edi
 import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
-import { byScore, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
+import { byScore, ofColor, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
 import { Privacy } from "./tez/Privacy";
 import { NoResults, NotFound } from "./tez/Notice";
 import { AccountExit, EntryIntro, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
@@ -230,8 +231,8 @@ function Home({ st, T, fd, fm, ct, actions }: any) {
 // ── Search ──────────────────────────────────────────────────────────────────────
 function Search({ st, T, fd, fm, ct, actions }: any) {
   const noSeason = !st.season;
-  const results = byScore(searchProducts(st.submittedQuery), st.season);
-  const only = results.length === 1 ? results[0] : null;
+  const results = byScore(st.color ? ofColor(st.color) : searchProducts(st.submittedQuery), st.season);
+  const only = !st.color && results.length === 1 ? results[0] : null;
   const similars = only ? similarTo(only, 2) : [];
   const browse = suggestions(st.season, 2);
   return (
@@ -248,12 +249,13 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
       )}
 
       <div style={{ marginTop: 18 }}><SearchBox T={T} compact value={st.searchQuery} onChange={actions.onQuery} onSearch={() => actions.doSearch()} /></div>
+      <ColorFilter active={st.color} T={T} />
 
       {st.submittedQuery && !results.length && <div style={{ marginTop: 22 }}><NoResults query={st.submittedQuery} T={T} fd={fd} /></div>}
       {results.length > 0 && (
         <div style={{ marginTop: 22 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 9, marginBottom: 10 }}>
-            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, whiteSpace: "nowrap" }}>{only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · TOQUE PARA ANÁLISE</span>
+            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · TOQUE PARA ANÁLISE</span>
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
           <div style={{ display: "grid", gridTemplateColumns: only ? "1fr" : "1fr 1fr", gap: 10 }}>

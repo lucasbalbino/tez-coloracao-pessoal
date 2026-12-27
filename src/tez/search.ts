@@ -17,6 +17,25 @@ export function searchProducts(query: string): Product[] {
   });
 }
 
+/**
+ * Os grupos de "Explorar por cor", pelo campo `color` do catálogo, nunca pelo
+ * nome comercial. Uma cor nova precisa entrar em um deles (ver tez.test.ts).
+ */
+export const COLOR_GROUPS = {
+  nudes: ["nude", "nude rosado", "rosa nude", "nude terracota", "nude pêssego"],
+  rosados: ["malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
+  corais: ["coral", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego"],
+  marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe"],
+  vermelhos: ["vermelho", "vermelho rosado", "vermelho queimado", "vermelho alaranjado", "vermelho cereja", "vermelho escuro"],
+  vinhos: ["vinho", "ameixa", "roxo amora"],
+};
+export type ColorGroup = keyof typeof COLOR_GROUPS;
+
+export const isColorGroup = (s: string): s is ColorGroup => Object.hasOwn(COLOR_GROUPS, s);
+
+/** Os produtos de um grupo de cor, na ordem do catálogo. */
+export const ofColor = (g: ColorGroup) => PRODUCTS.filter((p) => COLOR_GROUPS[g].includes(p.color));
+
 /** Os que mais combinam com a cartela primeiro; sem cartela, ordem do catálogo. */
 export function byScore(list: Product[], season: string | null): Product[] {
   return season ? [...list].sort((a, b) => scoreOf(b, season) - scoreOf(a, season)) : list;

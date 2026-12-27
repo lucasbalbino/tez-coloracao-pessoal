@@ -4,7 +4,7 @@
 import { useEffect, useLayoutEffect, useState } from "react";
 import { PRODUCT_BY_ID, PRODUCTS } from "./catalog";
 import { preloadPhoto } from "./ProductPhoto";
-import { byScore } from "./search";
+import { byScore, type ColorGroup } from "./search";
 import { SEASON_BY_KEY, FONT_MONO } from "./data";
 import { POSTS } from "./posts";
 import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "./logic";
@@ -27,6 +27,8 @@ export interface AppState {
   searchQuery: string;
   /** Busca feita (está na URL); vazia quando ainda não houve busca. */
   submittedQuery: string;
+  /** Grupo de "Explorar por cor" escolhido (está na URL). */
+  color: ColorGroup | null;
   openPost: string | null;
   openProduct: string | null;
   stationMore: boolean;
@@ -64,6 +66,7 @@ export const INITIAL: AppState = {
   tab: "home",
   searchQuery: "",
   submittedQuery: "",
+  color: null,
   openPost: null,
   openProduct: null,
   stationMore: false,
@@ -142,7 +145,7 @@ function viewOf(r: Route): Partial<AppState> {
     case "privacy": return { screen: "privacy" };
     case "home": return { screen: "app", tab: "home" };
     case "cartela": return { screen: "app", tab: "home", openCartela: true };
-    case "search": return { screen: "app", tab: "search", submittedQuery: r.q };
+    case "search": return { screen: "app", tab: "search", submittedQuery: r.q, color: r.color ?? null };
     case "product": return { screen: "app", tab: "search", openProduct: r.id };
     case "curation": return { screen: "app", tab: "curation" };
     case "post": return { screen: "app", tab: "curation", openPost: r.id };

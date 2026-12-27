@@ -9,7 +9,7 @@ import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE }
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { editionProducts, homePicks, lineTonesFor, ofLine, searchProducts, similarTo } from "./search";
+import { COLOR_GROUPS, editionProducts, homePicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { parseSaved } from "./storage";
@@ -225,4 +225,22 @@ test("são 20 dicas diferentes, e o sorteio passa por todas sem repetir a anteri
   const draws = Array.from({ length: 1000 }, drawTip);
   assert.deepEqual(new Set(draws), new Set(LIP_TIPS));
   draws.forEach((t, i) => assert.ok(i === 0 || t !== draws[i - 1]));
+});
+
+const GROUPS = Object.keys(COLOR_GROUPS) as ColorGroup[];
+
+test("todo produto está em exatamente um grupo de cor, e nenhum grupo fica vazio", () => {
+  for (const p of PRODUCTS) {
+    const groups = GROUPS.filter((g) => COLOR_GROUPS[g].includes(p.color));
+    assert.equal(groups.length, 1, `${p.name} (${p.color}): ${groups.join(", ") || "sem grupo"}`);
+  }
+  for (const g of GROUPS) assert.ok(ofColor(g).length, g);
+});
+
+test("a cor escolhida fica no endereço; valor inválido é ignorado e o texto tem prioridade", () => {
+  assert.deepEqual(parseRoute("/busca?cor=rosados"), { name: "search", q: "", color: "rosados" });
+  for (const g of GROUPS) assert.deepEqual(parseRoute(PATHS.color(g)), { name: "search", q: "", color: g });
+  for (const bad of ["azuis", "", "toString", "Rosados"]) assert.deepEqual(parseRoute(`/busca?cor=${bad}`), { name: "search", q: "" }, bad);
+  assert.deepEqual(parseRoute("/busca?cor=rosados&q=coral"), { name: "search", q: "coral" });
+  assert.deepEqual(parseRoute("/busca?cor=rosados&q=%20"), { name: "search", q: "", color: "rosados" });
 });
