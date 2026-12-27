@@ -1,27 +1,27 @@
 // Tez desktop - peças de layout repetidas nas telas largas.
 // Portado de "Tez Desktop.dc.html": a coluna de conteúdo tem largura máxima de
-// 1240px, os grids de produto são de 4 (ou 3) colunas e as telas de entrada
+// 1240px, os grids de produto têm até 4 colunas (cardGrid, em space.ts) e as telas de entrada
 // usam o painel escuro à esquerda com a marca.
 import React from "react";
 import { FONT_MONO } from "../data";
 import type { Theme } from "../logic";
 import { QuietButton } from "../ds";
+import { afterLabel } from "../space";
+
+const MAX = 1240;
+const SIDE = "clamp(28px, 4vw, 48px)";
+/** A barra vai de ponta a ponta, mas começa e termina onde o conteúdo começa e termina. */
+export const NAV_SIDE = `max(${SIDE}, calc((100% - ${MAX}px) / 2 + 48px))`;
 
 export const CONTENT_WRAP: React.CSSProperties = {
-  maxWidth: 1240,
+  maxWidth: MAX,
   margin: "0 auto",
   width: "100%",
-  padding: "clamp(34px, 4vw, 46px) clamp(28px, 4vw, 48px) 80px",
+  padding: `clamp(40px, 4.8vw, 60px) ${SIDE} 112px`,
 };
 
 export const NAV_HEIGHT = 64;
 export const STICKY_TOP = 88;
-
-export const gridProducts = (cols: 3 | 4): React.CSSProperties => ({
-  display: "grid",
-  gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`,
-  gap: "clamp(12px, 1.5vw, 18px)",
-});
 
 export const stripe = (line: string, gap = 10) =>
   `repeating-linear-gradient(135deg, ${line} 0 1px, transparent 1px ${gap}px)`;
@@ -78,7 +78,7 @@ export function Display({
 /** Pílulas de metadado da cartela (temperatura · valor · intensidade). */
 export function Pills({ items, T }: { items: string[]; T: Theme }) {
   return (
-    <div style={{ display: "flex", flexWrap: "wrap", gap: 7 }}>
+    <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
       {items.map((p) => (
         <span
           key={p}
@@ -102,7 +102,7 @@ export function Pills({ items, T }: { items: string[]; T: Theme }) {
 /** Rótulo seguido de um filete que ocupa o resto da linha. */
 export function RuleLabel({ children, T }: { children: React.ReactNode; T: Theme }) {
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 16 }}>
+    <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: afterLabel(true) }}>
       <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.muted, whiteSpace: "nowrap" }}>
         {children}
       </span>

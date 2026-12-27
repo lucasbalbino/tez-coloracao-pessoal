@@ -4,12 +4,14 @@ import React from "react";
 import { FONT_MONO } from "../data";
 import { scoreOf, type CardTheme, type Theme } from "../logic";
 import { ProductCard } from "../ProductCard";
+import { ProductRow } from "../ProductRow";
 import { SearchBox } from "../SearchBox";
 import { ColorFilter } from "../ColorFilter";
 import { byScore, ofColor, searchProducts, similarTo, suggestions } from "../search";
 import { NoResults } from "../Notice";
+import { afterLabel, section, cardGrid } from "../space";
 import type { AppState } from "../useTez";
-import { CONTENT_WRAP, Display, Eyebrow, RuleLabel, gridProducts } from "./parts";
+import { CONTENT_WRAP, Display, Eyebrow, RuleLabel } from "./parts";
 
 export function Search({
   st,
@@ -33,17 +35,15 @@ export function Search({
   const results = byScore(st.color ? ofColor(st.color) : searchProducts(st.submittedQuery), st.season);
   const only = !st.color && results.length === 1 ? results[0] : null;
   const locked = !st.season;
-  const similars = only ? similarTo(only, 4) : [];
-  const browse = suggestions(st.season, 4);
 
   return (
     <div style={CONTENT_WRAP}>
       <div style={{ maxWidth: 760 }}>
         <Eyebrow color={T.muted}>BUSCA DE PRODUTOS</Eyebrow>
-        <Display font={fd} size={76} style={{ lineHeight: 0.92, marginTop: 10 }}>
+        <Display font={fd} size={76} style={{ lineHeight: 0.96, marginTop: 16 }}>
           combina comigo?
         </Display>
-        <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 14, maxWidth: "52ch", textWrap: "pretty" }}>
+        <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 22, maxWidth: "52ch", textWrap: "pretty" }}>
           Digite a marca, a linha ou o produto - o score com a sua paleta aparece na
           hora.
         </div>
@@ -52,9 +52,9 @@ export function Search({
           <div
             onClick={onGoToPick}
             style={{
-              marginTop: 18,
+              marginTop: 28,
               border: `1px solid ${T.line}`,
-              padding: "15px 18px",
+              padding: "20px 22px",
               cursor: "pointer",
               display: "flex",
               alignItems: "center",
@@ -71,20 +71,20 @@ export function Search({
           </div>
         )}
 
-        <div style={{ marginTop: 22 }}><SearchBox T={T} compact={false} value={st.searchQuery} onChange={onQuery} onSearch={onSearch} /></div>
+        <div style={{ marginTop: 32 }}><SearchBox T={T} compact={false} value={st.searchQuery} onChange={onQuery} onSearch={onSearch} /></div>
         <ColorFilter active={st.color} T={T} />
       </div>
 
       {st.submittedQuery && !results.length && (
-        <div style={{ marginTop: 28, maxWidth: 760 }}>
+        <div style={{ marginTop: 40, maxWidth: 760 }}>
           <NoResults query={st.submittedQuery} T={T} fd={fd} />
         </div>
       )}
 
       {results.length > 0 ? (
-        <div style={{ marginTop: 44 }}>
+        <div style={{ marginTop: 64 }}>
           <RuleLabel T={T}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · CLIQUE PARA A ANÁLISE</RuleLabel>
-          <div style={gridProducts(4)}>
+          <div style={cardGrid(4, true)}>
             {results.map((p) => (
               <ProductCard
                 key={p.id}
@@ -97,26 +97,17 @@ export function Search({
             ))}
           </div>
           {only && (
-            <Eyebrow color={T.muted} track=".14em" style={{ margin: "36px 0 14px" }}>
-              CORES PARECIDAS
-            </Eyebrow>
+            <>
+              <Eyebrow color={T.muted} track=".14em" style={{ margin: `${section(true)}px 0 ${afterLabel(true)}px` }}>
+                CORES PARECIDAS
+              </Eyebrow>
+              <ProductRow pick={(n) => similarTo(only, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
+            </>
           )}
-          <div style={gridProducts(4)}>
-            {similars.map((p) => (
-              <ProductCard
-                key={p.id}
-                product={p}
-                score={scoreOf(p, st.season)}
-                locked={locked}
-                theme={ct}
-                onOpen={() => onOpenProduct(p.id)}
-              />
-            ))}
-          </div>
         </div>
       ) : (
-        <div style={{ marginTop: 48, paddingTop: 24, borderTop: `1px solid ${T.line}` }}>
-          <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 16 }}>
+        <div style={{ marginTop: 56, paddingTop: 48, borderTop: `1px solid ${T.line}` }}>
+          <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 24 }}>
             <Eyebrow color={T.muted} track=".14em">
               ENQUANTO ISSO
             </Eyebrow>
@@ -124,18 +115,7 @@ export function Search({
               · algumas sugestões {locked ? "do catálogo" : "para a sua estação"}
             </span>
           </div>
-          <div style={gridProducts(4)}>
-            {browse.map((p) => (
-              <ProductCard
-                key={p.id}
-                product={p}
-                score={scoreOf(p, st.season)}
-                locked={locked}
-                theme={ct}
-                onOpen={() => onOpenProduct(p.id)}
-              />
-            ))}
-          </div>
+          <ProductRow pick={(n) => suggestions(st.season, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
         </div>
       )}
     </div>

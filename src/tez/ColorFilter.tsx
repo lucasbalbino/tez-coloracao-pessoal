@@ -8,9 +8,9 @@ import { COLOR_GROUPS, type ColorGroup } from "./search";
 
 export function ColorFilter({ active, T }: { active: ColorGroup | null; T: Theme }) {
   return (
-    <section style={{ marginTop: 22 }}>
-      <h2 id="explorar-por-cor" style={{ fontFamily: FONT_MONO, fontWeight: "inherit", fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: "0 0 10px" }}>EXPLORAR POR COR</h2>
-      <div role="group" aria-labelledby="explorar-por-cor" style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+    <section style={{ marginTop: 36 }}>
+      <h2 id="explorar-por-cor" style={{ fontFamily: FONT_MONO, fontWeight: "inherit", fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: "0 0 14px" }}>EXPLORAR POR COR</h2>
+      <div role="group" aria-labelledby="explorar-por-cor" style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
         {(Object.keys(COLOR_GROUPS) as ColorGroup[]).map((g) => {
           const on = g === active;
           return (

@@ -76,7 +76,7 @@ export function Account({
       <EditAccount st={st} T={T} fd={fd} onChange={onChangeEdit} onCancel={onCancelEdit} onSave={onSaveEdit} />
     )}
     <div style={CONTENT_WRAP}>
-      <div style={{ display: "flex", alignItems: "center", gap: 20, paddingBottom: 24, borderBottom: `1px solid ${T.line}` }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 24, paddingBottom: 40, borderBottom: `1px solid ${T.line}` }}>
         <div
           style={{
             width: 84,
@@ -95,32 +95,32 @@ export function Account({
           <Eyebrow color={T.muted}>
             SUA CONTA
           </Eyebrow>
-          <Display font={fd} size={38} style={{ marginTop: 6, letterSpacing: "-.01em" }}>
+          <Display font={fd} size={38} style={{ marginTop: 10, letterSpacing: "-.01em" }}>
             {profile.name || "olá!"}
           </Display>
-          <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 5 }}>{profile.email}</div>
+          <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 9 }}>{profile.email}</div>
         </div>
       </div>
 
-      <div style={{ marginTop: 34, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "clamp(28px, 4vw, 52px)", alignItems: "start" }}>
+      <div style={{ marginTop: 48, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "clamp(32px, 5vw, 72px)", alignItems: "start" }}>
         <div>
           <div
             onClick={onCartelaTap}
-            style={{ border: `1px solid ${T.line}`, padding: 18, display: "flex", alignItems: "center", gap: 14, cursor: "pointer" }}
+            style={{ border: `1px solid ${T.line}`, padding: "22px 24px", display: "flex", alignItems: "center", gap: 14, cursor: "pointer" }}
           >
             {st.season && <SeasonIconEl seasonKey={st.season} px={16} color={T.seasonInk} />}
             <div style={{ flex: 1, minWidth: 0 }}>
               <Eyebrow color={T.muted} track=".14em">
                 SUA CARTELA
               </Eyebrow>
-              <div style={{ fontFamily: fd, fontSize: 23, lineHeight: 1.05, color: T.seasonInkText, marginTop: 4, textWrap: "pretty" }}>
+              <div style={{ fontFamily: fd, fontSize: 23, lineHeight: 1.05, color: T.seasonInkText, marginTop: 8, textWrap: "pretty" }}>
                 {st.season ? seasonLabel : "escolher cartela"}
               </div>
             </div>
             <span style={{ fontFamily: FONT_MONO, fontSize: 16, color: T.accent }}>›</span>
           </div>
 
-          <div style={{ marginTop: 30 }}>
+          <div style={{ marginTop: 48 }}>
             <Eyebrow color={T.muted}>
               DADOS PESSOAIS
             </Eyebrow>
@@ -143,9 +143,9 @@ export function Account({
                 <QuietButton onClick={onDismissSaved} aria-label="Fechar aviso" style={{ minWidth: 44, margin: "-14px -14px -14px 0", fontSize: 18 }}>×</QuietButton>
               </div>
             )}
-            <div style={{ marginTop: 8, borderTop: `1px solid ${T.line}` }}>
+            <div style={{ marginTop: 16, borderTop: `1px solid ${T.line}` }}>
               {rows.map((r) => (
-                <div key={r.k} style={{ display: "flex", alignItems: "baseline", gap: 16, padding: "15px 0", borderBottom: `1px solid ${T.line}` }}>
+                <div key={r.k} style={{ display: "flex", alignItems: "baseline", gap: 16, padding: "19px 0", borderBottom: `1px solid ${T.line}` }}>
                   <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 96, flexShrink: 0 }}>
                     {r.k}
                   </span>
@@ -156,7 +156,7 @@ export function Account({
               ))}
             </div>
             <div style={{ marginTop: 12 }}>
-              <Button variant="text" onClick={onOpenEdit}>editar dados →</Button>
+              <Button variant="text" onClick={onOpenEdit} style={{ marginLeft: -10 }}>editar dados →</Button>
             </div>
           </div>
         </div>
@@ -200,7 +200,7 @@ export function Account({
             <div style={{ marginTop: FEATURES.support ? 26 : 0 }}>
               <AccountExit st={st} T={T} actions={actions} />
             </div>
-            <Eyebrow color={T.faint} track=".14em" style={{ marginTop: 20 }}>
+            <Eyebrow color={T.faint} track=".14em" style={{ marginTop: 32 }}>
               TEZ · COLORAÇÃO PESSOAL
             </Eyebrow>
           </div>

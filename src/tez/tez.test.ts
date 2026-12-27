@@ -9,7 +9,7 @@ import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE }
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { COLOR_GROUPS, editionProducts, homePicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
+import { COLOR_GROUPS, editionProducts, homePicks, suggestions, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { parseSaved } from "./storage";
@@ -172,12 +172,16 @@ test("o Início sorteia entre os mais compatíveis e guarda o sorteio", () => {
     const scores = list.map((p) => scoreOf(p, key));
     assert.ok(scores.every((s) => s >= GREAT), key);
     assert.deepEqual(scores, [...scores].sort((a, b) => b - a), key);
-    assert.equal(homePicks(key, 4), list);
+    assert.deepEqual(homePicks(key, 4), list);
+    // A grade de três colunas pede seis: os quatro que já saíram continuam lá.
+    const six = homePicks(key, 6);
+    assert.equal(new Set(six.map((p) => p.id)).size, 6, key);
+    assert.ok(list.every((p) => six.includes(p)), key);
   }
   assert.equal(new Set(homePicks(null, 4).map((p) => p.id)).size, 4);
-  // Nove sorteios: sair sempre o mesmo primeiro é quase impossível.
-  const draws = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => homePicks("out-pur", n)[0].id);
-  assert.ok(new Set(draws).size > 1);
+  // Doze sorteios: saírem sempre os quatro melhores é quase impossível.
+  const ids = (list: { id: string }[]) => list.map((p) => p.id).join();
+  assert.ok(SEASONS.some(({ key }) => ids(homePicks(key, 4)) !== ids(suggestions(key, 4))));
 });
 
 test("a foto do Google só entra por https e no tamanho do site", () => {
