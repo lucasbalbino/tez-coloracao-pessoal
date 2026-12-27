@@ -30,11 +30,13 @@ test("rotas desconhecidas viram notfound", () => {
     assert.equal(parseRoute(u).name, "notfound", u);
   assert.equal(parseRoute("/busca/").name, "search");
   assert.equal(parseRoute(PATHS.privacy).name, "privacy");
+  assert.equal(parseRoute("/termos").name, "terms");
+  assert.equal(PATHS.terms, "/termos");
   assert.deepEqual(parseRoute(PATHS.search("rosa & frio")), { name: "search", q: "rosa & frio" });
 });
 
-test("só a entrada e a política abrem sem conta", () => {
-  for (const u of [PATHS.welcome, "/entrar", PATHS.privacy]) assert.equal(needsAccount(parseRoute(u)), false, u);
+test("só a entrada e as páginas legais abrem sem conta", () => {
+  for (const u of [PATHS.welcome, "/entrar", PATHS.privacy, PATHS.terms]) assert.equal(needsAccount(parseRoute(u)), false, u);
   for (const u of [PATHS.home, PATHS.pick, PATHS.cartela, PATHS.search("batom"), PATHS.curation, PATHS.account, PATHS.product(PRODUCTS[0].id), PATHS.post(POSTS[0].id)])
     assert.equal(needsAccount(parseRoute(u)), true, u);
 });

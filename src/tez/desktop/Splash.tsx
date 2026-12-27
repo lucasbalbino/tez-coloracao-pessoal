@@ -4,6 +4,7 @@ import React from "react";
 import type { Theme } from "../logic";
 import { EntryIntro, LoginForm } from "../AccountParts";
 import { EntryFan } from "../EntryFan";
+import { Copyright } from "../LegalPage";
 import type { AppState, TezActions } from "../useTez";
 import { useWide } from "./wide";
 
@@ -15,6 +16,7 @@ export function Welcome({ st, T, actions }: { st: AppState; T: Theme; actions: T
       <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", padding: wide ? "64px 72px" : "48px 96px 56px" }}>
         <EntryIntro T={T} size={wide ? 56 : 52} />
         <LoginForm st={st} T={T} actions={actions} />
+        <Copyright T={T} style={{ marginTop: 26 }} />
       </div>
     </div>
   );

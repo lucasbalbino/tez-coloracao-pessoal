@@ -6,7 +6,7 @@ import { PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
 import { isColorGroup, normalize, type ColorGroup } from "./search";
 
 export type Route =
-  | { name: "welcome" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "notfound" }
+  | { name: "welcome" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "terms" | "notfound" }
   /** Texto ou cor, nunca os dois. */
   | { name: "search"; q: string; color?: ColorGroup }
   | { name: "product" | "post"; id: string };
@@ -27,6 +27,7 @@ const STATIC = {
   "/curadoria": "curation",
   "/conta": "account",
   "/privacidade": "privacy",
+  "/termos": "terms",
 } as const;
 
 export const PATHS = {
@@ -37,6 +38,7 @@ export const PATHS = {
   curation: "/curadoria",
   account: "/conta",
   privacy: "/privacidade",
+  terms: "/termos",
   search: (q = "") => (q.trim() ? `/busca?q=${encodeURIComponent(q.trim())}` : "/busca"),
   color: (g: ColorGroup) => `/busca?cor=${g}`,
   product: (id: string) => `/produto/${productSlug(PRODUCT_BY_ID[id])}`,
@@ -67,8 +69,8 @@ export function parseRoute(url: string): Route {
   return { name: "notfound" };
 }
 
-/** Só a entrada, que tem o login, e a política abrem sem conta. */
-const OPEN: Route["name"][] = ["welcome", "privacy", "notfound"];
+/** Só a entrada, que tem o login, e as páginas legais abrem sem conta. */
+const OPEN: Route["name"][] = ["welcome", "privacy", "terms", "notfound"];
 export const needsAccount = (r: Route) => !OPEN.includes(r.name);
 
 // ── histórico ──────────────────────────────────────────────────────────────────

@@ -35,7 +35,9 @@ import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
 import { byScore, ofColor, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
+import { Copyright } from "./tez/LegalPage";
 import { Privacy } from "./tez/Privacy";
+import { Terms } from "./tez/Terms";
 import { NoResults, NotFound } from "./tez/Notice";
 import { AccountExit, EntryIntro, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
 import { useTez, profileOf, editErrors, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
@@ -83,6 +85,7 @@ function Site(tez: Tez) {
         {st.screen === "notfound" && <NotFound T={T} fd={fd} />}
         {st.screen === "gate" && <Gate st={st} T={T} />}
         {st.screen === "privacy" && <Privacy T={T} fd={fd} />}
+        {st.screen === "terms" && <Terms T={T} fd={fd} />}
         {st.screen === "app" && (
           <AppScreen
             st={st}
@@ -109,6 +112,7 @@ function Welcome({ st, T, actions }: any) {
       <div style={{ padding: "30px 20px 26px" }}>
         <EntryIntro T={T} size={38} />
         <LoginForm st={st} T={T} actions={actions} />
+        <Copyright T={T} style={{ marginTop: 26 }} />
       </div>
     </div>
   );
@@ -572,7 +576,7 @@ function Account({ st, T, fd, fm, seasonLabel, actions, headerIcon }: any) {
         <div style={{ marginTop: 22, display: "flex", justifyContent: "center" }}>
           <AccountExit st={st} T={T} actions={actions} />
         </div>
-        <div style={{ textAlign: "center", marginTop: 36, fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.faint }}>TEZ · COLORAÇÃO PESSOAL</div>
+        <Copyright T={T} style={{ marginTop: 36 }} />
       </div>
     </div>
   );
