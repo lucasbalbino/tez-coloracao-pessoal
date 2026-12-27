@@ -66,15 +66,18 @@ export function LogoIntro({ width = 320, invert, season, style }: Props & { widt
   );
 }
 
-/** Carregamento: o leque abre num estalo e fecha devagar, em ciclo. Com `label` vazio é só decorativo. */
-export function LogoLoader({ size = 64, invert, season, label = "carregando", style }: Props & { size?: number | string; label?: string }) {
+/**
+ * Carregamento: o leque abre num estalo e fecha devagar, em ciclo. Com `label` vazio é só decorativo.
+ * Com `held` não há ciclo: a variável CSS `--open`, de 0 a 1, diz o quanto ele está aberto.
+ */
+export function LogoLoader({ size = 64, invert, season, held, label = "carregando", style }: Props & { size?: number | string; held?: boolean; label?: string }) {
   const fan = fanOf(season);
   const a11y = label ? { role: "status", "aria-label": label } : { "aria-hidden": true };
   return (
     <span {...a11y} style={{ display: "inline-block", flex: "none", lineHeight: 0, width: size, ...style }}>
       <svg aria-hidden="true" viewBox="-150 -830 980 980" width="100%" style={{ display: "block", aspectRatio: "1" }}>
-        {BACK_TO_FRONT.map((i) => <path key={i} className={`tl-b${i}`} fill={fan[i]} d={SYMBOL_FAN[i]} />)}
-        <circle className="tl-dot" r="120" fill={invert ? LIGHT : INK} />
+        {BACK_TO_FRONT.map((i) => <path key={i} className={held ? undefined : `tl-b${i}`} fill={fan[i]} d={SYMBOL_FAN[i]} style={held ? { transform: `rotate(calc((var(--open, 1) - 1) * ${25.5 * i}deg))` } : undefined} />)}
+        <circle className={held ? undefined : "tl-dot"} r="120" fill={invert ? LIGHT : INK} />
       </svg>
     </span>
   );

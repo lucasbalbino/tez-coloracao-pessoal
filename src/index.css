@@ -111,6 +111,11 @@ body {
   54% { transform: rotate(calc(var(--shut) * 0.03)); }
   62%, 100% { transform: none; }
 }
+/* Puxar para recarregar: o vão que se abre acima do conteúdo (PullToRefresh.tsx). */
+.tez-pull { position: fixed; left: 0; right: 0; height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.tez-pull > * { opacity: var(--open, 0); transform: scale(calc(0.6 + 0.4 * var(--open, 0))); }
+/* O ciclo começa com o leque já aberto, como o dedo o deixou. */
+.tez-pull-go [class^="tl-"] { animation-delay: -0.4s; }
 /* Leque da entrada: abre lâmina por lâmina e segue numa onda lenta. */
 .tez-fan-open { animation: tezFanOpen 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 45ms) backwards; }
 .tez-fan-wave { animation: tezFanWave 7s ease-in-out calc(1.9s + var(--i) * 260ms) infinite; }
