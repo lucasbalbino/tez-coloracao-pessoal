@@ -197,7 +197,7 @@ export function ProductDetail({
             </div>
           )}
 
-          <TryOn T={T} />
+          <TryOn key={`tip-${p.id}`} T={T} />
           <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
         </div>
       </div>

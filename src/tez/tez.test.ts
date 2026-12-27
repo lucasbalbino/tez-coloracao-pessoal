@@ -10,6 +10,7 @@ import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
 import { editionProducts, homePicks, lineTonesFor, ofLine, searchProducts, similarTo } from "./search";
+import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { parseSaved } from "./storage";
 
@@ -214,4 +215,14 @@ test("os outros tons da linha combinam com a cartela, do melhor ao pior, sem o p
     }
   }
   assert.ok(shown > 0);
+});
+
+test("são 20 dicas diferentes, e o sorteio passa por todas sem repetir a anterior", () => {
+  assert.equal(LIP_TIPS.length, 20);
+  assert.equal(new Set(LIP_TIPS).size, 20);
+  for (const t of LIP_TIPS) assert.ok(!/[—–]/.test(t), t);
+  // Mil sorteios: faltar uma das 20 é praticamente impossível.
+  const draws = Array.from({ length: 1000 }, drawTip);
+  assert.deepEqual(new Set(draws), new Set(LIP_TIPS));
+  draws.forEach((t, i) => assert.ok(i === 0 || t !== draws[i - 1]));
 });

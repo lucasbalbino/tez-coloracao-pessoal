@@ -406,7 +406,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           </div>
         )}
 
-        <TryOn T={T} />
+        <TryOn key={`tip-${p.id}`} T={T} />
         <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
         <LineTones product={p} season={st.season} T={T} ct={ct} onOpenProduct={actions.openProductFn} />
 

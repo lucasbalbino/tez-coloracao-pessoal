@@ -1,13 +1,12 @@
 // Tez - a página do produto como ajuda na hora da compra: como testar e
 // o que mais serve na linha. Comum ao celular e ao desktop (`wide`).
-import React from "react";
+import React, { useState } from "react";
 import type { Product } from "./catalog";
 import { FONT_MONO } from "./data";
 import { scoreOf, type CardTheme, type Theme } from "./logic";
 import { ProductCard } from "./ProductCard";
 import { lineTonesFor } from "./search";
-
-const text: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, textWrap: "pretty" };
+import { drawTip } from "./tips";
 
 function Block({ title, T, wide = false, children }: { title: string; T: Theme; wide?: boolean; children: React.ReactNode }) {
   return (
@@ -18,11 +17,13 @@ function Block({ title, T, wide = false, children }: { title: string; T: Theme; 
   );
 }
 
+/** Uma dica sorteada (tips.ts). Use com key do produto, para mudar a cada um. */
 export function TryOn({ T }: { T: Theme }) {
+  const [tip] = useState(drawTip);
   return (
     <Block title="NA HORA DE TESTAR" T={T}>
-      <p style={{ ...text, color: T.ink, margin: 0, border: `1px solid ${T.line}`, padding: 16 }}>
-        Escolha dois ou três tons próximos. Passe uma camada fina, espere secar e olhe perto de uma janela. Fique com o que ilumina o rosto antes de chamar atenção para a boca.
+      <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, textWrap: "pretty", color: T.ink, margin: 0, border: `1px solid ${T.line}`, padding: 16 }}>
+        {tip}
       </p>
     </Block>
   );
