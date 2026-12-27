@@ -16,7 +16,7 @@ export function SearchBox({ T, compact, value, onChange, onSearch }: {
 }) {
   return (
     <form role="search" onSubmit={(e) => { e.preventDefault(); onSearch(); }} style={{ maxWidth: compact ? undefined : 760 }}>
-      <div style={{ display: "flex", flexDirection: compact ? "column" : "row", gap: compact ? 10 : 14 }}>
+      <div style={{ display: "flex", flexDirection: compact ? "column" : "row", gap: compact ? 12 : 14 }}>
         <input
           value={value}
           onChange={onChange}
@@ -27,7 +27,7 @@ export function SearchBox({ T, compact, value, onChange, onSearch }: {
         />
         <Button type="submit" variant="emphasis" full={compact}>buscar</Button>
       </div>
-      <div style={{ display: "flex", gap: 10, marginTop: compact ? 10 : 14 }}>
+      <div style={{ display: "flex", gap: 12, marginTop: compact ? 12 : 16 }}>
         {OPTIONS.map((o) => (
           <button
             key={o.label}
@@ -35,8 +35,8 @@ export function SearchBox({ T, compact, value, onChange, onSearch }: {
             disabled={!o.on}
             style={{
               flex: compact ? 1 : "none", minWidth: 0, display: "flex", flexDirection: compact ? "column" : "row", alignItems: "center", justifyContent: "center",
-              gap: compact ? 5 : 10, minHeight: compact ? 84 : 50, padding: compact ? "10px 6px" : "0 22px", border: `1px ${o.on ? "solid" : "dashed"} ${o.on ? T.accent : T.field}`,
-              borderRadius: compact ? 20 : 30, background: T.bg, color: o.on ? T.ink : T.muted, fontFamily: "inherit", fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", whiteSpace: "nowrap",
+              gap: compact ? 5 : 10, minHeight: compact ? 84 : 50, padding: compact ? "10px 2px" : "0 22px", border: `1px ${o.on ? "solid" : "dashed"} ${o.on ? T.accent : T.field}`,
+              borderRadius: compact ? 20 : 30, background: T.bg, color: o.on ? T.ink : T.muted, fontFamily: "inherit", fontSize: 13, letterSpacing: compact ? ".02em" : ".08em", textTransform: "uppercase", whiteSpace: "nowrap",
               cursor: o.on ? "pointer" : "default",
             }}
           >

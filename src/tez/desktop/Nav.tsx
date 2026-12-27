@@ -9,7 +9,7 @@ import { Logo } from "../ds";
 import { SeasonIconEl } from "../icons";
 import type { Tab } from "../useTez";
 import { linkTo, PATHS } from "../route";
-import { NAV_HEIGHT, Eyebrow } from "./parts";
+import { NAV_HEIGHT, NAV_SIDE, Eyebrow } from "./parts";
 
 const TABS: { tab: Tab; label: string; to: string }[] = [
   { tab: "home", label: "início", to: PATHS.home },
@@ -44,7 +44,7 @@ export function Nav({
       style={{
         display: "flex",
         alignItems: "center",
-        padding: "0 48px",
+        padding: `0 ${NAV_SIDE}`,
         height: NAV_HEIGHT,
         borderBottom: `1px solid ${T.line}`,
         position: "sticky",
@@ -57,7 +57,7 @@ export function Nav({
         <Logo size={44} season={logoSeason} />
       </div>
 
-      <div style={{ display: "flex", alignItems: "stretch", gap: 34, marginLeft: 40 }}>
+      <div style={{ display: "flex", alignItems: "stretch", gap: "clamp(28px, 3vw, 40px)", marginLeft: "clamp(32px, 4vw, 56px)" }}>
         {TABS.map((t) => {
           const active = tab === t.tab;
           return (

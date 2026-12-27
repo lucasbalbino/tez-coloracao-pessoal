@@ -99,7 +99,7 @@ export function ProductCard({
           }}
         />
       </div>
-      <div style={{ padding: "11px 12px 13px", display: "flex", flexDirection: "column", gap: 6 }}>
+      <div style={{ flex: 1, padding: "16px 14px", display: "flex", flexDirection: "column", gap: 9 }}>
         <div style={{ fontFamily: mono, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: muted, lineHeight: 1.2 }}>
           {product.brand} · {product.line}
         </div>
@@ -108,7 +108,7 @@ export function ProductCard({
         </div>
         {!locked && (
           <>
-            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "4px 6px", marginTop: 2 }}>
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "6px 6px", marginTop: 4 }}>
               <span style={{ fontFamily: fontDisplay, fontSize: 30, lineHeight: 0.9, color: accentText, fontWeight: 600, letterSpacing: "-.02em" }}>
                 {score}
               </span>
@@ -117,13 +117,13 @@ export function ProductCard({
                 {verdict}
               </span>
             </div>
-            <div style={{ height: 3, background: line, width: "100%", marginTop: 2 }}>
+            <div style={{ height: 3, background: line, width: "100%", margin: "2px 0 7px" }}>
               <div style={{ height: "100%", width: score + "%", background: accent }} />
             </div>
           </>
         )}
         {locked && (
-          <div style={{ fontFamily: fontDisplay, fontSize: 18, lineHeight: 1.1, color: accentText, marginTop: 2, textWrap: "pretty" }}>
+          <div style={{ fontFamily: fontDisplay, fontSize: 18, lineHeight: 1.1, color: accentText, margin: "4px 0 7px", textWrap: "pretty" }}>
             escolha sua cartela para o score
           </div>
         )}
@@ -132,8 +132,9 @@ export function ProductCard({
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            marginTop: 8,
-            paddingTop: 8,
+            // No pé do card, para os da mesma linha ficarem alinhados.
+            marginTop: "auto",
+            paddingTop: 14,
             borderTop: `1px solid ${line}`,
             fontFamily: mono,
             fontSize: 13,

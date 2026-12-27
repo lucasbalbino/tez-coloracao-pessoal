@@ -23,7 +23,7 @@ export function EntryIntro({ T, size }: { T: Theme; size: number }) {
   return (
     <>
       <h1 style={{ fontFamily: T.fontDisplay, fontWeight: 400, fontSize: size, lineHeight: 1.05, letterSpacing: "-.015em", margin: 0, textWrap: "balance" }}>descubra a maquiagem que combina com você</h1>
-      <p style={{ ...text(T), fontSize: 17, margin: "16px 0 26px" }}>Escolha a sua cartela de coloração pessoal e receba recomendações feitas para as suas cores.</p>
+      <p style={{ ...text(T), fontSize: 17, margin: "20px 0 32px" }}>Escolha a sua cartela de coloração pessoal e receba recomendações feitas para as suas cores.</p>
     </>
   );
 }
@@ -44,7 +44,7 @@ export function LoginForm({ st, T, actions }: Part) {
   }
 
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+    <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
       {st.auth === "error" && <ErrorText>Não foi possível entrar. Tente de novo em alguns minutos.</ErrorText>}
       <Button variant="emphasis" full busy={busy} onClick={actions.loginGoogle}>continuar com Google</Button>
       {FEATURES.emailLogin && (
@@ -100,7 +100,7 @@ export function AccountExit({ st, T, actions }: Part) {
     return (
       <div style={{ width: "100%" }}>
         <Button variant="primary" full onClick={actions.logout}>sair da conta ↦</Button>
-        <p style={{ ...text(T), marginTop: 18 }}><PrivacyLink /></p>
+        <p style={{ ...text(T), marginTop: 24 }}><PrivacyLink /></p>
         {FEATURES.deleteAccount && (
           <div style={{ marginTop: 34, borderTop: `1px solid ${T.line}`, paddingTop: 18 }}>
             <p style={text(T)}>Excluir a conta apaga os seus dados e a sua cartela, sem volta.</p>

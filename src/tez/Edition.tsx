@@ -10,6 +10,7 @@ import { linkTo, PATHS } from "./route";
 import { PhotoLoader } from "./PhotoLoader";
 import { ProductCard } from "./ProductCard";
 import { Button } from "./ds";
+import { cardGrid, section } from "./space";
 
 /** A capa. Se a foto falhar, fica o fundo listrado. */
 export function Cover({ post, T, ratio, sizes, credit = false, style }: {
@@ -77,10 +78,10 @@ export function EditionBody({ post, T, wide = false }: { post: Post; T: Theme; w
   return (
     <>
       {post.body.map((s) => (
-        <section key={s.title} style={{ marginBottom: wide ? 34 : 26 }}>
-          <h2 style={{ ...heading(wide), color: T.ink, margin: "0 0 12px" }}>{s.title}</h2>
+        <section key={s.title} style={{ marginBottom: wide ? 48 : 38 }}>
+          <h2 style={{ ...heading(wide), color: T.ink, margin: "0 0 16px" }}>{s.title}</h2>
           {s.paras.map((p) => (
-            <p key={p} style={{ ...prose(wide), color: T.ink, margin: "0 0 16px" }}>{p}</p>
+            <p key={p} style={{ ...prose(wide), color: T.ink, margin: "0 0 18px" }}>{p}</p>
           ))}
         </section>
       ))}
@@ -125,18 +126,18 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
   post: Post; season: string | null; T: Theme; wide?: boolean; onGoToPick: () => void;
 }) {
   const box: React.CSSProperties = {
-    marginTop: wide ? 44 : 32,
+    marginTop: wide ? 56 : section(),
     border: `1px solid ${T.line}`,
     background: T.surface,
-    padding: wide ? "32px 34px 34px" : "22px 18px 24px",
+    padding: wide ? "40px 40px 42px" : "28px 20px 30px",
   };
 
   if (!season) {
     return (
       <section style={box}>
         <div style={label(T)}>PARA A SUA CARTELA</div>
-        <h2 style={{ ...heading(wide), color: T.ink, margin: "10px 0 0" }}>e em você, funciona?</h2>
-        <p style={{ ...prose(wide), color: T.muted, margin: "12px 0 20px" }}>
+        <h2 style={{ ...heading(wide), color: T.ink, margin: "14px 0 0" }}>e em você, funciona?</h2>
+        <p style={{ ...prose(wide), color: T.muted, margin: "14px 0 24px" }}>
           Escolha a sua cartela para saber se a {post.lineName} combina com você, quais tons somam e quais destoam.
         </p>
         <Button size="md" onClick={onGoToPick}>Escolher minha cartela</Button>
@@ -162,20 +163,20 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
           {s.swatches.map((c) => <span key={c} style={{ width: 14, height: 14, background: c }} />)}
         </span>
       </div>
-      <h2 style={{ ...heading(wide), color: T.ink, margin: "10px 0 0" }}>
+      <h2 style={{ ...heading(wide), color: T.ink, margin: "14px 0 0" }}>
         {verdictOf(fit.good.length, usable)} com {s.label}
       </h2>
-      <p style={{ fontFamily: FONT_EDITORIAL, fontSize: wide ? 21 : 19, lineHeight: 1.35, color: T.muted, margin: "8px 0 0" }}>
+      <p style={{ fontFamily: FONT_EDITORIAL, fontSize: wide ? 21 : 19, lineHeight: 1.35, color: T.muted, margin: "12px 0 0" }}>
         {fit.good.length === 0 ? "Nenhum" : fit.good.length} dos {total} tons {fit.good.length > 1 ? "são indicados" : "é indicado"} para você.
       </p>
-      <p style={{ ...prose(wide), color: T.ink, margin: "16px 0 0" }}>
+      <p style={{ ...prose(wide), color: T.ink, margin: "20px 0 0" }}>
         {parseNote(post.notes[season]).map((part, i) =>
           "text" in part ? part.text : <Tone key={i} p={PRODUCT_BY_ID[`${post.line}-${part.code}`]} T={T} />,
         )}
       </p>
-      <div style={{ marginTop: 22 }}>
+      <div style={{ marginTop: 28 }}>
         {groups.filter(([, list]) => list.length).map(([name, list]) => (
-          <div key={name} style={{ borderTop: `1px solid ${T.line}`, padding: "13px 0", display: "grid", gridTemplateColumns: wide ? "120px 1fr" : "1fr", gap: wide ? 16 : 7 }}>
+          <div key={name} style={{ borderTop: `1px solid ${T.line}`, padding: "16px 0", display: "grid", gridTemplateColumns: wide ? "120px 1fr" : "1fr", gap: wide ? 16 : 7 }}>
             <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.9, color: T.muted }}>{name}</div>
             <div style={{ display: "flex", flexWrap: "wrap", columnGap: 16, rowGap: 2, fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.9, color: T.ink }}>
               {list.map((p) => <Tone key={p.id} p={p} T={T} />)}
@@ -195,12 +196,12 @@ export function EditionProducts({ post, season, T, ct, wide = false, onGoToPick,
   // Guardado para o sorteio não mudar a cada desenho da tela.
   const { list, other } = useMemo(() => editionProducts(post.line, season, 6), [post.line, season]);
   return (
-    <section style={{ marginTop: wide ? 48 : 34 }}>
+    <section style={{ marginTop: section(wide) }}>
       <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
         <h2 style={{ ...label(T), fontWeight: "inherit", margin: 0, whiteSpace: "nowrap" }}>PRODUTOS DESTA EDIÇÃO</h2>
         <span style={{ flex: 1, height: 1, background: T.line }} />
       </div>
-      <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "10px 0 16px" }}>
+      <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "14px 0 24px" }}>
         {!season ? (
           <>
             Alguns tons da linha.{" "}
@@ -215,7 +216,7 @@ export function EditionProducts({ post, season, T, ct, wide = false, onGoToPick,
           `Os que mais combinam com ${SEASON_BY_KEY[season].label}.`
         )}
       </p>
-      <div style={{ display: "grid", gridTemplateColumns: `repeat(${wide ? 3 : 2}, minmax(0, 1fr))`, gap: wide ? 18 : 10 }}>
+      <div style={cardGrid(3, wide)}>
         {list.map((p) => (
           <ProductCard key={p.id} product={p} score={scoreOf(p, season)} locked={!season} theme={ct} onOpen={() => onOpenProduct(p.id)} />
         ))}
