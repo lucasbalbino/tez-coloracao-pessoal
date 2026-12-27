@@ -2,8 +2,6 @@
 import { SEASON_BY_KEY } from "./data";
 
 const KEY = "tez:v1";
-/** Já viu "Como ler a sua nota" (ScoreGuide.tsx). */
-const GUIDE = "tez:guide";
 
 export interface Saved {
   season: string | null;
@@ -44,22 +42,6 @@ export function saveSaved(v: Saved) {
 export function clearSaved() {
   try {
     localStorage.removeItem(KEY);
-    localStorage.removeItem(GUIDE);
-  } catch {
-    /* sem armazenamento */
-  }
-}
-
-export function guideSeen(): boolean {
-  try {
-    return localStorage.getItem(GUIDE) === "1";
-  } catch {
-    return false;
-  }
-}
-export function markGuideSeen() {
-  try {
-    localStorage.setItem(GUIDE, "1");
   } catch {
     /* sem armazenamento */
   }

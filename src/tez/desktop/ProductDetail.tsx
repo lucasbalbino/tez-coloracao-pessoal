@@ -152,15 +152,12 @@ export function ProductDetail({
             </div>
           ) : (
             <div style={{ border: `1px solid ${T.line}`, padding: 22 }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <Eyebrow color={T.muted} track=".14em">
-                  COMPATIBILIDADE
-                </Eyebrow>
+              <ScoreGuide key={p.id} T={T}>
                 <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.seasonInkText }}>
                   <SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} />
                   {seasonLabel}
                 </span>
-              </div>
+              </ScoreGuide>
 
               <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 10 }}>
                 <span style={{ fontFamily: fd, fontSize: 96, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>
@@ -195,7 +192,6 @@ export function ProductDetail({
                   </div>
                 ))}
               </div>
-              <ScoreGuide T={T} />
             </div>
           )}
 

@@ -30,9 +30,6 @@ export function TrainEye({ season, T, ct, wide = false, onOpenProduct }: {
       </div>
       <h3 style={{ ...label, marginTop: 18 }}>POR QUE O SEGUNDO DESTOA</h3>
       <p style={{ ...text, color: T.ink, marginTop: 6 }}>{analyze(pair.off, season).prose}</p>
-      {[pair.good, pair.off].some((p) => p.shadeSource === "estimada") && (
-        <p style={{ ...text, color: T.faint, marginTop: 10 }}>Cor lida da imagem da marca. Pode variar ao vivo.</p>
-      )}
     </section>
   );
 }

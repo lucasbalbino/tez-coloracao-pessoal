@@ -385,12 +385,11 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           </div>
         ) : (
           <div style={{ marginTop: 22, border: `1px solid ${T.line}`, padding: 16 }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>COMPATIBILIDADE</span>
+            <ScoreGuide key={p.id} T={T}>
               <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: fm, fontSize: 13, letterSpacing: ".02em", whiteSpace: "nowrap", color: T.seasonInkText }}>
                 <span style={{ lineHeight: 0 }}><SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} /></span>{seasonLabel}
               </span>
-            </div>
+            </ScoreGuide>
             <div style={{ display: "flex", alignItems: "baseline", gap: 5, marginTop: 8 }}>
               <span style={{ fontFamily: fd, fontSize: 80, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>{sc}</span>
               <span style={{ fontFamily: fm, fontSize: 22, color: T.seasonInkText }}>%</span>
@@ -407,7 +406,6 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
                 </div>
               ))}
             </div>
-            <ScoreGuide T={T} />
           </div>
         )}
 

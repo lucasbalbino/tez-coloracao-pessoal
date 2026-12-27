@@ -1,36 +1,31 @@
-// Tez - "Como ler a sua nota", dentro do bloco de compatibilidade. Aberto até a
-// pessoa tocar em "entendi"; depois, um link que abre e fecha o texto.
-import React, { useState } from "react";
+// Tez - o topo do bloco de compatibilidade: o rótulo, o (i) que abre e fecha a
+// explicação da nota e, à direita, a cartela (`children`).
+import React, { useId, useState } from "react";
 import { FONT_MONO } from "./data";
 import { QuietButton } from "./ds";
 import type { Theme } from "./logic";
-import { guideSeen, markGuideSeen } from "./storage";
 
-export function ScoreGuide({ T }: { T: Theme }) {
-  const [seen, setSeen] = useState(guideSeen);
-  const [open, setOpen] = useState(!seen);
-  // O botão tocado some: o foco do teclado segue para o link no lugar dele.
-  const [moveFocus, setMoveFocus] = useState(false);
-  const dismiss = () => {
-    markGuideSeen();
-    setSeen(true);
-    setOpen(false);
-    setMoveFocus(true);
-  };
-  const link: React.CSSProperties = { fontSize: 15, letterSpacing: "normal", textDecoration: "underline", textUnderlineOffset: 3 };
+export function ScoreGuide({ T, children }: { T: Theme; children: React.ReactNode }) {
+  const [open, setOpen] = useState(false);
+  const id = useId();
   return (
-    <div style={{ marginTop: 16, paddingTop: 14, borderTop: `1px solid ${T.line}` }}>
-      {seen ? (
-        <QuietButton autoFocus={moveFocus} aria-expanded={open} onClick={() => setOpen(!open)} style={link}>como ler a sua nota</QuietButton>
-      ) : (
-        <h2 style={{ fontFamily: FONT_MONO, fontWeight: "inherit", fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: 0 }}>COMO LER A SUA NOTA</h2>
-      )}
-      {open && (
-        <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, margin: "8px 0 0", textWrap: "pretty" }}>
-          A nota mostra o quanto a cor conversa com a sua cartela. Quanto mais alta, mais a temperatura, a profundidade e a intensidade andam juntas. É uma orientação, não uma regra: se você gosta da cor, ela também é sua.
-        </p>
-      )}
-      {!seen && <QuietButton onClick={dismiss} style={{ ...link, color: T.ink, margin: "0 0 -14px" }}>entendi</QuietButton>}
-    </div>
+    <>
+      <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "4px 10px" }}>
+        <span style={{ display: "flex", alignItems: "center", fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>
+          COMPATIBILIDADE
+          {/* 44 px de toque em volta de um ícone de 18. */}
+          <QuietButton aria-label="Como ler a sua nota" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} style={{ width: 44, margin: "-14px -13px -14px -7px", color: open ? T.ink : T.muted }}>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" aria-hidden="true">
+              <circle cx="9" cy="9" r="7.6" />
+              <path d="M9 8.2v4.3M9 5.5v.1" />
+            </svg>
+          </QuietButton>
+        </span>
+        {children}
+      </div>
+      <p id={id} hidden={!open} style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, margin: "12px 0 18px", textWrap: "pretty" }}>
+        A nota mostra o quanto a cor conversa com a sua cartela. Quanto mais alta, mais a temperatura, a profundidade e a intensidade andam juntas. É uma orientação, não uma regra: se você gosta da cor, ela também é sua.
+      </p>
+    </>
   );
 }
