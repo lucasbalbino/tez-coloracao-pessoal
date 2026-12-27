@@ -9,7 +9,8 @@ import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE }
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { editionProducts, homePicks, ofLine, searchProducts, similarTo } from "./search";
+import { COLOR_GROUPS, editionProducts, homePicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
+import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { parseSaved } from "./storage";
 
@@ -195,5 +196,65 @@ test("a lista completa do produto traz as 12 cartelas em ordem, mesmo com nota z
     });
     // Na lista curta, cada cartela mantém a posição que tem entre as 12.
     for (const r of compatible(p, "inv-bri")) assert.equal(all[r.place - 1].key, r.key);
+  }
+});
+
+test("os outros tons da linha combinam com a cartela, do melhor ao pior, sem o produto aberto", () => {
+  let shown = 0;
+  for (const p of PRODUCTS) {
+    assert.deepEqual(lineTonesFor(p, null), []);
+    for (const { key } of SEASONS) {
+      const list = lineTonesFor(p, key);
+      const at = `${p.id} ${key}`;
+      const fits = PRODUCTS.filter((x) => x.line === p.line && x.id !== p.id && scoreOf(x, key) >= GREAT);
+      assert.equal(list.length, scoreOf(p, key) >= USABLE ? Math.min(4, fits.length) : 0, at);
+      assert.ok(list.every((x) => x.id !== p.id && x.line === p.line && scoreOf(x, key) >= GREAT), at);
+      const scores = list.map((x) => scoreOf(x, key));
+      assert.deepEqual(scores, fits.map((x) => scoreOf(x, key)).sort((a, b) => b - a).slice(0, 4).slice(0, list.length), at);
+      shown += list.length;
+    }
+  }
+  assert.ok(shown > 0);
+});
+
+test("são 20 dicas diferentes, e o sorteio passa por todas sem repetir a anterior", () => {
+  assert.equal(LIP_TIPS.length, 20);
+  assert.equal(new Set(LIP_TIPS).size, 20);
+  for (const t of LIP_TIPS) assert.ok(!/[—–]/.test(t), t);
+  // Mil sorteios: faltar uma das 20 é praticamente impossível.
+  const draws = Array.from({ length: 1000 }, drawTip);
+  assert.deepEqual(new Set(draws), new Set(LIP_TIPS));
+  draws.forEach((t, i) => assert.ok(i === 0 || t !== draws[i - 1]));
+});
+
+const GROUPS = Object.keys(COLOR_GROUPS) as ColorGroup[];
+
+test("todo produto está em exatamente um grupo de cor, e nenhum grupo fica vazio", () => {
+  for (const p of PRODUCTS) {
+    const groups = GROUPS.filter((g) => COLOR_GROUPS[g].includes(p.color));
+    assert.equal(groups.length, 1, `${p.name} (${p.color}): ${groups.join(", ") || "sem grupo"}`);
+  }
+  for (const g of GROUPS) assert.ok(ofColor(g).length, g);
+});
+
+test("a cor escolhida fica no endereço; valor inválido é ignorado e o texto tem prioridade", () => {
+  assert.deepEqual(parseRoute("/busca?cor=rosados"), { name: "search", q: "", color: "rosados" });
+  for (const g of GROUPS) assert.deepEqual(parseRoute(PATHS.color(g)), { name: "search", q: "", color: g });
+  for (const bad of ["azuis", "", "toString", "Rosados"]) assert.deepEqual(parseRoute(`/busca?cor=${bad}`), { name: "search", q: "" }, bad);
+  assert.deepEqual(parseRoute("/busca?cor=rosados&q=coral"), { name: "search", q: "coral" });
+  assert.deepEqual(parseRoute("/busca?cor=rosados&q=%20"), { name: "search", q: "", color: "rosados" });
+});
+
+test("as 12 cartelas têm um par para treinar o olhar, com a maior diferença entre os grupos", () => {
+  for (const { key } of SEASONS) {
+    const pair = trainingPair(key);
+    assert.ok(pair, key);
+    const [good, off] = [scoreOf(pair.good, key), scoreOf(pair.off, key)];
+    assert.ok(good >= GREAT && off < USABLE, `${key}: ${good} e ${off}`);
+    assert.ok(GROUPS.some((g) => ofColor(g).includes(pair.good) && ofColor(g).includes(pair.off)), key);
+    const gaps = GROUPS.map((g) => ofColor(g).map((p) => scoreOf(p, key)))
+      .filter((s) => Math.max(...s) >= GREAT && Math.min(...s) < USABLE)
+      .map((s) => Math.max(...s) - Math.min(...s));
+    assert.equal(good - off, Math.max(...gaps), key);
   }
 });

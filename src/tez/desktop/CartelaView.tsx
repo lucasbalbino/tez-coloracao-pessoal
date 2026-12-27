@@ -3,9 +3,10 @@
 import React from "react";
 import { SEASON_BY_KEY, META, SEASON_INFO, SWATCH_NAME, FONT_EDITORIAL, FONT_MONO } from "../data";
 import { STORIES } from "../stories";
-import type { Theme } from "../logic";
+import type { CardTheme, Theme } from "../logic";
 import { Button, QuietButton } from "../ds";
 import { SeasonIconEl } from "../icons";
+import { TrainEye } from "../TrainEye";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, Pills } from "./parts";
 
@@ -13,18 +14,22 @@ export function CartelaView({
   st,
   T,
   fd,
+  ct,
   seasonLabel,
   onBack,
   onSwap,
   onProducts,
+  onOpenProduct,
 }: {
   st: AppState;
   T: Theme;
   fd: string;
+  ct: CardTheme;
   seasonLabel: string;
   onBack: () => void;
   onSwap: () => void;
   onProducts: () => void;
+  onOpenProduct: (id: string) => void;
 }) {
   const s = SEASON_BY_KEY[st.season!];
   const meta = META[s.key];
@@ -69,6 +74,7 @@ export function CartelaView({
               </p>
             ))}
           </div>
+          <TrainEye season={s.key} T={T} ct={ct} wide onOpenProduct={onOpenProduct} />
           <div style={{ marginTop: 28, display: "flex", flexWrap: "wrap", alignItems: "center", gap: "18px 28px" }}>
             <Button variant="emphasis" onClick={onProducts}>ver produtos para mim →</Button>
             <QuietButton onClick={onSwap} style={{ letterSpacing: ".14em", textDecoration: "underline", textUnderlineOffset: 4 }}>TROCAR DE CARTELA ↺</QuietButton>

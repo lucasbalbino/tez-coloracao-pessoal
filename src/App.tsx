@@ -19,17 +19,21 @@ import { PickSeason } from "./tez/PickSeason";
 import { EntryFan } from "./tez/EntryFan";
 import { Opening } from "./tez/Opening";
 import { SearchBox } from "./tez/SearchBox";
+import { ColorFilter } from "./tez/ColorFilter";
 import { daily } from "./tez/daily";
 import { ProductCard } from "./tez/ProductCard";
+import { LineTones, TryOn } from "./tez/BuyingGuide";
 import { ProductPhoto } from "./tez/ProductPhoto";
+import { ScoreGuide } from "./tez/ScoreGuide";
 import { SearchLink } from "./tez/SearchLink";
 import { STORIES } from "./tez/stories";
+import { TrainEye } from "./tez/TrainEye";
 import { AppShell } from "./tez/Shell";
 import { Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edition";
 import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
-import { byScore, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
+import { byScore, ofColor, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
 import { Privacy } from "./tez/Privacy";
 import { NoResults, NotFound } from "./tez/Notice";
 import { AccountExit, EntryIntro, ErrorText, Gate, LoginForm, SeasonSaveError } from "./tez/AccountParts";
@@ -114,7 +118,7 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
   const headerIcon = <SeasonIconEl seasonKey={st.season} px={15} color={T.seasonInk} />;
 
   let body: React.ReactNode = null;
-  if (st.openCartela && st.season) body = <CartelaView st={st} T={T} fd={fd} fm={fm} seasonLabel={seasonLabel} onBack={actions.closeCartela} onSwap={actions.goToPick} onProducts={actions.goSearchTab} headerIcon={headerIcon} />;
+  if (st.openCartela && st.season) body = <CartelaView st={st} T={T} fd={fd} fm={fm} ct={ct} seasonLabel={seasonLabel} onBack={actions.closeCartela} onSwap={actions.goToPick} onProducts={actions.goSearchTab} onOpenProduct={actions.openProductFn} headerIcon={headerIcon} />;
   else if (st.openProduct) body = <ProductDetail st={st} T={T} fd={fd} fm={fm} ct={ct} resAcc={resAcc} seasonLabel={seasonLabel} actions={actions} />;
   else if (st.tab === "home") body = <Home st={st} T={T} fd={fd} fm={fm} ct={ct} actions={actions} />;
   else if (st.tab === "search") body = <Search st={st} T={T} fd={fd} fm={fm} ct={ct} actions={actions} />;
@@ -229,8 +233,8 @@ function Home({ st, T, fd, fm, ct, actions }: any) {
 // ── Search ──────────────────────────────────────────────────────────────────────
 function Search({ st, T, fd, fm, ct, actions }: any) {
   const noSeason = !st.season;
-  const results = byScore(searchProducts(st.submittedQuery), st.season);
-  const only = results.length === 1 ? results[0] : null;
+  const results = byScore(st.color ? ofColor(st.color) : searchProducts(st.submittedQuery), st.season);
+  const only = !st.color && results.length === 1 ? results[0] : null;
   const similars = only ? similarTo(only, 2) : [];
   const browse = suggestions(st.season, 2);
   return (
@@ -247,12 +251,13 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
       )}
 
       <div style={{ marginTop: 18 }}><SearchBox T={T} compact value={st.searchQuery} onChange={actions.onQuery} onSearch={() => actions.doSearch()} /></div>
+      <ColorFilter active={st.color} T={T} />
 
       {st.submittedQuery && !results.length && <div style={{ marginTop: 22 }}><NoResults query={st.submittedQuery} T={T} fd={fd} /></div>}
       {results.length > 0 && (
         <div style={{ marginTop: 22 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 9, marginBottom: 10 }}>
-            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, whiteSpace: "nowrap" }}>{only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · TOQUE PARA ANÁLISE</span>
+            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · TOQUE PARA ANÁLISE</span>
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
           <div style={{ display: "grid", gridTemplateColumns: only ? "1fr" : "1fr 1fr", gap: 10 }}>
@@ -380,12 +385,11 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           </div>
         ) : (
           <div style={{ marginTop: 22, border: `1px solid ${T.line}`, padding: 16 }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>COMPATIBILIDADE</span>
+            <ScoreGuide key={p.id} T={T}>
               <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: fm, fontSize: 13, letterSpacing: ".02em", whiteSpace: "nowrap", color: T.seasonInkText }}>
                 <span style={{ lineHeight: 0 }}><SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} /></span>{seasonLabel}
               </span>
-            </div>
+            </ScoreGuide>
             <div style={{ display: "flex", alignItems: "baseline", gap: 5, marginTop: 8 }}>
               <span style={{ fontFamily: fd, fontSize: 80, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>{sc}</span>
               <span style={{ fontFamily: fm, fontSize: 22, color: T.seasonInkText }}>%</span>
@@ -405,7 +409,9 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           </div>
         )}
 
+        <TryOn key={`tip-${p.id}`} T={T} />
         <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
+        <LineTones product={p} season={st.season} T={T} ct={ct} onOpenProduct={actions.openProductFn} />
 
         <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>CORES PARECIDAS</div>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
@@ -417,7 +423,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
 }
 
 // ── Cartela view ────────────────────────────────────────────────────────────────
-function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, onProducts, headerIcon }: any) {
+function CartelaView({ st, T, fd, fm, ct, seasonLabel, onBack, onSwap, onProducts, onOpenProduct, headerIcon }: any) {
   const s = SEASON_BY_KEY[st.season];
   const m = META[st.season];
   const info = SEASON_INFO[st.season];
@@ -444,6 +450,7 @@ function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, onProducts, h
           <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.55, color: T.muted, margin: "0 0 10px" }}>{info.desc}</p>
           {info.more.map((para, i) => <p key={i} style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.55, color: T.muted, margin: "0 0 10px" }}>{para}</p>)}
         </div>
+        <TrainEye season={st.season} T={T} ct={ct} onOpenProduct={onOpenProduct} />
         <div style={{ marginTop: 24, paddingTop: 20, borderTop: `1px solid ${T.line}` }}>
           <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
             <span style={{ lineHeight: 0 }}>{headerIcon}</span>

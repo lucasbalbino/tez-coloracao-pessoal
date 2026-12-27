@@ -55,6 +55,7 @@ tem o login, e a política de privacidade abrem sem conta.
 - `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.
 - `src/tez/posts.ts` - as edições da curadoria: uma resenha por linha, com uma nota para cada cartela.
   As capas ficam em `public/curadoria/` (Unsplash, uso livre).
+- `src/tez/tips.ts` - as 20 dicas de batom sorteadas na página do produto.
 - `src/tez/catalog.ts` - os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no
   site da marca: **precisam ser confirmadas antes do teste com usuários**. O `noindex` em
   `index.html` fica até lá.

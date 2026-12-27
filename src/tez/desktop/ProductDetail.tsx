@@ -6,8 +6,10 @@ import { FONT_MONO } from "../data";
 import { BRAND_INFO, PRODUCT_BY_ID } from "../catalog";
 import { analyze, describe, scoreOf, type CardTheme, type Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
+import { LineTones, TryOn } from "../BuyingGuide";
 import { ProductCard } from "../ProductCard";
 import { ProductPhoto } from "../ProductPhoto";
+import { ScoreGuide } from "../ScoreGuide";
 import { SearchLink } from "../SearchLink";
 import { SeasonRanking } from "../SeasonRanking";
 import { similarTo } from "../search";
@@ -150,15 +152,12 @@ export function ProductDetail({
             </div>
           ) : (
             <div style={{ border: `1px solid ${T.line}`, padding: 22 }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <Eyebrow color={T.muted} track=".14em">
-                  COMPATIBILIDADE
-                </Eyebrow>
+              <ScoreGuide key={p.id} T={T}>
                 <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.seasonInkText }}>
                   <SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} />
                   {seasonLabel}
                 </span>
-              </div>
+              </ScoreGuide>
 
               <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 10 }}>
                 <span style={{ fontFamily: fd, fontSize: 96, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>
@@ -196,9 +195,12 @@ export function ProductDetail({
             </div>
           )}
 
+          <TryOn key={`tip-${p.id}`} T={T} />
           <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
         </div>
       </div>
+
+      <LineTones product={p} season={st.season} T={T} ct={ct} wide onOpenProduct={onOpenProduct} />
 
       <div style={{ marginTop: 50 }}>
         <Eyebrow color={T.muted} track=".14em" style={{ marginBottom: 12 }}>

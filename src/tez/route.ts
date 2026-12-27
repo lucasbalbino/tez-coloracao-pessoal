@@ -3,11 +3,12 @@
 import { useSyncExternalStore } from "react";
 import { POSTS } from "./posts";
 import { PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
-import { normalize } from "./search";
+import { isColorGroup, normalize, type ColorGroup } from "./search";
 
 export type Route =
   | { name: "welcome" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "notfound" }
-  | { name: "search"; q: string }
+  /** Texto ou cor, nunca os dois. */
+  | { name: "search"; q: string; color?: ColorGroup }
   | { name: "product" | "post"; id: string };
 
 export const slugify = (s: string) =>
@@ -37,6 +38,7 @@ export const PATHS = {
   account: "/conta",
   privacy: "/privacidade",
   search: (q = "") => (q.trim() ? `/busca?q=${encodeURIComponent(q.trim())}` : "/busca"),
+  color: (g: ColorGroup) => `/busca?cor=${g}`,
   product: (id: string) => `/produto/${productSlug(PRODUCT_BY_ID[id])}`,
   post: (id: string) => `/curadoria/${slugify(POSTS.find((p) => p.id === id)!.title)}`,
 };
@@ -45,7 +47,12 @@ export function parseRoute(url: string): Route {
   const u = new URL(url, "http://tez.local");
   const path = u.pathname.replace(/\/+$/, "") || "/";
   if (Object.hasOwn(STATIC, path)) return { name: STATIC[path as keyof typeof STATIC] };
-  if (path === "/busca") return { name: "search", q: (u.searchParams.get("q") || "").trim() };
+  if (path === "/busca") {
+    const q = (u.searchParams.get("q") || "").trim();
+    const color = u.searchParams.get("cor") || "";
+    // Se vierem os dois, vale o texto.
+    return !q && isColorGroup(color) ? { name: "search", q, color } : { name: "search", q };
+  }
   const [, section, slug, extra] = path.split("/");
   if (slug && !extra) {
     if (section === "produto") {

@@ -5,7 +5,8 @@ import { FONT_MONO } from "../data";
 import { scoreOf, type CardTheme, type Theme } from "../logic";
 import { ProductCard } from "../ProductCard";
 import { SearchBox } from "../SearchBox";
-import { byScore, searchProducts, similarTo, suggestions } from "../search";
+import { ColorFilter } from "../ColorFilter";
+import { byScore, ofColor, searchProducts, similarTo, suggestions } from "../search";
 import { NoResults } from "../Notice";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, Display, Eyebrow, RuleLabel, gridProducts } from "./parts";
@@ -29,8 +30,8 @@ export function Search({
   onSearch: () => void;
   onOpenProduct: (id: string) => void;
 }) {
-  const results = byScore(searchProducts(st.submittedQuery), st.season);
-  const only = results.length === 1 ? results[0] : null;
+  const results = byScore(st.color ? ofColor(st.color) : searchProducts(st.submittedQuery), st.season);
+  const only = !st.color && results.length === 1 ? results[0] : null;
   const locked = !st.season;
   const similars = only ? similarTo(only, 4) : [];
   const browse = suggestions(st.season, 4);
@@ -71,6 +72,7 @@ export function Search({
         )}
 
         <div style={{ marginTop: 22 }}><SearchBox T={T} compact={false} value={st.searchQuery} onChange={onQuery} onSearch={onSearch} /></div>
+        <ColorFilter active={st.color} T={T} />
       </div>
 
       {st.submittedQuery && !results.length && (
@@ -81,7 +83,7 @@ export function Search({
 
       {results.length > 0 ? (
         <div style={{ marginTop: 44 }}>
-          <RuleLabel T={T}>{only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · CLIQUE PARA A ANÁLISE</RuleLabel>
+          <RuleLabel T={T}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · CLIQUE PARA A ANÁLISE</RuleLabel>
           <div style={gridProducts(4)}>
             {results.map((p) => (
               <ProductCard
