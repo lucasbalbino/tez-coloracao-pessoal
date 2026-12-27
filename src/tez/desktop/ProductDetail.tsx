@@ -7,14 +7,15 @@ import { BRAND_INFO, PRODUCT_BY_ID } from "../catalog";
 import { analyze, describe, scoreOf, type CardTheme, type Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
 import { LineTones, TryOn } from "../BuyingGuide";
-import { ProductCard } from "../ProductCard";
+import { ProductRow } from "../ProductRow";
 import { ProductPhoto } from "../ProductPhoto";
 import { ScoreGuide } from "../ScoreGuide";
 import { SearchLink } from "../SearchLink";
 import { SeasonRanking } from "../SeasonRanking";
 import { similarTo } from "../search";
+import { afterLabel, section } from "../space";
 import type { AppState } from "../useTez";
-import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, gridProducts, stripe } from "./parts";
+import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, stripe } from "./parts";
 
 function verdictFor(score: number): string {
   if (score >= 85) return "perfeito para você";
@@ -61,7 +62,6 @@ export function ProductDetail({
   const locked = !st.season;
   const score = scoreOf(p, st.season);
   const analysis = st.season ? analyze(p, st.season) : null;
-  const similars = similarTo(p, 4);
 
   return (
     <div style={CONTENT_WRAP}>
@@ -69,7 +69,7 @@ export function ProductDetail({
         ← VOLTAR
       </BackLink>
 
-      <div style={{ marginTop: 22, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "clamp(28px, 4vw, 52px)", alignItems: "start" }}>
+      <div style={{ marginTop: 36, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "clamp(32px, 5vw, 72px)", alignItems: "start" }}>
         {/* ── ficha do produto ── */}
         <div>
           <div
@@ -91,32 +91,32 @@ export function ProductDetail({
             <ProductPhoto product={p} px={800} background={T.surface} />
           </div>
 
-          <div style={{ display: "flex", alignItems: "flex-start", gap: 16, marginTop: 22 }}>
+          <div style={{ display: "flex", alignItems: "flex-start", gap: 18, marginTop: 32 }}>
             <span style={{ width: 44, height: 44, background: p.shade, border: `1px solid ${T.ink}`, flexShrink: 0 }} />
             <div style={{ flex: 1, minWidth: 0 }}>
               <Eyebrow color={T.muted} track=".12em" style={{ textTransform: "uppercase" }}>
                 {p.brand} · {p.line}
               </Eyebrow>
-              <Display font={fd} size={38} style={{ marginTop: 6, letterSpacing: "-.01em" }}>
+              <Display font={fd} size={38} style={{ marginTop: 11, letterSpacing: "-.01em" }}>
                 {p.name}
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.ink, marginTop: 8 }}>{p.color}</div>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 3 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.ink, marginTop: 14 }}>{p.color}</div>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 5 }}>
                 {p.shade.toUpperCase()}
               </div>
             </div>
           </div>
 
-          <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.65, color: T.ink, margin: "22px 0 0", textWrap: "pretty" }}>
+          <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.65, color: T.ink, margin: "28px 0 0", textWrap: "pretty" }}>
             {describe(p)}
           </p>
 
-          <div style={{ marginTop: 22, borderTop: `1px solid ${T.line}`, paddingTop: 18, display: "flex", flexDirection: "column", gap: 16 }}>
+          <div style={{ marginTop: 32, borderTop: `1px solid ${T.line}`, paddingTop: 32, display: "flex", flexDirection: "column", gap: 24 }}>
             <MetaRow label="MARCA" T={T}>
               <Display font={fd} size={19} style={{ lineHeight: 1.05, letterSpacing: "normal" }}>
                 <SearchLink term={p.brand} />
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 4 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 8 }}>
                 {BRAND_INFO[p.brand] || ""}
               </div>
             </MetaRow>
@@ -136,22 +136,22 @@ export function ProductDetail({
         {/* ── compatibilidade + ranking (coluna fixa) ── */}
         <div style={{ position: "sticky", top: STICKY_TOP }}>
           {locked ? (
-            <div onClick={onGoToPick} style={{ border: `1px solid ${T.line}`, padding: "26px 24px", cursor: "pointer" }}>
+            <div onClick={onGoToPick} style={{ border: `1px solid ${T.line}`, padding: "32px 30px", cursor: "pointer" }}>
               <Eyebrow color={T.muted} track=".14em">
                 COMPATIBILIDADE
               </Eyebrow>
-              <Display font={fd} size={28} style={{ lineHeight: 1.08, marginTop: 11, letterSpacing: "normal" }}>
+              <Display font={fd} size={28} style={{ lineHeight: 1.08, marginTop: 14, letterSpacing: "normal" }}>
                 escolha sua cartela para ver o quanto combina com você
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 11 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 14 }}>
                 Sem uma cartela selecionada não dá para medir a compatibilidade com a sua coloração.
               </div>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.accent, marginTop: 18 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.accent, marginTop: 24 }}>
                 ESCOLHER CARTELA →
               </div>
             </div>
           ) : (
-            <div style={{ border: `1px solid ${T.line}`, padding: 22 }}>
+            <div style={{ border: `1px solid ${T.line}`, padding: "28px 28px 30px" }}>
               <ScoreGuide key={p.id} T={T}>
                 <span style={{ display: "flex", alignItems: "center", gap: 5, fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.seasonInkText }}>
                   <SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} />
@@ -159,7 +159,7 @@ export function ProductDetail({
                 </span>
               </ScoreGuide>
 
-              <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 10 }}>
+              <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 28 }}>
                 <span style={{ fontFamily: fd, fontSize: 96, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>
                   {score}
                 </span>
@@ -169,24 +169,24 @@ export function ProductDetail({
                 </span>
               </div>
 
-              <div style={{ height: 9, width: "100%", background: T.line, marginTop: 14 }}>
+              <div style={{ height: 9, width: "100%", background: T.line, marginTop: 24 }}>
                 <div style={{ height: 9, width: `${score}%`, background: resAcc }} />
               </div>
 
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 15 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 24 }}>
                 {analysis!.prose}
               </div>
 
-              <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
+              <div style={{ display: "flex", gap: 12, marginTop: 24 }}>
                 {analysis!.axes.map((a) => (
-                  <div key={a.k} style={{ flex: 1, border: `1px solid ${T.line}`, padding: 12 }}>
+                  <div key={a.k} style={{ flex: 1, border: `1px solid ${T.line}`, padding: "16px 14px" }}>
                     <Eyebrow color={T.muted} track="normal">
                       {a.k}
                     </Eyebrow>
-                    <Display font={fd} size={20} style={{ marginTop: 5, letterSpacing: "normal" }}>
+                    <Display font={fd} size={20} style={{ marginTop: 8, letterSpacing: "normal" }}>
                       {a.v}
                     </Display>
-                    <div style={{ fontFamily: FONT_MONO, fontSize: 13, marginTop: 4, color: a.ok ? T.seasonAccentText : T.muted }}>
+                    <div style={{ fontFamily: FONT_MONO, fontSize: 13, marginTop: 8, color: a.ok ? T.seasonAccentText : T.muted }}>
                       {a.ok ? "✓ alinha" : "✕ destoa"}
                     </div>
                   </div>
@@ -202,22 +202,11 @@ export function ProductDetail({
 
       <LineTones product={p} season={st.season} T={T} ct={ct} wide onOpenProduct={onOpenProduct} />
 
-      <div style={{ marginTop: 50 }}>
-        <Eyebrow color={T.muted} track=".14em" style={{ marginBottom: 12 }}>
+      <div style={{ marginTop: section(true) }}>
+        <Eyebrow color={T.muted} track=".14em" style={{ marginBottom: afterLabel(true) }}>
           CORES PARECIDAS
         </Eyebrow>
-        <div style={gridProducts(4)}>
-          {similars.map((s) => (
-            <ProductCard
-              key={s.id}
-              product={s}
-              score={scoreOf(s, st.season)}
-              locked={locked}
-              theme={ct}
-              onOpen={() => onOpenProduct(s.id)}
-            />
-          ))}
-        </div>
+        <ProductRow pick={(n) => similarTo(p, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
       </div>
     </div>
   );

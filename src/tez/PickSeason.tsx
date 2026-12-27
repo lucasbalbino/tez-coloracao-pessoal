@@ -5,6 +5,7 @@ import { FONT_DISPLAY, FONT_MONO, META, SEASON_BY_KEY, SEASON_INFO, SEASONS } fr
 import type { Theme } from "./logic";
 import type { Tez } from "./useTez";
 import { Button, Logo } from "./ds";
+import { GUTTER } from "./space";
 import { useWheel, Wheel, WheelArrow } from "./Wheel";
 
 type Props = Pick<Tez, "st" | "T" | "pick" | "chooseSkip" | "confirm"> & { layout: "phone" | "tablet" | "desktop" };
@@ -18,9 +19,9 @@ function SeasonText({ seasonKey, T, wide }: { seasonKey: string; T: Theme; wide:
       <div style={{ display: "flex", flexWrap: "wrap", gap: 7 }}>
         {[t, v, i].map((m) => <span key={m} style={{ fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: T.muted, border: `1px solid ${T.line}`, padding: "5px 10px", lineHeight: 1.3 }}>{m}</span>)}
       </div>
-      <p style={{ margin: "12px 0 0" }}>{desc}</p>
+      <p style={{ margin: "16px 0 0" }}>{desc}</p>
       {wide && (
-        <ul style={{ listStyle: "none", margin: "14px 0 0", padding: 0, lineHeight: 1.45, color: T.muted }}>
+        <ul style={{ listStyle: "none", margin: "18px 0 0", padding: 0, lineHeight: 1.45, color: T.muted }}>
           {more.map((m) => <li key={m} style={{ padding: "9px 0", borderTop: `1px solid ${T.line}` }}>{m}</li>)}
         </ul>
       )}
@@ -48,7 +49,7 @@ export function PickSeason({ st, T, layout, pick, chooseSkip, confirm }: Props) 
       </div>
       {/* Todos os textos ocupam o mesmo lugar e só um aparece: a altura é a do
           maior, e o botão não pula enquanto a roda gira. */}
-      <div style={{ display: "grid", margin: "16px 0 22px", fontSize: 16, lineHeight: 1.55 }}>
+      <div style={{ display: "grid", margin: "20px 0 28px", fontSize: 16, lineHeight: 1.55 }}>
         {[null, ...SEASONS].map((s) => {
           const on = (s?.key ?? null) === (season?.key ?? null);
           return (
@@ -66,7 +67,7 @@ export function PickSeason({ st, T, layout, pick, chooseSkip, confirm }: Props) 
 
   return (
     <div style={{ flex: 1, minHeight: phone ? 0 : "100vh", overflow: phone ? "auto" : undefined, background: T.bg, color: T.ink, fontFamily: FONT_MONO }}>
-      <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: `10px ${phone ? 16 : wide ? 48 : 28}px`, borderBottom: `1px solid ${T.line}` }}>
+      <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: `10px ${phone ? GUTTER : wide ? 48 : 28}px`, borderBottom: `1px solid ${T.line}` }}>
         <Logo size={phone ? 40 : 44} />
         <button type="button" onClick={chooseSkip} style={{ border: 0, background: "none", minHeight: 44, padding: 0, font: "inherit", fontSize: 13, letterSpacing: ".1em", color: T.muted, textDecoration: "underline", textUnderlineOffset: 4, cursor: "pointer" }}>
           {st.season ? "MANTER A ATUAL" : "ENTRAR SEM SELECIONAR"}
@@ -86,7 +87,7 @@ export function PickSeason({ st, T, layout, pick, chooseSkip, confirm }: Props) 
         <>
           <div style={{ padding: phone ? "22px 10px 6px" : "32px 28px 6px", textAlign: "center" }}>{title}</div>
           <div style={{ width: "100%", maxWidth: phone ? 420 : 640, margin: "0 auto" }}><Wheel wheel={wheel} theme={T} onClear={() => pick(null)} /></div>
-          <div style={{ maxWidth: phone ? undefined : 620, margin: "0 auto", padding: phone ? "0 16px 24px" : "0 0 36px" }}>
+          <div style={{ maxWidth: phone ? undefined : 620, margin: "0 auto", padding: phone ? `0 ${GUTTER}px 36px` : "0 0 36px" }}>
             {/* As setas sobem para o canto vazio embaixo da roda. */}
             <div style={{ position: "relative", display: "flex", justifyContent: "space-between", margin: phone ? "-34px 0 14px" : "-52px 0 24px" }}>{arrows}</div>
             {panel}

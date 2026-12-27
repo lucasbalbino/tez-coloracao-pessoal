@@ -6,6 +6,7 @@ import type { Product } from "./catalog";
 import { IconEl } from "./icons";
 import { QuietButton } from "./ds";
 import { compatible, ranking, type Theme } from "./logic";
+import { afterLabel, section } from "./space";
 
 export function SeasonRanking({ product, season, T }: { product: Product; season: string | null; T: Theme }) {
   const [all, setAll] = useState(false);
@@ -13,12 +14,12 @@ export function SeasonRanking({ product, season, T }: { product: Product; season
   const title = all ? "TODAS AS ESTAÇÕES, POR COMPATIBILIDADE" : season ? "OUTRAS ESTAÇÕES COMPATÍVEIS" : "ESTAÇÕES COMPATÍVEIS";
   return (
     <section>
-      <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: "22px 0 8px" }}>{title}</div>
+      <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: `${section()}px 0 ${afterLabel()}px` }}>{title}</div>
       <div style={{ border: `1px solid ${T.line}` }}>
         {rows.map((r) => {
           const mine = r.key === season;
           return (
-            <div key={r.key} style={{ display: "flex", alignItems: "center", gap: 10, padding: "12px 14px", borderBottom: `1px solid ${T.line}`, background: mine ? `${T.seasonInk}12` : "transparent" }}>
+            <div key={r.key} style={{ display: "flex", alignItems: "center", gap: 10, padding: "15px 16px", borderBottom: `1px solid ${T.line}`, background: mine ? `${T.seasonInk}12` : "transparent" }}>
               <span style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted }}>{String(r.place).padStart(2, "0")}</span>
               <span style={{ lineHeight: 0 }}><IconEl main={r.rawMain as FamilyKey} mod={META[r.key].mod} px={20} color={r.accent} /></span>
               <div style={{ flex: 1, minWidth: 0, fontFamily: FONT_DISPLAY, fontSize: 18, color: mine ? T.seasonInkText : T.ink }}>{r.label}</div>
@@ -29,7 +30,7 @@ export function SeasonRanking({ product, season, T }: { product: Product; season
             </div>
           );
         })}
-        <QuietButton aria-expanded={all} onClick={() => setAll(!all)} style={{ width: "100%", margin: 0, color: T.ink }}>
+        <QuietButton aria-expanded={all} onClick={() => setAll(!all)} style={{ width: "100%", minHeight: 50, margin: 0, color: T.ink }}>
           {all ? "VER SÓ AS COMPATÍVEIS ↑" : "VER TODAS AS ESTAÇÕES ↓"}
         </QuietButton>
       </div>

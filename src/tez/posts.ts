@@ -230,9 +230,9 @@ export const POSTS: Post[] = [
 
 /** Tempo de leitura da história, a 200 palavras por minuto. */
 export const readTime = (p: Post) =>
-  `${Math.max(1, Math.round(p.body.flatMap((s) => s.paras).join(" ").split(/\s+/).length / 200))} MIN`;
+  `${Math.max(1, Math.round(p.body.flatMap((s) => s.paras).join(" ").split(/\s+/).length / 200))}\u00a0MIN`;
 
-export const postMeta = (p: Post) => `${p.kind} · ${p.date} · ${readTime(p)}`;
+export const postMeta = (p: Post) => `${p.kind} · ${p.date.replace(/ /g, "\u00a0")} · ${readTime(p)}`;
 
 export type NotePart = { text: string } | { code: string; avoid: boolean };
 

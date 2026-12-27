@@ -28,17 +28,17 @@ interface Props {
 }
 
 export function LegalPage({ T, fd, title, updated, sections, other }: Props) {
-  const p: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: "10px 0 0", textWrap: "pretty" };
+  const p: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: "14px 0 0", textWrap: "pretty" };
   return (
     <main style={{ flex: 1, minHeight: 0, overflow: "auto", color: T.ink }}>
-      <article style={{ maxWidth: 680, margin: "0 auto", padding: "24px 20px 64px" }}>
+      <article style={{ maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px" }}>
         <QuietButton onClick={() => goBack(PATHS.welcome)} style={{ margin: "-6px 0", letterSpacing: ".14em" }}>← VOLTAR</QuietButton>
-        <h1 style={{ fontFamily: fd, fontWeight: 400, fontSize: 40, lineHeight: 1.02, letterSpacing: "-.02em", margin: "18px 0 0", textWrap: "balance" }}>
+        <h1 style={{ fontFamily: fd, fontWeight: 400, fontSize: 40, lineHeight: 1.02, letterSpacing: "-.02em", margin: "32px 0 0", textWrap: "balance" }}>
           {title}
         </h1>
         <p style={{ ...p, color: T.muted }}>{updated}</p>
         {sections.map((s) => (
-          <section key={s.title} style={{ marginTop: 34 }}>
+          <section key={s.title} style={{ marginTop: 48 }}>
             <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>{s.title}</h2>
             {s.body?.map((t) => <p key={t} style={p}>{t}</p>)}
             {s.items && (
@@ -53,14 +53,14 @@ export function LegalPage({ T, fd, title, updated, sections, other }: Props) {
             {s.after && <p style={p}>{s.after}</p>}
           </section>
         ))}
-        <section style={{ marginTop: 34 }}>
+        <section style={{ marginTop: 48 }}>
           <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>fale com a gente</h2>
           <p style={p}>
             <a href={`mailto:${CONTACT}`} style={{ color: "inherit", overflowWrap: "anywhere" }}>{CONTACT}</a>
           </p>
         </section>
-        <p style={{ ...p, marginTop: 34 }}>{other}</p>
-        <Copyright T={T} style={{ marginTop: 18 }} />
+        <p style={{ ...p, marginTop: 48 }}>{other}</p>
+        <Copyright T={T} style={{ marginTop: 24 }} />
       </article>
     </main>
   );

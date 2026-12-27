@@ -52,19 +52,18 @@ const drawn = new Map<string, Product[]>();
  * Os produtos do Início: um sorteio entre os mais compatíveis (veredito "ótimo"
  * ou melhor), do melhor ao pior; sem cartela, entre todo o catálogo. Vale até a
  * página ser recarregada, para a lista não mudar quando a pessoa volta de um
- * produto.
+ * produto; pedir mais produtos só acrescenta aos que já saíram.
  */
 export function homePicks(season: string | null, n: number): Product[] {
-  const key = `${season}:${n}`;
+  const key = String(season);
   let list = drawn.get(key);
   if (!list) {
-    const best = suggestions(season, POOL).filter((p) => scoreOf(p, season) >= GREAT);
+    const best = season ? suggestions(season, POOL).filter((p) => scoreOf(p, season) >= GREAT) : PRODUCTS;
     // Se os ótimos não bastarem, entram os seguintes.
-    const pool = !season ? PRODUCTS : best.length >= n ? best : suggestions(season, n);
-    list = byScore(shuffled(pool).slice(0, n), season);
+    list = [...shuffled(best), ...suggestions(season, PRODUCTS.length).filter((p) => !best.includes(p))];
     drawn.set(key, list);
   }
-  return list;
+  return byScore(list.slice(0, n), season);
 }
 
 /** Os de cor mais próxima de um produto. */
@@ -85,13 +84,13 @@ export function lineFit(line: string, season: string) {
 }
 
 /**
- * Quando o produto serve à cartela, até quatro outros tons da linha que combinam
+ * Quando o produto serve à cartela, até `n` outros tons da linha que combinam
  * com ela, do melhor ao pior.
  */
-export function lineTonesFor(p: Product, season: string | null): Product[] {
+export function lineTonesFor(p: Product, season: string | null, n = 4): Product[] {
   if (!season || scoreOf(p, season) < USABLE) return [];
   const line = p.id.slice(0, p.id.lastIndexOf("-"));
-  return lineFit(line, season).good.filter((x) => x.id !== p.id).slice(0, 4);
+  return lineFit(line, season).good.filter((x) => x.id !== p.id).slice(0, n);
 }
 
 /**
