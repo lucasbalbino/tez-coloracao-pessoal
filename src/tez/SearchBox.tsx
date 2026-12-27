@@ -8,8 +8,8 @@ import { didYouMean } from "./search";
 
 const icon = { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.5, "aria-hidden": true, style: { flexShrink: 0 } } as const;
 const OPTIONS = [
-  { on: FEATURES.photo, label: "tirar foto", svg: <svg {...icon} strokeLinejoin="round"><path d="M3 8h4l1.6-2.6h6.8L17 8h4v11H3z" /><circle cx="12" cy="13.2" r="3.6" /></svg> },
   { on: FEATURES.barcode, label: "código de barras", svg: <svg {...icon} strokeLinecap="round"><path d="M3 8V5h3M18 5h3v3M21 16v3h-3M6 19H3v-3M7.5 9v6M10.5 9v6M13.5 9v6M16.5 9v6" /></svg> },
+  { on: FEATURES.photo, label: "tirar foto", svg: <svg {...icon} strokeLinejoin="round"><path d="M3 8h4l1.6-2.6h6.8L17 8h4v11H3z" /><circle cx="12" cy="13.2" r="3.6" /></svg> },
 ];
 
 export function SearchBox({ T, compact, value, searched = "", onChange, onSearch }: {

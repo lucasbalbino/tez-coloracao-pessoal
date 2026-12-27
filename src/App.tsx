@@ -33,6 +33,7 @@ import { STORIES } from "./tez/stories";
 import { TrainEye } from "./tez/TrainEye";
 import { Neighbors } from "./tez/Neighbors";
 import { ShareCartela } from "./tez/ShareCartela";
+import { PullToRefresh } from "./tez/PullToRefresh";
 import { AppShell } from "./tez/Shell";
 import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edition";
 import { POSTS, postMeta } from "./tez/posts";
@@ -85,7 +86,7 @@ function Site(tez: Tez) {
 
   return (
     <AppShell bg={T.bg}>
-      <div style={screenStyle}>
+      <PullToRefresh season={logoSeason} disabled={st.saving || (!!st.edit && editChanged(st))} style={screenStyle}>
         {st.screen === "welcome" && <Welcome st={st} T={T} fm={fm} actions={actions} />}
         {st.screen === "pick" && <PickSeason {...tez} layout="phone" />}
         {st.screen === "notfound" && <NotFound T={T} fd={fd} />}
@@ -105,7 +106,7 @@ function Site(tez: Tez) {
             actions={actions}
           />
         )}
-      </div>
+      </PullToRefresh>
     </AppShell>
   );
 }
@@ -160,7 +161,7 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
 
       <SeasonSaveError st={st} T={T} actions={actions} />
       {/* A key devolve a rolagem ao topo quando a tela muda. */}
-      <div key={[st.tab, st.openProduct, st.openPost, st.openCartela, !!st.edit].join()} style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
+      <div key={[st.tab, st.openProduct, st.openPost, st.openCartela, !!st.edit].join()} data-pull style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
         {body}
       </div>
 
@@ -187,7 +188,7 @@ function BottomNav({ tab, T, fm }: any) {
   const glyph = (g: string) => <span style={{ fontFamily: fm, fontSize: 15, lineHeight: 1 }}>{g}</span>;
   const label = (l: string) => <span style={{ fontFamily: fm, fontSize: 12, letterSpacing: ".04em" }}>{l}</span>;
   return (
-    <nav className="tez-safe-bottom" style={{ display: "flex", borderTop: `1px solid ${T.line}`, background: T.bg, flexShrink: 0 }}>
+    <nav className="tez-safe-bottom" style={{ position: "relative", zIndex: 1, display: "flex", borderTop: `1px solid ${T.line}`, background: T.bg, flexShrink: 0 }}>
       <a {...linkTo(PATHS.home)} style={item(tab === "home")}>{glyph("◆")}{label("INÍCIO")}</a>
       <a {...linkTo(PATHS.search())} style={item(tab === "search")}>{glyph("◎")}{label("BUSCA")}</a>
       <a {...linkTo(PATHS.curation)} style={item(tab === "curation")}>{glyph("▦")}{label("CURADORIA")}</a>
