@@ -10,10 +10,10 @@ import { POSTS } from "./posts";
 import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "./logic";
 import { deleteAccount, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
 import { editErrors, type EditDraft } from "./profile";
-import { clearSaved, loadSaved, saveSaved, getNext, setNext } from "./storage";
+import { clearSaved, introSeen, loadSaved, markIntroSeen, saveSaved, getNext, setNext } from "./storage";
 import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
 
-export type Screen = "welcome" | "pick" | "app" | "gate" | "privacy" | "terms" | "notfound";
+export type Screen = "welcome" | "intro" | "pick" | "app" | "gate" | "privacy" | "terms" | "notfound";
 export type Tab = "home" | "search" | "curation" | "account";
 
 export interface AppState {
@@ -42,6 +42,8 @@ export interface AppState {
   /** Salvando (ou falhou ao salvar) dados da conta. */
   saving: boolean;
   saveError: boolean;
+  /** A cartela acabou de ser escolhida pela primeira vez: toca a passagem para o site. */
+  unveil: string | null;
   /** A cartela trocada ainda não chegou à conta. */
   seasonUnsaved: boolean;
   notif: Record<string, boolean>;
@@ -72,6 +74,7 @@ export const INITIAL: AppState = {
   auth: loginFailed ? "error" : "idle",
   saving: false,
   saveError: false,
+  unveil: null,
   seasonUnsaved: false,
   notif: { curadoria: true, novos: true, ofertas: false, email: true },
   edit: null,
@@ -119,6 +122,8 @@ export interface Tez {
   seasonLabel: string;
   logoSeason: string[] | null;
   actions: TezActions;
+  /** Fecha a apresentação, lida até o fim ou pulada. */
+  finishIntro: () => void;
   chooseSkip: () => void;
   /** `null` limpa a escolha. */
   pick: (k: string | null) => void;
@@ -136,6 +141,7 @@ const TAB_PATH: Record<Tab, string> = {
 function viewOf(r: Route): Partial<AppState> {
   switch (r.name) {
     case "welcome": return { screen: "welcome" };
+    case "intro": return { screen: "intro" };
     case "pick": return { screen: "pick" };
     case "notfound": return { screen: "notfound" };
     case "privacy": return { screen: "privacy" };
@@ -169,7 +175,7 @@ function isGated(r: Route, s: AppState): boolean {
 
 function titleOf(r: Route): string {
   const page: Partial<Record<Route["name"], string>> = {
-    pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", curation: "Curadoria",
+    intro: "Boas-vindas", pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", curation: "Curadoria",
     account: "Conta", privacy: "Política de privacidade", terms: "Termos de uso", notfound: "Página não encontrada",
   };
   const t =
@@ -222,9 +228,11 @@ export function useTez(): Tez {
       const next = getNext();
       setNext(null);
       set({ account: a, accountState: "ready", auth: "idle", entered: true, season: a.season, pendingSeason: a.season, returnTo: a.season ? null : next });
-      // Acabou de entrar: segue para onde ia, passando pela roda se ainda não
-      // tem cartela.
-      if (next) navigate(a.season ? next : PATHS.pick, { replace: true });
+      // Acabou de entrar: segue para onde ia. Quem ainda não tem cartela passa
+      // antes pela roda e, no primeiro acesso, pela apresentação.
+      const atDoor = ["welcome", "home", "account"].includes(parseRoute(currentUrl()).name);
+      if (!a.season && !introSeen() && (next || atDoor)) navigate(PATHS.intro, { replace: true });
+      else if (next) navigate(a.season ? next : PATHS.pick, { replace: true });
     });
     return () => {
       stop();
@@ -267,6 +275,10 @@ export function useTez(): Tez {
     if (st.returnTo) goBack(st.returnTo);
     else navigate(PATHS.home, { replace: true });
   };
+  const finishIntro = () => {
+    markIntroSeen();
+    navigate(st.season ? PATHS.home : PATHS.pick, { replace: true });
+  };
   const chooseSkip = () => {
     set({ pendingSeason: st.season });
     leavePick();
@@ -280,7 +292,7 @@ export function useTez(): Tez {
   const pick = (k: string | null) => set({ pendingSeason: k, stationMore: false });
   const confirm = () => {
     if (!st.pendingSeason) return;
-    set({ season: st.pendingSeason });
+    set({ season: st.pendingSeason, unveil: st.season ? null : st.pendingSeason });
     if (st.account) pushSeason(st.account, st.pendingSeason);
     leavePick();
   };
@@ -344,7 +356,7 @@ export function useTez(): Tez {
 
   return {
     st, set, T, fd: T.fontDisplay, fm: FONT_MONO, ct, resAcc, seasonLabel, logoSeason,
-    actions, chooseSkip, pick, confirm,
+    actions, finishIntro, chooseSkip, pick, confirm,
   };
 }
 

@@ -9,7 +9,7 @@ import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE }
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { COLOR_GROUPS, editionProducts, homePicks, suggestions, didYouMean, brandPicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
+import { COLOR_GROUPS, editionProducts, homePicks, suggestions, didYouMean, brandPicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -40,7 +40,8 @@ test("rotas desconhecidas viram notfound", () => {
 
 test("só a entrada e as páginas legais abrem sem conta", () => {
   for (const u of [PATHS.welcome, "/entrar", PATHS.privacy, PATHS.terms]) assert.equal(needsAccount(parseRoute(u)), false, u);
-  for (const u of [PATHS.home, PATHS.pick, PATHS.cartela, PATHS.search("batom"), PATHS.curation, PATHS.account, PATHS.product(PRODUCTS[0].id), PATHS.post(POSTS[0].id)])
+  assert.equal(parseRoute("/boas-vindas").name, "intro");
+  for (const u of [PATHS.home, PATHS.intro, PATHS.pick, PATHS.cartela, PATHS.search("batom"), PATHS.curation, PATHS.account, PATHS.product(PRODUCTS[0].id), PATHS.post(POSTS[0].id)])
     assert.equal(needsAccount(parseRoute(u)), true, u);
 });
 
@@ -264,6 +265,14 @@ test("a cor escolhida fica no endereço; valor inválido é ignorado e o texto t
   for (const bad of ["azuis", "", "toString", "Rosados"]) assert.deepEqual(parseRoute(`/busca?cor=${bad}`), { name: "search", q: "" }, bad);
   assert.deepEqual(parseRoute("/busca?cor=rosados&q=coral"), { name: "search", q: "coral" });
   assert.deepEqual(parseRoute("/busca?cor=rosados&q=%20"), { name: "search", q: "", color: "rosados" });
+});
+
+test("os quatro tons riscados na entrada servem à cartela e não se repetem", () => {
+  for (const { key } of SEASONS) {
+    const list = varietyFor(key);
+    assert.equal(new Set(list.map((p) => p.shade)).size, 4, key);
+    for (const p of list) assert.ok(scoreOf(p, key) >= USABLE, `${key} ${p.name}`);
+  }
 });
 
 test("as 12 cartelas têm um par para treinar o olhar, com a maior diferença entre os grupos", () => {

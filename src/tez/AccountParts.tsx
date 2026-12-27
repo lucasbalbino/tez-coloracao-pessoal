@@ -6,6 +6,7 @@ import { FEATURES } from "./features";
 import { Button } from "./ds";
 import { LogoLoader } from "./LogoMotion";
 import { PrivacyLink, TermsLink } from "./LegalPage";
+import { useLanded } from "./Opening";
 import type { Theme } from "./logic";
 import { linkTo, PATHS } from "./route";
 import type { Tez } from "./useTez";
@@ -19,13 +20,17 @@ export function ErrorText({ children }: { children: React.ReactNode }) {
   return <div role="alert" style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: ERR, textWrap: "pretty" }}>{children}</div>;
 }
 
-/** O convite da entrada. */
+const INVITE = "toda pele tem uma cor que a acende";
+
+/** O convite da entrada. As palavras sobem uma a uma. */
 export function EntryIntro({ T, size }: { T: Theme; size: number }) {
+  const landed = useLanded();
   return (
-    <>
-      <h1 style={{ fontFamily: T.fontDisplay, fontWeight: 400, fontSize: size, lineHeight: 1.05, letterSpacing: "-.015em", margin: 0, textWrap: "balance" }}>descubra a maquiagem que combina com você</h1>
-      <p style={{ ...text(T), fontSize: 17, margin: "20px 0 32px" }}>Escolha a sua cartela de coloração pessoal e receba recomendações feitas para as suas cores.</p>
-    </>
+    <h1 aria-label={INVITE} style={{ fontFamily: T.fontDisplay, fontWeight: 400, fontSize: size, lineHeight: 1.05, letterSpacing: "-.015em", margin: 0, textWrap: "balance" }}>
+      {INVITE.split(" ").map((w, i) => (
+        <React.Fragment key={i}><span className={landed ? "tez-rise" : undefined} style={{ "--i": 2 + i * 1.6, display: "inline-block" } as React.CSSProperties}>{w}</span> </React.Fragment>
+      ))}
+    </h1>
   );
 }
 
@@ -45,9 +50,9 @@ export function LoginForm({ st, T, actions }: Part) {
   }
 
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
+    <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
       {st.auth === "error" && <ErrorText>Não foi possível entrar. Tente de novo em alguns minutos.</ErrorText>}
-      <Button variant="emphasis" full busy={busy} onClick={actions.loginGoogle}>continuar com Google</Button>
+      <Button variant="emphasis" full busy={busy} size="lg" onClick={actions.loginGoogle}>entrar com Google</Button>
       {FEATURES.emailLogin && (
         <form
           onSubmit={(e) => {
@@ -71,11 +76,8 @@ export function LoginForm({ st, T, actions }: Part) {
           <Button variant="primary" full type="submit" busy={busy}>enviar link</Button>
         </form>
       )}
-      <p style={text(T)}>
-        Ao entrar, você concorda com os <TermsLink>termos de uso</TermsLink> e confirma que leu a <PrivacyLink>política de privacidade</PrivacyLink>.
-      </p>
-      <p style={text(T)}>
-        Guardamos a sua cartela e os dados que o Google envia: nome, e-mail e link da foto. Você pode excluir a conta quando quiser.
+      <p style={{ ...text(T), textAlign: "center", textWrap: "balance" }}>
+        Ao entrar, você aceita os <TermsLink>termos de uso</TermsLink> e a <PrivacyLink>política de privacidade</PrivacyLink>.
       </p>
     </div>
   );

@@ -13,12 +13,14 @@ import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
 import { analyze, describe, scoreOf, mix } from "./tez/logic";
 import { Avatar } from "./tez/Avatar";
 import { SeasonRanking } from "./tez/SeasonRanking";
-import { Button, QuietButton } from "./tez/ds";
+import { Logo, Button, QuietButton } from "./tez/ds";
 import { LogoLink } from "./tez/LogoLink";
 import { SeasonIconEl } from "./tez/icons";
 import { PickSeason } from "./tez/PickSeason";
-import { EntryFan } from "./tez/EntryFan";
-import { Opening } from "./tez/Opening";
+import { EntryStage } from "./tez/EntryStage";
+import { Intro } from "./tez/Intro";
+import { LogoSlot, Opening } from "./tez/Opening";
+import { Unveil } from "./tez/Unveil";
 import { SearchBox } from "./tez/SearchBox";
 import { ColorFilter } from "./tez/ColorFilter";
 import { BrandFilter } from "./tez/BrandFilter";
@@ -57,9 +59,12 @@ const stripe = (line: string, gap = 9) => `repeating-linear-gradient(135deg, ${l
 export default function App() {
   const tez = useTez();
   return (
-    <Opening season={tez.logoSeason}>
-      <Site {...tez} />
-    </Opening>
+    <>
+      <Opening season={tez.logoSeason}>
+        <Site {...tez} />
+      </Opening>
+      {tez.st.unveil && <Unveil season={tez.st.unveil} onDone={() => tez.set({ unveil: null })} />}
+    </>
   );
 }
 
@@ -88,6 +93,7 @@ function Site(tez: Tez) {
     <AppShell bg={T.bg}>
       <PullToRefresh season={logoSeason} disabled={st.saving || (!!st.edit && editChanged(st))} style={screenStyle}>
         {st.screen === "welcome" && <Welcome st={st} T={T} fm={fm} actions={actions} />}
+        {st.screen === "intro" && <Intro {...tez} layout="phone" />}
         {st.screen === "pick" && <PickSeason {...tez} layout="phone" />}
         {st.screen === "notfound" && <NotFound T={T} fd={fd} />}
         {st.screen === "gate" && <Gate st={st} T={T} />}
@@ -114,12 +120,15 @@ function Site(tez: Tez) {
 // ── Entrada (apresentação + login) ──────────────────────────────────────────────
 function Welcome({ st, T, actions }: any) {
   return (
-    <div style={{ flex: 1, minHeight: 0, overflow: "auto", background: T.bg }}>
-      <EntryFan height={410} logo={68} background={T.accent} />
-      <div style={{ padding: "30px 20px 26px" }}>
-        <EntryIntro T={T} size={38} />
-        <LoginForm st={st} T={T} actions={actions} />
-        <Copyright T={T} style={{ marginTop: 26 }} />
+    <div style={{ flex: 1, minHeight: 0, overflow: "auto", display: "flex", flexDirection: "column", background: T.bg }}>
+      {/* Os riscos ocupam o que sobrar: a tela inteira cabe sem rolar. */}
+      <EntryStage style={{ flex: "1 1 0", minHeight: 180 }} />
+      <div className="tez-safe-bottom" style={{ flexShrink: 0 }}>
+        <div style={{ padding: `clamp(16px, 4dvh, 36px) ${GUTTER}px 20px`, display: "flex", flexDirection: "column", gap: "clamp(18px, 3.4dvh, 30px)" }}>
+          <LogoSlot size={56} />
+          <EntryIntro T={T} size={39} />
+          <LoginForm st={st} T={T} actions={actions} />
+        </div>
       </div>
     </div>
   );

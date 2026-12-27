@@ -1,6 +1,6 @@
 // Tez - busca no catálogo e produtos próximos.
 import { BRAND_INFO, PRODUCTS, type Product } from "./catalog";
-import { distance } from "./color";
+import { distance, labOf } from "./color";
 import { GREAT, scoreOf, USABLE } from "./logic";
 
 /** Minúsculas e sem acento: "Pêssego" e "pessego" são a mesma busca. */
@@ -152,6 +152,20 @@ export function similarTo(p: Product, n: number): Product[] {
   return PRODUCTS.filter((x) => x.id !== p.id)
     .sort((a, b) => distance(a.shade, p.shade) - distance(b.shade, p.shade))
     .slice(0, n);
+}
+
+/**
+ * `n` tons que combinam com a cartela e são bem diferentes entre si, do mais
+ * claro ao mais escuro. Se os ótimos não bastarem, entram os seguintes.
+ */
+export function varietyFor(season: string, n = 4): Product[] {
+  const ranked = byScore(PRODUCTS, season);
+  const great = ranked.filter((p) => scoreOf(p, season) >= GREAT);
+  const pool = great.length >= n ? great : ranked.slice(0, n);
+  const out = [pool[0]];
+  const apart = (p: Product) => Math.min(...out.map((x) => distance(x.shade, p.shade)));
+  while (out.length < n) out.push(pool.filter((p) => !out.includes(p)).reduce((a, b) => (apart(b) > apart(a) ? b : a)));
+  return out.sort((a, b) => labOf(b.shade)[0] - labOf(a.shade)[0]);
 }
 
 /** Os tons de uma linha, na ordem do catálogo. */

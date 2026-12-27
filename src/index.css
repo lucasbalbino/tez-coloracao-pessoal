@@ -116,12 +116,21 @@ body {
 .tez-pull > * { opacity: var(--open, 0); transform: scale(calc(0.6 + 0.4 * var(--open, 0))); }
 /* O ciclo começa com o leque já aberto, como o dedo o deixou. */
 .tez-pull-go [class^="tl-"] { animation-delay: -0.4s; }
-/* Leque da entrada: abre lâmina por lâmina e segue numa onda lenta. */
-.tez-fan-open { animation: tezFanOpen 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i) * 45ms) backwards; }
-.tez-fan-wave { animation: tezFanWave 7s ease-in-out calc(1.9s + var(--i) * 260ms) infinite; }
-@keyframes tezFanOpen { from { transform: rotate(var(--from)); } }
-@keyframes tezFanWave { 0%, 24%, 100% { transform: none; } 12% { transform: translate(var(--x), var(--y)); } }
+/* Entrada e apresentação: textos sobem em sequência (--i é a ordem). */
+.tez-rise { animation: tezUp 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 70ms) backwards; }
+.tez-breathe { animation: tezBreathe 4.5s ease-in-out infinite; }
+@keyframes tezBreathe { 50% { transform: translateY(-3px); } }
+.tez-caret { animation: tezCaret 1s steps(1) infinite; }
+@keyframes tezCaret { 50% { opacity: 0; } }
+.tez-pop { transform-box: fill-box; transform-origin: center; animation: tezPop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) var(--delay, 0ms) backwards; }
+@keyframes tezPop { from { transform: scale(0.6); opacity: 0; } }
+/* O batom risca a cor e sai de cena. */
+.tez-swipe { stroke-dasharray: 1; animation: tezSwipe 1.1s ease-in-out var(--delay, 0ms) backwards; }
+.tez-swipe-tip { offset-rotate: 0deg; offset-distance: 100%; opacity: 0; animation: tezTip 1.1s ease-in-out var(--delay, 0ms), tezTipFade 1.4s linear var(--delay, 0ms); }
+@keyframes tezSwipe { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes tezTip { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@keyframes tezTipFade { 0% { opacity: 0; } 8%, 80% { opacity: 1; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
-  .tez-fan-open, .tez-fan-wave, .tez-logo-blade { animation: none; }
+  .tez-rise, .tez-breathe, .tez-pop, .tez-caret, .tez-swipe, .tez-swipe-tip, .tez-logo-blade { animation: none; }
   .tez-slice, .tez-slide { transition: none !important; }
 }

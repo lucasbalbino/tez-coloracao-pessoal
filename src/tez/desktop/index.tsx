@@ -3,6 +3,7 @@
 import React from "react";
 import { profileOf, type Tez } from "../useTez";
 import { Welcome } from "./Splash";
+import { Intro } from "../Intro";
 import { PickSeason } from "../PickSeason";
 import { useWide } from "./wide";
 import { Nav } from "./Nav";
@@ -26,6 +27,14 @@ export function Desktop(tez: Tez) {
     return (
       <div style={root}>
         <Welcome st={st} T={T} actions={actions} />
+      </div>
+    );
+  }
+
+  if (st.screen === "intro") {
+    return (
+      <div style={root}>
+        <Intro {...tez} layout={wide ? "desktop" : "tablet"} />
       </div>
     );
   }
