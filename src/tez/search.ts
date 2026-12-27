@@ -94,6 +94,25 @@ export function lineTonesFor(p: Product, season: string | null): Product[] {
   return lineFit(line, season).good.filter((x) => x.id !== p.id).slice(0, 4);
 }
 
+/**
+ * "Treine o seu olhar": dois tons do mesmo grupo de cor, um que combina com a
+ * cartela e um que destoa, com a maior diferença de nota possível. Em empate,
+ * vale a ordem do catálogo.
+ */
+export function trainingPair(season: string): { good: Product; off: Product } | null {
+  let best: { good: Product; off: Product } | null = null;
+  let widest = 0;
+  for (const good of PRODUCTS) {
+    if (scoreOf(good, season) < GREAT) continue;
+    const group = (Object.keys(COLOR_GROUPS) as ColorGroup[]).find((g) => COLOR_GROUPS[g].includes(good.color));
+    for (const off of group ? ofColor(group) : []) {
+      const gap = scoreOf(good, season) - scoreOf(off, season);
+      if (scoreOf(off, season) < USABLE && gap > widest) [best, widest] = [{ good, off }, gap];
+    }
+  }
+  return best;
+}
+
 function shuffled<T>(list: T[]): T[] {
   const a = [...list];
   for (let i = a.length - 1; i > 0; i--) {

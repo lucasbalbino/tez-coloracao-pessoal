@@ -26,6 +26,7 @@ import { LineTones, TryOn } from "./tez/BuyingGuide";
 import { ProductPhoto } from "./tez/ProductPhoto";
 import { SearchLink } from "./tez/SearchLink";
 import { STORIES } from "./tez/stories";
+import { TrainEye } from "./tez/TrainEye";
 import { AppShell } from "./tez/Shell";
 import { Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edition";
 import { POSTS, postMeta } from "./tez/posts";
@@ -116,7 +117,7 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
   const headerIcon = <SeasonIconEl seasonKey={st.season} px={15} color={T.seasonInk} />;
 
   let body: React.ReactNode = null;
-  if (st.openCartela && st.season) body = <CartelaView st={st} T={T} fd={fd} fm={fm} seasonLabel={seasonLabel} onBack={actions.closeCartela} onSwap={actions.goToPick} onProducts={actions.goSearchTab} headerIcon={headerIcon} />;
+  if (st.openCartela && st.season) body = <CartelaView st={st} T={T} fd={fd} fm={fm} ct={ct} seasonLabel={seasonLabel} onBack={actions.closeCartela} onSwap={actions.goToPick} onProducts={actions.goSearchTab} onOpenProduct={actions.openProductFn} headerIcon={headerIcon} />;
   else if (st.openProduct) body = <ProductDetail st={st} T={T} fd={fd} fm={fm} ct={ct} resAcc={resAcc} seasonLabel={seasonLabel} actions={actions} />;
   else if (st.tab === "home") body = <Home st={st} T={T} fd={fd} fm={fm} ct={ct} actions={actions} />;
   else if (st.tab === "search") body = <Search st={st} T={T} fd={fd} fm={fm} ct={ct} actions={actions} />;
@@ -422,7 +423,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
 }
 
 // ── Cartela view ────────────────────────────────────────────────────────────────
-function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, onProducts, headerIcon }: any) {
+function CartelaView({ st, T, fd, fm, ct, seasonLabel, onBack, onSwap, onProducts, onOpenProduct, headerIcon }: any) {
   const s = SEASON_BY_KEY[st.season];
   const m = META[st.season];
   const info = SEASON_INFO[st.season];
@@ -449,6 +450,7 @@ function CartelaView({ st, T, fd, fm, seasonLabel, onBack, onSwap, onProducts, h
           <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.55, color: T.muted, margin: "0 0 10px" }}>{info.desc}</p>
           {info.more.map((para, i) => <p key={i} style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.55, color: T.muted, margin: "0 0 10px" }}>{para}</p>)}
         </div>
+        <TrainEye season={st.season} T={T} ct={ct} onOpenProduct={onOpenProduct} />
         <div style={{ marginTop: 24, paddingTop: 20, borderTop: `1px solid ${T.line}` }}>
           <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
             <span style={{ lineHeight: 0 }}>{headerIcon}</span>

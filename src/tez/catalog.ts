@@ -25,7 +25,8 @@ export interface Product {
   color: string;
   /**
    * "estimada": lida da cor de tela no site da marca. "medida": lida do produto.
-   * Não aparece no site. CONFIRMAR todas as estimadas antes do teste com usuários.
+   * Na página da cartela, a estimada leva um aviso (TrainEye.tsx).
+   * CONFIRMAR todas as estimadas antes do teste com usuários.
    */
   shadeSource: "estimada" | "medida";
 }

@@ -104,10 +104,12 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
         st={st}
         T={T}
         fd={fd}
+        ct={ct}
         seasonLabel={seasonLabel}
         onBack={actions.closeCartela}
         onSwap={actions.goToPick}
         onProducts={actions.goSearchTab}
+        onOpenProduct={actions.openProductFn}
       />
     );
   }

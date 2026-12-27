@@ -9,7 +9,7 @@ import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE }
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { COLOR_GROUPS, editionProducts, homePicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, type ColorGroup } from "./search";
+import { COLOR_GROUPS, editionProducts, homePicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { parseSaved } from "./storage";
@@ -243,4 +243,18 @@ test("a cor escolhida fica no endereço; valor inválido é ignorado e o texto t
   for (const bad of ["azuis", "", "toString", "Rosados"]) assert.deepEqual(parseRoute(`/busca?cor=${bad}`), { name: "search", q: "" }, bad);
   assert.deepEqual(parseRoute("/busca?cor=rosados&q=coral"), { name: "search", q: "coral" });
   assert.deepEqual(parseRoute("/busca?cor=rosados&q=%20"), { name: "search", q: "", color: "rosados" });
+});
+
+test("as 12 cartelas têm um par para treinar o olhar, com a maior diferença entre os grupos", () => {
+  for (const { key } of SEASONS) {
+    const pair = trainingPair(key);
+    assert.ok(pair, key);
+    const [good, off] = [scoreOf(pair.good, key), scoreOf(pair.off, key)];
+    assert.ok(good >= GREAT && off < USABLE, `${key}: ${good} e ${off}`);
+    assert.ok(GROUPS.some((g) => ofColor(g).includes(pair.good) && ofColor(g).includes(pair.off)), key);
+    const gaps = GROUPS.map((g) => ofColor(g).map((p) => scoreOf(p, key)))
+      .filter((s) => Math.max(...s) >= GREAT && Math.min(...s) < USABLE)
+      .map((s) => Math.max(...s) - Math.min(...s));
+    assert.equal(good - off, Math.max(...gaps), key);
+  }
 });
