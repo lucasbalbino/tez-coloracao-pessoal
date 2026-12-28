@@ -457,6 +457,13 @@ export const LINES = {
     desc: "Creme labial quase transparente, com brilho.",
     sheer: true,
   },
+  "kiko-jcg": {
+    brand: "Kiko Milano",
+    name: "Just Cavalli 3D Hydra Lip Gloss Rebel Edition",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, criado com a Just Cavalli.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
