@@ -46,8 +46,9 @@ const SYMBOL = {
   ],
 };
 
-/** O desenho grande, para quem pinta o logo fora do SVG (shareStory.ts). */
+/** O desenho grande e as lâminas do símbolo, para quem pinta fora do SVG (shareStory.ts). */
 export const LOGO_ART = LARGE;
+export const SYMBOL_BLADES = SYMBOL.blades;
 
 /**
  * `size` é o corpo da letra, como em font-size. A largura acompanha o desenho.

@@ -30,7 +30,7 @@ const noise = (x: number, seed: number) => {
 };
 
 /** Curva suave pelos pontos do gesto, em passos iguais de STEP px. */
-function trace(points: [number, number][], w: number, h: number): Pt[] {
+export function trace(points: [number, number][], w: number, h: number): Pt[] {
   const p = points.map(([x, y]) => [x * w, y * h] as Pt);
   const dense: Pt[] = [];
   for (let i = 0; i < p.length - 1; i++) {
@@ -60,7 +60,7 @@ function trace(points: [number, number][], w: number, h: number): Pt[] {
 }
 
 /** Passa o batom do passo `from` ao `to`: fios paralelos, com brilho, bordas gastas e falhas no fim. */
-function smear(c: CanvasRenderingContext2D, path: Pt[], from: number, to: number, shade: string, thick: number, seed: number) {
+export function smear(c: CanvasRenderingContext2D, path: Pt[], from: number, to: number, shade: string, thick: number, seed: number) {
   const n = Math.max(16, Math.round(thick / 1.15));
   const total = path.length - 1;
   const light = mix(shade, "#ffffff", 0.34), dark = mix(shade, "#1f1519", 0.26);

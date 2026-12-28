@@ -96,6 +96,43 @@ body {
 }
 
 .tez-dialog::backdrop { background: rgba(31, 21, 25, 0.42); }
+/* Compartilhar: tela cheia no celular; janela com a prévia ao lado a partir de 768 px.
+   --w é a largura da prévia, limitada pela altura da tela para nada rolar. */
+.tez-share {
+  --w: clamp(110px, calc((100dvh - 430px) * 0.5625), 234px);
+  --gap: 16px;
+  width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0;
+  padding: 0; border: 0; overflow-x: hidden; overflow-y: auto;
+}
+.tez-share-body { position: relative; min-height: 100%; display: flex; flex-direction: column; box-sizing: border-box; }
+.tez-share-head { padding: 18px 68px 0 24px; }
+.tez-share-close { position: absolute !important; top: 12px; right: 12px; z-index: 1; }
+.tez-share-view { margin: auto 0; padding: 14px 0; overflow: hidden; touch-action: pan-y; }
+.tez-share-strip { display: flex; gap: var(--gap); margin-left: 50%; transform: translateX(calc(var(--w) * -0.5 - var(--at) * (var(--w) + var(--gap)))); transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.tez-share-slide { flex: none; box-sizing: border-box; width: var(--w); aspect-ratio: 9 / 16; display: flex; align-items: center; justify-content: center; border: 1px solid #ddd6d9; background: #ffffff; opacity: 0.4; transition: opacity 0.3s; }
+.tez-share-slide[data-on] { opacity: 1; }
+.tez-share-thumbs { display: flex; justify-content: center; gap: 4px; padding: 0 12px; }
+.tez-share-thumbs button { flex: 0 1 66px; min-width: 0; padding: 3px; border: 2px solid transparent; background: none; cursor: pointer; }
+.tez-share-thumbs button[aria-pressed="true"] { border-color: #3c3a3d; }
+.tez-share-thumbs span { display: block; box-sizing: border-box; aspect-ratio: 9 / 16; border: 1px solid #ddd6d9; background: #f8f6f7; }
+.tez-share img { display: block; width: 100%; height: 100%; }
+.tez-share-actions { display: flex; flex-direction: column; gap: 10px; padding: 20px 24px calc(22px + env(safe-area-inset-bottom)); }
+@media (min-width: 768px) {
+  .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 306px); --gap: 40px; width: min(900px, calc(100vw - 72px)); height: fit-content; max-height: calc(100dvh - 48px); margin: auto; border: 1px solid #ddd6d9; }
+  .tez-share-body { display: grid; grid-template: "view head" 1fr "view thumbs" auto "view actions" 1fr / auto minmax(0, 1fr); }
+  .tez-share-head { grid-area: head; align-self: end; padding: 32px 32px 0; }
+  .tez-share-view { grid-area: view; margin: 0; padding: 40px 28px; background: #f8f6f7; }
+  .tez-share-strip { width: var(--w); margin: 0; transform: translateX(calc(var(--at) * -1 * (var(--w) + var(--gap)))); }
+  .tez-share-slide:not([data-on]) { opacity: 0; }
+  .tez-share-thumbs { grid-area: thumbs; justify-content: flex-start; padding: 32px 27px 0; }
+  .tez-share-actions { grid-area: actions; padding: 36px 32px 32px; }
+}
+@media (min-width: 1024px) {
+  .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 338px); }
+  .tez-share-view { padding: 46px; }
+  .tez-share-thumbs button { flex-basis: 78px; }
+}
+@media (prefers-reduced-motion: reduce) { .tez-share-strip, .tez-share-slide { transition: none; } }
 
 /* Roda das estações. */
 .tez-slice { transition: transform 0.25s ease, opacity 0.25s ease; }

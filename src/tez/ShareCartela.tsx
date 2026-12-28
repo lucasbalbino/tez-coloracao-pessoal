@@ -1,5 +1,5 @@
-// Tez - "compartilhar", na página da cartela: gera a imagem de story e a mostra
-// num diálogo, de onde ela vai para os apps do aparelho ou é baixada.
+// Tez - "compartilhar", na página da cartela: pinta as cinco imagens de story e
+// deixa a pessoa escolher a que vai para os apps do aparelho ou é baixada.
 import React, { useEffect, useRef, useState } from "react";
 import { ErrorText } from "./AccountParts";
 import { FONT_DISPLAY, FONT_MONO, SEASON_BY_KEY } from "./data";
@@ -7,9 +7,10 @@ import { Button, QuietButton } from "./ds";
 import type { Theme } from "./logic";
 import { LogoLoader } from "./LogoMotion";
 import { slugify } from "./route";
-import { drawStory } from "./shareStory";
+import { prepareStory, SHARE_MODELS, type ShareModel } from "./shareStory";
 
 type Props = { season: string; name: string; photo: string; T: Theme };
+type Image = { file: File; url: string };
 
 export function ShareCartela(props: Props) {
   const [open, setOpen] = useState(false);
@@ -21,10 +22,23 @@ export function ShareCartela(props: Props) {
   );
 }
 
+/** Embaralha sem mexer no original (Fisher-Yates). */
+function shuffled<A>(list: readonly A[]): A[] {
+  const out = [...list];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
 function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () => void }) {
-  const [image, setImage] = useState<{ file: File; url: string } | null>(null);
-  const [failed, setFailed] = useState(false);
+  // A ordem é sorteada a cada abertura e não muda mais; a primeira já vem escolhida.
+  const [models] = useState(() => shuffled(SHARE_MODELS));
+  const [at, setAt] = useState(0);
+  const [images, setImages] = useState<Partial<Record<ShareModel, Image | "failed">>>({});
   const dialog = useRef<HTMLDialogElement>(null);
+  const drag = useRef<number | null>(null);
 
   // showModal cuida do foco, do Esc e de travar o resto da página.
   useEffect(() => {
@@ -34,23 +48,38 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
     return () => { document.body.style.overflow = prev; };
   }, []);
 
+  // Uma de cada vez, na ordem da fila: a que está na tela fica pronta primeiro.
   useEffect(() => {
-    let url = "", stopped = false;
-    drawStory({ season, name, photo }).then(
-      (blob) => {
+    const urls: string[] = [];
+    let stopped = false;
+    (async () => {
+      const draw = await prepareStory({ season, name, photo });
+      for (const { key } of models) {
         if (stopped) return;
-        url = URL.createObjectURL(blob);
-        setImage({ file: new File([blob], `tez-${slugify(SEASON_BY_KEY[season].label)}.png`, { type: "image/png" }), url });
-      },
-      () => !stopped && setFailed(true),
-    );
+        let image: Image | "failed" = "failed";
+        try {
+          const blob = await draw(key);
+          if (stopped) return;
+          const url = URL.createObjectURL(blob);
+          urls.push(url);
+          image = { file: new File([blob], `tez-${slugify(SEASON_BY_KEY[season].label)}-${key}.png`, { type: "image/png" }), url };
+        } catch { /* fica como falha, só neste modelo */ }
+        setImages((all) => ({ ...all, [key]: image }));
+        // Devolve a vez à tela entre uma pintura e outra.
+        await new Promise((r) => setTimeout(r));
+      }
+    })();
     return () => {
       stopped = true;
-      URL.revokeObjectURL(url);
+      urls.forEach((u) => URL.revokeObjectURL(u));
     };
-  }, [season, name, photo]);
+  }, [season, name, photo, models]);
 
-  const canShare = !!image && !!navigator.canShare?.({ files: [image.file] });
+  const pick = (i: number) => setAt(Math.max(0, Math.min(models.length - 1, i)));
+  const current = images[models[at].key];
+  const image = current && current !== "failed" ? current : null;
+  const anyFile = Object.values(images).find((i): i is Image => !!i && i !== "failed")?.file;
+  const canShare = !!anyFile && !!navigator.canShare?.({ files: [anyFile] });
   // Fechar o painel do aparelho sem escolher um app também cai no catch.
   const share = () => navigator.share({ files: [image!.file] }).catch(() => {});
   const download = () => {
@@ -63,30 +92,64 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
   return (
     <dialog
       ref={dialog}
-      aria-label="Compartilhar a sua cartela"
+      aria-labelledby="tez-share-title"
       onClose={onClose}
       onClick={(e) => e.target === e.currentTarget && dialog.current?.close()}
-      className="tez-dialog"
-      style={{ width: "min(420px, calc(100vw - 32px))", maxHeight: "calc(100dvh - 32px)", padding: 0, border: `1px solid ${T.line}`, background: T.bg, color: T.ink, fontFamily: FONT_MONO, overflow: "auto" }}
+      className="tez-dialog tez-share"
+      style={{ background: T.bg, color: T.ink, fontFamily: FONT_MONO }}
     >
-      <div style={{ padding: "20px 24px 24px" }}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
-          <h2 style={{ fontFamily: FONT_DISPLAY, fontWeight: 400, fontSize: 25, lineHeight: 1.1, margin: 0 }}>pronta para o story</h2>
-          <QuietButton onClick={() => dialog.current?.close()} aria-label="Fechar" style={{ width: 44, flexShrink: 0, marginRight: -14, fontSize: 20 }}>×</QuietButton>
+      <div className="tez-share-body">
+        <div className="tez-share-head">
+          <h2 id="tez-share-title" style={{ fontFamily: FONT_DISPLAY, fontWeight: 400, fontSize: "clamp(24px, 4.4vw + 12px, 44px)", lineHeight: 1.1, margin: 0, textWrap: "balance" }}>compartilhe com seus amigos</h2>
+          <p style={{ margin: "10px 0 0", fontSize: "clamp(15px, 2vw, 17px)", lineHeight: 1.45, color: T.muted }}>Escolha uma imagem e mostre as cores que combinam com você.</p>
         </div>
-        <div style={{ height: "min(56dvh, 560px)", aspectRatio: "9 / 16", maxWidth: "100%", margin: "20px auto", background: T.surface, border: `1px solid ${T.line}`, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          {image ? (
-            <img src={image.url} alt={`Imagem com a sua foto, o seu nome e as cores de ${SEASON_BY_KEY[season].label}`} style={{ display: "block", width: "100%", height: "100%", objectFit: "contain" }} />
-          ) : failed ? (
-            <div style={{ padding: 20 }}><ErrorText>Não foi possível criar a imagem. Feche e tente de novo.</ErrorText></div>
-          ) : (
-            <LogoLoader size={72} season={T.swatches} label="criando a imagem" />
-          )}
+
+        <div
+          className="tez-share-view"
+          onPointerDown={(e) => { drag.current = e.clientX; }}
+          onPointerUp={(e) => {
+            const dx = e.clientX - (drag.current ?? e.clientX);
+            drag.current = null;
+            if (Math.abs(dx) > 40) pick(at + (dx < 0 ? 1 : -1));
+          }}
+          onPointerCancel={() => { drag.current = null; }}
+        >
+          <div className="tez-share-strip" style={{ "--at": at } as React.CSSProperties}>
+            {models.map(({ key, label }, i) => {
+              const img = images[key];
+              return (
+                <div key={key} className="tez-share-slide" data-on={i === at || undefined} aria-hidden={i !== at}>
+                  {img === "failed" ? (
+                    <div style={{ padding: 16 }}><ErrorText>Não foi possível criar esta imagem. Escolha outra ou tente de novo.</ErrorText></div>
+                  ) : img ? (
+                    <img src={img.url} draggable={false} alt={`${label}: imagem com a frase e as cores de ${SEASON_BY_KEY[season].label}`} />
+                  ) : (
+                    <LogoLoader size={72} season={T.swatches} label="criando a imagem" />
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
-        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-          {canShare && <Button variant="emphasis" full onClick={share}>compartilhar</Button>}
+
+        <div className="tez-share-thumbs" role="group" aria-label="Modelos de imagem">
+          {models.map(({ key, label }, i) => {
+            const img = images[key];
+            return (
+              <button key={key} type="button" aria-label={label} aria-pressed={i === at} onClick={() => pick(i)}>
+                <span>{img && img !== "failed" && <img src={img.url} alt="" draggable={false} />}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="tez-share-actions">
+          {canShare && <Button variant="emphasis" full disabled={!image} onClick={share}>compartilhar</Button>}
           <Button variant={canShare ? "primary" : "emphasis"} full disabled={!image} onClick={download}>baixar imagem</Button>
         </div>
+
+        {/* Por último no DOM: ao abrir, o foco vai para a escolha, não para o fechar. */}
+        <QuietButton className="tez-share-close" onClick={() => dialog.current?.close()} aria-label="Fechar" style={{ width: 44, margin: 0, fontSize: 22 }}>×</QuietButton>
       </div>
     </dialog>
   );
