@@ -406,6 +406,12 @@ export const LINES = {
     desc: "Gloss com partículas de brilho.",
     sheer: true,
   },
+  "kiko-ccs": {
+    brand: "Kiko Milano",
+    name: "Candy Crush Ultra-Shimmer Lipstick",
+    category: "BATOM · METÁLICO",
+    desc: "Batom em bastão com muito brilho.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1108,6 +1114,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-ccg", "estimada", [
     ["01", "Lollipop Love", "#f99db4", "rosa claro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ccs", "estimada", [
+    ["03", "Daydream Frosting", "#c94a36", "vermelho alaranjado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
