@@ -374,6 +374,13 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial de textura cremosa.",
   },
+  "kiko-ttg": {
+    brand: "Kiko Milano",
+    name: "Twist 'N Twinkle 3D Hydra Xtreme Lipgloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento espelhado, com partículas douradas.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1051,6 +1058,11 @@ export const PRODUCTS: Product[] = [
     ["01", "Soft Chestnut", "#a75c41", "nude terracota"],
     ["02", "Nutty Nude", "#a74e3e", "nude terracota"],
     ["03", "Mauve Statement", "#a14d50", "vinho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ttg", "estimada", [
+    ["02", "Warm Mauve", "#9e5246", "marrom avermelhado"],
+    ["03", "Mauve", "#9e454e", "vinho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

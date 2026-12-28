@@ -112,6 +112,7 @@ export const UNRATED: Unrated[] = [
     ["03", "03 Pink Illusion"],
   ]),
   ...tones("kiko-skg", "transparente", [["01", "01 Northern Shimmer"]]),
+  ...tones("kiko-ttg", "transparente", [["01", "01 Transparent With Golden Pearls"]]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),
