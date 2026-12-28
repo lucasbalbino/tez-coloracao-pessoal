@@ -49,8 +49,7 @@ export function Search({
           combina comigo?
         </Display>
         <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 22, maxWidth: "52ch", textWrap: "pretty" }}>
-          Digite a marca, a linha ou o produto - o score com a sua paleta aparece na
-          hora.
+          Digite o nome do produto ou aponte a câmera para o código de barras.
         </div>
 
         {locked && (

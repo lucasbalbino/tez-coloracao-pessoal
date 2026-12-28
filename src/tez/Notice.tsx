@@ -46,7 +46,7 @@ export function NoResults({ query, T, fd, wide = false, onSearch }: {
         </div>
       )}
       <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: near.length ? 8 : 14, textWrap: "pretty" }}>
-        Confira se o nome está certo ou tente buscar pela marca, pela linha ou pela cor.
+        Nosso catálogo está aumentando a cada dia. Tente outro nome ou busque pela cor, como “malva” ou “vermelho”.
       </div>
       {/* A key recomeça o formulário a cada busca. */}
       {!near.length && <MissingProduct key={query} query={query} T={T} wide={wide} />}

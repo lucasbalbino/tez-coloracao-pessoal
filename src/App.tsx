@@ -10,7 +10,7 @@ import {
   FONT_EDITORIAL,
 } from "./tez/data";
 import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
-import { analyze, describe, scoreOf, mix } from "./tez/logic";
+import { analyze, describe, scoreOf, mix, verdictOf } from "./tez/logic";
 import { Avatar } from "./tez/Avatar";
 import { SeasonRanking } from "./tez/SeasonRanking";
 import { Logo, Button, QuietButton } from "./tez/ds";
@@ -51,6 +51,7 @@ import { AccountExit, EntryIntro, Gate, LegalLinks, LoginForm, SeasonSaveError }
 import { EditFields } from "./tez/EditFields";
 import { useTez, profileOf, editChanged, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
 import { birthdayText } from "./tez/profile";
+import { Scanner } from "./tez/Scanner";
 import { useIsDesktop } from "./tez/useIsDesktop";
 import { Desktop } from "./tez/desktop";
 import { afterLabel, cardGrid, GUTTER, section } from "./tez/space";
@@ -63,6 +64,7 @@ export default function App() {
     <>
       <Opening season={tez.logoSeason}>
         <Site {...tez} />
+        {tez.st.screen === "app" && tez.st.scanner && <Scanner {...tez} />}
       </Opening>
       {tez.st.unveil && <Unveil season={tez.st.unveil} onDone={() => tez.set({ unveil: null })} />}
     </>
@@ -260,7 +262,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
     <div style={{ padding: `32px ${GUTTER}px 48px` }}>
       <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>BUSCA DE PRODUTOS</div>
       <div style={{ fontFamily: fd, fontSize: 44, lineHeight: 0.96, marginTop: 12, letterSpacing: "-.02em" }}>combina<br />comigo?</div>
-      <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.45, color: T.muted, marginTop: 16, maxWidth: "32ch" }}>Digite a marca, a linha ou o produto - o score com a sua paleta aparece na hora.</div>
+      <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.45, color: T.muted, marginTop: 16, maxWidth: "32ch" }}>Digite o nome do produto ou aponte a câmera para o código de barras.</div>
 
       {noSeason && (
         <div onClick={actions.goToPick} style={{ marginTop: 24, border: `1px solid ${T.line}`, padding: "16px 18px", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
@@ -364,7 +366,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
   const p: Product = PRODUCT_BY_ID[st.openProduct];
   const noSeason = !st.season;
   const sc = scoreOf(p, st.season);
-  const verdict = sc >= 85 ? "perfeito para você" : sc >= 70 ? "ótimo, pode usar" : sc >= 55 ? "ok, com cautela" : sc >= 40 ? "arriscado" : "melhor evitar";
+  const verdict = verdictOf(sc);
   const analysis = st.season ? analyze(p, st.season) : null;
 
   return (

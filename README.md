@@ -55,7 +55,7 @@ tem o login, os termos de uso e a política de privacidade abrem sem conta.
 - `src/tez/storage.ts` - o que fica no navegador: preferências e o destino depois do login.
 - `src/tez/backend.ts` - conta e perfil no Supabase. A cartela vem sempre da conta.
 - `src/tez/features.ts` - o que está ligado. Notificações e suporte têm layout pronto, mas
-  ficam ocultos até funcionarem. Foto e código de barras aparecem na busca como "em breve".
+  ficam ocultos até funcionarem. A busca por foto aparece como "em breve".
 - `src/tez/daily.ts` - o título do Início, um por dia.
 - `src/tez/EntryStage.tsx` e `src/tez/Strokes.tsx` - a entrada: batons do catálogo riscados na
   tela, quatro tons para cada cartela.
@@ -73,7 +73,11 @@ tem o login, os termos de uso e a política de privacidade abrem sem conta.
   site da marca: **precisam ser confirmadas antes do teste com usuários**. O `noindex` em
   `index.html` fica até lá.
 - `src/tez/barcodes.ts` - os códigos de barras de cada tom e de onde vieram. A busca aceita o código
-  digitado; a leitura pela câmera continua desligada. **Confirmar os `deduzido` na embalagem ou no GS1.**
+  digitado ou lido pela câmera. **Confirmar os `deduzido` na embalagem ou no GS1.**
+- `src/tez/Scanner.tsx` - o leitor de código de barras, em `/leitor`. O código lido fica no endereço, para
+  voltar de um produto reabrir o resultado. `camera.ts` liga, lê e desliga a câmera; `barcodeReader.ts`
+  carrega a biblioteca (`barcode-detector`) só quando a câmera abre. O `.wasm` sai do próprio site e vem de
+  `zxing-wasm`, que precisa ter **a mesma versão** que a `barcode-detector` pede: atualize as duas juntas.
 - `src/tez/MissingProduct.tsx` - no aviso de busca sem resultado, a pessoa informa o produto que
   procurava. Os pedidos ficam na tabela `product_requests` e são lidos no painel do Supabase.
 - `src/tez/color.ts` - a nota: cor do tom → temperatura, profundidade e intensidade → distância

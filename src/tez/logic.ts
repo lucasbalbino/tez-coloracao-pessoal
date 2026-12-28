@@ -107,6 +107,15 @@ export function describe(p: Product): string {
   return `${LINE_DESC[p.line]} A cor é um ${p.color}: ${w.temp.toLowerCase()}, ${LIGHT_PROSE[w.light]} e ${CHROMA_PROSE[w.chroma]}.`;
 }
 
+/** A nota em palavras. */
+export function verdictOf(score: number): string {
+  if (score >= 85) return "perfeito para você";
+  if (score >= GREAT) return "ótimo, pode usar";
+  if (score >= USABLE) return "ok, com cautela";
+  if (score >= 40) return "arriscado";
+  return "melhor evitar";
+}
+
 /** A partir daqui a diferença num eixo já se percebe no rosto. */
 const OFF = 0.2;
 

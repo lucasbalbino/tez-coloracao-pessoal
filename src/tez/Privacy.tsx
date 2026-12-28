@@ -26,6 +26,7 @@ const SECTIONS: LegalSection[] = [
       ["Dados do Google", "No login, o Google nos envia o seu nome, o seu e-mail, o link da sua foto de perfil e o código que identifica a sua conta Google. Não recebemos a sua senha."],
       ["Dados do Tez", "A cartela que você escolher, o nome que preferir usar aqui, as datas de criação e de acesso da conta e, se você quiser informar, a data do seu aniversário e uma foto de perfil. A foto é reduzida no seu aparelho antes de ser enviada."],
       ["Produtos que você indicar", "Quando a busca não encontra um produto e você nos conta qual é, guardamos o que você buscou, o produto informado e a data, ligados à sua conta. Só guardamos se você enviar."],
+      ["Câmera", "Só é usada quando você abre o leitor de código de barras e permite o acesso. A imagem é processada no seu aparelho: nada é gravado nem enviado. O número lido serve só para achar o produto e não é registrado na sua conta."],
       ["Registros técnicos", "Os serviços que mantêm o site no ar registram dados como endereço IP, tipo de navegador e horário de acesso, para funcionar e se proteger de abusos."],
     ],
   },
@@ -55,7 +56,7 @@ const SECTIONS: LegalSection[] = [
   },
   {
     title: "o que fica no seu navegador",
-    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, os registros de que você já entrou e já viu a apresentação do site e, só durante o login, a página para onde você vai voltar. Sair da conta apaga tudo isso deste navegador."],
+    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, os registros de que você já entrou, já viu a apresentação do site e já viu a explicação do leitor de código de barras e, só durante o login, a página para onde você vai voltar. Sair da conta apaga tudo isso deste navegador."],
   },
   {
     title: "por quanto tempo",

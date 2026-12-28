@@ -3,12 +3,15 @@
 import { useSyncExternalStore } from "react";
 import { POSTS } from "./posts";
 import { PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
+import { toEan13 } from "./barcodes";
 import { isColorGroup, normalize, type ColorGroup } from "./search";
 
 export type Route =
   | { name: "welcome" | "intro" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "terms" | "notfound" }
   /** Texto ou cor, nunca os dois. */
   | { name: "search"; q: string; color?: ColorGroup }
+  /** O leitor de código de barras; com `code`, o resultado do código lido. */
+  | { name: "scanner"; code?: string }
   | { name: "product" | "post"; id: string };
 
 export const slugify = (s: string) =>
@@ -43,6 +46,7 @@ export const PATHS = {
   terms: "/termos",
   search: (q = "") => (q.trim() ? `/busca?q=${encodeURIComponent(q.trim())}` : "/busca"),
   color: (g: ColorGroup) => `/busca?cor=${g}`,
+  scanner: (code = "") => (code ? `/leitor?codigo=${code}` : "/leitor"),
   product: (id: string) => `/produto/${productSlug(PRODUCT_BY_ID[id])}`,
   post: (id: string) => `/curadoria/${slugify(POSTS.find((p) => p.id === id)!.title)}`,
 };
@@ -56,6 +60,10 @@ export function parseRoute(url: string): Route {
     const color = u.searchParams.get("cor") || "";
     // Se vierem os dois, vale o texto.
     return !q && isColorGroup(color) ? { name: "search", q, color } : { name: "search", q };
+  }
+  if (path === "/leitor") {
+    const code = toEan13(u.searchParams.get("codigo") || "");
+    return code ? { name: "scanner", code } : { name: "scanner" };
   }
   const [, section, slug, extra] = path.split("/");
   if (slug && !extra) {

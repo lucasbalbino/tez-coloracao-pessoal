@@ -1,14 +1,15 @@
-// Tez - o campo de busca, igual no Início e na Busca. Foto e código de barras
-// aparecem como "em breve" enquanto estiverem desligados em features.ts.
+// Tez - o campo de busca, igual no Início e na Busca. O código
+// de barras abre o leitor; a foto aparece como "em breve" enquanto estiver desligada em features.ts.
 import React from "react";
 import { FEATURES } from "./features";
 import type { Theme } from "./logic";
+import { navigate, PATHS } from "./route";
 import { Button } from "./ds";
 
 const icon = { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.5, "aria-hidden": true, style: { flexShrink: 0 } } as const;
 const OPTIONS = [
-  { on: FEATURES.barcode, label: "código de barras", svg: <svg {...icon} strokeLinecap="round"><path d="M3 8V5h3M18 5h3v3M21 16v3h-3M6 19H3v-3M7.5 9v6M10.5 9v6M13.5 9v6M16.5 9v6" /></svg> },
-  { on: FEATURES.photo, label: "tirar foto", svg: <svg {...icon} strokeLinejoin="round"><path d="M3 8h4l1.6-2.6h6.8L17 8h4v11H3z" /><circle cx="12" cy="13.2" r="3.6" /></svg> },
+  { on: FEATURES.barcode, open: () => navigate(PATHS.scanner()), label: "código de barras", svg: <svg {...icon} strokeLinecap="round"><path d="M3 8V5h3M18 5h3v3M21 16v3h-3M6 19H3v-3M7.5 9v6M10.5 9v6M13.5 9v6M16.5 9v6" /></svg> },
+  { on: FEATURES.photo, open: undefined, label: "tirar foto", svg: <svg {...icon} strokeLinejoin="round"><path d="M3 8h4l1.6-2.6h6.8L17 8h4v11H3z" /><circle cx="12" cy="13.2" r="3.6" /></svg> },
 ];
 
 export function SearchBox({ T, compact, value, onChange, onSearch }: {
@@ -34,6 +35,7 @@ export function SearchBox({ T, compact, value, onChange, onSearch }: {
             key={o.label}
             type="button"
             disabled={!o.on}
+            onClick={o.open}
             style={{
               flex: compact ? 1 : "none", minWidth: 0, display: "flex", flexDirection: compact ? "column" : "row", alignItems: "center", justifyContent: "center",
               gap: compact ? 5 : 10, minHeight: compact ? 84 : 50, padding: compact ? "10px 2px" : "0 22px", border: `1px ${o.on ? "solid" : "dashed"} ${o.on ? T.accent : T.field}`,

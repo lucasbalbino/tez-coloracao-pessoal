@@ -202,6 +202,19 @@ export function lineTonesFor(p: Product, season: string | null, n = 4): Product[
 }
 
 /**
+ * No leitor, quando a nota é baixa: o melhor tom da mesma linha para a cartela
+ * ou, se nenhum da linha for bom, o melhor do catálogo. Null quando a nota já
+ * serve ou não há o que sugerir.
+ */
+export function scanSuggestion(p: Product, season: string | null): { product: Product; sameLine: boolean } | null {
+  if (!season || scoreOf(p, season) >= USABLE) return null;
+  const mine = lineFit(p.id.slice(0, p.id.lastIndexOf("-")), season).good[0];
+  if (mine) return { product: mine, sameLine: true };
+  const best = byScore(PRODUCTS, season)[0];
+  return scoreOf(best, season) >= GREAT ? { product: best, sameLine: false } : null;
+}
+
+/**
  * "Treine o seu olhar": dois tons do mesmo grupo de cor, um que combina com a
  * cartela e um que destoa, com a maior diferença de nota possível. Em empate,
  * vale a ordem do catálogo.
