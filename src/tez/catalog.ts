@@ -471,6 +471,12 @@ export const LINES = {
     desc: "Óleo labial em bastão, transparente e com brilho.",
     sheer: true,
   },
+  "kiko-jfl": {
+    brand: "Kiko Milano",
+    name: "Juicy Fizz Gleam & Care Lipstick",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, com protetor solar.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1197,6 +1203,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-hcp", "estimada", [
     ["01", "Kissed Earth", "#996852", "nude terracota"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-jfl", "estimada", [
+    ["05", "Pinky Promise", "#f96258", "coral"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
