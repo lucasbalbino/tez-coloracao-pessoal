@@ -575,6 +575,7 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-mdb-01": [{ code: "8059385059129", source: "marca" }], // Tom único
   "kiko-mdp-06": [{ code: "8059385059396", source: "marca" }], // Plum Couture
   "kiko-shg-03": [{ code: "8059385028569", source: "marca" }], // My Red Tag
+  "kiko-too-01": [{ code: "8059385046006", source: "marca" }], // Tom único
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

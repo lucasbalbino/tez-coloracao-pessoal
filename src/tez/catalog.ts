@@ -504,6 +504,14 @@ export const LINES = {
     desc: "Gloss sólido em caneta, de cobertura média.",
     sheer: true,
   },
+  "kiko-too": {
+    brand: "Kiko Milano",
+    name: "Threads of Time 3D Hydra Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de acabamento luminoso, com um toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1246,6 +1254,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-shg", "estimada", [
     ["03", "My Red Tag", "#d7373f", "vermelho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-too", "estimada", [
+    ["01", "Tom único", "#f76b92", "rosa pink"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
