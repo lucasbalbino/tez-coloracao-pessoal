@@ -4,7 +4,7 @@
 import React from "react";
 import { FONT_MONO } from "../data";
 import { BRAND_INFO, PRODUCT_BY_ID } from "../catalog";
-import { analyze, describe, scoreOf, type CardTheme, type Theme } from "../logic";
+import { analyze, describe, scoreOf, verdictOf, type CardTheme, type Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
 import { LineTones, TryOn } from "../BuyingGuide";
 import { ProductRow } from "../ProductRow";
@@ -16,14 +16,6 @@ import { similarTo } from "../search";
 import { afterLabel, section } from "../space";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, stripe } from "./parts";
-
-function verdictFor(score: number): string {
-  if (score >= 85) return "perfeito para você";
-  if (score >= 70) return "ótimo, pode usar";
-  if (score >= 55) return "ok, com cautela";
-  if (score >= 40) return "arriscado";
-  return "melhor evitar";
-}
 
 /** Linha "MARCA" / "LINHA" da ficha: rótulo estreito + conteúdo. */
 function MetaRow({ label, T, children }: { label: string; T: Theme; children: React.ReactNode }) {
@@ -165,7 +157,7 @@ export function ProductDetail({
                 </span>
                 <span style={{ fontFamily: FONT_MONO, fontSize: 26, color: T.seasonInkText }}>%</span>
                 <span style={{ marginLeft: "auto", fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>
-                  {verdictFor(score)}
+                  {verdictOf(score)}
                 </span>
               </div>
 

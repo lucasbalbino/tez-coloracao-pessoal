@@ -28,7 +28,8 @@ const SYMBOL_FAN = [
 const BACK_TO_FRONT = [3, 2, 1, 0];
 
 type Props = { invert?: boolean; season?: string[] | null; style?: React.CSSProperties };
-const fanOf = (season?: string[] | null) => (season && season.length >= 4 ? season : INST_FAN);
+/** As cores do leque: as da cartela ou, sem ela, as da marca. */
+export const fanOf = (season?: string[] | null) => (season && season.length >= 4 ? season : INST_FAN);
 
 /** A área de desenho da abertura, nas mesmas unidades do logo grande (Logo.tsx). */
 export const INTRO_BOX = { x: -27, y: -1240, w: 3171 };

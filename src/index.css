@@ -174,3 +174,44 @@ body {
   .tez-rise, .tez-breathe, .tez-pop, .tez-caret, .tez-swipe, .tez-swipe-tip, .tez-logo-blade { animation: none; }
   .tez-slice, .tez-slide { transition: none !important; }
 }
+
+/* Leitor de código de barras (Scanner.tsx): tela cheia no celular e no tablet, janela no desktop. */
+.tez-scan { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; outline: none; overflow: hidden; }
+.tez-scan * { box-sizing: border-box; }
+.tez-scan-said { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.tez-scan-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tez-scan-top { position: absolute; z-index: 1; inset: 0 0 auto; display: flex; justify-content: space-between; padding: calc(14px + env(safe-area-inset-top)) 20px 0; }
+.tez-scan-aim { position: absolute; inset: 0; overflow: hidden; display: flex; flex-direction: column; align-items: center; color: #fff; text-align: center; padding: calc(76px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom)); }
+/* A sombra da moldura escurece o resto da câmera; os textos ficam por cima dela. */
+.tez-scan-frame { position: relative; flex: 0 1 auto; margin: auto; width: min(300px, 80%); aspect-ratio: 300 / 188; min-height: 90px; box-shadow: 0 0 0 200vmax rgba(28, 25, 29, 0.62); }
+.tez-scan-title, .tez-scan-foot, .tez-scan-aim > .tez-scan-help { position: relative; z-index: 1; }
+.tez-scan-title { width: 100%; max-width: 420px; min-height: 72px; }
+.tez-scan-foot { width: 100%; max-width: 420px; }
+.tez-scan-help { font-size: 16px; line-height: 1.5; margin: 0 auto 24px; max-width: 320px; text-wrap: balance; }
+.tez-scan-line { position: absolute; left: 5%; right: 5%; top: 50%; height: 3px; border-radius: 3px; background: #fff; animation: tezScanLine 2.6s ease-in-out infinite; }
+@keyframes tezScanLine { 0%, 100% { transform: translateY(-52px); } 50% { transform: translateY(52px); } }
+.tez-scan-read { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 8%; background: #fff; }
+.tez-scan-read::after { content: ""; position: absolute; inset: 0; background: rgba(28, 25, 29, 0.72); animation: tezFade 0.25s ease-out 0.2s backwards; }
+.tez-scan-fan { position: absolute; z-index: 1; width: min(150px, 45%); animation: tezFade 0.15s ease-out 0.2s backwards; }
+/* O estalo espera as barras aparecerem coloridas. */
+.tez-scan-fan [class^="tl-"] { animation-delay: 0.2s; }
+@keyframes tezFade { from { opacity: 0; } }
+.tez-scan-sheet { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; margin: 0 auto; max-height: calc(100dvh - 70px - env(safe-area-inset-top)); overflow-y: auto; outline: none; border-radius: 20px 20px 0 0; padding: 26px 20px calc(28px + env(safe-area-inset-bottom)); animation: tezSheet 0.32s ease-out; }
+@keyframes tezSheet { from { transform: translateY(60px); } }
+.tez-scan-photo { position: relative; flex: none; width: 124px; min-height: 158px; }
+.tez-scan-page { height: 100%; overflow-y: auto; display: flex; flex-direction: column; max-width: 480px; margin: 0 auto; padding: calc(8px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom)); }
+.tez-scan-page > * { flex-shrink: 0; }
+.tez-scan-art { flex: 1 0 auto; display: flex; align-items: center; justify-content: center; padding: 28px 0; }
+@media (min-width: 768px) {
+  .tez-scan-frame { width: min(500px, 80%); aspect-ratio: 5 / 3; }
+  .tez-scan-sheet { width: 640px; bottom: 40px; border-radius: 20px; padding: 32px; max-height: calc(100dvh - 120px); }
+  .tez-scan-photo { width: 150px; min-height: 188px; }
+}
+.tez-scan-window { width: min(1000px, calc(100vw - 72px)); height: min(560px, calc(100dvh - 48px)); margin: auto; border-radius: 20px; }
+.tez-scan-split { display: grid; grid-template-columns: 56% 44%; height: 100%; }
+.tez-scan-cam { position: relative; overflow: hidden; background: #29262a; color: #fff; }
+.tez-scan-window .tez-scan-aim { padding: 48px 40px 24px; }
+.tez-scan-window .tez-scan-help { margin-bottom: 0; }
+.tez-scan-idle { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 48px; text-align: center; font-size: 16px; line-height: 1.5; text-wrap: balance; background: #29262a; }
+.tez-scan-side { min-width: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 28px 40px 40px; }
+@media (prefers-reduced-motion: reduce) { .tez-scan-line, .tez-scan-sheet, .tez-scan-fan, .tez-scan-read::after { animation: none; } }

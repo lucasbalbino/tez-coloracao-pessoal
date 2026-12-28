@@ -110,3 +110,43 @@ export function findByEan(input: string): Product | null {
   const id = code && ID_BY_EAN.get(code);
   return id ? PRODUCT_BY_ID[id] : null;
 }
+
+/** O que dizer de um número digitado que não serve; null quando ele é válido. */
+export function numberError(input: string): string | null {
+  if (toEan13(input)) return null;
+  return [8, 12, 13, 14].includes(input.replace(/\D/g, "").length)
+    ? "Confira os números: algum está trocado."
+    : "Faltam ou sobram números: são 13.";
+}
+
+/** Como o número aparece embaixo das barras: "8 059385 002231". */
+export const spaced = (ean13: string) => `${ean13[0]} ${ean13.slice(1, 7)} ${ean13.slice(7)}`;
+
+/**
+ * Só aceita um código lido duas vezes seguidas, porque uma leitura sozinha pode
+ * sair errada. Recebe o que a câmera leu em cada quadro; quadro sem código não
+ * conta como leitura.
+ */
+export function twiceInARow() {
+  let last: string | null = null;
+  return (seen: string[]): string | null => {
+    const code = seen.map(toEan13).find((c) => c !== null) ?? null;
+    if (!code) return null;
+    const same = code === last;
+    last = code;
+    return same ? code : null;
+  };
+}
+
+const LEFT = ["0001101", "0011001", "0010011", "0111101", "0100011", "0110001", "0101111", "0111011", "0110111", "0001011"];
+/** Quais dos seis primeiros dígitos usam o desenho espelhado: é o que diz o 13º número. */
+const MIRRORED = ["000000", "001011", "001101", "001110", "010011", "011001", "011100", "010101", "010110", "011010"];
+const invert = (s: string) => [...s].map((b) => (b === "1" ? "0" : "1")).join("");
+
+/** As 95 faixas de um EAN-13, da esquerda para a direita: "1" é barra, "0" é espaço. */
+export function barsOf(ean13: string): string {
+  const [first, ...rest] = [...ean13].map(Number);
+  const left = rest.slice(0, 6).map((d, i) => (MIRRORED[first][i] === "1" ? [...invert(LEFT[d])].reverse().join("") : LEFT[d]));
+  const right = rest.slice(6).map((d) => invert(LEFT[d]));
+  return `101${left.join("")}01010${right.join("")}101`;
+}
