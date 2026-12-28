@@ -124,6 +124,13 @@ export const LINES = {
     category: "BATOM · LUMINOSO",
     desc: "Batom em bastão, de textura macia e acabamento luminoso.",
   },
+  "kiko-ckg": {
+    brand: "Kiko Milano",
+    name: "Club K Gloss Boss Lipgloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de cobertura leve, com versões cremosas e peroladas.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -539,6 +546,19 @@ export const PRODUCTS: Product[] = [
     ["16", "Prêt-à-porter", "#d64b78", "pink magenta"],
     ["17", "Wicked", "#79111c", "vermelho escuro"],
     ["18", "Haute Couture", "#b48284", "malva rosado"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ckg", "estimada", [
+    ["02", "Pearl Girl", "#b2605a", "marrom rosado"],
+    ["03", "Tipsy Talk", "#a96143", "nude terracota"],
+    ["04", "It Slaps", "#b05140", "nude terracota"],
+    ["05", "Bouncer's Crush", "#923f33", "marrom avermelhado"],
+    ["06", "Just Me", "#ed7f80", "rosa coral"],
+    ["07", "3AM Energy", "#ee677f", "rosa morango"],
+    ["08", "Afters Glow", "#ba2041", "vermelho cereja"],
+    ["09", "Midnight Crush", "#e92e86", "pink"],
+    ["10", "Night Spark", "#7c2843", "vinho"],
+    ["11", "Club Coded", "#ca91b1", "lilás"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

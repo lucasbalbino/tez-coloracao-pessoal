@@ -74,6 +74,8 @@ export const UNRATED: Unrated[] = [
     ["28", "28 Rave Reviews"],
     ["29", "29 She's Savage"],
   ]),
+  ...tones("kiko-ckg", "transparente", [["01", "01 Instaflirt"]]),
+  ...tones("kiko-ckg", "fantasia", [["12", "12 Legendary Plastic"]]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),

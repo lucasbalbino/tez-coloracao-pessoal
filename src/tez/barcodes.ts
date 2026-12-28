@@ -370,6 +370,18 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-3ds-16": [{ code: "8059385036885", source: "marca" }], // Prêt-à-porter
   "kiko-3ds-17": [{ code: "8059385036892", source: "marca" }], // Wicked
   "kiko-3ds-18": [{ code: "8059385036908", source: "marca" }], // Haute Couture
+  "kiko-ckg-01": [{ code: "8059385061160", source: "marca" }], // Instaflirt
+  "kiko-ckg-02": [{ code: "8059385061177", source: "marca" }], // Pearl Girl
+  "kiko-ckg-03": [{ code: "8059385061184", source: "marca" }], // Tipsy Talk
+  "kiko-ckg-04": [{ code: "8059385061191", source: "marca" }], // It Slaps
+  "kiko-ckg-05": [{ code: "8059385061207", source: "marca" }], // Bouncer's Crush
+  "kiko-ckg-06": [{ code: "8059385061214", source: "marca" }], // Just Me
+  "kiko-ckg-07": [{ code: "8059385061221", source: "marca" }], // 3AM Energy
+  "kiko-ckg-08": [{ code: "8059385061238", source: "marca" }], // Afters Glow
+  "kiko-ckg-09": [{ code: "8059385061245", source: "marca" }], // Midnight Crush
+  "kiko-ckg-10": [{ code: "8059385061252", source: "marca" }], // Night Spark
+  "kiko-ckg-11": [{ code: "8059385061269", source: "marca" }], // Club Coded
+  "kiko-ckg-12": [{ code: "8059385061276", source: "marca" }], // Legendary Plastic
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
