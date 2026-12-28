@@ -86,6 +86,7 @@ export const UNRATED: Unrated[] = [
     ["05", "05 Bluetopia"],
     ["06", "06 Sunbeam"],
   ]),
+  ...tones("kiko-3do", "transparente", [["01", "01 Milky Way"]]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),

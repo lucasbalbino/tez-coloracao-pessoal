@@ -199,6 +199,13 @@ export const LINES = {
     category: "BATOM LÍQUIDO · VINÍLICO",
     desc: "Batom líquido de acabamento vinílico.",
   },
+  "kiko-3do": {
+    brand: "Kiko Milano",
+    name: "3D Hydra Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de acabamento luminoso, com um toque de cor.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -736,6 +743,12 @@ export const PRODUCTS: Product[] = [
     ["04", "Taste Of Mauve", "#952a43", "vinho"],
     ["05", "I See Red", "#a30f1a", "vermelho cereja"],
     ["06", "Berry Crush", "#702137", "ameixa escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-3do", "estimada", [
+    ["02", "Atomic Orange", "#fa9388", "rosa pêssego"],
+    ["03", "Glossed Glass", "#f1c2c7", "rosa claro"],
+    ["04", "Cherry Cherry", "#f86382", "rosa pink"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
