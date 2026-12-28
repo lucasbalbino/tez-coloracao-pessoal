@@ -2,7 +2,7 @@
 // Instagram. São pintadas no navegador da pessoa: nada é enviado para lugar nenhum.
 //
 // São cinco modelos com as mesmas informações: frase da cartela, nome da cartela,
-// foto (ou inicial), logo, assinatura e endereço. As medidas são as do desenho, em
+// foto (ou inicial), logo, assinatura e endereço, em fundo claro ou escuro. As medidas são as do desenho, em
 // 540 x 960, pintadas em dobro. Os 125 do topo e os 130 do pé não têm texto, porque
 // o Instagram põe os botões dele ali.
 import { FONT_DISPLAY, FONT_MONO, INST, META, SEASON_BY_KEY, WHEEL_KEYS, type Season } from "./data";
@@ -27,6 +27,14 @@ export const SHARE_MODELS: { key: ShareModel; label: string }[] = [
   { key: "roda", label: "você na roda" },
 ];
 
+export type ShareTone = "claro" | "escuro";
+/** As cores de cada fundo. A cor da cartela nunca tinge o fundo. */
+const PAPERS = {
+  claro: { bg: "#ffffff", ink: INST.ink, muted: INST.muted, shadow: "rgba(31,21,25,.3)" },
+  escuro: { bg: INST.ink, ink: "#f4f0f2", muted: "#bdb2b8", shadow: "rgba(244,240,242,.24)" },
+};
+export const SHARE_TONES = (Object.keys(PAPERS) as ShareTone[]).map((key) => ({ key, bg: PAPERS[key].bg }));
+
 /** A frase da cartela na voz de quem compartilha: "Você é a noite…" vira "Sou a noite…". */
 export function firstPerson(lead: string): string {
   const voice: [RegExp, string][] = [[/^Você é /, "Sou "], [/^Você tem /, "Tenho "], [/^Você carrega /, "Carrego "]];
@@ -34,7 +42,7 @@ export function firstPerson(lead: string): string {
 }
 
 type Ctx = CanvasRenderingContext2D;
-interface Scene { ctx: Ctx; s: Season; name: string; picture: HTMLImageElement | null }
+interface Scene { ctx: Ctx; s: Season; name: string; picture: HTMLImageElement | null; paper: (typeof PAPERS)[ShareTone] }
 
 // ---------------------------------------------------------------- texto
 
@@ -82,9 +90,9 @@ function fit(ctx: Ctx, text: string, w: number, h: number, max: number): { size:
 }
 
 /** A frase e, em segundo plano, o nome da cartela. `x` é a margem ou, com `center`, o eixo. */
-function phrase({ ctx, s }: Scene, box: { x: number; top: number; w: number; h: number; max: number; center?: boolean }) {
+function phrase({ ctx, s, paper }: Scene, box: { x: number; top: number; w: number; h: number; max: number; center?: boolean }) {
   const { size, lines } = fit(ctx, firstPerson(STORIES[s.key].lead), box.w, box.h, box.max);
-  ctx.fillStyle = INST.ink;
+  ctx.fillStyle = paper.ink;
   ctx.textAlign = box.center ? "center" : "left";
   lines.forEach((line, i) => display(ctx, line, box.x, box.top + size * (0.86 + i * LEADING), size));
 
@@ -96,34 +104,49 @@ function phrase({ ctx, s }: Scene, box: { x: number; top: number; w: number; h: 
   ctx.font = plain;
   const leadW = ctx.measureText(lead).width;
   const x = box.center ? box.x - (leadW + nameW) / 2 : box.x;
-  ctx.fillStyle = INST.muted;
+  ctx.fillStyle = paper.muted;
   ctx.fillText(lead, x, y);
   ctx.font = bold;
-  ctx.fillStyle = INST.ink;
+  ctx.fillStyle = paper.ink;
   ctx.fillText(s.label, x + leadW, y);
 }
 
 /** Logo à esquerda, com o leque na cartela; assinatura e endereço à direita. */
-function footer({ ctx, s }: Scene, left: number, right: number, bottom: number, logoW = 106, sign = 25, url = 20) {
+function footer({ ctx, s, paper }: Scene, left: number, right: number, bottom: number, logoW = 106, sign = 25, url = 20) {
   const [bx, by, bw, bh] = LOGO_ART.box.split(" ").map(Number);
   const k = logoW / bw;
   ctx.save();
   ctx.translate(left - bx * k, bottom - (by + bh) * k);
   ctx.scale(k, k);
-  ctx.fillStyle = INST.ink;
+  ctx.fillStyle = paper.ink;
   ctx.fill(new Path2D(LOGO_ART.ink));
   LOGO_ART.blades.forEach((d, i) => {
+    const blade = new Path2D(d);
     ctx.fillStyle = s.swatches[i];
-    ctx.fill(new Path2D(d));
+    ctx.fill(blade);
+    edge(ctx, s.swatches[i], paper, blade, 0.7 / k);
   });
   ctx.restore();
 
   ctx.textAlign = "right";
-  ctx.fillStyle = INST.muted;
+  ctx.fillStyle = paper.muted;
   ctx.font = `400 ${url}px ${FONT_MONO}`;
   ctx.fillText(SHARE_URL, right, bottom - 5);
-  ctx.fillStyle = INST.ink;
+  ctx.fillStyle = paper.ink;
   display(ctx, SIGNATURE, right, bottom - url - 14, sign);
+}
+
+// ---------------------------------------------------------------- cor
+
+const lum = (h: string) => [0.3, 0.59, 0.11].reduce((a, k, i) => a + k * parseInt(h.slice(1 + i * 2, 3 + i * 2), 16), 0);
+/** Os tons do inverno profundo que somem no fundo escuro. */
+const sinks = (color: string, paper: Scene["paper"]) => paper !== PAPERS.claro && lum(color) < 60;
+/** Um fio claro em volta desses tons: a forma aparece e a cor da cartela não muda. */
+function edge(ctx: Ctx, color: string, paper: Scene["paper"], shape: Path2D, width: number) {
+  if (!sinks(color, paper)) return;
+  ctx.strokeStyle = "rgba(244,240,242,.55)";
+  ctx.lineWidth = width;
+  ctx.stroke(shape);
 }
 
 // ---------------------------------------------------------------- foto
@@ -135,12 +158,12 @@ function disc(ctx: Ctx, x: number, y: number, r: number, color: string) {
   ctx.fill();
 }
 
-/** A foto num círculo, com um anel branco em volta. Sem foto, entra a inicial. */
-function portrait({ ctx, name, picture }: Scene, x: number, y: number, r: number, ring: number) {
-  if (ring) disc(ctx, x, y, r + ring, "#ffffff");
-  disc(ctx, x, y, r, INST.ink);
+/** A foto num círculo, com um anel da cor do fundo em volta. Sem foto, entra a inicial. */
+function portrait({ ctx, name, picture, paper }: Scene, x: number, y: number, r: number, ring: number) {
+  if (ring) disc(ctx, x, y, r + ring, paper.bg);
+  disc(ctx, x, y, r, paper.ink);
   if (!picture) {
-    ctx.fillStyle = "#f4f0f2";
+    ctx.fillStyle = paper === PAPERS.claro ? "#f4f0f2" : paper.bg;
     ctx.textAlign = "center";
     display(ctx, [...name.trim()][0]?.toUpperCase() ?? "", x, y + r * 0.38, r * 1.12);
     return;
@@ -172,13 +195,16 @@ const GESTURES: [number, number][][] = [
 ];
 
 function riscos(sc: Scene) {
-  const { ctx, s } = sc;
+  const { ctx, s, paper } = sc;
   ctx.save();
   ctx.translate(0, -68);
   ctx.scale(0.75, 0.75);
   GESTURES.forEach((g, i) => {
     const path = trace(g, 720, 1280);
-    smear(ctx, path, 0, path.length - 1, s.swatches[i], 138, i * 13 + 5);
+    const color = s.swatches[i], seed = i * 13 + 5;
+    // O fio claro do risco é o mesmo gesto, um pouco mais largo, por baixo.
+    if (sinks(color, paper)) smear(ctx, path, 0, path.length - 1, "#8d8389", 143, seed);
+    smear(ctx, path, 0, path.length - 1, color, 138, seed);
   });
   ctx.restore();
   portrait(sc, 414, 418, 98, 9);
@@ -194,10 +220,9 @@ const LANDS: Record<string, [Land, number, number]> = {
   "pri-cla": ["colina", 30, 1.4], "pri-pur": ["colina", 40, 1.2], "pri-bri": ["petala", 24, 3.2],
 };
 const STARS = [[150, 170], [196, 98], [128, 226], [290, 62], [160, 290], [412, 222], [388, 292], [372, 112], [250, 78], [330, 318], [205, 322]];
-const lum = (h: string) => [0.3, 0.59, 0.11].reduce((a, k, i) => a + k * parseInt(h.slice(1 + i * 2, 3 + i * 2), 16), 0);
 
 function espelho(sc: Scene) {
-  const { ctx, s } = sc;
+  const { ctx, s, paper } = sc;
   const tones = [...s.swatches].sort((a, b) => lum(b) - lum(a));
   // O céu é o tom mais claro. No inverno profundo é noite: berinjela, com estrelas.
   const night = s.key === "inv-pro";
@@ -230,7 +255,7 @@ function espelho(sc: Scene) {
   ctx.restore();
   ctx.beginPath();
   ctx.ellipse(270, 272, 201, 249, 0, 0, 2 * Math.PI);
-  ctx.strokeStyle = INST.ink;
+  ctx.strokeStyle = paper.ink;
   ctx.lineWidth = 1.5;
   ctx.stroke();
   portrait(sc, 270, 204, 92, 7);
@@ -239,13 +264,15 @@ function espelho(sc: Scene) {
 
 /** O símbolo do Tez em escala gigante, com a pessoa no lugar da gota. */
 function retrato(sc: Scene) {
-  const { ctx, s } = sc;
+  const { ctx, s, paper } = sc;
   ctx.save();
   ctx.translate(152, 396);
   ctx.scale(0.98, 0.98);
   SYMBOL_BLADES.forEach((d, i) => {
+    const blade = new Path2D(d);
     ctx.fillStyle = s.swatches[i];
-    ctx.fill(new Path2D(d));
+    ctx.fill(blade);
+    edge(ctx, s.swatches[i], paper, blade, 1.4);
   });
   ctx.restore();
   portrait(sc, 152, 396, 120, 0);
@@ -254,7 +281,7 @@ function retrato(sc: Scene) {
 
 /** O ícone da estação, com o tratamento da variação, repetido nos quatro tons. */
 function estampa(sc: Scene) {
-  const { ctx, s } = sc;
+  const { ctx, s, paper } = sc;
   const mod = META[s.key].mod, autumn = s.main === "outono";
   const shape = new Path2D(SHAPES[s.main]);
   const size = autumn ? 1.95 : 1.72;
@@ -273,7 +300,7 @@ function estampa(sc: Scene) {
     const x = col * 138 + (row % 2 ? 63 : -6), y = row * 122 - 6;
     const turn = autumn ? (row + col) * 60 : col * 17 + row * 11;
     const color = s.swatches[(col + row * 2 + (row >> 1)) % 4];
-    if (mod === "profundo") at(x + 6, y + 9, turn, size, () => { ctx.fillStyle = "rgba(31,21,25,.3)"; ctx.fill(shape); });
+    if (mod === "profundo") at(x + 6, y + 9, turn, size, () => { ctx.fillStyle = paper.shadow; ctx.fill(shape); });
     if (mod === "brilhante") {
       for (const ring of [1, 0.75, 0.5, 0.25]) at(x, y, turn, size * ring, () => { ctx.strokeStyle = color; ctx.lineWidth = 2.8 / (size * ring); ctx.stroke(shape); });
       continue;
@@ -295,10 +322,11 @@ function estampa(sc: Scene) {
       ctx.strokeStyle = color;
       ctx.lineWidth = 3 / size;
       ctx.stroke(shape);
+      edge(ctx, color, paper, shape, 1.2 / size);
     });
-    if (mod === "suave") disc(ctx, x, y, 13, "#ffffff");
+    if (mod === "suave") disc(ctx, x, y, 13, paper.bg);
   }
-  ctx.fillStyle = "#ffffff";
+  ctx.fillStyle = paper.bg;
   ctx.fillRect(46, 262, 448, 482);
   portrait(sc, 270, 262, 106, 10);
   phrase(sc, { x: W / 2, top: 390, w: 388, h: 150, max: 58, center: true });
@@ -307,17 +335,18 @@ function estampa(sc: Scene) {
 
 /** As doze cartelas em volta da foto; a da pessoa fica no alto e se abre até a borda. */
 function roda(sc: Scene) {
-  const { ctx, s } = sc;
+  const { ctx, s, paper } = sc;
   const cx = 270, cy = 328, gap = 2.2, start = WHEEL_KEYS.indexOf(s.key);
   const wedge = (turn: number, ri: number, ro: number, color: string) => {
     const a = (r: number) => Math.PI / 12 - gap / r;
     const mid = turn - Math.PI / 2;
-    ctx.beginPath();
-    ctx.arc(cx, cy, ro, mid - a(ro), mid + a(ro));
-    ctx.arc(cx, cy, ri, mid + a(ri), mid - a(ri), true);
-    ctx.closePath();
+    const shape = new Path2D();
+    shape.arc(cx, cy, ro, mid - a(ro), mid + a(ro));
+    shape.arc(cx, cy, ri, mid + a(ri), mid - a(ri), true);
+    shape.closePath();
     ctx.fillStyle = color;
-    ctx.fill();
+    ctx.fill(shape);
+    edge(ctx, color, paper, shape, 1);
   };
   WHEEL_KEYS.forEach((_, w) => {
     const step = w ? 21 : 63;
@@ -336,24 +365,24 @@ const DRAW: Record<ShareModel, (sc: Scene) => void> = { riscos, espelho, retrato
 // ---------------------------------------------------------------- saída
 
 /** Carrega a foto e as fontes uma vez e devolve quem pinta cada modelo. */
-export async function prepareStory({ season, name, photo }: { season: string; name: string; photo: string }): Promise<(model: ShareModel) => Promise<Blob>> {
+export async function prepareStory({ season, name, photo }: { season: string; name: string; photo: string }): Promise<(model: ShareModel, tone: ShareTone) => Promise<Blob>> {
   const [picture] = await Promise.all([
     // A do Google vem maior; se falhar, vale a mesma do perfil. Sem nenhuma, entra a inicial.
     photo ? loadImage(photo.replace(/=s\d+-c$/, "=s512-c")).catch(() => loadImage(photo)).catch(() => null) : null,
     // O canvas não espera a fonte: sem isto sairia em Georgia.
     ...[displayFont, `400 21px ${FONT_MONO}`, `600 21px ${FONT_MONO}`].map((f) => document.fonts.load(f, "ção").catch(() => null)),
   ]);
-  return (model) => {
+  return (model, tone) => {
+    const paper = PAPERS[tone];
     const canvas = document.createElement("canvas");
     canvas.width = W * SCALE;
     canvas.height = H * SCALE;
     const ctx = canvas.getContext("2d")!;
     ctx.scale(SCALE, SCALE);
-    // O fundo é sempre branco: a cor da cartela nunca tinge o fundo.
-    ctx.fillStyle = "#ffffff";
+    ctx.fillStyle = paper.bg;
     ctx.fillRect(0, 0, W, H);
     ctx.textBaseline = "alphabetic";
-    DRAW[model]({ ctx, s: SEASON_BY_KEY[season], name, picture });
+    DRAW[model]({ ctx, s: SEASON_BY_KEY[season], name, picture, paper });
     return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("imagem não gerada"))), "image/png"));
   };
 }

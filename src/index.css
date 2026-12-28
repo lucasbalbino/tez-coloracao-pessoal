@@ -99,7 +99,7 @@ body {
 /* Compartilhar: tela cheia no celular; janela com a prévia ao lado a partir de 768 px.
    --w é a largura da prévia, limitada pela altura da tela para nada rolar. */
 .tez-share {
-  --w: clamp(110px, calc((100dvh - 430px) * 0.5625), 234px);
+  --w: clamp(88px, calc((100dvh - 478px) * 0.5625), 234px);
   --gap: 16px;
   width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0;
   padding: 0; border: 0; outline: none; overflow-x: hidden; overflow-y: auto;
@@ -118,10 +118,15 @@ body {
 .tez-share-thumbs button[aria-pressed="true"] { border-color: #3c3a3d; }
 .tez-share-thumbs span { display: block; box-sizing: border-box; aspect-ratio: 9 / 16; border: 1px solid #ddd6d9; background: #f8f6f7; }
 .tez-share img { display: block; width: 100%; height: 100%; }
-.tez-share-actions { display: flex; flex-direction: column; gap: 10px; padding: 20px 24px calc(22px + env(safe-area-inset-bottom)); }
+.tez-share[data-tone="escuro"] :is(.tez-share-slide, .tez-share-thumbs span) { background: #1f1519; border-color: #1f1519; }
+.tez-share-tones { display: flex; justify-content: center; gap: 8px; padding: 8px 24px 0; }
+.tez-share-tones button { display: inline-flex; align-items: center; gap: 9px; box-sizing: border-box; min-height: 44px; padding: 0 16px; border: 2px solid transparent; background: none; color: #1f1519; font: inherit; font-size: 15px; cursor: pointer; }
+.tez-share-tones button[aria-pressed="true"] { border-color: #3c3a3d; }
+.tez-share-tones span { box-sizing: border-box; width: 18px; height: 18px; border: 1px solid #8a7e84; border-radius: 50%; }
+.tez-share-actions { display: flex; flex-direction: column; gap: 10px; padding: 16px 24px calc(22px + env(safe-area-inset-bottom)); }
 @media (min-width: 768px) {
   .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 306px); --gap: 40px; width: min(900px, calc(100vw - 72px)); height: fit-content; max-height: calc(100dvh - 48px); margin: auto; border: 1px solid #ddd6d9; }
-  .tez-share-body { display: grid; grid-template: "view head" 1fr "view thumbs" auto "view actions" 1fr / auto minmax(0, 1fr); }
+  .tez-share-body { display: grid; grid-template: "view head" 1fr "view thumbs" auto "view tones" auto "view actions" 1fr / auto minmax(0, 1fr); }
   .tez-share-head { grid-area: head; align-self: end; padding: 32px 32px 0; }
   /* O maior corpo em que o título cabe em duas linhas ao lado da prévia. */
   .tez-share-head h2 { font-size: clamp(34px, 4.4vw, 44px); }
@@ -129,7 +134,8 @@ body {
   .tez-share-strip { width: var(--w); margin: 0; transform: translateX(calc(var(--at) * -1 * (var(--w) + var(--gap)))); }
   .tez-share-slide:not([data-on]) { opacity: 0; pointer-events: none; }
   .tez-share-thumbs { grid-area: thumbs; justify-content: flex-start; padding: 32px 27px 0; }
-  .tez-share-actions { grid-area: actions; padding: 36px 32px 32px; }
+  .tez-share-tones { grid-area: tones; justify-content: flex-start; padding: 16px 27px 0; }
+  .tez-share-actions { grid-area: actions; padding: 24px 32px 32px; }
 }
 @media (min-width: 1024px) {
   .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 338px); }
