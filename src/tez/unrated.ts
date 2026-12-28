@@ -106,6 +106,11 @@ export const UNRATED: Unrated[] = [
     ["03", "03 Sparkly Bubblegum"],
     ["04", "04 Berry Glazed"],
   ]),
+  ...tones("kiko-lhc", "fantasia", [
+    ["01", "01 Starlit Blue Aura"],
+    ["02", "02 Splash of Violet"],
+    ["03", "03 Pink Illusion"],
+  ]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),

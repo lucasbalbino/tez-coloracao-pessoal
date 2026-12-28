@@ -336,6 +336,13 @@ export const LINES = {
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lápis labial de ponta arredondada e acabamento matte.",
   },
+  "kiko-lhc": {
+    brand: "Kiko Milano",
+    name: "Lumiverse My Holo Crush Lipgloss&Coat",
+    category: "GLOSS · HOLOGRÁFICO",
+    desc: "Gloss holográfico, para usar só ou por cima do batom.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
