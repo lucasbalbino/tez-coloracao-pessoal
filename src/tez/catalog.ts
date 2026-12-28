@@ -393,6 +393,12 @@ export const LINES = {
     category: "CANETA LABIAL · MATTE",
     desc: "Caneta labial de acabamento matte natural.",
   },
+  "kiko-jfp": {
+    brand: "Kiko Milano",
+    name: "Juicy Fizz Summerproof Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial cremoso.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1086,6 +1092,11 @@ export const PRODUCTS: Product[] = [
   ...shades("kiko-hrs", "estimada", [
     ["03", "Standout Fuchsia", "#ff719f", "rosa pink"],
     ["04", "Mauve On", "#b06983", "malva"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-jfp", "estimada", [
+    ["04", "Coral Celebration", "#f6615c", "coral"],
+    ["05", "Pinky Promise", "#ff6464", "coral"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
