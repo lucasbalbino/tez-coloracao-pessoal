@@ -311,6 +311,13 @@ export const LINES = {
     desc: "Gloss em bisnaga, com textura de bálsamo.",
     sheer: true,
   },
+  "kiko-tog": {
+    brand: "Kiko Milano",
+    name: "Threads of Time Glazed Kiss Stick Gloss",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss sólido em bastão, de acabamento brilhante.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -933,6 +940,13 @@ export const PRODUCTS: Product[] = [
     ["02", "Cherry Charm", "#d41e37", "vermelho"],
     ["03", "Rose Sundrop", "#db636e", "rosa coral"],
     ["04", "Toffee Twirl", "#de6a5a", "rosa coral"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-tog", "estimada", [
+    ["02", "Nude Bloom", "#91543e", "marrom avermelhado"],
+    ["03", "Tofee Touch", "#aa5850", "nude terracota"],
+    ["04", "Glazed Mauve", "#74363f", "vinho escuro"],
+    ["05", "Dark Rosewood", "#61292a", "vinho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
