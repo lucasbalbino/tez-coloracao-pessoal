@@ -368,6 +368,12 @@ export const LINES = {
     category: "TINTA LABIAL · MATTE",
     desc: "Tinta labial de acabamento matte.",
   },
+  "kiko-tol": {
+    brand: "Kiko Milano",
+    name: "Threads of Time 12H Stay With Me Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de textura cremosa.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1039,6 +1045,12 @@ export const PRODUCTS: Product[] = [
     ["01", "Rose Retreat", "#a25757", "marrom rosado"],
     ["02", "Mulled Mauve", "#a04b5e", "malva escuro"],
     ["03", "Wrapped In Pink", "#a25e5e", "marrom rosado"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-tol", "estimada", [
+    ["01", "Soft Chestnut", "#a75c41", "nude terracota"],
+    ["02", "Nutty Nude", "#a74e3e", "nude terracota"],
+    ["03", "Mauve Statement", "#a14d50", "vinho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
