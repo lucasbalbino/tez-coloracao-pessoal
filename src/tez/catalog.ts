@@ -220,6 +220,12 @@ export const LINES = {
     desc: "Óleo labial de brilho luminoso e cor sutil.",
     sheer: true,
   },
+  "kiko-ksm": {
+    brand: "Kiko Milano",
+    name: "Kind by Kiko Soft Matte Lipstick",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte aveludado.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -776,6 +782,13 @@ export const PRODUCTS: Product[] = [
     ["02", "Kind Kisses", "#f7d0df", "rosa claro"],
     ["03", "Tender Rosewood", "#b2473a", "vermelho queimado"],
     ["04", "Mauve-r Nature", "#9f585f", "malva escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ksm", "estimada", [
+    ["01", "Woodland", "#af6c59", "nude terracota"],
+    ["02", "Embrace Me", "#9e594e", "marrom rosado"],
+    ["03", "Mauve Harmony", "#b5595f", "malva rosado"],
+    ["04", "Scarlet Earth", "#942735", "vermelho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
