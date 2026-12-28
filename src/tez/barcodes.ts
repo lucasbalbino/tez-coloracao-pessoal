@@ -255,6 +255,33 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ge-140": [{ code: "8059385034140", source: "marca" }], // Light Mauve
   "kiko-ge-141": [{ code: "8059385034157", source: "marca" }], // Raspberry
   "kiko-ge-142": [{ code: "8059385034164", source: "marca" }], // Deep Mauve
+  "kiko-us-01": [{ code: "8059385040042", source: "marca" }], // Warm Neutral
+  "kiko-us-02": [{ code: "8059385040059", source: "marca" }], // Cappuccino
+  "kiko-us-03": [{ code: "8059385040066", source: "marca" }], // Rosy Nude
+  "kiko-us-04": [{ code: "8059385040073", source: "marca" }], // Vintage Rose
+  "kiko-us-05": [{ code: "8059385040080", source: "marca" }], // Light Mauve
+  "kiko-us-06": [{ code: "8059385040097", source: "marca" }], // Warm Rose
+  "kiko-us-07": [{ code: "8059385040103", source: "marca" }], // Taupe Brown
+  "kiko-us-08": [{ code: "8059385040110", source: "marca" }], // Milky Chocolate
+  "kiko-us-09": [{ code: "8059385040127", source: "marca" }], // Rosy Brown
+  "kiko-us-10": [{ code: "8059385040134", source: "marca" }], // Universal Rose
+  "kiko-us-11": [{ code: "8059385040141", source: "marca" }], // Rosy Mauve
+  "kiko-us-12": [{ code: "8059385040158", source: "marca" }], // Strawberry Pink
+  "kiko-us-13": [{ code: "8025272983471", source: "marca" }], // Fuchsia
+  "kiko-us-14": [{ code: "8025272983488", source: "marca" }], // Orange Red
+  "kiko-us-15": [{ code: "8025272983495", source: "marca" }], // Classic Red
+  "kiko-us-16": [{ code: "8025272983501", source: "marca" }], // Poppy Red
+  "kiko-us-17": [{ code: "8025272983518", source: "marca" }], // Cherry Red
+  "kiko-us-18": [{ code: "8059385040165", source: "marca" }], // Pumpkin
+  "kiko-us-19": [{ code: "8059385019659", source: "marca" }], // Brick Red
+  "kiko-us-20": [{ code: "8059385040189", source: "marca" }], // Classic Mauve
+  "kiko-us-21": [{ code: "8059385040196", source: "marca" }], // Intense Magenta
+  "kiko-us-22": [{ code: "8059385019666", source: "marca" }], // Intense Mauve
+  "kiko-us-23": [{ code: "8025272983570", source: "marca" }], // Violet
+  "kiko-us-24": [{ code: "8059385040219", source: "marca" }], // Burgundy
+  "kiko-us-25": [{ code: "8059385064581", source: "marca" }], // Hazelnut
+  "kiko-us-26": [{ code: "8059385064598", source: "marca" }], // Gingerbread
+  "kiko-us-27": [{ code: "8059385065007", source: "marca" }], // Bluish Brown
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
