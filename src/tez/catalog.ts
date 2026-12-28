@@ -497,6 +497,13 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de acabamento matte.",
   },
+  "kiko-shg": {
+    brand: "Kiko Milano",
+    name: "Street Heart Pump Up The Volume Solid Lip Gloss",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss sólido em caneta, de cobertura média.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1235,6 +1242,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-mdp", "estimada", [
     ["06", "Plum Couture", "#71323a", "vinho escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-shg", "estimada", [
+    ["03", "My Red Tag", "#d7373f", "vermelho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
