@@ -29,6 +29,7 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-lmv-14": [{ code: "8059385003320", source: "marca" }, { code: "8025272979368", source: "varejo" }], // Magenta
   "kiko-lmv-15": [{ code: "8059385003337", source: "marca" }], // Vivid Plum
   "kiko-lmv-16": [{ code: "8059385003344", source: "marca" }], // Deep Amaranth
+  "kiko-lmv-17": [{ code: "8059385026121", source: "marca" }], // Black
   "kiko-sf-401": [{ code: "8059385026176", source: "marca" }], // Cachemire Beige
   "kiko-sf-402": [{ code: "8059385026183", source: "marca" }], // Peachy Nude
   "kiko-sf-403": [{ code: "8059385026190", source: "deduzido" }], // Soft Rose
@@ -78,8 +79,11 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-vp-316": [{ code: "8059385034270", source: "marca" }, { code: "8025272630283", source: "varejo" }], // Vintage Rose
   "kiko-vp-317": [{ code: "8059385034287", source: "marca" }, { code: "8025272648042", source: "varejo" }, { code: "8025272630290", source: "varejo" }], // Wine
   "kiko-vp-319": [{ code: "8059385034294", source: "marca" }, { code: "8025272648066", source: "varejo" }], // Chocolate
+  "kiko-vp-322": [{ code: "8059385013954", source: "marca" }], // Sapphire Green
+  "kiko-vp-323": [{ code: "8059385034317", source: "marca" }, { code: "8059385013961", source: "marca" }], // Imperial Blu
+  "kiko-vp-325": [{ code: "8059385013978", source: "marca" }], // Black
   "kiko-vp-326": [{ code: "8059385034331", source: "marca" }, { code: "8025272648134", source: "varejo" }, { code: "8025272629836", source: "varejo" }], // Natural Rose
-  "kiko-vp-327": [{ code: "8059385034348", source: "deduzido" }], // Warm Nude
+  "kiko-vp-327": [{ code: "8059385034348", source: "marca" }], // Warm Nude
   "kiko-vp-328": [{ code: "8059385034355", source: "marca" }], // Rosy Brown
   "kiko-vp-329": [{ code: "8059385034362", source: "marca" }], // Persian Red
   "kiko-vp-330": [{ code: "8059385034379", source: "marca" }], // Coral
