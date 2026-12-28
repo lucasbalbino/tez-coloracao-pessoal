@@ -562,6 +562,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-ttm-01": eva("cf0b9d01-6704-15b1-5319-7e5a77c3d541"),
   "kiko-ttm-02": eva("7c69fb02-cf25-d9bb-fbee-f45bdc7340c1"),
   "kiko-ttm-03": eva("71b96a0b-5acb-c238-90e3-902432fea441"),
+  "kiko-hrs-03": us("01-20260312_99a9a698-935f-44fc-b7e4-477ceb94c626.webp?v=1783178706"),
+  "kiko-hrs-04": eva("13f01d2c-c52d-77ae-64d6-184d2431a1c1"),
   "qdb-im-q56852": qdb("Q56852/c7ea037d-157c-47e7-8951-8dd5c1bd3aa6-q56852-batom-liquido-instamatte-cacauli-4ml-frontal.jpg"),
   "qdb-im-q56844": qdb("Q56844/347e8bab-91ae-4959-9928-90833713cda6-q56844-batom-liquido-instamatte-rosetali-4ml-frontal.jpg"),
   "qdb-im-q56858": qdb("Q56858/5e45c717-7fad-4426-8d2d-629de68a22ed-q56858-batom-liquido-instamatte-begeli-4ml-frontal.jpg"),
