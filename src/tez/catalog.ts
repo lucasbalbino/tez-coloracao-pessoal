@@ -118,6 +118,12 @@ export const LINES = {
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lápis labial automático, de alta cobertura e acabamento matte.",
   },
+  "kiko-3ds": {
+    brand: "Kiko Milano",
+    name: "3D Hydra Lip Stylo",
+    category: "BATOM · LUMINOSO",
+    desc: "Batom em bastão, de textura macia e acabamento luminoso.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -512,6 +518,27 @@ export const PRODUCTS: Product[] = [
     ["519", "Hazelnut", "#a96c5c", "nude terracota"],
     ["520", "Warm Rose", "#bd696a", "malva rosado"],
     ["521", "Bluish Brown", "#704a45", "marrom"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-3ds", "estimada", [
+    ["01", "Coquette", "#b07660", "nude terracota"],
+    ["02", "Peanut Better", "#b56457", "nude terracota"],
+    ["03", "Tea Time", "#cc8677", "nude"],
+    ["04", "Bespoke", "#c87e7e", "nude rosado"],
+    ["05", "Ribbon", "#ad645d", "marrom rosado"],
+    ["06", "Dolce Vita", "#ac5c54", "nude terracota"],
+    ["07", "Amalfi", "#e1806a", "nude rosado"],
+    ["08", "Partner In Crime", "#d83e3b", "vermelho"],
+    ["09", "Candy Shop", "#c53236", "vermelho cereja"],
+    ["10", "Hue Me More", "#b73234", "vermelho queimado"],
+    ["11", "Taste Me", "#b53445", "vermelho queimado"],
+    ["12", "XOXO", "#d9776d", "rosa pêssego"],
+    ["13", "Marilyn", "#f37678", "rosa coral"],
+    ["14", "Cherry On Top", "#d46567", "rosa queimado"],
+    ["15", "Alter Ego", "#da677c", "rosa pink"],
+    ["16", "Prêt-à-porter", "#d64b78", "pink magenta"],
+    ["17", "Wicked", "#79111c", "vermelho escuro"],
+    ["18", "Haute Couture", "#b48284", "malva rosado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

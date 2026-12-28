@@ -352,6 +352,24 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ecp-519": [{ code: "8059385065083", source: "marca" }], // Hazelnut
   "kiko-ecp-520": [{ code: "8059385065090", source: "marca" }], // Warm Rose
   "kiko-ecp-521": [{ code: "8059385065205", source: "marca" }], // Bluish Brown
+  "kiko-3ds-01": [{ code: "8059385036731", source: "marca" }], // Coquette
+  "kiko-3ds-02": [{ code: "8059385036748", source: "marca" }], // Peanut Better
+  "kiko-3ds-03": [{ code: "8059385036755", source: "marca" }], // Tea Time
+  "kiko-3ds-04": [{ code: "8059385036762", source: "marca" }], // Bespoke
+  "kiko-3ds-05": [{ code: "8059385036779", source: "marca" }], // Ribbon
+  "kiko-3ds-06": [{ code: "8059385036786", source: "marca" }], // Dolce Vita
+  "kiko-3ds-07": [{ code: "8059385036793", source: "marca" }], // Amalfi
+  "kiko-3ds-08": [{ code: "8059385036809", source: "marca" }], // Partner In Crime
+  "kiko-3ds-09": [{ code: "8059385036816", source: "marca" }], // Candy Shop
+  "kiko-3ds-10": [{ code: "8059385036823", source: "marca" }], // Hue Me More
+  "kiko-3ds-11": [{ code: "8059385036830", source: "marca" }], // Taste Me
+  "kiko-3ds-12": [{ code: "8059385036847", source: "marca" }], // XOXO
+  "kiko-3ds-13": [{ code: "8059385036854", source: "marca" }], // Marilyn
+  "kiko-3ds-14": [{ code: "8059385036861", source: "marca" }], // Cherry On Top
+  "kiko-3ds-15": [{ code: "8059385036878", source: "marca" }], // Alter Ego
+  "kiko-3ds-16": [{ code: "8059385036885", source: "marca" }], // Prêt-à-porter
+  "kiko-3ds-17": [{ code: "8059385036892", source: "marca" }], // Wicked
+  "kiko-3ds-18": [{ code: "8059385036908", source: "marca" }], // Haute Couture
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
