@@ -521,6 +521,10 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-tog-03": [{ code: "8059385047157", source: "marca" }], // Tofee Touch
   "kiko-tog-04": [{ code: "8059385047164", source: "marca" }], // Glazed Mauve
   "kiko-tog-05": [{ code: "8059385047171", source: "marca" }], // Dark Rosewood
+  "kiko-tts-01": [{ code: "8059385060927", source: "marca" }], // Nude
+  "kiko-tts-02": [{ code: "8059385060934", source: "marca" }], // Mauve
+  "kiko-tts-03": [{ code: "8059385060941", source: "marca" }], // Red
+  "kiko-tts-04": [{ code: "8059385060958", source: "marca" }], // Bordeaux
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
