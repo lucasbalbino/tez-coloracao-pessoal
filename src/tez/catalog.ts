@@ -233,6 +233,12 @@ export const LINES = {
     desc: "Bálsamo em bastão transparente, com núcleo de óleo.",
     sheer: true,
   },
+  "kiko-hs": {
+    brand: "Kiko Milano",
+    name: "Hydra Shiny Lip Stylo",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão, macio e de acabamento brilhante.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -796,6 +802,11 @@ export const PRODUCTS: Product[] = [
     ["02", "Embrace Me", "#9e594e", "marrom rosado"],
     ["03", "Mauve Harmony", "#b5595f", "malva rosado"],
     ["04", "Scarlet Earth", "#942735", "vermelho escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-hs", "estimada", [
+    ["10", "Poppy Red", "#c9292f", "vermelho"],
+    ["12", "Watermelon", "#d83042", "vermelho rosado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
