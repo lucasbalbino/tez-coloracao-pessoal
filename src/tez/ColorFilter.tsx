@@ -18,7 +18,7 @@ export function ColorFilter({ active, T }: { active: ColorGroup | null; T: Theme
               key={g}
               type="button"
               aria-pressed={on}
-              onClick={() => navigate(on ? PATHS.search() : PATHS.color(g))}
+              onClick={() => navigate(on ? PATHS.search() : PATHS.color(g), { toResult: !on })}
               style={{
                 minHeight: 44, padding: "0 18px", border: `1px solid ${on ? T.accent : T.field}`, borderRadius: 30, cursor: "pointer",
                 background: on ? T.btnBg : T.bg, color: on ? T.btnFg : T.ink, fontFamily: FONT_MONO, fontSize: 15,

@@ -77,3 +77,21 @@ test("aniversário e foto são opcionais, só da própria pessoa e com limites",
   await assert.rejects(as(ANA, "update profiles set photo = 'https://a.b/c.jpg'"), /check constraint/);
   await assert.rejects(as(ANA, "update profiles set photo = 'data:image/jpeg;base64,' || repeat('A', 200000)"), /check constraint/);
 });
+
+test("pedido de produto: só envia, em nome próprio, dentro do limite, e some com a conta", async () => {
+  const { db, as } = await setup();
+  const send = (uid: string | null, query: string, product: string) => as(uid, `insert into product_requests (query, product) values ('${query}', '${product}')`);
+  await send(ANA, "ruby woo", "MAC Ruby Woo");
+  await send(BIA, "4006381333931", "Outro");
+  assert.deepEqual((await db.query("select user_id, query, product from product_requests order by id")).rows, [
+    { user_id: ANA, query: "ruby woo", product: "MAC Ruby Woo" },
+    { user_id: BIA, query: "4006381333931", product: "Outro" },
+  ]);
+  await assert.rejects(send(null, "a", "b"), /permission denied/);
+  await assert.rejects(as(ANA, "select * from product_requests"), /permission denied/);
+  await assert.rejects(as(ANA, `insert into product_requests (user_id, query, product) values ('${BIA}', 'a', 'b')`), /permission denied/);
+  await assert.rejects(send(ANA, "a", "  "), /check constraint/);
+  await assert.rejects(send(ANA, "a", "b".repeat(201)), /check constraint/);
+  await as(ANA, "select delete_my_account()");
+  assert.deepEqual((await db.query("select user_id from product_requests")).rows, [{ user_id: BIA }]);
+});

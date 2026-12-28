@@ -43,6 +43,7 @@ export function clearSaved() {
   try {
     localStorage.removeItem(KEY);
     localStorage.removeItem(INTRO);
+    localStorage.removeItem(CAMERA);
   } catch {
     /* sem armazenamento */
   }
@@ -61,6 +62,23 @@ export function introSeen(): boolean {
 export function markIntroSeen() {
   try {
     localStorage.setItem(INTRO, "1");
+  } catch {
+    /* sem armazenamento */
+  }
+}
+
+// A explicação antes da câmera aparece até a pessoa abrir a câmera pela primeira vez.
+const CAMERA = "tez:camera";
+export function cameraSeen(): boolean {
+  try {
+    return localStorage.getItem(CAMERA) === "1";
+  } catch {
+    return false;
+  }
+}
+export function markCameraSeen() {
+  try {
+    localStorage.setItem(CAMERA, "1");
   } catch {
     /* sem armazenamento */
   }
