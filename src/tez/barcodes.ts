@@ -543,6 +543,9 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-skg-01": [{ code: "8059385039305", source: "marca" }], // Northern Shimmer
   "kiko-skg-02": [{ code: "8059385039312", source: "marca" }], // Candycane Crush
   "kiko-skg-04": [{ code: "8059385039336", source: "marca" }], // Warm Kissmas
+  "kiko-skt-01": [{ code: "8059385039985", source: "marca" }], // Rose Retreat
+  "kiko-skt-02": [{ code: "8059385039992", source: "marca" }], // Mulled Mauve
+  "kiko-skt-03": [{ code: "8059385040004", source: "marca" }], // Wrapped In Pink
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

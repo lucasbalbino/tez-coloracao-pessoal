@@ -362,6 +362,12 @@ export const LINES = {
     desc: "Gloss em bastão giratório, com brilho metálico.",
     sheer: true,
   },
+  "kiko-skt": {
+    brand: "Kiko Milano",
+    name: "Snow-Kissed All That Matte-rs Lip Tint",
+    category: "TINTA LABIAL · MATTE",
+    desc: "Tinta labial de acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1027,6 +1033,12 @@ export const PRODUCTS: Product[] = [
   ...shades("kiko-skg", "estimada", [
     ["02", "Candycane Crush", "#ac505f", "vinho"],
     ["04", "Warm Kissmas", "#7a4d29", "marrom"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-skt", "estimada", [
+    ["01", "Rose Retreat", "#a25757", "marrom rosado"],
+    ["02", "Mulled Mauve", "#a04b5e", "malva escuro"],
+    ["03", "Wrapped In Pink", "#a25e5e", "marrom rosado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
