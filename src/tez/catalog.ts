@@ -444,6 +444,12 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de acabamento matte e cobertura leve.",
   },
+  "kiko-hcp": {
+    brand: "Kiko Milano",
+    name: "Hug Couture Lip Puff Velvet Lip Mousse",
+    category: "MOUSSE LABIAL · MATTE",
+    desc: "Mousse labial de acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1166,6 +1172,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-hcm", "estimada", [
     ["01", "Nectar Nude", "#ca6e59", "nude terracota"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-hcp", "estimada", [
+    ["01", "Kissed Earth", "#996852", "nude terracota"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
