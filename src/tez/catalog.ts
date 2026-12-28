@@ -112,6 +112,12 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial cremoso, de cobertura total.",
   },
+  "kiko-ecp": {
+    brand: "Kiko Milano",
+    name: "Everlasting Colour Precision Lip Liner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial automático, de alta cobertura e acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -482,6 +488,30 @@ export const PRODUCTS: Product[] = [
     ["22", "Red Amber", "#9b4c42", "marrom avermelhado"],
     ["23", "Light Mauve", "#714c4a", "marrom"],
     ["24", "Geranium", "#ce2b2c", "vermelho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ecp", "estimada", [
+    ["501", "Cyclamen pink", "#d63f79", "pink magenta"],
+    ["502", "Rose", "#d85a5c", "rosa coral"],
+    ["503", "Warm nude", "#e09179", "nude pêssego"],
+    ["504", "Dark mauve", "#b6505a", "rosa queimado"],
+    ["505", "Gingerbread", "#765248", "marrom"],
+    ["506", "Coral", "#e75152", "coral"],
+    ["507", "Tulip red", "#dd3e3a", "vermelho"],
+    ["508", "Brick", "#6a393d", "marrom avermelhado"],
+    ["509", "Persian red", "#c44b5a", "rosa queimado"],
+    ["510", "Beige rose", "#c57a5d", "nude terracota"],
+    ["511", "Rosewood", "#6d1a2f", "vinho escuro"],
+    ["512", "Mauve", "#a05462", "malva escuro"],
+    ["513", "Almond", "#ad7655", "nude terracota"],
+    ["514", "Red", "#b62d32", "vermelho"],
+    ["515", "Plum", "#9b4d6f", "ameixa"],
+    ["516", "Deep red", "#91171f", "vermelho escuro"],
+    ["517", "Rosy Brown", "#82453d", "marrom avermelhado"],
+    ["518", "Dark Brown", "#413024", "marrom escuro"],
+    ["519", "Hazelnut", "#a96c5c", "nude terracota"],
+    ["520", "Warm Rose", "#bd696a", "malva rosado"],
+    ["521", "Bluish Brown", "#704a45", "marrom"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

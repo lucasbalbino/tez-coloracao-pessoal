@@ -331,6 +331,27 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ccc-22": [{ code: "8025272987929", source: "marca" }], // Red Amber
   "kiko-ccc-23": [{ code: "8059385021607", source: "marca" }], // Light Mauve
   "kiko-ccc-24": [{ code: "8025272987943", source: "marca" }], // Geranium
+  "kiko-ecp-501": [{ code: "8059385016207", source: "marca" }], // Cyclamen pink
+  "kiko-ecp-502": [{ code: "8059385016214", source: "marca" }], // Rose
+  "kiko-ecp-503": [{ code: "8059385016221", source: "marca" }], // Warm nude
+  "kiko-ecp-504": [{ code: "8059385016238", source: "marca" }], // Dark mauve
+  "kiko-ecp-505": [{ code: "8059385016245", source: "marca" }], // Gingerbread
+  "kiko-ecp-506": [{ code: "8059385016252", source: "marca" }], // Coral
+  "kiko-ecp-507": [{ code: "8059385016269", source: "marca" }], // Tulip red
+  "kiko-ecp-508": [{ code: "8059385016276", source: "marca" }], // Brick
+  "kiko-ecp-509": [{ code: "8059385016283", source: "marca" }], // Persian red
+  "kiko-ecp-510": [{ code: "8059385016290", source: "marca" }], // Beige rose
+  "kiko-ecp-511": [{ code: "8059385016306", source: "marca" }], // Rosewood
+  "kiko-ecp-512": [{ code: "8059385016313", source: "marca" }], // Mauve
+  "kiko-ecp-513": [{ code: "8059385016320", source: "marca" }], // Almond
+  "kiko-ecp-514": [{ code: "8059385016337", source: "marca" }], // Red
+  "kiko-ecp-515": [{ code: "8059385016344", source: "marca" }], // Plum
+  "kiko-ecp-516": [{ code: "8059385016351", source: "marca" }], // Deep red
+  "kiko-ecp-517": [{ code: "8059385016368", source: "marca" }], // Rosy Brown
+  "kiko-ecp-518": [{ code: "8059385016375", source: "marca" }], // Dark Brown
+  "kiko-ecp-519": [{ code: "8059385065083", source: "marca" }], // Hazelnut
+  "kiko-ecp-520": [{ code: "8059385065090", source: "marca" }], // Warm Rose
+  "kiko-ecp-521": [{ code: "8059385065205", source: "marca" }], // Bluish Brown
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
