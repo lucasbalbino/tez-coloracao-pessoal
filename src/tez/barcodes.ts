@@ -534,6 +534,9 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-lhc-01": [{ code: "8059385036656", source: "marca" }], // Starlit Blue Aura
   "kiko-lhc-02": [{ code: "8059385036663", source: "marca" }], // Splash of Violet
   "kiko-lhc-03": [{ code: "8059385036670", source: "marca" }], // Pink Illusion
+  "kiko-mdu-01": [{ code: "8059385059556", source: "marca" }], // Classic Nude Whisper
+  "kiko-mdu-04": [{ code: "8059385059587", source: "marca" }], // Cozy Café Kiss
+  "kiko-mdu-05": [{ code: "8059385059594", source: "marca" }], // Velvet Wine Rush
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

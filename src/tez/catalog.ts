@@ -343,6 +343,12 @@ export const LINES = {
     desc: "Gloss holográfico, para usar só ou por cima do batom.",
     sheer: true,
   },
+  "kiko-mdu": {
+    brand: "Kiko Milano",
+    name: "Matte Diaries Unlimited Double Touch",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido em duas etapas: a base de cor e o gloss transparente por cima.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -991,6 +997,12 @@ export const PRODUCTS: Product[] = [
     ["01", "Nectar Nude", "#a15442", "nude terracota"],
     ["03", "Air Kisses", "#ab4850", "vinho"],
     ["04", "Red Ritual", "#af483d", "vermelho queimado"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-mdu", "estimada", [
+    ["01", "Classic Nude Whisper", "#b6645d", "marrom rosado"],
+    ["04", "Cozy Café Kiss", "#64323e", "vinho escuro"],
+    ["05", "Velvet Wine Rush", "#6d2f42", "ameixa escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
