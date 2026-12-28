@@ -285,6 +285,12 @@ export const LINES = {
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lápis labial de duas pontas, com uma cor em cada uma e acabamento matte.",
   },
+  "kiko-stb": {
+    brand: "Kiko Milano",
+    name: "Stabilo x Kiko Lip Mark(er)",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial criada com a Stabilo.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -884,6 +890,14 @@ export const PRODUCTS: Product[] = [
     ["04", "Autumn Jam", "#8a2b34", "vermelho escuro", "#bf555f", "malva rosado"],
     ["05", "Library Plum", "#713334", "marrom avermelhado", "#bd6d6f", "nude rosado"],
     ["06", "Cafeteria Mauve", "#66433d", "marrom escuro", "#8e363f", "vinho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-stb", "estimada", [
+    ["01", "Fine Print Brown", "#c79b8e", "nude"],
+    ["02", "After Thought Mauve", "#f7779a", "rosa pink"],
+    ["03", "Don't Quote Me", "#ff556f", "rosa morango"],
+    ["04", "On My Radar", "#bb2d45", "vermelho rosado"],
+    ["05", "Pink(er)", "#ff5db2", "pink fúcsia"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

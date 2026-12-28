@@ -338,7 +338,9 @@ test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparec
 });
 
 test("todo tom com nota tem código de barras, válido e só dele", () => {
-  for (const p of PRODUCTS) assert.ok(EANS[p.id]?.length, p.id);
+  // As lojas da Kiko não mostram o código da Stabilo: só esses cinco podem faltar.
+  const stabilo = ["01", "02", "03", "04", "05"].map((n) => `kiko-stb-${n}`);
+  assert.deepEqual(PRODUCTS.filter((p) => !EANS[p.id]?.length).map((p) => p.id), stabilo);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
