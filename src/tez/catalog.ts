@@ -239,6 +239,13 @@ export const LINES = {
     category: "BATOM · BRILHANTE",
     desc: "Batom em bastão, macio e de acabamento brilhante.",
   },
+  "kiko-kpb": {
+    brand: "Kiko Milano",
+    name: "Kissable Lip Volume Plumping Lip Balm",
+    category: "BÁLSAMO LABIAL · EM BASTÃO",
+    desc: "Bálsamo em bastão, quase sem cor.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
