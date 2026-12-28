@@ -355,6 +355,13 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão fino, de acabamento muito opaco.",
   },
+  "kiko-skg": {
+    brand: "Kiko Milano",
+    name: "Snow-Kissed Twist N' Shine Lipgloss",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss em bastão giratório, com brilho metálico.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1015,6 +1022,11 @@ export const PRODUCTS: Product[] = [
     ["01", "Madison Ave Nude", "#d49483", "nude pêssego"],
     ["02", "Gossip Clay", "#b66d5f", "marrom rosado"],
     ["03", "Red Heels", "#cd3d40", "vermelho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-skg", "estimada", [
+    ["02", "Candycane Crush", "#ac505f", "vinho"],
+    ["04", "Warm Kissmas", "#7a4d29", "marrom"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
