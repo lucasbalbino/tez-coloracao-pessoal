@@ -512,6 +512,12 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "kiko-tou": {
+    brand: "Kiko Milano",
+    name: "Threads of Time Unlimited Double Touch",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido em duas etapas: a base de cor e o gloss transparente por cima.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1258,6 +1264,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-too", "estimada", [
     ["01", "Tom único", "#f76b92", "rosa pink"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-tou", "estimada", [
+    ["02", "Nutty Nude", "#c5654c", "nude terracota"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
