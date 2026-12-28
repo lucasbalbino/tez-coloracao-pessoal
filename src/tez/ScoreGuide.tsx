@@ -24,7 +24,7 @@ export function ScoreGuide({ T, children }: { T: Theme; children: React.ReactNod
         {children}
       </div>
       <p id={id} hidden={!open} style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, margin: "12px 0 18px", textWrap: "pretty" }}>
-        A nota mostra o quanto a cor conversa com a sua cartela. Quanto mais alta, mais a temperatura, a profundidade e a intensidade andam juntas. É uma orientação, não uma regra: se você gosta da cor, ela também é sua.
+        A nota mostra o quanto a cor conversa com a sua cartela. Quanto mais alta, mais a temperatura, a profundidade e a intensidade andam juntas. É uma orientação, não uma regra: se você gosta da cor, ela também é sua. Alguns produtos ficam sem nota, e a página deles conta o motivo.
       </p>
     </>
   );

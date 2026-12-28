@@ -11,6 +11,7 @@ import { Bullet, MARKS, type Item } from "./Makeup";
 import { GREAT, scoreOf, type Theme } from "./logic";
 import { POSTS } from "./posts";
 import { searchProducts } from "./search";
+import { isRated } from "./unrated";
 import { GUTTER } from "./space";
 import type { Tez } from "./useTez";
 
@@ -141,7 +142,7 @@ function FindStage({ T, layout }: StageProps) {
   }, [typed, i, done, calm]);
 
   const phone = layout === "phone";
-  const list = searchProducts(query);
+  const list = searchProducts(query).filter(isRated);
   const fits = new Set(list.filter((p) => scoreOf(p, SHELF_SEASON) >= GREAT).map((p) => p.id));
   const found = new Set(list.map((p) => p.id));
   return (

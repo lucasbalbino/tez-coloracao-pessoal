@@ -80,7 +80,7 @@ export const POSTS: Post[] = [
         title: "o que achamos",
         paras: [
           "Aqui a gente lê história, fórmula e cor; a prova na boca é sua. Pela cor, o forte da linha está nos malvas e nos nudes: são nove tons discretos antes de aparecer o primeiro coral de verdade. Depois vêm três vermelhos muito vivos, e só um tom mais fechado, Deep Amaranth.",
-          "São dezessete cores ao todo. Mostramos dezesseis, porque a última é preta, e preto não é de cartela nenhuma. Para aplicar, a marca sugere lábios limpos e hidratados, do centro para os cantos. Como a cor assenta depressa, vale fazer o contorno sem pressa e o resto sem parar.",
+          "São dezessete cores ao todo. Avaliamos dezesseis. A última é preta, e preto não é de cartela nenhuma: ela também está no site, sem nota. Para aplicar, a marca sugere lábios limpos e hidratados, do centro para os cantos. Como a cor assenta depressa, vale fazer o contorno sem pressa e o resto sem parar.",
         ],
       },
     ],
@@ -146,7 +146,7 @@ export const POSTS: Post[] = [
         title: "o que achamos",
         paras: [
           "Aqui a gente lê história, fórmula e cor; a prova na boca é sua. Em cor, é a linha mais generosa do nosso catálogo: 25 tons, do nude claro ao vinho. O ponto forte está onde as outras duas falham, nos marrons, nos terracotas e nos vermelhos escuros.",
-          "A Kiko vende 28 cores. Deixamos três de fora por não pertencerem a cartela nenhuma: um preto, um verde-safira e um azul imperial. Mas é bom saber que eles existem, caso o Carnaval chame.",
+          "A Kiko vende 28 cores. Três não pertencem a cartela nenhuma: um preto, um verde-safira e um azul imperial. Eles também estão no site, sem nota, caso o Carnaval chame.",
         ],
       },
     ],

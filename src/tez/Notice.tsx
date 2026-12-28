@@ -4,6 +4,7 @@ import { FONT_MONO } from "./data";
 import { Button } from "./ds";
 import type { Theme } from "./logic";
 import { navigate, PATHS } from "./route";
+import { noResultText } from "./search";
 
 export function NotFound({ T, fd }: { T: Theme; fd: string }) {
   return (
@@ -17,13 +18,14 @@ export function NotFound({ T, fd }: { T: Theme; fd: string }) {
   );
 }
 
-/** Busca sem resultado. */
+/** Busca sem resultado, ou código de barras de um produto que ainda não temos. */
 export function NoResults({ query, T, fd }: { query: string; T: Theme; fd: string }) {
+  const { title, text } = noResultText(query);
   return (
     <div role="status" style={{ border: `1px solid ${T.line}`, padding: "22px 18px" }}>
-      <div style={{ fontFamily: fd, fontSize: 24, lineHeight: 1.1, overflowWrap: "anywhere" }}>não encontramos “{query}”</div>
+      <div style={{ fontFamily: fd, fontSize: 24, lineHeight: 1.1, overflowWrap: "anywhere" }}>{title}</div>
       <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 8 }}>
-        Por enquanto temos só batons. Tente o nome do tom ou a cor, como “malva” ou “vermelho”.
+        {text}
       </div>
     </div>
   );

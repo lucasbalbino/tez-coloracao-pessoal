@@ -2,7 +2,7 @@
 // estreita; os resultados se abrem em grade de quatro colunas abaixo.
 import React from "react";
 import { FONT_MONO } from "../data";
-import { scoreOf, type CardTheme, type Theme } from "../logic";
+import { type CardTheme, type Theme } from "../logic";
 import { ProductCard } from "../ProductCard";
 import { ProductRow } from "../ProductRow";
 import { SearchBox } from "../SearchBox";
@@ -10,6 +10,7 @@ import { ColorFilter } from "../ColorFilter";
 import { BrandFilter } from "../BrandFilter";
 import { byScore, ofColor, searchProducts, similarTo, suggestions } from "../search";
 import { NoResults } from "../Notice";
+import { isRated } from "../unrated";
 import { afterLabel, section, cardGrid } from "../space";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, Display, Eyebrow, RuleLabel } from "./parts";
@@ -91,14 +92,13 @@ export function Search({
               <ProductCard
                 key={p.id}
                 product={p}
-                score={scoreOf(p, st.season)}
-                locked={locked}
+                season={st.season}
                 theme={ct}
                 onOpen={() => onOpenProduct(p.id)}
               />
             ))}
           </div>
-          {only && (
+          {only && isRated(only) && (
             <>
               <Eyebrow color={T.muted} track=".14em" style={{ margin: `${section(true)}px 0 ${afterLabel(true)}px` }}>
                 CORES PARECIDAS

@@ -2,7 +2,7 @@
 // cor, um que soma e um que destoa. Comum ao celular e ao desktop (`wide`).
 import React from "react";
 import { FONT_MONO } from "./data";
-import { analyze, scoreOf, type CardTheme, type Theme } from "./logic";
+import { analyze, type CardTheme, type Theme } from "./logic";
 import { ProductCard } from "./ProductCard";
 import { trainingPair } from "./search";
 import { afterLabel, cardGrid } from "./space";
@@ -25,7 +25,7 @@ export function TrainEye({ season, T, ct, wide = false, onOpenProduct }: {
         {sides.map(([name, p]) => (
           <div key={name} style={{ display: "flex", flexDirection: "column", gap: 12 }}>
             <div style={{ ...label, color: T.ink }}>{name}</div>
-            <ProductCard product={p} score={scoreOf(p, season)} theme={ct} onOpen={() => onOpenProduct(p.id)} style={{ flex: 1 }} />
+            <ProductCard product={p} season={season} theme={ct} onOpen={() => onOpenProduct(p.id)} style={{ flex: 1 }} />
           </div>
         ))}
       </div>

@@ -5,16 +5,34 @@ import { FONT_DISPLAY, FONT_MONO, META, type FamilyKey } from "./data";
 import type { Product } from "./catalog";
 import { IconEl } from "./icons";
 import { QuietButton } from "./ds";
-import { compatible, ranking, type Theme } from "./logic";
+import { compatible, endsOf, ranking, type Theme } from "./logic";
 import { afterLabel, section } from "./space";
 
 export function SeasonRanking({ product, season, T }: { product: Product; season: string | null; T: Theme }) {
   const [all, setAll] = useState(false);
-  const rows = all ? ranking(product) : compatible(product, season);
+  const [end, setEnd] = useState(0);
+  const ends = endsOf(product);
+  const rows = all ? ranking(ends[end]) : compatible(ends[end], season);
   const title = all ? "TODAS AS ESTAÇÕES, POR COMPATIBILIDADE" : season ? "OUTRAS ESTAÇÕES COMPATÍVEIS" : "ESTAÇÕES COMPATÍVEIS";
   return (
     <section>
       <div style={{ fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: `${section()}px 0 ${afterLabel()}px` }}>{title}</div>
+      {ends.length > 1 && (
+        <div role="group" aria-label="Ponta do produto" style={{ display: "flex", gap: 8, marginBottom: 12 }}>
+          {ends.map((e, i) => (
+            <button
+              key={i}
+              type="button"
+              aria-pressed={i === end}
+              onClick={() => setEnd(i)}
+              style={{ flex: 1, minHeight: 44, display: "flex", alignItems: "center", justifyContent: "center", gap: 9, padding: "0 12px", border: `1px solid ${i === end ? T.ink : T.line}`, borderRadius: 0, background: i === end ? T.surface : T.bg, fontFamily: FONT_MONO, fontSize: 15, color: i === end ? T.ink : T.muted, cursor: "pointer" }}
+            >
+              <span style={{ width: 16, height: 16, background: e.shade, border: `1px solid ${T.ink}`, flexShrink: 0 }} />
+              ponta {i + 1}
+            </button>
+          ))}
+        </div>
+      )}
       <div style={{ border: `1px solid ${T.line}` }}>
         {rows.map((r) => {
           const mine = r.key === season;

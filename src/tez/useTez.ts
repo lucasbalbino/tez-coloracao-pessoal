@@ -2,7 +2,8 @@
 // Extraído de App.tsx para que as duas versões renderizem a partir da mesma
 // máquina de estados: só o layout muda com a viewport, nunca o comportamento.
 import { useEffect, useLayoutEffect, useState } from "react";
-import { PRODUCT_BY_ID, PRODUCTS } from "./catalog";
+import { PRODUCTS } from "./catalog";
+import { itemById } from "./unrated";
 import { preloadPhoto } from "./ProductPhoto";
 import { byScore, type ColorGroup } from "./search";
 import { SEASON_BY_KEY, FONT_MONO } from "./data";
@@ -179,7 +180,7 @@ function titleOf(r: Route): string {
     account: "Conta", privacy: "Política de privacidade", terms: "Termos de uso", notfound: "Página não encontrada",
   };
   const t =
-    r.name === "product" ? PRODUCT_BY_ID[r.id].name
+    r.name === "product" ? itemById(r.id).name
     : r.name === "post" ? POSTS.find((p) => p.id === r.id)!.title
     : page[r.name];
   return t ? `${t} · Tez` : "Tez - Coloração Pessoal";

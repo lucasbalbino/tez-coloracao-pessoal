@@ -2,21 +2,22 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { EANS, findByEan, toEan13 } from "./barcodes";
-import { BRAND_INFO, PRODUCTS, PRODUCT_BY_ID } from "./catalog";
+import { BRAND_INFO, PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
-import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE } from "./logic";
+import { compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ranking, GREAT, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { COLOR_GROUPS, editionProducts, homePicks, suggestions, didYouMean, brandPicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
 import { firstPerson } from "./shareStory";
 import { birthdayText, editErrors, today } from "./profile";
 import { parseSaved } from "./storage";
+import { isRated, itemById, REASONS, UNRATED } from "./unrated";
 
 test("catálogo sem códigos repetidos e com cores válidas", () => {
   assert.equal(new Set(PRODUCTS.map((p) => p.id)).size, PRODUCTS.length);
@@ -72,7 +73,7 @@ test("clicar na marca ou na linha acha todos os produtos dela", () => {
     for (const term of new Set(PRODUCTS.map((p) => p[field]))) {
       const route = parseRoute(PATHS.search(term));
       assert.ok(route.name === "search");
-      assert.deepEqual(searchProducts(route.q), PRODUCTS.filter((p) => p[field] === term), term);
+      assert.deepEqual(searchProducts(route.q), [...PRODUCTS, ...UNRATED].filter((p) => p[field] === term), term);
     }
 });
 
@@ -147,7 +148,7 @@ test("os produtos da edição servem à cartela; sem cartela, são um sorteio da
 
 test("cada foto é de um produto do catálogo, por https, sem repetição", () => {
   const urls = Object.entries(PHOTOS).map(([id, url]) => {
-    assert.ok(PRODUCT_BY_ID[id], id);
+    assert.ok(itemById(id), id);
     assert.match(url(400), /^https:\/\//);
     return url(400);
   });
@@ -252,8 +253,8 @@ test("são 20 dicas diferentes, e o sorteio passa por todas sem repetir a anteri
 
 const GROUPS = Object.keys(COLOR_GROUPS) as ColorGroup[];
 
-test("todo produto está em exatamente um grupo de cor, e nenhum grupo fica vazio", () => {
-  for (const p of PRODUCTS) {
+test("toda cor de produto está em exatamente um grupo, e nenhum grupo fica vazio", () => {
+  for (const p of PRODUCTS.flatMap(endsOf)) {
     const groups = GROUPS.filter((g) => COLOR_GROUPS[g].includes(p.color));
     assert.equal(groups.length, 1, `${p.name} (${p.color}): ${groups.join(", ") || "sem grupo"}`);
   }
@@ -326,8 +327,10 @@ test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparec
   for (const b of all) assert.deepEqual(brandPicks(b, 1), [b]);
 });
 
-test("todo tom tem código de barras, válido e só dele", () => {
-  assert.deepEqual(Object.keys(EANS).sort(), PRODUCTS.map((p) => p.id).sort());
+test("todo tom com nota tem código de barras, válido e só dele", () => {
+  for (const p of PRODUCTS) assert.ok(EANS[p.id]?.length, p.id);
+  // Os sem nota podem ter código, mas não precisam.
+  for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
   for (const c of codes) {
     assert.match(c, /^\d{13}$/, c);
@@ -365,4 +368,101 @@ test("a busca aceita o código de barras e não sugere nada quando não o conhec
     assert.deepEqual(didYouMean(code), [], code);
   }
   assert.deepEqual(searchProducts("327").map((p) => p.id), ["kiko-vp-327"]);
+});
+
+// ── produtos sem nota ──────────────────────────────────────────────────────────
+test("os sem nota têm id, endereço e motivo próprios, e nenhum hex", () => {
+  const all = [...PRODUCTS, ...UNRATED];
+  assert.equal(new Set(all.map((p) => p.id)).size, all.length);
+  assert.equal(new Set(all.map((p) => PATHS.product(p.id))).size, all.length);
+  for (const p of UNRATED) {
+    assert.ok(Object.hasOwn(REASONS, p.reason), p.id);
+    assert.ok(!("shade" in p), p.id);
+    assert.ok(PRODUCTS.some((x) => x.line === p.line && x.brand === p.brand && x.category === p.category), p.id);
+    assert.deepEqual(parseRoute(PATHS.product(p.id)), { name: "product", id: p.id });
+  }
+  for (const { title, text, short } of Object.values(REASONS)) assert.ok(!/[—–]/.test(title + text + short), title);
+});
+
+test("a busca acha os sem nota, sempre depois dos que têm", () => {
+  const [green, ...rest] = searchProducts("sapphire green");
+  assert.equal(green.id, "kiko-vp-322");
+  assert.equal(rest.length, 0);
+  assert.ok(!isRated(green));
+  assert.equal(didYouMean("saphire gren")[0], "Sapphire Green");
+  assert.deepEqual(searchProducts("325").map((p) => p.id), ["kiko-vp-325"]);
+  assert.deepEqual(didYouMean("pretto"), ["preto"]);
+  for (const season of [null, ...SEASONS.map((s) => s.key)])
+    for (const q of ["kiko", "velvet passion", "instamatte"]) {
+      const list = byScore(searchProducts(q), season).map(isRated);
+      assert.ok(list.includes(false), q);
+      assert.equal(list.lastIndexOf(true) + 1, list.indexOf(false), `${q} ${season}`);
+    }
+});
+
+test("nenhum sem nota sai em sugestão, parecido, treino, cor ou edição", () => {
+  const ids = new Set(UNRATED.map((p) => p.id));
+  const clean = (list: { id: string }[], at: string) => assert.ok(!list.some((p) => ids.has(p.id)), at);
+  for (const season of [null, ...SEASONS.map((s) => s.key)]) {
+    clean(homePicks(season, 200), `homePicks ${season}`);
+    clean(suggestions(season, 200), `suggestions ${season}`);
+    for (const post of POSTS) clean(editionProducts(post.line, season, 200).list, `editionProducts ${post.id} ${season}`);
+    if (season) clean(Object.values(trainingPair(season)!), `trainingPair ${season}`);
+  }
+  for (const p of PRODUCTS) clean(similarTo(p, 200), `similarTo ${p.id}`);
+  for (const g of GROUPS) clean(ofColor(g), g);
+});
+
+test("na página do sem nota, até quatro tons da linha com 70 ou mais, ou os melhores de outras", () => {
+  const seen = new Set<boolean>();
+  for (const p of UNRATED)
+    for (const { key } of SEASONS) {
+      const { list, other } = picksFor(p, key);
+      const at = `${p.id} ${key}`;
+      assert.ok(list.length > 0 && list.length <= 4, at);
+      assert.ok(list.every((x) => scoreOf(x, key) >= GREAT && (x.line === p.line) !== other), at);
+      assert.equal(other, !PRODUCTS.some((x) => x.line === p.line && scoreOf(x, key) >= GREAT), at);
+      seen.add(other);
+    }
+  assert.ok(seen.has(false));
+});
+
+test("código válido desconhecido e código errado têm avisos diferentes", () => {
+  const unknown = noResultText("4006381333931"), wrong = noResultText("8059385002232");
+  assert.equal(unknown.title, "ainda não temos este produto");
+  assert.equal(wrong.title, "não encontramos “8059385002232”");
+  assert.notEqual(unknown.text, wrong.text);
+  assert.equal(noResultText("ruby woo").text, wrong.text);
+});
+
+test("o código de barras de um sem nota leva até ele", () => {
+  // Nenhum tem código por enquanto: quando tiver, precisa funcionar.
+  for (const p of UNRATED) for (const e of EANS[p.id] ?? []) assert.equal(findByEan(e.code), p, e.code);
+});
+
+test("produto de duas cores tem duas notas, e a menor vale para ordenar e sugerir", () => {
+  const season = "ver-cla";
+  // Malva claro, que é da cartela, e laranja queimado, que não é.
+  const base: Product = { ...PRODUCT_BY_ID["kiko-lmv-05"], id: "teste-duo", name: "Duo" };
+  const duo: Product = { ...base, shade2: "#be3d17", color2: "laranja queimado" };
+  const [one, two] = endsOf(duo).map((e) => scoreOf(e, season));
+  assert.ok(one >= GREAT && two < USABLE, `${one} e ${two}`);
+  assert.equal(scoreOf(duo, season), two);
+  assert.equal(scoreOf({ ...duo, shade: duo.shade2!, shade2: duo.shade }, season), two);
+  assert.deepEqual(byScore([duo, base], season), [base, duo]);
+  assert.ok(oneEndFits(duo, season));
+  assert.ok(!oneEndFits({ ...duo, shade2: duo.shade }, season) && !oneEndFits(base, season));
+  assert.match(describe(duo), /Uma ponta é um malva: .+ A outra é um laranja queimado: /);
+  PRODUCTS.push(duo);
+  try {
+    assert.ok(!suggestions(season, 200).includes(duo));
+    assert.ok(ofColor("rosados").includes(duo) && ofColor("vermelhos").includes(duo));
+    for (const { key } of SEASONS) assert.ok(!Object.values(trainingPair(key)!).includes(duo), key);
+    // Quando as duas pontas servem, o produto é sugerido.
+    PRODUCTS[PRODUCTS.length - 1] = { ...duo, shade2: duo.shade };
+    assert.ok(suggestions(season, 200).some((p) => p.id === duo.id));
+  } finally {
+    PRODUCTS.pop();
+  }
+  for (const p of PRODUCTS) assert.equal(!p.shade2, !p.color2, p.id);
 });
