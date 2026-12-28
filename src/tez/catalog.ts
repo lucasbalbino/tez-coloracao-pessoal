@@ -483,6 +483,14 @@ export const LINES = {
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lápis labial de acabamento matte.",
   },
+  "kiko-mdb": {
+    brand: "Kiko Milano",
+    name: "Matte Diaries Secret Oil Core Lip Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo em bastão transparente, com núcleo de óleo.",
+    bareNames: true,
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",

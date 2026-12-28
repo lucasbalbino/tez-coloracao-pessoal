@@ -117,6 +117,7 @@ export const UNRATED: Unrated[] = [
   ...tones("kiko-hcv", "transparente", [["01", "01 Prisma Haze"]]),
   ...tones("kiko-jcg", "fantasia", [["01", "01 Citrus Flame"]]),
   ...tones("kiko-jco", "transparente", [["01", "01 Leopard Rush"]]),
+  ...tones("kiko-mdb", "transparente", [["01", "Tom único"]]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),
