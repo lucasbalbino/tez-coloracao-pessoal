@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
-import { EANS, findByEan, toEan13 } from "./barcodes";
+import { existsSync, readFileSync } from "node:fs";
+import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
+import { failureOf } from "./camera";
 import { BRAND_INFO, PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
@@ -10,7 +11,7 @@ import { compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ran
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { lineFit, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -66,6 +67,14 @@ test("você quis dizer: acha marca, linha e tom com erro de digitação, e só q
   for (const p of PRODUCTS)
     for (const w of [p.brand, p.line, p.name, p.color])
       for (const s of didYouMean(w.slice(0, -2) + "x")) assert.ok(searchProducts(s).length, s);
+});
+
+test("ao informar um produto, a busca já vem escrita, menos quando é um código", () => {
+  assert.equal(missingDraft(" ruby woo mac "), "ruby woo mac");
+  for (const code of ["4006381333931", "4 006381-333931", ""]) assert.equal(missingDraft(code), "", code);
+  assert.equal(missingDraft("a".repeat(500)).length, MISSING_MAX);
+  // Um emoji no limite não é cortado ao meio.
+  assert.ok(missingDraft("a".repeat(199) + "💄💄").endsWith("💄"));
 });
 
 test("clicar na marca ou na linha acha todos os produtos dela", () => {
@@ -465,4 +474,77 @@ test("produto de duas cores tem duas notas, e a menor vale para ordenar e sugeri
     PRODUCTS.pop();
   }
   for (const p of PRODUCTS) assert.equal(!p.shade2, !p.color2, p.id);
+});
+
+test("leitor: com nota baixa sugere a mesma linha, depois o catálogo, e nada quando a nota serve", () => {
+  const seen = { line: 0, catalog: 0, none: 0 };
+  for (const s of SEASONS) for (const p of PRODUCTS) {
+    const tip = scanSuggestion(p, s.key);
+    const best = lineFit(p.id.slice(0, p.id.lastIndexOf("-")), s.key).good[0];
+    if (scoreOf(p, s.key) >= USABLE) { assert.equal(tip, null); seen.none++; continue; }
+    if (best) { assert.deepEqual(tip, { product: best, sameLine: true }); seen.line++; continue; }
+    const top = Math.max(...PRODUCTS.map((x) => scoreOf(x, s.key)));
+    if (top < GREAT) { assert.equal(tip, null); seen.none++; continue; }
+    assert.equal(tip!.sameLine, false);
+    assert.equal(scoreOf(tip!.product, s.key), top);
+    seen.catalog++;
+  }
+  assert.ok(seen.line && seen.catalog && seen.none, JSON.stringify(seen));
+  assert.equal(scanSuggestion(PRODUCTS[0], null), null);
+});
+
+test("leitor: só vale o código lido duas vezes seguidas", () => {
+  const A = "8059385002231", B = "7891033576166";
+  const read = twiceInARow();
+  assert.equal(read([A]), null);
+  assert.equal(read([B]), null, "outro código recomeça a conta");
+  assert.equal(read([A]), null);
+  assert.equal(read([]), null, "quadro sem código não é leitura");
+  assert.equal(read(["8059385002232"]), null, "dígito errado não é leitura");
+  assert.equal(read([A]), A);
+  // UPC-A chega com 12 dígitos e vira 13.
+  const upc = twiceInARow();
+  upc(["036000291452"]);
+  assert.equal(upc(["0036000291452"]), "0036000291452");
+});
+
+test("leitor: o código fica no endereço, para voltar ao resultado, mesmo fora do catálogo", () => {
+  assert.deepEqual(parseRoute(PATHS.scanner()), { name: "scanner" });
+  for (const code of ["8059385002231", "4006381333931"]) assert.deepEqual(parseRoute(PATHS.scanner(code)), { name: "scanner", code });
+  assert.equal(findByEan("4006381333931"), null);
+  for (const bad of ["8059385002232", "abc", ""]) assert.deepEqual(parseRoute(`/leitor?codigo=${bad}`), { name: "scanner" }, bad);
+  assert.ok(needsAccount(parseRoute(PATHS.scanner())));
+  // Expandir leva o mesmo código à busca de sempre.
+  const route = parseRoute(PATHS.search("8059385002231"));
+  assert.ok(route.name === "search");
+  assert.deepEqual(searchProducts(route.q).map((p) => p.id), ["kiko-lmv-01"]);
+});
+
+test("leitor: o número digitado diz o que está errado", () => {
+  for (const good of ["8 059385 002231", "96385074", "036000291452", "08059385002231"]) assert.equal(numberError(good), null, good);
+  for (const short of ["", "805938500223123", "80593"]) assert.match(numberError(short)!, /são 13/, short);
+  assert.match(numberError("8059385002232")!, /trocado/);
+  assert.equal(spaced("8059385002231"), "8 059385 002231");
+});
+
+test("leitor: as barras desenhadas seguem o padrão EAN-13", () => {
+  // Exemplo conferido à mão: primeiro dígito 7 usa o arranjo LGLGLG à esquerda.
+  const bars = barsOf("7891033576166");
+  assert.equal(bars.length, 95);
+  assert.ok(bars.startsWith("101" + "0110111" + "0010111" + "0011001"));
+  assert.equal(bars.slice(45, 50), "01010");
+  assert.ok(bars.endsWith("1010000" + "101"));
+});
+
+test("leitor: o que fazer com cada falha da câmera", () => {
+  assert.equal(failureOf({ name: "NotAllowedError" }), "blocked");
+  assert.equal(failureOf({ name: "NotReadableError" }), "failed");
+  for (const name of ["NotFoundError", "OverconstrainedError", "TypeError"]) assert.equal(failureOf({ name }), "none");
+});
+
+test("leitor: o .wasm servido é da versão que a biblioteca espera", () => {
+  const read = (p: string) => JSON.parse(readFileSync(new URL(`../../${p}`, import.meta.url), "utf8"));
+  const wanted = read("node_modules/barcode-detector/package.json").dependencies["zxing-wasm"];
+  assert.equal(read("node_modules/zxing-wasm/package.json").version, wanted);
+  assert.equal(read("package.json").dependencies["zxing-wasm"], wanted);
 });

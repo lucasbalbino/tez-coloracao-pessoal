@@ -11,9 +11,13 @@ import { BrandFilter } from "../BrandFilter";
 import { byScore, ofColor, searchProducts, similarTo, suggestions } from "../search";
 import { NoResults } from "../Notice";
 import { isRated } from "../unrated";
+import { ResultAnchor } from "../ResultAnchor";
 import { afterLabel, section, cardGrid } from "../space";
 import type { AppState } from "../useTez";
-import { CONTENT_WRAP, Display, Eyebrow, RuleLabel } from "./parts";
+import { CONTENT_WRAP, Display, Eyebrow, NAV_HEIGHT, RuleLabel } from "./parts";
+
+/** O resultado para abaixo da barra do topo, que é fixa. */
+const ANCHOR = NAV_HEIGHT + 28;
 
 export function Search({
   st,
@@ -46,8 +50,7 @@ export function Search({
           combina comigo?
         </Display>
         <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, marginTop: 22, maxWidth: "52ch", textWrap: "pretty" }}>
-          Digite a marca, a linha ou o produto - o score com a sua paleta aparece na
-          hora.
+          Digite o nome do produto ou aponte a câmera para o código de barras.
         </div>
 
         {locked && (
@@ -73,20 +76,20 @@ export function Search({
           </div>
         )}
 
-        <div style={{ marginTop: 32 }}><SearchBox T={T} compact={false} value={st.searchQuery} searched={st.submittedQuery} onChange={onQuery} onSearch={onSearch} /></div>
+        <div style={{ marginTop: 32 }}><SearchBox T={T} compact={false} value={st.searchQuery} onChange={onQuery} onSearch={onSearch} /></div>
         <ColorFilter active={st.color} T={T} />
         <BrandFilter query={st.submittedQuery} T={T} />
       </div>
 
       {st.submittedQuery && !results.length && (
-        <div style={{ marginTop: 40, maxWidth: 760 }}>
-          <NoResults query={st.submittedQuery} T={T} fd={fd} />
-        </div>
+        <ResultAnchor offset={ANCHOR} style={{ marginTop: 40, maxWidth: 760 }}>
+          <NoResults query={st.submittedQuery} T={T} fd={fd} wide onSearch={onSearch} />
+        </ResultAnchor>
       )}
 
       {results.length > 0 ? (
-        <div style={{ marginTop: 64 }}>
-          <RuleLabel T={T}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · CLIQUE PARA A ANÁLISE</RuleLabel>
+        <ResultAnchor offset={ANCHOR} style={{ marginTop: 64 }}>
+          <RuleLabel T={T}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`}</RuleLabel>
           <div style={cardGrid(4, true)}>
             {results.map((p) => (
               <ProductCard
@@ -106,7 +109,7 @@ export function Search({
               <ProductRow pick={(n) => similarTo(only, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
             </>
           )}
-        </div>
+        </ResultAnchor>
       ) : (
         <div style={{ marginTop: 56, paddingTop: 48, borderTop: `1px solid ${T.line}` }}>
           <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 24 }}>

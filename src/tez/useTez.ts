@@ -31,6 +31,10 @@ export interface AppState {
   submittedQuery: string;
   /** Grupo de "Explorar por cor" escolhido (está na URL). */
   color: ColorGroup | null;
+  /** O leitor de código de barras está aberto sobre a Busca. */
+  scanner: boolean;
+  /** O código já lido, com 13 dígitos (está na URL). */
+  scanned: string | null;
   openPost: string | null;
   openProduct: string | null;
   stationMore: boolean;
@@ -66,6 +70,8 @@ export const INITIAL: AppState = {
   searchQuery: "",
   submittedQuery: "",
   color: null,
+  scanner: false,
+  scanned: null,
   openPost: null,
   openProduct: null,
   stationMore: false,
@@ -150,6 +156,7 @@ function viewOf(r: Route): Partial<AppState> {
     case "home": return { screen: "app", tab: "home" };
     case "cartela": return { screen: "app", tab: "home", openCartela: true };
     case "search": return { screen: "app", tab: "search", submittedQuery: r.q, color: r.color ?? null };
+    case "scanner": return { screen: "app", tab: "search", scanner: true, scanned: r.code ?? null };
     case "product": return { screen: "app", tab: "search", openProduct: r.id };
     case "curation": return { screen: "app", tab: "curation" };
     case "post": return { screen: "app", tab: "curation", openPost: r.id };
@@ -176,7 +183,7 @@ function isGated(r: Route, s: AppState): boolean {
 
 function titleOf(r: Route): string {
   const page: Partial<Record<Route["name"], string>> = {
-    intro: "Boas-vindas", pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", curation: "Curadoria",
+    intro: "Boas-vindas", pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", scanner: "Leitor de código de barras", curation: "Curadoria",
     account: "Conta", privacy: "Política de privacidade", terms: "Termos de uso", notfound: "Página não encontrada",
   };
   const t =
@@ -284,9 +291,9 @@ export function useTez(): Tez {
     set({ pendingSeason: st.season });
     leavePick();
   };
-  // Quem veio de um produto ou da busca volta para lá, já com o score.
+  // Quem veio de um produto, da busca ou do leitor volta para lá, já com o score.
   const goToPick = () => {
-    const keep = route.name === "product" || route.name === "post" || route.name === "search";
+    const keep = route.name === "product" || route.name === "post" || route.name === "search" || route.name === "scanner";
     set({ returnTo: keep ? currentUrl() : null, pendingSeason: st.season });
     navigate(PATHS.pick);
   };
@@ -301,7 +308,11 @@ export function useTez(): Tez {
     if (st.account && st.season) pushSeason(st.account, st.season);
   };
   const setTab = (t: Tab) => navigate(TAB_PATH[t]);
-  const doSearch = (name?: string) => navigate(PATHS.search(typeof name === "string" ? name : st.searchQuery));
+  const doSearch = (name?: string) => {
+    navigate(PATHS.search(typeof name === "string" ? name : st.searchQuery), { toResult: true });
+    // Repetir a busca não muda o endereço: sem isto a tela não rolaria de novo.
+    set({});
+  };
   const openProductFn = (id: string) => navigate(PATHS.product(id));
   const closeProduct = () => goBack(PATHS.search());
   const openPostFn = (id: string) => navigate(PATHS.post(id));

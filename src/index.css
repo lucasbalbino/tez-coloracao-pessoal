@@ -99,7 +99,7 @@ body {
 /* Compartilhar: tela cheia no celular; janela com a prévia ao lado a partir de 768 px.
    --w é a largura da prévia, limitada pela altura da tela para nada rolar. */
 .tez-share {
-  --w: clamp(110px, calc((100dvh - 430px) * 0.5625), 234px);
+  --w: clamp(88px, calc((100dvh - 478px) * 0.5625), 234px);
   --gap: 16px;
   width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0;
   padding: 0; border: 0; outline: none; overflow-x: hidden; overflow-y: auto;
@@ -112,30 +112,41 @@ body {
 .tez-share-strip { display: flex; gap: var(--gap); margin-left: 50%; transform: translateX(calc(var(--w) * -0.5 - var(--at) * (var(--w) + var(--gap)))); transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
 .tez-share-slide { flex: none; box-sizing: border-box; width: var(--w); aspect-ratio: 9 / 16; display: flex; align-items: center; justify-content: center; border: 1px solid #ddd6d9; background: #ffffff; opacity: 0.4; transition: opacity 0.3s; }
 .tez-share-slide[data-on] { opacity: 1; }
+.tez-share-slide:not([data-on]) { cursor: pointer; }
 .tez-share-thumbs { display: flex; justify-content: center; gap: 4px; padding: 0 12px; }
 .tez-share-thumbs button { flex: 0 1 66px; min-width: 0; padding: 3px; border: 2px solid transparent; background: none; cursor: pointer; }
 .tez-share-thumbs button[aria-pressed="true"] { border-color: #3c3a3d; }
 .tez-share-thumbs span { display: block; box-sizing: border-box; aspect-ratio: 9 / 16; border: 1px solid #ddd6d9; background: #f8f6f7; }
 .tez-share img { display: block; width: 100%; height: 100%; }
-.tez-share-actions { display: flex; flex-direction: column; gap: 10px; padding: 20px 24px calc(22px + env(safe-area-inset-bottom)); }
+.tez-share[data-tone="escuro"] :is(.tez-share-slide, .tez-share-thumbs span) { background: #3c3a3d; border-color: #3c3a3d; }
+/* Sol e lua sempre à vista; o círculo grafite fica atrás do fundo escolhido. */
+.tez-share-tone { align-self: center; min-height: 44px; margin: 8px 24px 0; padding: 0; border: 0; background: none; cursor: pointer; }
+.tez-share-tone span { position: relative; display: flex; box-sizing: border-box; width: 76px; height: 40px; padding: 3px; border: 1px solid #8a7e84; border-radius: 30px; background: #ffffff; }
+.tez-share-tone span::before { content: ""; position: absolute; top: 3px; left: 3px; width: 32px; height: 32px; border-radius: 50%; background: #3c3a3d; transition: transform 0.18s ease; }
+.tez-share-tone[aria-checked="true"] span::before { transform: translateX(36px); }
+.tez-share-tone svg { position: relative; box-sizing: border-box; width: 32px; height: 32px; padding: 7px; color: #5e5459; transition: color 0.18s ease; }
+.tez-share-tone svg + svg { margin-left: 4px; }
+.tez-share-tone[aria-checked="false"] svg:first-child, .tez-share-tone[aria-checked="true"] svg:last-child { color: #ffffff; }
+.tez-share-actions { display: flex; flex-direction: column; gap: 10px; padding: 16px 24px calc(22px + env(safe-area-inset-bottom)); }
 @media (min-width: 768px) {
   .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 306px); --gap: 40px; width: min(900px, calc(100vw - 72px)); height: fit-content; max-height: calc(100dvh - 48px); margin: auto; border: 1px solid #ddd6d9; }
-  .tez-share-body { display: grid; grid-template: "view head" 1fr "view thumbs" auto "view actions" 1fr / auto minmax(0, 1fr); }
+  .tez-share-body { display: grid; grid-template: "view head" 1fr "view thumbs" auto "view tone" auto "view actions" 1fr / auto minmax(0, 1fr); }
   .tez-share-head { grid-area: head; align-self: end; padding: 32px 32px 0; }
   /* O maior corpo em que o título cabe em duas linhas ao lado da prévia. */
   .tez-share-head h2 { font-size: clamp(34px, 4.4vw, 44px); }
   .tez-share-view { grid-area: view; margin: 0; padding: 40px 28px; background: #f8f6f7; }
   .tez-share-strip { width: var(--w); margin: 0; transform: translateX(calc(var(--at) * -1 * (var(--w) + var(--gap)))); }
-  .tez-share-slide:not([data-on]) { opacity: 0; }
+  .tez-share-slide:not([data-on]) { opacity: 0; pointer-events: none; }
   .tez-share-thumbs { grid-area: thumbs; justify-content: flex-start; padding: 32px 27px 0; }
-  .tez-share-actions { grid-area: actions; padding: 36px 32px 32px; }
+  .tez-share-tone { grid-area: tone; justify-self: start; margin: 16px 32px 0; }
+  .tez-share-actions { grid-area: actions; padding: 24px 32px 32px; }
 }
 @media (min-width: 1024px) {
   .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 338px); }
   .tez-share-view { padding: 46px; }
   .tez-share-thumbs button { flex-basis: 78px; }
 }
-@media (prefers-reduced-motion: reduce) { .tez-share-strip, .tez-share-slide { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .tez-share-strip, .tez-share-slide, .tez-share-tone span::before, .tez-share-tone svg { transition: none; } }
 
 /* Roda das estações. */
 .tez-slice { transition: transform 0.25s ease, opacity 0.25s ease; }
@@ -174,3 +185,44 @@ body {
   .tez-rise, .tez-breathe, .tez-pop, .tez-caret, .tez-swipe, .tez-swipe-tip, .tez-logo-blade { animation: none; }
   .tez-slice, .tez-slide { transition: none !important; }
 }
+
+/* Leitor de código de barras (Scanner.tsx): tela cheia no celular e no tablet, janela no desktop. */
+.tez-scan { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; outline: none; overflow: hidden; }
+.tez-scan * { box-sizing: border-box; }
+.tez-scan-said { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.tez-scan-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tez-scan-top { position: absolute; z-index: 1; inset: 0 0 auto; display: flex; justify-content: space-between; padding: calc(14px + env(safe-area-inset-top)) 20px 0; }
+.tez-scan-aim { position: absolute; inset: 0; overflow: hidden; display: flex; flex-direction: column; align-items: center; color: #fff; text-align: center; padding: calc(76px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom)); }
+/* A sombra da moldura escurece o resto da câmera; os textos ficam por cima dela. */
+.tez-scan-frame { position: relative; flex: 0 1 auto; margin: auto; width: min(300px, 80%); aspect-ratio: 300 / 188; min-height: 90px; box-shadow: 0 0 0 200vmax rgba(28, 25, 29, 0.62); }
+.tez-scan-title, .tez-scan-foot, .tez-scan-aim > .tez-scan-help { position: relative; z-index: 1; }
+.tez-scan-title { width: 100%; max-width: 420px; min-height: 72px; }
+.tez-scan-foot { width: 100%; max-width: 420px; }
+.tez-scan-help { font-size: 16px; line-height: 1.5; margin: 0 auto 24px; max-width: 320px; text-wrap: balance; }
+.tez-scan-line { position: absolute; left: 5%; right: 5%; top: 50%; height: 3px; border-radius: 3px; background: #fff; animation: tezScanLine 2.6s ease-in-out infinite; }
+@keyframes tezScanLine { 0%, 100% { transform: translateY(-52px); } 50% { transform: translateY(52px); } }
+.tez-scan-read { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 8%; background: #fff; }
+.tez-scan-read::after { content: ""; position: absolute; inset: 0; background: rgba(28, 25, 29, 0.72); animation: tezFade 0.25s ease-out 0.2s backwards; }
+.tez-scan-fan { position: absolute; z-index: 1; width: min(150px, 45%); animation: tezFade 0.15s ease-out 0.2s backwards; }
+/* O estalo espera as barras aparecerem coloridas. */
+.tez-scan-fan [class^="tl-"] { animation-delay: 0.2s; }
+@keyframes tezFade { from { opacity: 0; } }
+.tez-scan-sheet { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; margin: 0 auto; max-height: calc(100dvh - 70px - env(safe-area-inset-top)); overflow-y: auto; outline: none; border-radius: 20px 20px 0 0; padding: 26px 20px calc(28px + env(safe-area-inset-bottom)); animation: tezSheet 0.32s ease-out; }
+@keyframes tezSheet { from { transform: translateY(60px); } }
+.tez-scan-photo { position: relative; flex: none; width: 124px; min-height: 158px; }
+.tez-scan-page { height: 100%; overflow-y: auto; display: flex; flex-direction: column; max-width: 480px; margin: 0 auto; padding: calc(8px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom)); }
+.tez-scan-page > * { flex-shrink: 0; }
+.tez-scan-art { flex: 1 0 auto; display: flex; align-items: center; justify-content: center; padding: 28px 0; }
+@media (min-width: 768px) {
+  .tez-scan-frame { width: min(500px, 80%); aspect-ratio: 5 / 3; }
+  .tez-scan-sheet { width: 640px; bottom: 40px; border-radius: 20px; padding: 32px; max-height: calc(100dvh - 120px); }
+  .tez-scan-photo { width: 150px; min-height: 188px; }
+}
+.tez-scan-window { width: min(1000px, calc(100vw - 72px)); height: min(560px, calc(100dvh - 48px)); margin: auto; border-radius: 20px; }
+.tez-scan-split { display: grid; grid-template-columns: 56% 44%; height: 100%; }
+.tez-scan-cam { position: relative; overflow: hidden; background: #29262a; color: #fff; }
+.tez-scan-window .tez-scan-aim { padding: 48px 40px 24px; }
+.tez-scan-window .tez-scan-help { margin-bottom: 0; }
+.tez-scan-idle { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 48px; text-align: center; font-size: 16px; line-height: 1.5; text-wrap: balance; background: #29262a; }
+.tez-scan-side { min-width: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 28px 40px 40px; }
+@media (prefers-reduced-motion: reduce) { .tez-scan-line, .tez-scan-sheet, .tez-scan-fan, .tez-scan-read::after { animation: none; } }

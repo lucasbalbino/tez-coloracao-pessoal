@@ -49,10 +49,12 @@ import { Copyright } from "./tez/LegalPage";
 import { Privacy } from "./tez/Privacy";
 import { Terms } from "./tez/Terms";
 import { NoResults, NotFound } from "./tez/Notice";
+import { ResultAnchor } from "./tez/ResultAnchor";
 import { AccountExit, EntryIntro, Gate, LegalLinks, LoginForm, SeasonSaveError } from "./tez/AccountParts";
 import { EditFields } from "./tez/EditFields";
 import { useTez, profileOf, editChanged, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
 import { birthdayText } from "./tez/profile";
+import { Scanner } from "./tez/Scanner";
 import { useIsDesktop } from "./tez/useIsDesktop";
 import { Desktop } from "./tez/desktop";
 import { afterLabel, cardGrid, GUTTER, section } from "./tez/space";
@@ -65,6 +67,7 @@ export default function App() {
     <>
       <Opening season={tez.logoSeason}>
         <Site {...tez} />
+        {tez.st.screen === "app" && tez.st.scanner && <Scanner {...tez} />}
       </Opening>
       {tez.st.unveil && <Unveil season={tez.st.unveil} onDone={() => tez.set({ unveil: null })} />}
     </>
@@ -262,7 +265,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
     <div style={{ padding: `32px ${GUTTER}px 48px` }}>
       <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>BUSCA DE PRODUTOS</div>
       <div style={{ fontFamily: fd, fontSize: 44, lineHeight: 0.96, marginTop: 12, letterSpacing: "-.02em" }}>combina<br />comigo?</div>
-      <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.45, color: T.muted, marginTop: 16, maxWidth: "32ch" }}>Digite a marca, a linha ou o produto - o score com a sua paleta aparece na hora.</div>
+      <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.45, color: T.muted, marginTop: 16, maxWidth: "32ch" }}>Digite o nome do produto ou aponte a câmera para o código de barras.</div>
 
       {noSeason && (
         <div onClick={actions.goToPick} style={{ marginTop: 24, border: `1px solid ${T.line}`, padding: "16px 18px", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
@@ -271,15 +274,15 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
         </div>
       )}
 
-      <div style={{ marginTop: 24 }}><SearchBox T={T} compact value={st.searchQuery} searched={st.submittedQuery} onChange={actions.onQuery} onSearch={actions.doSearch} /></div>
+      <div style={{ marginTop: 24 }}><SearchBox T={T} compact value={st.searchQuery} onChange={actions.onQuery} onSearch={actions.doSearch} /></div>
       <ColorFilter active={st.color} T={T} />
       <BrandFilter query={st.submittedQuery} T={T} />
 
-      {st.submittedQuery && !results.length && <div style={{ marginTop: 32 }}><NoResults query={st.submittedQuery} T={T} fd={fd} /></div>}
+      {st.submittedQuery && !results.length && <ResultAnchor offset={GUTTER} style={{ marginTop: 32 }}><NoResults query={st.submittedQuery} T={T} fd={fd} onSearch={actions.doSearch} /></ResultAnchor>}
       {results.length > 0 && (
-        <div style={{ marginTop: section() }}>
+        <ResultAnchor offset={GUTTER} style={{ marginTop: section() }}>
           <div style={{ display: "flex", alignItems: "center", gap: 9, marginBottom: afterLabel() }}>
-            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · TOQUE PARA ANÁLISE</span>
+            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`}</span>
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
           <div style={cardGrid(only ? 1 : 4)}>
@@ -291,7 +294,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
               <ProductRow pick={(n) => similarTo(only, n)} base={2} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
             </>
           )}
-        </div>
+        </ResultAnchor>
       )}
 
       {!results.length && (

@@ -1,7 +1,7 @@
 // Tez - o que já funciona de verdade. Os layouts desligados continuam no
 // código para as próximas fases, mas não aparecem no site enquanto o que está
-// por trás deles for simulado. A foto e o código de barras são a exceção:
-// aparecem na busca, desligados, com "em breve".
+// por trás deles for simulado. A foto é a exceção: aparece na busca,
+// desligada, com "em breve".
 const env: Partial<ImportMetaEnv> = import.meta.env ?? {};
 
 export const FEATURES: Record<
@@ -12,8 +12,8 @@ export const FEATURES: Record<
   emailLogin: env.VITE_EMAIL_LOGIN === "true",
   /** Reconhecer o produto por uma foto. Desligada, a opção aparece como "em breve". */
   photo: false,
-  /** Leitura do código de barras pela câmera. Desligada, aparece como "em breve". */
-  barcode: false,
+  /** Leitura do código de barras pela câmera (Scanner.tsx). Desligada, volta a aparecer como "em breve". */
+  barcode: true,
   /** Envio semanal da curadoria. */
   newsletter: false,
   /** Central de ajuda - textos da fase 4. */

@@ -27,8 +27,8 @@ export function searchProducts(query: string): Item[] {
 /** O aviso de busca sem resultado. Um código de barras válido foi bem lido: falta o produto. */
 export function noResultText(query: string): { title: string; text: string } {
   return toEan13(query)
-    ? { title: "ainda não temos este produto", text: "O código foi lido certinho, mas este produto ainda não está no Tez. O catálogo aumenta a cada dia." }
-    : { title: `não encontramos “${query}”`, text: "Por enquanto temos só batons. Tente o nome do tom ou a cor, como “malva” ou “vermelho”." };
+    ? { title: "ainda não temos este produto", text: "O código foi lido certinho, mas este produto ainda não está no Tez. Nosso catálogo está aumentando a cada dia." }
+    : { title: `não encontramos “${query}”`, text: "Nosso catálogo está aumentando a cada dia. Tente outro nome ou busque pela cor, como “malva” ou “vermelho”." };
 }
 
 // ── "Você quis dizer" ──────────────────────────────────────────────────────────
@@ -101,6 +101,13 @@ export function didYouMean(query: string, n = 3): string[] {
   }).filter((x) => x.cost < Infinity).sort((a, b) => a.cost - b.cost);
   return near.filter((x) => x.cost <= near[0].cost + 0.5).slice(0, n).map((x) => x.label);
 }
+
+// ── produto não encontrado ─────────────────────────────────────────────────────
+/** O mesmo limite das colunas de `product_requests` (supabase/migrations). */
+export const MISSING_MAX = 200;
+export const clip = (s: string) => [...s.trim()].slice(0, MISSING_MAX).join("");
+/** O que já vem escrito ao informar o produto: a busca, a não ser que seja só um código. */
+export const missingDraft = (query: string) => (/\p{L}/u.test(query) ? clip(query) : "");
 
 /**
  * Os grupos de "Explorar por cor", pelo campo `color` do catálogo, nunca pelo
@@ -218,6 +225,19 @@ export function picksFor(p: Unrated, season: string): { list: Product[]; other: 
   const great = byScore(PRODUCTS, season).filter((x) => scoreOf(x, season) >= GREAT);
   const own = great.filter((x) => x.line === p.line && x.brand === p.brand);
   return own.length ? { list: own.slice(0, 4), other: false } : { list: great.slice(0, 4), other: true };
+}
+
+/**
+ * No leitor, quando a nota é baixa: o melhor tom da mesma linha para a cartela
+ * ou, se nenhum da linha for bom, o melhor do catálogo. Null quando a nota já
+ * serve ou não há o que sugerir.
+ */
+export function scanSuggestion(p: Product, season: string | null): { product: Product; sameLine: boolean } | null {
+  if (!season || scoreOf(p, season) >= USABLE) return null;
+  const mine = lineFit(p.id.slice(0, p.id.lastIndexOf("-")), season).good[0];
+  if (mine) return { product: mine, sameLine: true };
+  const best = byScore(PRODUCTS, season)[0];
+  return scoreOf(best, season) >= GREAT ? { product: best, sameLine: false } : null;
 }
 
 /**
