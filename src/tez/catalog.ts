@@ -304,6 +304,13 @@ export const LINES = {
     desc: "Bálsamo com cor, de acabamento luminoso.",
     sheer: true,
   },
+  "kiko-hrg": {
+    brand: "Kiko Milano",
+    name: "Hue Ready? Colorglazed Peptide Lip Gloss Balm",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss em bisnaga, com textura de bálsamo.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
