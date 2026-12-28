@@ -228,6 +228,33 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ckq-28": [{ code: "8059385060569", source: "marca" }], // Rave Reviews
   "kiko-ckq-29": [{ code: "8059385060576", source: "marca" }], // She's Savage
   "kiko-ckq-30": [{ code: "8059385060583", source: "marca" }], // Silent Drop
+  "kiko-ge-101": [{ code: "8059385033907", source: "marca" }], // Natural Rose
+  "kiko-ge-102": [{ code: "8059385033914", source: "marca" }], // Pink Sand
+  "kiko-ge-103": [{ code: "8059385033921", source: "marca" }], // Powder Pink
+  "kiko-ge-104": [{ code: "8059385033938", source: "marca" }], // Vintage Rose
+  "kiko-ge-105": [{ code: "8059385033945", source: "marca" }], // Pinkish Brown
+  "kiko-ge-106": [{ code: "8059385033952", source: "marca" }], // Mauve
+  "kiko-ge-107": [{ code: "8059385033969", source: "marca" }], // Mocaccino
+  "kiko-ge-109": [{ code: "8059385033976", source: "marca" }], // Amaranth
+  "kiko-ge-111": [{ code: "8059385033983", source: "marca" }], // Sangria
+  "kiko-ge-113": [{ code: "8059385033990", source: "marca" }], // Pearly Tulip Red
+  "kiko-ge-114": [{ code: "8059385034003", source: "marca" }], // Litchi
+  "kiko-ge-115": [{ code: "8059385034010", source: "marca" }], // Geranium
+  "kiko-ge-116": [{ code: "8059385014203", source: "marca" }], // Coral
+  "kiko-ge-117": [{ code: "8059385014210", source: "marca" }], // Papaya
+  "kiko-ge-119": [{ code: "8059385034041", source: "marca" }], // Wild Rose
+  "kiko-ge-124": [{ code: "8059385014234", source: "marca" }], // Azalea
+  "kiko-ge-125": [{ code: "8059385014241", source: "marca" }], // Cyclamen
+  "kiko-ge-128": [{ code: "8059385014258", source: "marca" }], // Marsala
+  "kiko-ge-131": [{ code: "8059385034089", source: "marca" }], // Tea Rose
+  "kiko-ge-132": [{ code: "8059385034096", source: "marca" }], // Crimson
+  "kiko-ge-136": [{ code: "8059385034102", source: "marca" }], // Sesame Crunch
+  "kiko-ge-137": [{ code: "8059385034119", source: "marca" }], // Cinnamon Honey
+  "kiko-ge-138": [{ code: "8059385034126", source: "marca" }], // Red Amber
+  "kiko-ge-139": [{ code: "8059385034133", source: "marca" }], // Burnt Orange
+  "kiko-ge-140": [{ code: "8059385034140", source: "marca" }], // Light Mauve
+  "kiko-ge-141": [{ code: "8059385034157", source: "marca" }], // Raspberry
+  "kiko-ge-142": [{ code: "8059385034164", source: "marca" }], // Deep Mauve
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
