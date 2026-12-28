@@ -181,6 +181,12 @@ export const LINES = {
     desc: "Creme labial com aplicador, em versões com e sem cor.",
     sheer: true,
   },
+  "kiko-mll": {
+    brand: "Kiko Milano",
+    name: "Metal Liquid Lip Colour",
+    category: "BATOM LÍQUIDO · METÁLICO",
+    desc: "Batom líquido metálico, de alta cobertura.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -691,6 +697,15 @@ export const PRODUCTS: Product[] = [
   ...shades("kiko-kpc", "estimada", [
     ["03", "Bloomberry", "#934042", "marrom avermelhado"],
     ["04", "Nude Ever", "#b56a54", "nude terracota"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-mll", "estimada", [
+    ["01", "Rosy Nude", "#e48e8b", "rosa nude"],
+    ["02", "Vintage Rose", "#bc4a68", "malva rosado"],
+    ["03", "Copper", "#c0553f", "laranja queimado"],
+    ["04", "Bronze", "#924432", "marrom avermelhado"],
+    ["05", "Classic Red", "#af202f", "vermelho"],
+    ["06", "Bordeaux", "#831f2d", "vermelho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
