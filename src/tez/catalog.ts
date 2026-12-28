@@ -168,6 +168,12 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom cremoso em bastão, de alta cobertura.",
   },
+  "kiko-ckp": {
+    brand: "Kiko Milano",
+    name: "Club K The Original Lip Pencil",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de alta pigmentação.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -664,6 +670,15 @@ export const PRODUCTS: Product[] = [
     ["104", "All The Rizz", "#bf4b52", "rosa queimado"],
     ["105", "Just Me", "#b5365f", "ameixa"],
     ["106", "West Hollywood", "#b02736", "vermelho queimado"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ckp", "estimada", [
+    ["101", "Old Fashion", "#a85d4d", "nude terracota"],
+    ["102", "It Girl", "#bd6d67", "marrom rosado"],
+    ["103", "Pick-Me", "#ca7475", "rosa nude"],
+    ["104", "All The Rizz", "#b95451", "rosa queimado"],
+    ["105", "Just Me", "#bf6577", "malva rosado"],
+    ["106", "West Hollywood", "#912831", "vermelho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
