@@ -394,6 +394,17 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-omt-10": [{ code: "8059385035093", source: "marca" }], // Chili kiss
   "kiko-omt-11": [{ code: "8059385035109", source: "marca" }], // At the Opera
   "kiko-omt-12": [{ code: "8059385035116", source: "marca" }], // Under my spell
+  "kiko-3dx-01": [{ code: "8059385037127", source: "marca" }], // Pink Glacier
+  "kiko-3dx-02": [{ code: "8059385037134", source: "marca" }], // Lips Don't Lie
+  "kiko-3dx-03": [{ code: "8059385037141", source: "marca" }], // Cocoaquake
+  "kiko-3dx-04": [{ code: "8059385037158", source: "marca" }], // Irish Coffee
+  "kiko-3dx-05": [{ code: "8059385037165", source: "marca" }], // Catch Me Cupid
+  "kiko-3dx-06": [{ code: "8059385037172", source: "marca" }], // Color Affair
+  "kiko-3dx-07": [{ code: "8059385047232", source: "marca" }], // Pearl Bloom
+  "kiko-3dx-08": [{ code: "8059385047249", source: "marca" }], // Amber Kiss
+  "kiko-3dx-09": [{ code: "8059385047256", source: "marca" }], // Sunset Blossom
+  "kiko-3dx-10": [{ code: "8059385047263", source: "marca" }], // Pink Pulse
+  "kiko-3dx-11": [{ code: "8059385047270", source: "marca" }], // Crimson Veil
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

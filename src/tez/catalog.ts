@@ -137,6 +137,13 @@ export const LINES = {
     category: "BATOM · SEMIMATTE",
     desc: "Batom em bastão fino de acabamento semimatte, com embalagem que abre com uma mão.",
   },
+  "kiko-3dx": {
+    brand: "Kiko Milano",
+    name: "3D Hydra Xtreme Lipgloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento espelhado.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -580,6 +587,19 @@ export const PRODUCTS: Product[] = [
     ["10", "Chili kiss", "#c53840", "vermelho rosado"],
     ["11", "At the Opera", "#a03543", "vermelho queimado"],
     ["12", "Under my spell", "#6a383d", "vinho escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-3dx", "estimada", [
+    ["01", "Pink Glacier", "#f2baaf", "rosa claro"],
+    ["02", "Lips Don't Lie", "#eb7778", "rosa coral"],
+    ["03", "Cocoaquake", "#d67362", "nude rosado"],
+    ["04", "Irish Coffee", "#da7c68", "nude rosado"],
+    ["05", "Catch Me Cupid", "#c5433c", "vermelho queimado"],
+    ["06", "Color Affair", "#ac5c52", "nude terracota"],
+    ["08", "Amber Kiss", "#d06a5e", "nude terracota"],
+    ["09", "Sunset Blossom", "#ff7f5a", "pêssego"],
+    ["10", "Pink Pulse", "#f74f8b", "pink"],
+    ["11", "Crimson Veil", "#d03744", "vermelho cereja"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
