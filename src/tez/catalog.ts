@@ -279,6 +279,12 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial automático, criado com a Just Cavalli.",
   },
+  "kiko-mds": {
+    brand: "Kiko Milano",
+    name: "Matte Diaries Sketch&Define",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial de duas pontas, com uma cor em cada uma e acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -869,6 +875,15 @@ export const PRODUCTS: Product[] = [
     ["04", "Heat Game", "#fe5750", "coral"],
     ["05", "Be Fierce", "#eb304d", "vermelho rosado"],
     ["06", "Stay Wild", "#933253", "vinho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-mds", "estimada", [
+    ["01", "Cinnamon Latte Nude", "#ad6b69", "nude rosado", "#a66560", "marrom rosado"],
+    ["02", "Fall Festival Scarlet", "#aa6d6b", "marrom rosado", "#ab5658", "vinho"],
+    ["03", "Manhattan Red Velvet", "#a34943", "marrom avermelhado", "#c66c64", "marrom rosado"],
+    ["04", "Autumn Jam", "#8a2b34", "vermelho escuro", "#bf555f", "malva rosado"],
+    ["05", "Library Plum", "#713334", "marrom avermelhado", "#bd6d6f", "nude rosado"],
+    ["06", "Cafeteria Mauve", "#66433d", "marrom escuro", "#8e363f", "vinho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
