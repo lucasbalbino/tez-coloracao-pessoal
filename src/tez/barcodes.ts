@@ -479,6 +479,9 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ksm-02": [{ code: "8059385029450", source: "marca" }], // Embrace Me
   "kiko-ksm-03": [{ code: "8059385029467", source: "marca" }], // Mauve Harmony
   "kiko-ksm-04": [{ code: "8059385029474", source: "marca" }], // Scarlet Earth
+  "kiko-soc-01": [{ code: "8059385037318", source: "marca" }], // Pout Perfection
+  "kiko-soc-02": [{ code: "8059385037325", source: "marca" }], // Hydra Kiss
+  "kiko-soc-03": [{ code: "8059385037332", source: "marca" }], // Cocoaquake
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

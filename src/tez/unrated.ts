@@ -88,6 +88,11 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("kiko-3do", "transparente", [["01", "01 Milky Way"]]),
   ...tones("kiko-kho", "transparente", [["01", "01 Pure Allure"]]),
+  ...tones("kiko-soc", "transparente", [
+    ["01", "01 Pout Perfection"],
+    ["02", "02 Hydra Kiss"],
+    ["03", "03 Cocoaquake"],
+  ]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),

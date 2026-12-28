@@ -226,6 +226,13 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de acabamento matte aveludado.",
   },
+  "kiko-soc": {
+    brand: "Kiko Milano",
+    name: "Secret Lip Oil Core Stick",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo em bastão transparente, com núcleo de óleo.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
