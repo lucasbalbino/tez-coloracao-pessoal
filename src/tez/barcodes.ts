@@ -1,7 +1,7 @@
 // Tez - os códigos de barras do catálogo e a procura por eles.
 //
 // Não use os códigos de server.ts: são de um catálogo de exemplo.
-import { PRODUCT_BY_ID, type Product } from "./catalog";
+import { itemById, type Item } from "./unrated";
 
 /**
  * De onde veio o código. Não aparece no site.
@@ -11,7 +11,7 @@ import { PRODUCT_BY_ID, type Product } from "./catalog";
  */
 export interface Ean { code: string; source: "embalagem" | "gs1" | "marca" | "varejo" | "deduzido" }
 
-/** Um tom pode ter mais de um código. Sempre com 13 dígitos. */
+/** Um tom pode ter mais de um código. Sempre com 13 dígitos. Os de unrated.ts também podem entrar. */
 export const EANS: Record<string, Ean[]> = {
   "kiko-lmv-01": [{ code: "8059385002231", source: "marca" }, { code: "8025272978736", source: "varejo" }], // Caffelatte
   "kiko-lmv-02": [{ code: "8059385002248", source: "marca" }], // Cappuccino
@@ -82,6 +82,14 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-im-q56854": [{ code: "7891033568543", source: "marca" }], // Uvali
   "qdb-im-q56941": [{ code: "7891033569410", source: "deduzido" }], // Malvali
   "qdb-im-q56948": [{ code: "7891033569489", source: "deduzido" }], // Jabuticali
+  "qdb-im-q56846": [{ code: "7891033568468", source: "deduzido" }], // Morenali
+  "qdb-im-q56847": [{ code: "7891033568475", source: "deduzido" }], // Castanheli
+  "qdb-im-q56848": [{ code: "7891033568482", source: "deduzido" }], // Marronli
+  "qdb-im-q56849": [{ code: "7891033568499", source: "deduzido" }], // Goiabali
+  "qdb-im-q56851": [{ code: "7891033568512", source: "deduzido" }], // Roseirali
+  "qdb-im-q56853": [{ code: "7891033568536", source: "deduzido" }], // Amorli
+  "qdb-im-q56866": [{ code: "7891033568666", source: "marca" }], // Marsalili
+  "qdb-im-q56942": [{ code: "7891033569427", source: "deduzido" }], // Cerejali
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
@@ -104,11 +112,11 @@ export function toEan13(input: string): string | null {
 
 const ID_BY_EAN = new Map(Object.entries(EANS).flatMap(([id, list]) => list.map((e) => [e.code, id] as const)));
 
-/** O produto de um código de barras, ou null se o código for inválido ou desconhecido. */
-export function findByEan(input: string): Product | null {
+/** O produto de um código de barras, com ou sem nota, ou null se o código for inválido ou desconhecido. */
+export function findByEan(input: string): Item | null {
   const code = toEan13(input);
   const id = code && ID_BY_EAN.get(code);
-  return id ? PRODUCT_BY_ID[id] : null;
+  return id ? itemById(id) : null;
 }
 
 /** O que dizer de um número digitado que não serve; null quando ele é válido. */

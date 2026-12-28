@@ -1,0 +1,71 @@
+// Tez - os tons que conhecemos e não avaliamos. Aparecem na busca e têm página,
+// com o motivo no lugar da nota. Só dados, sem cálculo.
+//
+// Ficam fora de PRODUCTS de propósito: tudo o que calcula nota ou sorteia
+// produtos usa aquela lista. Nunca dê a eles um hex inventado.
+//
+// "transparente", "muda" e "fantasia" são definitivos. "amostra" é provisório:
+// quando a cor for lida, o tom passa para PRODUCTS com o mesmo id. Esgotado não é
+// motivo: se a cor puder ser lida, o tom é de PRODUCTS.
+import { LINES, PRODUCT_BY_ID, type LineId, type Product } from "./catalog";
+
+/** `short` vai no card; `title` e `text`, na página do produto. */
+export const REASONS = {
+  transparente: {
+    short: "quase sem cor",
+    title: "sem nota: quase não tem cor",
+    text: "Este produto deixa aparecer a cor natural dos seus lábios. Como a nota compara cores, aqui não há o que comparar.",
+  },
+  muda: {
+    short: "muda em você",
+    title: "sem nota: a cor muda em cada pessoa",
+    text: "O tom final depende dos seus lábios, por isso não dá para prever a compatibilidade pela embalagem.",
+  },
+  fantasia: {
+    short: "cor de efeito",
+    title: "sem nota: é uma cor de efeito",
+    text: "A nota foi pensada para as cores mais comuns de batom. Preto, azul e verde ficam fora dela: aqui, vale a sua vontade.",
+  },
+  amostra: {
+    short: "cor em estudo",
+    title: "ainda sem nota",
+    text: "Conhecemos este produto, mas ainda não temos uma referência confiável da cor. Preferimos esperar a dar uma nota errada.",
+  },
+};
+export type Reason = keyof typeof REASONS;
+
+export interface Unrated {
+  /** `linha-código`, como no catálogo; nunca repete um de PRODUCTS. */
+  id: string;
+  brand: string;
+  line: string;
+  category: string;
+  name: string;
+  /** Em português, só quando a fonte diz qual é. */
+  color?: string;
+  reason: Reason;
+}
+
+const tones = (line: LineId, reason: Reason, rows: [code: string, name: string, color?: string][]): Unrated[] => {
+  const { brand, name: lineName, category } = LINES[line];
+  return rows.map(([code, name, color]) => ({ id: `${line}-${code}`, brand, line: lineName, category, name, color, reason }));
+};
+
+export const UNRATED: Unrated[] = [
+  ...tones("kiko-lmv", "fantasia", [["17", "17 Black", "preto"]]),
+  ...tones("kiko-vp", "fantasia", [
+    ["322", "322 Sapphire Green", "verde-safira"],
+    ["323", "323 Imperial Blu", "azul imperial"],
+    ["325", "325 Black", "preto"],
+  ]),
+  // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
+  // fotos do Lilali, então falta a cor.
+  ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),
+];
+
+/** Um produto do site, com ou sem nota. */
+export type Item = Product | Unrated;
+export const isRated = (p: Item): p is Product => !("reason" in p);
+
+const ITEM_BY_ID: Record<string, Item> = { ...PRODUCT_BY_ID, ...Object.fromEntries(UNRATED.map((p) => [p.id, p])) };
+export const itemById = (id: string): Item => ITEM_BY_ID[id];

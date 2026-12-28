@@ -1,8 +1,9 @@
 // Tez - busca no catálogo e produtos próximos.
-import { findByEan } from "./barcodes";
+import { findByEan, toEan13 } from "./barcodes";
 import { BRAND_INFO, PRODUCTS, type Product } from "./catalog";
 import { distance, labOf } from "./color";
-import { GREAT, scoreOf, USABLE } from "./logic";
+import { endsOf, GREAT, scoreOf, USABLE } from "./logic";
+import { isRated, UNRATED, type Item, type Unrated } from "./unrated";
 
 /** Minúsculas e sem acento: "Pêssego" e "pessego" são a mesma busca. */
 export const normalize = (s: string) =>
@@ -10,17 +11,24 @@ export const normalize = (s: string) =>
 
 /**
  * O produto do código de barras digitado ou, se não for um código do catálogo, os
- * produtos que contêm todos os termos, em qualquer ordem.
+ * produtos que contêm todos os termos, em qualquer ordem. Os sem nota vêm no fim.
  */
-export function searchProducts(query: string): Product[] {
+export function searchProducts(query: string): Item[] {
   const scanned = findByEan(query);
   if (scanned) return [scanned];
   const terms = normalize(query).split(/[^a-z0-9]+/).filter(Boolean);
   if (!terms.length) return [];
-  return PRODUCTS.filter((p) => {
-    const text = normalize([p.name, p.brand, p.line, p.category, p.color].join(" "));
+  return [...PRODUCTS, ...UNRATED].filter((p) => {
+    const text = normalize([p.name, p.brand, p.line, p.category, p.color, isRated(p) && p.color2].filter(Boolean).join(" "));
     return terms.every((t) => text.includes(t));
   });
+}
+
+/** O aviso de busca sem resultado. Um código de barras válido foi bem lido: falta o produto. */
+export function noResultText(query: string): { title: string; text: string } {
+  return toEan13(query)
+    ? { title: "ainda não temos este produto", text: "O código foi lido certinho, mas este produto ainda não está no Tez. Nosso catálogo está aumentando a cada dia." }
+    : { title: `não encontramos “${query}”`, text: "Nosso catálogo está aumentando a cada dia. Tente outro nome ou busque pela cor, como “malva” ou “vermelho”." };
 }
 
 // ── "Você quis dizer" ──────────────────────────────────────────────────────────
@@ -56,12 +64,15 @@ function gap(typed: string, word: string): number {
 const TERMS = (() => {
   const seen = new Map<string, { label: string; own: string[]; context: string[] }>();
   const add = (label: string, context: string) => {
-    if (!seen.has(label)) seen.set(label, { label, own: wordsOf(label), context: wordsOf(context) });
+    // Tom e cor podem ter o mesmo nome: uma sugestão só.
+    const key = normalize(label);
+    if (!seen.has(key)) seen.set(key, { label, own: wordsOf(label), context: wordsOf(context) });
   };
-  for (const p of PRODUCTS) add(p.brand, p.category);
-  for (const p of PRODUCTS) add(p.line, `${p.brand} ${p.category}`);
-  for (const p of PRODUCTS) add(p.name.replace(/^\d+ /, ""), `${p.brand} ${p.line} ${p.category}`);
-  for (const p of PRODUCTS) add(p.color, p.category);
+  const all: Item[] = [...PRODUCTS, ...UNRATED];
+  for (const p of all) add(p.brand, p.category);
+  for (const p of all) add(p.line, `${p.brand} ${p.category}`);
+  for (const p of all) add(p.name.replace(/^\d+ /, ""), `${p.brand} ${p.line} ${p.category}`);
+  for (const p of all) for (const c of [p.color, isRated(p) && p.color2]) if (c) add(c, p.category);
   return [...seen.values()];
 })();
 
@@ -114,12 +125,13 @@ export type ColorGroup = keyof typeof COLOR_GROUPS;
 
 export const isColorGroup = (s: string): s is ColorGroup => Object.hasOwn(COLOR_GROUPS, s);
 
-/** Os produtos de um grupo de cor, na ordem do catálogo. */
-export const ofColor = (g: ColorGroup) => PRODUCTS.filter((p) => COLOR_GROUPS[g].includes(p.color));
+/** Os produtos de um grupo de cor, na ordem do catálogo. Com duas cores, basta uma ser do grupo. */
+export const ofColor = (g: ColorGroup) => PRODUCTS.filter((p) => endsOf(p).some((e) => COLOR_GROUPS[g].includes(e.color)));
 
-/** Os que mais combinam com a cartela primeiro; sem cartela, ordem do catálogo. */
-export function byScore(list: Product[], season: string | null): Product[] {
-  return season ? [...list].sort((a, b) => scoreOf(b, season) - scoreOf(a, season)) : list;
+/** Os que mais combinam com a cartela primeiro e os sem nota no fim; sem cartela, a ordem recebida. */
+export function byScore<P extends Item>(list: P[], season: string | null): P[] {
+  const score = (p: Item) => (isRated(p) ? scoreOf(p, season) : -1);
+  return season ? [...list].sort((a, b) => score(b) - score(a)) : list;
 }
 
 export const suggestions = (season: string | null, n: number) =>
@@ -160,10 +172,14 @@ export function brandPicks(query: string, n = 5): string[] {
   return !active || list.includes(active) ? list : [...list.slice(0, n - 1), active];
 }
 
+/** A distância entre dois produtos; com duas cores, vale a ponta mais próxima. */
+const nearest = (a: Product, b: Product) =>
+  Math.min(...endsOf(a).flatMap((x) => endsOf(b).map((y) => distance(x.shade, y.shade))));
+
 /** Os de cor mais próxima de um produto. */
 export function similarTo(p: Product, n: number): Product[] {
   return PRODUCTS.filter((x) => x.id !== p.id)
-    .sort((a, b) => distance(a.shade, p.shade) - distance(b.shade, p.shade))
+    .sort((a, b) => nearest(a, p) - nearest(b, p))
     .slice(0, n);
 }
 
@@ -202,6 +218,16 @@ export function lineTonesFor(p: Product, season: string | null, n = 4): Product[
 }
 
 /**
+ * Na página de um tom sem nota: até quatro tons da mesma linha que combinam com a
+ * cartela ou, se não houver, os melhores das outras linhas (`other`).
+ */
+export function picksFor(p: Unrated, season: string): { list: Product[]; other: boolean } {
+  const great = byScore(PRODUCTS, season).filter((x) => scoreOf(x, season) >= GREAT);
+  const own = great.filter((x) => x.line === p.line && x.brand === p.brand);
+  return own.length ? { list: own.slice(0, 4), other: false } : { list: great.slice(0, 4), other: true };
+}
+
+/**
  * No leitor, quando a nota é baixa: o melhor tom da mesma linha para a cartela
  * ou, se nenhum da linha for bom, o melhor do catálogo. Null quando a nota já
  * serve ou não há o que sugerir.
@@ -217,17 +243,17 @@ export function scanSuggestion(p: Product, season: string | null): { product: Pr
 /**
  * "Treine o seu olhar": dois tons do mesmo grupo de cor, um que combina com a
  * cartela e um que destoa, com a maior diferença de nota possível. Em empate,
- * vale a ordem do catálogo.
+ * vale a ordem do catálogo. Produto de duas cores não entra: a lição é sobre uma.
  */
 export function trainingPair(season: string): { good: Product; off: Product } | null {
   let best: { good: Product; off: Product } | null = null;
   let widest = 0;
   for (const good of PRODUCTS) {
-    if (scoreOf(good, season) < GREAT) continue;
+    if (good.shade2 || scoreOf(good, season) < GREAT) continue;
     const group = (Object.keys(COLOR_GROUPS) as ColorGroup[]).find((g) => COLOR_GROUPS[g].includes(good.color));
     for (const off of group ? ofColor(group) : []) {
       const gap = scoreOf(good, season) - scoreOf(off, season);
-      if (scoreOf(off, season) < USABLE && gap > widest) [best, widest] = [{ good, off }, gap];
+      if (!off.shade2 && scoreOf(off, season) < USABLE && gap > widest) [best, widest] = [{ good, off }, gap];
     }
   }
   return best;

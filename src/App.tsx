@@ -9,8 +9,11 @@ import {
   SWATCH_NAME,
   FONT_EDITORIAL,
 } from "./tez/data";
-import { BRAND_INFO, PRODUCT_BY_ID, type Product } from "./tez/catalog";
-import { analyze, describe, scoreOf, mix, verdictOf } from "./tez/logic";
+import { BRAND_INFO, LINE_DESC } from "./tez/catalog";
+import { analyze, describe, endsOf, scoreOf, mix, verdictOf } from "./tez/logic";
+import { isRated, itemById } from "./tez/unrated";
+import { NoScore } from "./tez/NoScore";
+import { EndScores, SheerNote } from "./tez/ScoreParts";
 import { Avatar } from "./tez/Avatar";
 import { SeasonRanking } from "./tez/SeasonRanking";
 import { Logo, Button, QuietButton } from "./tez/ds";
@@ -283,9 +286,9 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
           <div style={cardGrid(only ? 1 : 4)}>
-            {results.map((r) => <ProductCard key={r.id} product={r} score={scoreOf(r, st.season)} locked={noSeason} theme={ct} onOpen={() => actions.openProductFn(r.id)} />)}
+            {results.map((r) => <ProductCard key={r.id} product={r} season={st.season} theme={ct} onOpen={() => actions.openProductFn(r.id)} />)}
           </div>
-          {only && (
+          {only && isRated(only) && (
             <>
               <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, margin: `${section()}px 0 ${afterLabel()}px` }}>CORES PARECIDAS</div>
               <ProductRow pick={(n) => similarTo(only, n)} base={2} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
@@ -363,11 +366,13 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
 
 // ── Product detail ──────────────────────────────────────────────────────────────
 function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any) {
-  const p: Product = PRODUCT_BY_ID[st.openProduct];
+  const p = itemById(st.openProduct);
+  // Null nos tons sem nota: some tudo o que depende da cor.
+  const rated = isRated(p) ? p : null;
+  const ends = rated ? endsOf(rated) : [];
   const noSeason = !st.season;
-  const sc = scoreOf(p, st.season);
-  const verdict = verdictOf(sc);
-  const analysis = st.season ? analyze(p, st.season) : null;
+  const sc = rated ? scoreOf(rated, st.season) : 0;
+  const analysis = rated && st.season ? analyze(rated, st.season) : null;
 
   return (
     <div>
@@ -380,17 +385,21 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
       </div>
       <div style={{ padding: `28px ${GUTTER}px 48px` }}>
         <div style={{ display: "flex", alignItems: "flex-start", gap: 14 }}>
-          <span style={{ width: 36, height: 36, background: p.shade, border: `1px solid ${T.ink}`, flexShrink: 0 }} />
+          {rated && (
+            <span style={{ display: "flex", flexShrink: 0 }}>
+              {ends.map((e, i) => <span key={i} style={{ width: ends.length > 1 ? 26 : 36, height: 36, background: e.shade, border: `1px solid ${T.ink}`, marginLeft: i ? -1 : 0 }} />)}
+            </span>
+          )}
           <div style={{ flex: 1, minWidth: 0 }}>
             <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".12em", textTransform: "uppercase", color: T.muted }}>{p.brand} · {p.line}</div>
             <div style={{ fontFamily: fd, fontSize: 28, lineHeight: 1, marginTop: 9, letterSpacing: "-.01em", textWrap: "pretty" }}>{p.name}</div>
-            <div style={{ fontFamily: fm, fontSize: 15, color: T.ink, marginTop: 11 }}>{p.color}</div>
-            <div style={{ fontFamily: fm, fontSize: 15, color: T.muted, marginTop: 4 }}>{p.shade.toUpperCase()}</div>
+            {p.color && <div style={{ fontFamily: fm, fontSize: 15, color: T.ink, marginTop: 11 }}>{rated ? ends.map((e) => e.color).join(" e ") : p.color}</div>}
+            {rated && <div style={{ fontFamily: fm, fontSize: 15, color: T.muted, marginTop: 4 }}>{ends.map((e) => e.shade.toUpperCase()).join(" e ")}</div>}
           </div>
         </div>
 
         <div style={{ marginTop: 24 }}>
-          <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: 0 }}>{describe(p)}</p>
+          <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: 0 }}>{rated ? describe(rated) : LINE_DESC[p.line]}</p>
           <div style={{ marginTop: 24, borderTop: `1px solid ${T.line}`, paddingTop: 24, display: "flex", flexDirection: "column", gap: 20 }}>
             <div style={{ display: "flex", gap: 11 }}>
               <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 66, flexShrink: 0, paddingTop: 2 }}>MARCA</span>
@@ -409,7 +418,11 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
           </div>
         </div>
 
-        {noSeason ? (
+        {!isRated(p) ? (
+          <div style={{ marginTop: 36 }}>
+            <NoScore key={p.id} product={p} season={st.season} T={T} ct={ct} onGoToPick={actions.goToPick} onOpenProduct={actions.openProductFn} />
+          </div>
+        ) : noSeason ? (
           <div onClick={actions.goToPick} style={{ marginTop: 36, border: `1px solid ${T.line}`, padding: "28px 20px", cursor: "pointer", textAlign: "center" }}>
             <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>COMPATIBILIDADE</div>
             <div style={{ fontFamily: fd, fontSize: 23, lineHeight: 1.08, marginTop: 12, textWrap: "pretty" }}>escolha sua cartela para ver o quanto combina com você</div>
@@ -423,31 +436,43 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
                 <span style={{ lineHeight: 0 }}><SeasonIconEl seasonKey={st.season} px={13} color={T.seasonInk} /></span>{seasonLabel}
               </span>
             </ScoreGuide>
-            <div style={{ display: "flex", alignItems: "baseline", gap: 5, marginTop: 22 }}>
-              <span style={{ fontFamily: fd, fontSize: 80, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>{sc}</span>
-              <span style={{ fontFamily: fm, fontSize: 22, color: T.seasonInkText }}>%</span>
-              <span style={{ marginLeft: "auto", fontFamily: fm, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>{verdict}</span>
-            </div>
-            <div style={{ height: 9, width: "100%", background: T.line, marginTop: 20 }}><div style={{ height: 9, width: sc + "%", background: resAcc }} /></div>
-            <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 20 }}>{analysis!.prose}</div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(88px, 1fr))", gap: 5, marginTop: 20 }}>
-              {analysis!.axes.map((a) => (
-                <div key={a.k} style={{ minWidth: 0, border: `1px solid ${T.line}`, padding: "12px clamp(4px, 10vw - 32px, 8px)" }}>
-                  <div style={{ fontFamily: fm, fontSize: 13, color: T.muted }}>{a.k}</div>
-                  <div style={{ fontFamily: fd, fontSize: 18, marginTop: 7, lineHeight: 1 }}>{a.v}</div>
-                  <div style={{ fontFamily: fm, fontSize: 13, marginTop: 7, color: a.ok ? T.seasonAccentText : T.muted }}>{a.ok ? "✓ alinha" : "✕ destoa"}</div>
+            {ends.length > 1 ? (
+              <EndScores product={p} season={st.season} T={T} accent={resAcc} />
+            ) : (
+              <>
+                <div style={{ display: "flex", alignItems: "baseline", gap: 5, marginTop: 22 }}>
+                  <span style={{ fontFamily: fd, fontSize: 80, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>{sc}</span>
+                  <span style={{ fontFamily: fm, fontSize: 22, color: T.seasonInkText }}>%</span>
+                  <span style={{ marginLeft: "auto", fontFamily: fm, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>{verdictOf(sc)}</span>
                 </div>
-              ))}
-            </div>
+                <div style={{ height: 9, width: "100%", background: T.line, marginTop: 20 }}><div style={{ height: 9, width: sc + "%", background: resAcc }} /></div>
+                {p.sheer && <SheerNote T={T} />}
+                <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 20 }}>{analysis!.prose}</div>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(88px, 1fr))", gap: 5, marginTop: 20 }}>
+                  {analysis!.axes.map((a) => (
+                    <div key={a.k} style={{ minWidth: 0, border: `1px solid ${T.line}`, padding: "12px clamp(4px, 10vw - 32px, 8px)" }}>
+                      <div style={{ fontFamily: fm, fontSize: 13, color: T.muted }}>{a.k}</div>
+                      <div style={{ fontFamily: fd, fontSize: 18, marginTop: 7, lineHeight: 1 }}>{a.v}</div>
+                      <div style={{ fontFamily: fm, fontSize: 13, marginTop: 7, color: a.ok ? T.seasonAccentText : T.muted }}>{a.ok ? "✓ alinha" : "✕ destoa"}</div>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+            {ends.length > 1 && p.sheer && <SheerNote T={T} />}
           </div>
         )}
 
         <TryOn key={`tip-${p.id}`} T={T} />
-        <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
-        <LineTones product={p} season={st.season} T={T} ct={ct} onOpenProduct={actions.openProductFn} />
+        {rated && (
+          <>
+            <SeasonRanking key={p.id} product={rated} season={st.season} T={T} />
+            <LineTones product={rated} season={st.season} T={T} ct={ct} onOpenProduct={actions.openProductFn} />
 
-        <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, margin: `${section()}px 0 ${afterLabel()}px` }}>CORES PARECIDAS</div>
-        <ProductRow pick={(n) => similarTo(p, n)} base={2} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
+            <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted, margin: `${section()}px 0 ${afterLabel()}px` }}>CORES PARECIDAS</div>
+            <ProductRow pick={(n) => similarTo(rated, n)} base={2} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
+          </>
+        )}
       </div>
     </div>
   );

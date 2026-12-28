@@ -3,17 +3,20 @@
 // numa coluna fixa (sticky) à direita, que acompanha a rolagem da ficha.
 import React from "react";
 import { FONT_MONO } from "../data";
-import { BRAND_INFO, PRODUCT_BY_ID } from "../catalog";
-import { analyze, describe, scoreOf, verdictOf, type CardTheme, type Theme } from "../logic";
+import { BRAND_INFO, LINE_DESC } from "../catalog";
+import { analyze, describe, endsOf, scoreOf, verdictOf, type CardTheme, type Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
 import { LineTones, TryOn } from "../BuyingGuide";
+import { NoScore } from "../NoScore";
 import { ProductRow } from "../ProductRow";
 import { ProductPhoto } from "../ProductPhoto";
 import { ScoreGuide } from "../ScoreGuide";
+import { EndScores, SheerNote } from "../ScoreParts";
 import { SearchLink } from "../SearchLink";
 import { SeasonRanking } from "../SeasonRanking";
 import { similarTo } from "../search";
 import { afterLabel, section } from "../space";
+import { isRated, itemById } from "../unrated";
 import type { AppState } from "../useTez";
 import { CONTENT_WRAP, STICKY_TOP, BackLink, Display, Eyebrow, stripe } from "./parts";
 
@@ -50,10 +53,13 @@ export function ProductDetail({
   onGoToPick: () => void;
   onOpenProduct: (id: string) => void;
 }) {
-  const p = PRODUCT_BY_ID[st.openProduct!];
+  const p = itemById(st.openProduct!);
+  // Null nos tons sem nota: some tudo o que depende da cor.
+  const rated = isRated(p) ? p : null;
+  const ends = rated ? endsOf(rated) : [];
   const locked = !st.season;
-  const score = scoreOf(p, st.season);
-  const analysis = st.season ? analyze(p, st.season) : null;
+  const score = rated ? scoreOf(rated, st.season) : 0;
+  const analysis = rated && st.season ? analyze(rated, st.season) : null;
 
   return (
     <div style={CONTENT_WRAP}>
@@ -84,7 +90,11 @@ export function ProductDetail({
           </div>
 
           <div style={{ display: "flex", alignItems: "flex-start", gap: 18, marginTop: 32 }}>
-            <span style={{ width: 44, height: 44, background: p.shade, border: `1px solid ${T.ink}`, flexShrink: 0 }} />
+            {rated && (
+              <span style={{ display: "flex", flexShrink: 0 }}>
+                {ends.map((e, i) => <span key={i} style={{ width: ends.length > 1 ? 32 : 44, height: 44, background: e.shade, border: `1px solid ${T.ink}`, marginLeft: i ? -1 : 0 }} />)}
+              </span>
+            )}
             <div style={{ flex: 1, minWidth: 0 }}>
               <Eyebrow color={T.muted} track=".12em" style={{ textTransform: "uppercase" }}>
                 {p.brand} · {p.line}
@@ -92,15 +102,17 @@ export function ProductDetail({
               <Display font={fd} size={38} style={{ marginTop: 11, letterSpacing: "-.01em" }}>
                 {p.name}
               </Display>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.ink, marginTop: 14 }}>{p.color}</div>
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 5 }}>
-                {p.shade.toUpperCase()}
-              </div>
+              {p.color && <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.ink, marginTop: 14 }}>{rated ? ends.map((e) => e.color).join(" e ") : p.color}</div>}
+              {rated && (
+                <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.muted, marginTop: 5 }}>
+                  {ends.map((e) => e.shade.toUpperCase()).join(" e ")}
+                </div>
+              )}
             </div>
           </div>
 
           <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.65, color: T.ink, margin: "28px 0 0", textWrap: "pretty" }}>
-            {describe(p)}
+            {rated ? describe(rated) : LINE_DESC[p.line]}
           </p>
 
           <div style={{ marginTop: 32, borderTop: `1px solid ${T.line}`, paddingTop: 32, display: "flex", flexDirection: "column", gap: 24 }}>
@@ -127,7 +139,9 @@ export function ProductDetail({
 
         {/* ── compatibilidade + ranking (coluna fixa) ── */}
         <div style={{ position: "sticky", top: STICKY_TOP }}>
-          {locked ? (
+          {!isRated(p) ? (
+            <NoScore key={p.id} product={p} season={st.season} T={T} ct={ct} wide onGoToPick={onGoToPick} onOpenProduct={onOpenProduct} />
+          ) : locked ? (
             <div onClick={onGoToPick} style={{ border: `1px solid ${T.line}`, padding: "32px 30px", cursor: "pointer" }}>
               <Eyebrow color={T.muted} track=".14em">
                 COMPATIBILIDADE
@@ -151,55 +165,67 @@ export function ProductDetail({
                 </span>
               </ScoreGuide>
 
-              <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 28 }}>
-                <span style={{ fontFamily: fd, fontSize: 96, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>
-                  {score}
-                </span>
-                <span style={{ fontFamily: FONT_MONO, fontSize: 26, color: T.seasonInkText }}>%</span>
-                <span style={{ marginLeft: "auto", fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>
-                  {verdictOf(score)}
-                </span>
-              </div>
-
-              <div style={{ height: 9, width: "100%", background: T.line, marginTop: 24 }}>
-                <div style={{ height: 9, width: `${score}%`, background: resAcc }} />
-              </div>
-
-              <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 24 }}>
-                {analysis!.prose}
-              </div>
-
-              <div style={{ display: "flex", gap: 12, marginTop: 24 }}>
-                {analysis!.axes.map((a) => (
-                  <div key={a.k} style={{ flex: 1, border: `1px solid ${T.line}`, padding: "16px 14px" }}>
-                    <Eyebrow color={T.muted} track="normal">
-                      {a.k}
-                    </Eyebrow>
-                    <Display font={fd} size={20} style={{ marginTop: 8, letterSpacing: "normal" }}>
-                      {a.v}
-                    </Display>
-                    <div style={{ fontFamily: FONT_MONO, fontSize: 13, marginTop: 8, color: a.ok ? T.seasonAccentText : T.muted }}>
-                      {a.ok ? "✓ alinha" : "✕ destoa"}
-                    </div>
+              {ends.length > 1 ? (
+                <EndScores product={p} season={st.season!} T={T} accent={resAcc} wide />
+              ) : (
+                <>
+                  <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 28 }}>
+                    <span style={{ fontFamily: fd, fontSize: 96, lineHeight: 0.76, color: T.seasonInkText, fontWeight: 600, letterSpacing: "-.03em" }}>
+                      {score}
+                    </span>
+                    <span style={{ fontFamily: FONT_MONO, fontSize: 26, color: T.seasonInkText }}>%</span>
+                    <span style={{ marginLeft: "auto", fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: T.muted, alignSelf: "flex-end" }}>
+                      {verdictOf(score)}
+                    </span>
                   </div>
-                ))}
-              </div>
+
+                  <div style={{ height: 9, width: "100%", background: T.line, marginTop: 24 }}>
+                    <div style={{ height: 9, width: `${score}%`, background: resAcc }} />
+                  </div>
+                  {p.sheer && <SheerNote T={T} />}
+
+                  <div style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 24 }}>
+                    {analysis!.prose}
+                  </div>
+
+                  <div style={{ display: "flex", gap: 12, marginTop: 24 }}>
+                    {analysis!.axes.map((a) => (
+                      <div key={a.k} style={{ flex: 1, border: `1px solid ${T.line}`, padding: "16px 14px" }}>
+                        <Eyebrow color={T.muted} track="normal">
+                          {a.k}
+                        </Eyebrow>
+                        <Display font={fd} size={20} style={{ marginTop: 8, letterSpacing: "normal" }}>
+                          {a.v}
+                        </Display>
+                        <div style={{ fontFamily: FONT_MONO, fontSize: 13, marginTop: 8, color: a.ok ? T.seasonAccentText : T.muted }}>
+                          {a.ok ? "✓ alinha" : "✕ destoa"}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+              {ends.length > 1 && p.sheer && <SheerNote T={T} />}
             </div>
           )}
 
           <TryOn key={`tip-${p.id}`} T={T} />
-          <SeasonRanking key={p.id} product={p} season={st.season} T={T} />
+          {rated && <SeasonRanking key={p.id} product={rated} season={st.season} T={T} />}
         </div>
       </div>
 
-      <LineTones product={p} season={st.season} T={T} ct={ct} wide onOpenProduct={onOpenProduct} />
+      {rated && (
+        <>
+          <LineTones product={rated} season={st.season} T={T} ct={ct} wide onOpenProduct={onOpenProduct} />
 
-      <div style={{ marginTop: section(true) }}>
-        <Eyebrow color={T.muted} track=".14em" style={{ marginBottom: afterLabel(true) }}>
-          CORES PARECIDAS
-        </Eyebrow>
-        <ProductRow pick={(n) => similarTo(p, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
-      </div>
+          <div style={{ marginTop: section(true) }}>
+            <Eyebrow color={T.muted} track=".14em" style={{ marginBottom: afterLabel(true) }}>
+              CORES PARECIDAS
+            </Eyebrow>
+            <ProductRow pick={(n) => similarTo(rated, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
+          </div>
+        </>
+      )}
     </div>
   );
 }

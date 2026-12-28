@@ -82,10 +82,27 @@ export function makeTheme(seasonKey: string | null): Theme {
   };
 }
 
-/** Nota de 5 a 99 do produto para a cartela; sem cartela não há nota. */
-export function scoreOf(p: Product, season: string | null): number {
-  return season ? scoreAxes(axesOf(p.shade), season) : 0;
+/**
+ * As pontas de um produto de duas cores, cada uma como um produto de uma cor só;
+ * nos outros, o próprio produto.
+ */
+export function endsOf(p: Product): Product[] {
+  if (!p.shade2) return [p];
+  const one = { ...p, shade2: undefined, color2: undefined };
+  return [one, { ...one, shade: p.shade2, color: p.color2! }];
 }
+
+/**
+ * Nota de 5 a 99 do produto para a cartela; sem cartela não há nota. Com duas
+ * cores vale a menor: o produto só é sugerido quando as duas pontas servem.
+ */
+export function scoreOf(p: Product, season: string | null): number {
+  return season ? Math.min(...endsOf(p).map((e) => scoreAxes(axesOf(e.shade), season))) : 0;
+}
+
+/** Só uma das duas pontas combina com a cartela. */
+export const oneEndFits = (p: Product, season: string) =>
+  !!p.shade2 && endsOf(p).filter((e) => scoreOf(e, season) >= GREAT).length === 1;
 
 const AXIS_LABEL: Record<AxisKey, string> = { temp: "Temperatura", light: "Profundidade", chroma: "Intensidade" };
 
@@ -103,8 +120,11 @@ const CHROMA_PROSE: Record<string, string> = { Suave: "suave", Média: "de inten
 
 /** Texto da ficha: a linha e a cor, descrita a partir da própria leitura. */
 export function describe(p: Product): string {
-  const w = wordsFor(p);
-  return `${LINE_DESC[p.line]} A cor é um ${p.color}: ${w.temp.toLowerCase()}, ${LIGHT_PROSE[w.light]} e ${CHROMA_PROSE[w.chroma]}.`;
+  const [one, two] = endsOf(p).map((e) => {
+    const w = wordsFor(e);
+    return `um ${e.color}: ${w.temp.toLowerCase()}, ${LIGHT_PROSE[w.light]} e ${CHROMA_PROSE[w.chroma]}`;
+  });
+  return `${LINE_DESC[p.line]} ${two ? `Uma ponta é ${one}. A outra é ${two}.` : `A cor é ${one}.`}`;
 }
 
 /** A nota em palavras. */

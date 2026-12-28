@@ -1,7 +1,7 @@
 // Tez - o catálogo. Uma linha de produtos por bloco; só dados, sem cálculo.
 //
-// Ficam de fora os tons de fantasia e de mistura, que não são de cartela nenhuma
-// (pretos, 322 Sapphire Green, 323 Imperial Blu).
+// Aqui só entram tons com nota. Os que não dá para avaliar (pretos, verdes, azuis,
+// transparentes, sem referência da cor) ficam em unrated.ts.
 //
 // Ao ler a cor de uma imagem do site da marca, respeite o perfil de cor embutido:
 // quase todas são Adobe RGB, e ignorá-lo deixa as cores apagadas.
@@ -13,6 +13,8 @@ export interface Line {
   desc: string;
   /** O código é só da loja, não vem na embalagem: fica no id e fora do nome. */
   bareNames?: boolean;
+  /** Gloss, óleo e bálsamo com cor: a página avisa que o resultado varia. Não muda a nota. */
+  sheer?: boolean;
 }
 
 export interface Product {
@@ -25,6 +27,11 @@ export interface Product {
   shade: string;
   /** Cor em português, para a busca e a ficha. */
   color: string;
+  /** A outra ponta de um produto de duas cores, sempre com `color2`. Ver endsOf em logic.ts. */
+  shade2?: string;
+  color2?: string;
+  /** Vem da linha. */
+  sheer?: boolean;
   /**
    * "estimada": lida da cor de tela no site da marca. "medida": lida do produto.
    * Não aparece no site. CONFIRMAR todas as estimadas antes do teste com usuários.
@@ -37,7 +44,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
 };
 
-const LINES = {
+export const LINES = {
   "kiko-lmv": {
     brand: "Kiko Milano",
     name: "Lasting Matte Veil",
@@ -65,11 +72,14 @@ const LINES = {
   },
 } satisfies Record<string, Line>;
 
-type LineId = keyof typeof LINES;
+export type LineId = keyof typeof LINES;
 
-const shades = (line: LineId, shadeSource: Product["shadeSource"], rows: [string, string, string, string][]): Product[] => {
+/** Código, nome, hex e cor; num produto de duas cores, também o hex e a cor da outra ponta. */
+type Row = [string, string, string, string] | [string, string, string, string, string, string];
+
+const shades = (line: LineId, shadeSource: Product["shadeSource"], rows: Row[]): Product[] => {
   const info: Line = LINES[line];
-  return rows.map(([code, name, shade, color]) => ({
+  return rows.map(([code, name, shade, color, shade2, color2]) => ({
     id: `${line}-${code}`,
     brand: info.brand,
     line: info.name,
@@ -77,6 +87,8 @@ const shades = (line: LineId, shadeSource: Product["shadeSource"], rows: [string
     name: info.bareNames ? name : `${code} ${name}`,
     shade,
     color,
+    ...(shade2 && { shade2, color2 }),
+    ...(info.sheer && { sheer: true }),
     shadeSource,
   }));
 };
@@ -144,9 +156,7 @@ export const PRODUCTS: Product[] = [
     ["346", "Intense Red", "#852a28", "vermelho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
-  // Esgotados naquele dia: Morenali, Castanheli, Marronli, Goiabali, Roseirali,
-  // Amorli, Marsalili e Cerejali. Falta o Rosadoli: a página dele mostra as fotos
-  // do Lilali.
+  // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
   ...shades("qdb-im", "estimada", [
     ["q56852", "Cacauli", "#ba7474", "nude rosado"],
     ["q56844", "Rosetali", "#db797a", "rosa nude"],
@@ -166,6 +176,15 @@ export const PRODUCTS: Product[] = [
     ["q56854", "Uvali", "#a03971", "ameixa"],
     ["q56941", "Malvali", "#7e1442", "ameixa escuro"],
     ["q56948", "Jabuticali", "#462f3b", "roxo escuro"],
+    // Esgotados em 26/12/2026: quem já tem em casa também consulta.
+    ["q56846", "Morenali", "#a5544f", "marrom rosado"],
+    ["q56847", "Castanheli", "#a45c5c", "marrom rosado"],
+    ["q56848", "Marronli", "#a34941", "marrom avermelhado"],
+    ["q56849", "Goiabali", "#c24058", "rosa queimado"],
+    ["q56851", "Roseirali", "#d87d8e", "malva rosa"],
+    ["q56853", "Amorli", "#a23b58", "vinho"],
+    ["q56866", "Marsalili", "#9f4858", "vinho"],
+    ["q56942", "Cerejali", "#791522", "vermelho escuro"],
   ]),
 ];
 

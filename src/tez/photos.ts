@@ -79,4 +79,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-im-q56854": qdb("Q56854/a0aef15e-3722-46e1-b751-55e1b99b5a97-q56854-batom-liquido-instamatte-uvali-4ml-frontal.jpg"),
   "qdb-im-q56941": qdb("Q56941/c3756def-2cfb-4bce-b9ce-b4f32f01c7dd-q56941-batom-liquido-instamatte-malvali-4ml-frontal.jpg"),
   "qdb-im-q56948": qdb("Q56948/a5449737-23ee-4aa8-881d-abcafc20a848-q56948-batom-liquido-instamatte-jabuticali-4ml-frontal.jpg"),
+  "qdb-im-q56846": qdb("Q56846/b960f8be-0744-4b45-8d89-31fe8bf5a935-q56846-batom-liquido-instamatte-morenali-4ml-frontal.jpg"),
+  "qdb-im-q56847": qdb("Q56847/e28803a6-1ba9-4c4d-b724-868852b20299-q56847-batom-liquido-instamatte-castanheli-4ml-frontal.jpg"),
+  "qdb-im-q56848": qdb("Q56848/5591711b-7e93-4a00-bbda-4c8f35f7c5ed-q56848-batom-liquido-instamatte-marronli-4ml-frontal.jpg"),
+  "qdb-im-q56849": qdb("Q56849/c1a5d0a8-e172-460d-9adf-9e4a2185ed97-q56849-batom-liquido-instamatte-goiabali-4ml-frontal-fechado.jpg"),
+  "qdb-im-q56851": qdb("Q56851/a796550e-7a61-42b6-8ba9-4bb07ab731f7-q56851-batom-liquido-instamatte-roseirali-4ml-frontal.jpg"),
+  "qdb-im-q56853": qdb("Q56853/026cfdaf-aa7a-4d56-b31f-2cce85a873e7-q56853-batom-liquido-instamatte-amorali-frontal.jpg"),
+  "qdb-im-q56866": qdb("Q56866/3855bdbf-2dc2-4a6d-bb0a-4c48a1229341-q56866-batom-liquido-instamatte-marsalili-4ml-frontal.jpg"),
+  "qdb-im-q56942": qdb("Q56942/970637a4-d9bb-4e95-87a6-551b704fecdc-q56942-batom-liquido-instamatte-cerejali-4ml-frontal.jpg"),
 };

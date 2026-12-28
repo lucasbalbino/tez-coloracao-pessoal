@@ -2,9 +2,10 @@
 // a única fonte de verdade sobre onde a pessoa está.
 import { useSyncExternalStore } from "react";
 import { POSTS } from "./posts";
-import { PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
+import { PRODUCTS } from "./catalog";
 import { toEan13 } from "./barcodes";
 import { isColorGroup, normalize, type ColorGroup } from "./search";
+import { itemById, UNRATED, type Item } from "./unrated";
 
 export type Route =
   | { name: "welcome" | "intro" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "terms" | "notfound" }
@@ -18,7 +19,7 @@ export const slugify = (s: string) =>
   normalize(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /** A linha entra no endereço: linhas diferentes repetem nomes de tom. */
-const productSlug = (p: Product) => slugify(`${p.line} ${p.name}`);
+const productSlug = (p: Item) => slugify(`${p.line} ${p.name}`);
 
 const STATIC = {
   "/": "welcome",
@@ -47,7 +48,7 @@ export const PATHS = {
   search: (q = "") => (q.trim() ? `/busca?q=${encodeURIComponent(q.trim())}` : "/busca"),
   color: (g: ColorGroup) => `/busca?cor=${g}`,
   scanner: (code = "") => (code ? `/leitor?codigo=${code}` : "/leitor"),
-  product: (id: string) => `/produto/${productSlug(PRODUCT_BY_ID[id])}`,
+  product: (id: string) => `/produto/${productSlug(itemById(id))}`,
   post: (id: string) => `/curadoria/${slugify(POSTS.find((p) => p.id === id)!.title)}`,
 };
 
@@ -68,7 +69,7 @@ export function parseRoute(url: string): Route {
   const [, section, slug, extra] = path.split("/");
   if (slug && !extra) {
     if (section === "produto") {
-      const p = PRODUCTS.find((x) => productSlug(x) === slug);
+      const p = [...PRODUCTS, ...UNRATED].find((x) => productSlug(x) === slug);
       if (p) return { name: "product", id: p.id };
     }
     if (section === "curadoria") {

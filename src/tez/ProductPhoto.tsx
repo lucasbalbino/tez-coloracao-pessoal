@@ -1,15 +1,15 @@
 // Tez - a foto do produto, com o leque enquanto carrega. O servidor das fotos
 // leva mais de um segundo na primeira vez, por isso elas também são adiantadas.
 import React, { useState } from "react";
-import type { Product } from "./catalog";
 import { PHOTOS } from "./photos";
 import { PhotoLoader } from "./PhotoLoader";
+import type { Item } from "./unrated";
 
 type Size = 400 | 800;
 
 const requested = new Set<string>();
 /** Adianta a foto para o cache do navegador. */
-export function preloadPhoto(product: Product, px: Size) {
+export function preloadPhoto(product: Item, px: Size) {
   const src = PHOTOS[product.id]?.(px);
   if (!src || requested.has(src)) return;
   requested.add(src);
@@ -44,7 +44,7 @@ function Layer({ src, alt, background, loader }: { src: string; alt: string; bac
   );
 }
 
-export function ProductPhoto({ product, px, background }: { product: Product; px: Size; background: string }) {
+export function ProductPhoto({ product, px, background }: { product: Item; px: Size; background: string }) {
   const url = PHOTOS[product.id];
   if (!url) return null;
   const alt = `${product.line} ${product.name}`;

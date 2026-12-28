@@ -5,7 +5,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13 } from "./barcodes";
 import { cameraAllowed, hasCamera, scan, type CameraFailure } from "./camera";
-import type { Product } from "./catalog";
 import { FONT_DISPLAY, FONT_MONO } from "./data";
 import { Button, QuietButton } from "./ds";
 import { analyze, scoreOf, verdictOf, type Theme } from "./logic";
@@ -14,6 +13,7 @@ import { ProductPhoto } from "./ProductPhoto";
 import { goBack, navigate, PATHS } from "./route";
 import { scanSuggestion } from "./search";
 import { cameraSeen, markCameraSeen } from "./storage";
+import { isRated, REASONS, type Item } from "./unrated";
 import type { Tez } from "./useTez";
 
 /** Sem ler nada por este tempo, o leitor sugere chegar mais perto. */
@@ -147,12 +147,13 @@ export function Scanner({ st, T, seasonLabel, logoSeason, actions }: Tez) {
   };
 
   const product = code ? findByEan(code) : null;
-  const score = product ? scoreOf(product, st.season) : 0;
+  const rated = !!product && isRated(product);
+  const score = rated ? scoreOf(product, st.season) : 0;
   const said = !code
     ? ""
     : !product
       ? "Este produto ainda não está no Tez."
-      : `Encontrado: ${product.brand}, ${product.line}, ${product.name}.${st.season ? ` Nota ${score}%, ${verdictOf(score)}.` : ""}`;
+      : `Encontrado: ${product.brand}, ${product.line}, ${product.name}.${!isRated(product) ? ` ${REASONS[product.reason].title}.` : st.season ? ` Nota ${score}%, ${verdictOf(score)}.` : ""}`;
 
   const page = !code && !windowed && (phase === "intro" || phase === "blocked");
   const sheet = !windowed && (!!code || phase === "typing");
@@ -305,10 +306,12 @@ function Sheet({ T, children }: { T: Theme; children: React.ReactNode }) {
   return <div ref={box} tabIndex={-1} className="tez-scan-sheet" style={{ background: T.bg, color: T.ink }}>{children}</div>;
 }
 
-function Result({ p, score, season, T, onPick, onAnother }: { p: Product; score: number; season: string | null; T: Theme; onPick: () => void; onAnother: () => void }) {
-  const tip = scanSuggestion(p, season);
+function Result({ p, score, season, T, onPick, onAnother }: { p: Item; score: number; season: string | null; T: Theme; onPick: () => void; onAnother: () => void }) {
+  // Sem nota: o motivo entra no lugar da nota e nada depende da cor.
+  const rated = isRated(p) ? p : null;
+  const tip = rated && scanSuggestion(rated, season);
   const label: React.CSSProperties = { fontSize: 13, letterSpacing: ".08em", color: T.muted, textTransform: "uppercase" };
-  const code = (x: Product) => EANS[x.id][0].code;
+  const code = (x: Item) => EANS[x.id][0].code;
   return (
     <>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", margin: "-14px -10px 8px 0" }}>
@@ -326,13 +329,13 @@ function Result({ p, score, season, T, onPick, onAnother }: { p: Product; score:
       <div style={{ display: "flex", gap: 16 }}>
         <div className="tez-scan-photo" style={{ border: `1px solid ${T.line}`, background: `repeating-linear-gradient(135deg, ${T.line} 0 1px, ${T.surface} 1px 9px)` }}>
           <ProductPhoto key={p.id} product={p} px={400} background={T.surface} />
-          <span style={{ position: "absolute", left: 8, bottom: -1, width: 22, height: 22, background: p.shade, border: `1px solid ${T.ink}`, borderBottom: 0 }} />
+          {rated && <span style={{ position: "absolute", left: 8, bottom: -1, width: 22, height: 22, background: rated.shade, border: `1px solid ${T.ink}`, borderBottom: 0 }} />}
         </div>
         <div style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
           <div style={{ ...label, lineHeight: 1.35 }}>{p.brand} · {p.line}</div>
           <div style={{ marginTop: 8 }}><Title size={27}>{p.name}</Title></div>
-          <div style={{ fontSize: 15, marginTop: 6 }}>{p.color}</div>
-          {season && (
+          {p.color && <div style={{ fontSize: 15, marginTop: 6 }}>{p.color}</div>}
+          {rated && season && (
             <div style={{ marginTop: "auto", paddingTop: 12, display: "flex", alignItems: "baseline", gap: 4, color: T.seasonInkText }}>
               <span style={{ fontFamily: FONT_DISPLAY, fontWeight: 600, fontSize: 52, lineHeight: 0.8, letterSpacing: "-.03em" }}>{score}</span>
               <span style={{ fontSize: 19 }}>%</span>
@@ -340,7 +343,12 @@ function Result({ p, score, season, T, onPick, onAnother }: { p: Product; score:
           )}
         </div>
       </div>
-      {season ? (
+      {!isRated(p) ? (
+        <>
+          <div style={{ marginTop: 22 }}><Title size={24}>{REASONS[p.reason].title}</Title></div>
+          <p style={{ fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "10px 0 0" }}>{REASONS[p.reason].text}</p>
+        </>
+      ) : season ? (
         <>
           <div style={{ height: 7, background: T.line, marginTop: 18 }}><div style={{ height: "100%", width: `${score}%`, background: T.seasonAccent }} /></div>
           <div style={{ fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", marginTop: 14 }}>{verdictOf(score)}</div>
@@ -367,7 +375,7 @@ function Result({ p, score, season, T, onPick, onAnother }: { p: Product; score:
         </button>
       )}
       <div style={{ display: "flex", gap: 10, marginTop: 22 }}>
-        <Button variant="emphasis" full style={{ padding: "16px 8px", letterSpacing: "1.4px" }} onClick={() => navigate(PATHS.product(p.id))}>ver análise</Button>
+        <Button variant="emphasis" full style={{ padding: "16px 8px", letterSpacing: "1.4px" }} onClick={() => navigate(PATHS.product(p.id))}>{rated ? "ver análise" : "ver produto"}</Button>
         <Button full style={{ padding: "16px 8px", letterSpacing: "1.4px" }} onClick={onAnother}>ler outro</Button>
       </div>
     </>

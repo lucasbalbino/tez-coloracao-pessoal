@@ -4,7 +4,7 @@ import React, { useMemo, useState } from "react";
 import { FONT_DISPLAY, FONT_EDITORIAL, FONT_MONO, SEASON_BY_KEY } from "./data";
 import { PRODUCT_BY_ID, type Product } from "./catalog";
 import { parseNote, type Author, type Post } from "./posts";
-import { scoreOf, type CardTheme, type Theme } from "./logic";
+import { endsOf, type CardTheme, type Theme } from "./logic";
 import { editionProducts, lineFit } from "./search";
 import { linkTo, PATHS } from "./route";
 import { PhotoLoader } from "./PhotoLoader";
@@ -121,10 +121,13 @@ const toneName = (p: Product) => p.name.replace(/^\d+ /, "");
 function Tone({ p, T }: { p: Product; T: Theme }) {
   return (
     <a {...linkTo(PATHS.product(p.id))} style={{ color: "inherit", textDecoration: "none", whiteSpace: "nowrap" }}>
-      <span
-        aria-hidden="true"
-        style={{ display: "inline-block", width: ".72em", height: ".72em", borderRadius: "50%", background: p.shade, marginRight: ".3em" }}
-      />
+      {endsOf(p).map((e, i) => (
+        <span
+          key={i}
+          aria-hidden="true"
+          style={{ display: "inline-block", width: ".72em", height: ".72em", borderRadius: "50%", background: e.shade, marginRight: ".3em" }}
+        />
+      ))}
       <span style={{ borderBottom: `1px solid ${T.faint}` }}>{toneName(p)}</span>
     </a>
   );
@@ -234,7 +237,7 @@ export function EditionProducts({ post, season, T, ct, wide = false, onGoToPick,
       </p>
       <div style={cardGrid(3, wide)}>
         {list.map((p) => (
-          <ProductCard key={p.id} product={p} score={scoreOf(p, season)} locked={!season} theme={ct} onOpen={() => onOpenProduct(p.id)} />
+          <ProductCard key={p.id} product={p} season={season} theme={ct} onOpen={() => onOpenProduct(p.id)} />
         ))}
       </div>
     </section>

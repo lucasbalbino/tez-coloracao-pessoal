@@ -72,6 +72,8 @@ tem o login, os termos de uso e a política de privacidade abrem sem conta.
 - `src/tez/catalog.ts` - os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no
   site da marca: **precisam ser confirmadas antes do teste com usuários**. O `noindex` em
   `index.html` fica até lá.
+- `src/tez/unrated.ts` - os tons sem nota: aparecem na busca e têm página, com o motivo. Ficam fora
+  de `PRODUCTS`, que é a lista usada para dar nota e sortear. Os `amostra` são provisórios.
 - `src/tez/barcodes.ts` - os códigos de barras de cada tom e de onde vieram. A busca aceita o código
   digitado ou lido pela câmera. **Confirmar os `deduzido` na embalagem ou no GS1.**
 - `src/tez/Scanner.tsx` - o leitor de código de barras, em `/leitor`. O código lido fica no endereço, para
