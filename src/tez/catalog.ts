@@ -477,6 +477,12 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom cremoso em bastão, com protetor solar.",
   },
+  "kiko-lso": {
+    brand: "Kiko Milano",
+    name: "Lumiverse Step Outside Lipliner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial de acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1207,6 +1213,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-jfl", "estimada", [
     ["05", "Pinky Promise", "#f96258", "coral"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-lso", "estimada", [
+    ["03", "Ruby Bite", "#bc353e", "vermelho queimado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
