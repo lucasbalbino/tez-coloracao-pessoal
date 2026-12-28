@@ -31,9 +31,8 @@ export type ShareTone = "claro" | "escuro";
 /** As cores de cada fundo. A cor da cartela nunca tinge o fundo. */
 const PAPERS = {
   claro: { bg: "#ffffff", ink: INST.ink, muted: INST.muted, shadow: "rgba(31,21,25,.3)" },
-  escuro: { bg: INST.ink, ink: "#f4f0f2", muted: "#bdb2b8", shadow: "rgba(244,240,242,.24)" },
+  escuro: { bg: INST.accent, ink: "#f4f0f2", muted: "#cfc6cb", shadow: "rgba(15,10,12,.5)" },
 };
-export const SHARE_TONES = (Object.keys(PAPERS) as ShareTone[]).map((key) => ({ key, bg: PAPERS[key].bg }));
 
 /** A frase da cartela na voz de quem compartilha: "Você é a noite…" vira "Sou a noite…". */
 export function firstPerson(lead: string): string {
@@ -124,7 +123,7 @@ function footer({ ctx, s, paper }: Scene, left: number, right: number, bottom: n
     const blade = new Path2D(d);
     ctx.fillStyle = s.swatches[i];
     ctx.fill(blade);
-    edge(ctx, s.swatches[i], paper, blade, 0.7 / k);
+    edge(ctx, s.swatches[i], paper, blade, 1.1 / k);
   });
   ctx.restore();
 
@@ -139,12 +138,13 @@ function footer({ ctx, s, paper }: Scene, left: number, right: number, bottom: n
 // ---------------------------------------------------------------- cor
 
 const lum = (h: string) => [0.3, 0.59, 0.11].reduce((a, k, i) => a + k * parseInt(h.slice(1 + i * 2, 3 + i * 2), 16), 0);
-/** Os tons do inverno profundo que somem no fundo escuro. */
-const sinks = (color: string, paper: Scene["paper"]) => paper !== PAPERS.claro && lum(color) < 60;
-/** Um fio claro em volta desses tons: a forma aparece e a cor da cartela não muda. */
+/** Os tons escuros das cartelas profundas, que se confundem com o grafite. */
+const DEEP = ["inv-pro", "out-pro"].flatMap((key) => SEASON_BY_KEY[key].swatches).filter((color) => lum(color) < 95);
+const sinks = (color: string, paper: Scene["paper"]) => paper !== PAPERS.claro && DEEP.includes(color);
+/** Uma borda clara em volta desses tons: a forma aparece e a cor da cartela não muda. */
 function edge(ctx: Ctx, color: string, paper: Scene["paper"], shape: Path2D, width: number) {
   if (!sinks(color, paper)) return;
-  ctx.strokeStyle = "rgba(244,240,242,.55)";
+  ctx.strokeStyle = "#cfc6cb";
   ctx.lineWidth = width;
   ctx.stroke(shape);
 }
@@ -202,8 +202,8 @@ function riscos(sc: Scene) {
   GESTURES.forEach((g, i) => {
     const path = trace(g, 720, 1280);
     const color = s.swatches[i], seed = i * 13 + 5;
-    // O fio claro do risco é o mesmo gesto, um pouco mais largo, por baixo.
-    if (sinks(color, paper)) smear(ctx, path, 0, path.length - 1, "#8d8389", 143, seed);
+    // A borda clara do risco é o mesmo gesto, um pouco mais largo, por baixo.
+    if (sinks(color, paper)) smear(ctx, path, 0, path.length - 1, "#cfc6cb", 149, seed);
     smear(ctx, path, 0, path.length - 1, color, 138, seed);
   });
   ctx.restore();
@@ -256,7 +256,7 @@ function espelho(sc: Scene) {
   ctx.beginPath();
   ctx.ellipse(270, 272, 201, 249, 0, 0, 2 * Math.PI);
   ctx.strokeStyle = paper.ink;
-  ctx.lineWidth = 1.5;
+  ctx.lineWidth = paper === PAPERS.claro ? 1.5 : 3;
   ctx.stroke();
   portrait(sc, 270, 204, 92, 7);
   base(sc, true);
@@ -272,7 +272,7 @@ function retrato(sc: Scene) {
     const blade = new Path2D(d);
     ctx.fillStyle = s.swatches[i];
     ctx.fill(blade);
-    edge(ctx, s.swatches[i], paper, blade, 1.4);
+    edge(ctx, s.swatches[i], paper, blade, 3.5);
   });
   ctx.restore();
   portrait(sc, 152, 396, 120, 0);
@@ -322,7 +322,7 @@ function estampa(sc: Scene) {
       ctx.strokeStyle = color;
       ctx.lineWidth = 3 / size;
       ctx.stroke(shape);
-      edge(ctx, color, paper, shape, 1.2 / size);
+      edge(ctx, color, paper, shape, 2.6 / size);
     });
     if (mod === "suave") disc(ctx, x, y, 13, paper.bg);
   }
@@ -346,7 +346,7 @@ function roda(sc: Scene) {
     shape.closePath();
     ctx.fillStyle = color;
     ctx.fill(shape);
-    edge(ctx, color, paper, shape, 1);
+    edge(ctx, color, paper, shape, 2);
   };
   WHEEL_KEYS.forEach((_, w) => {
     const step = w ? 21 : 63;

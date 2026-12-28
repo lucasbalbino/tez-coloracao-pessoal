@@ -7,7 +7,7 @@ import { Button, QuietButton } from "./ds";
 import type { Theme } from "./logic";
 import { LogoLoader } from "./LogoMotion";
 import { slugify } from "./route";
-import { prepareStory, SHARE_MODELS, SHARE_TONES, type ShareModel, type ShareTone } from "./shareStory";
+import { prepareStory, SHARE_MODELS, type ShareModel, type ShareTone } from "./shareStory";
 
 type Props = { season: string; name: string; photo: string; T: Theme };
 type Image = { file: File; url: string };
@@ -167,14 +167,10 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
           })}
         </div>
 
-        <div className="tez-share-tones" role="group" aria-label="Fundo da imagem">
-          {SHARE_TONES.map(({ key, bg }) => (
-            <button key={key} type="button" aria-pressed={key === tone} onClick={() => setTone(key)}>
-              <span aria-hidden="true" style={{ background: bg }} />
-              {key}
-            </button>
-          ))}
-        </div>
+        <button type="button" role="switch" aria-checked={tone === "escuro"} className="tez-share-tone" onClick={() => setTone(tone === "escuro" ? "claro" : "escuro")}>
+          fundo escuro
+          <span aria-hidden="true" />
+        </button>
 
         <div className="tez-share-actions">
           {canShare && <Button variant="emphasis" full disabled={!image} onClick={share}>compartilhar</Button>}
