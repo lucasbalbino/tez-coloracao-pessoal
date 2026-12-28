@@ -282,6 +282,31 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-us-25": [{ code: "8059385064581", source: "marca" }], // Hazelnut
   "kiko-us-26": [{ code: "8059385064598", source: "marca" }], // Gingerbread
   "kiko-us-27": [{ code: "8059385065007", source: "marca" }], // Bluish Brown
+  "kiko-udt-101": [{ code: "8059385039763", source: "marca" }], // Soft Rose
+  "kiko-udt-102": [{ code: "8059385019437", source: "marca" }], // Satin Rosy Beige
+  "kiko-udt-103": [{ code: "8059385039787", source: "marca" }], // Natural Rose
+  "kiko-udt-104": [{ code: "8059385039794", source: "marca" }], // Sangria
+  "kiko-udt-105": [{ code: "8059385039800", source: "marca" }], // Scarlet Red
+  "kiko-udt-106": [{ code: "8059385039817", source: "marca" }], // Satin Ruby Red
+  "kiko-udt-107": [{ code: "8025272623353", source: "marca" }], // Cherry Red
+  "kiko-udt-108": [{ code: "8059385039824", source: "marca" }], // Satin Currant Red
+  "kiko-udt-109": [{ code: "8025272623377", source: "marca" }], // Strawberry Red
+  "kiko-udt-110": [{ code: "8059385039831", source: "marca" }], // Spicy Rose
+  "kiko-udt-111": [{ code: "8059385019482", source: "marca" }], // Satin Pink Camellia
+  "kiko-udt-112": [{ code: "8059385039848", source: "marca" }], // Satin Peach Rose
+  "kiko-udt-113": [{ code: "8059385019703", source: "marca" }], // Satin Coral
+  "kiko-udt-114": [{ code: "8025272623421", source: "marca" }], // Orange Red
+  "kiko-udt-115": [{ code: "8025272623438", source: "marca" }], // Fire Red
+  "kiko-udt-118": [{ code: "8059385019710", source: "marca" }], // Orchid
+  "kiko-udt-119": [{ code: "8025272623476", source: "marca" }], // Rhododendron Pink
+  "kiko-udt-120": [{ code: "8059385039862", source: "marca" }], // Rosy Mauve
+  "kiko-udt-121": [{ code: "8059385039879", source: "marca" }], // Dark Rosy Chestnut
+  "kiko-udt-122": [{ code: "8059385039886", source: "marca" }], // Bordeaux
+  "kiko-udt-123": [{ code: "8059385039893", source: "marca" }, { code: "8025272623513", source: "marca" }], // Satin Grape
+  "kiko-udt-129": [{ code: "8059385039909", source: "marca" }], // Burnt Tangerine
+  "kiko-udt-130": [{ code: "8059385039916", source: "marca" }], // Antique Brass
+  "kiko-udt-131": [{ code: "8059385039923", source: "marca" }], // Spiced Tea
+  "kiko-udt-157": [{ code: "8059385021263", source: "marca" }], // Starry Groove
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
