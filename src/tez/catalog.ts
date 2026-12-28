@@ -187,6 +187,12 @@ export const LINES = {
     category: "BATOM LÍQUIDO · METÁLICO",
     desc: "Batom líquido metálico, de alta cobertura.",
   },
+  "kiko-sfm": {
+    brand: "Kiko Milano",
+    name: "Smart Fusion Matte Lip Crayon",
+    category: "BATOM EM LÁPIS · MATTE",
+    desc: "Batom em formato de lápis, de acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -706,6 +712,15 @@ export const PRODUCTS: Product[] = [
     ["04", "Bronze", "#924432", "marrom avermelhado"],
     ["05", "Classic Red", "#af202f", "vermelho"],
     ["06", "Bordeaux", "#831f2d", "vermelho escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-sfm", "estimada", [
+    ["01", "Light Hazelnut", "#be8369", "nude"],
+    ["02", "Tom 02", "#be7d75", "nude rosado"],
+    ["03", "Pink Mauve", "#c0676b", "malva rosado"],
+    ["04", "Intense Magenta", "#cb2e56", "vermelho rosado"],
+    ["05", "Strawberry Red", "#c92b3a", "vermelho"],
+    ["06", "Cherry Red", "#a6304a", "vinho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

@@ -451,6 +451,12 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-mll-04": [{ code: "8025272639880", source: "marca" }], // Bronze
   "kiko-mll-05": [{ code: "8025272639897", source: "marca" }], // Classic Red
   "kiko-mll-06": [{ code: "8025272639903", source: "marca" }], // Bordeaux
+  "kiko-sfm-01": [{ code: "8059385009568", source: "marca" }], // Light Hazelnut
+  "kiko-sfm-02": [{ code: "8059385009575", source: "marca" }], // Tom 02
+  "kiko-sfm-03": [{ code: "8059385009582", source: "marca" }], // Pink Mauve
+  "kiko-sfm-04": [{ code: "8059385009599", source: "marca" }], // Intense Magenta
+  "kiko-sfm-05": [{ code: "8059385009605", source: "marca" }], // Strawberry Red
+  "kiko-sfm-06": [{ code: "8059385009612", source: "marca" }], // Cherry Red
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
