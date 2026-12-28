@@ -246,6 +246,13 @@ export const LINES = {
     desc: "Bálsamo em bastão, quase sem cor.",
     sheer: true,
   },
+  "kiko-spf": {
+    brand: "Kiko Milano",
+    name: "Lip Gloss SPF 30",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com protetor solar, de cor leve.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -814,6 +821,10 @@ export const PRODUCTS: Product[] = [
   ...shades("kiko-hs", "estimada", [
     ["10", "Poppy Red", "#c9292f", "vermelho"],
     ["12", "Watermelon", "#d83042", "vermelho rosado"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-spf", "estimada", [
+    ["02", "Berry Barrier", "#ff8671", "pêssego"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

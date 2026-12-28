@@ -97,6 +97,7 @@ export const UNRATED: Unrated[] = [
     ["01", "01 Tutu Rose"],
     ["02", "02 Cloud Dew"],
   ]),
+  ...tones("kiko-spf", "transparente", [["01", "01 Honey Guard"]]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),
