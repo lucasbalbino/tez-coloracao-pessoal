@@ -537,6 +537,9 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-mdu-01": [{ code: "8059385059556", source: "marca" }], // Classic Nude Whisper
   "kiko-mdu-04": [{ code: "8059385059587", source: "marca" }], // Cozy Café Kiss
   "kiko-mdu-05": [{ code: "8059385059594", source: "marca" }], // Velvet Wine Rush
+  "kiko-mdm-01": [{ code: "8059385061948", source: "marca" }], // Madison Ave Nude
+  "kiko-mdm-02": [{ code: "8059385061955", source: "marca" }], // Gossip Clay
+  "kiko-mdm-03": [{ code: "8059385061962", source: "marca" }], // Red Heels
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

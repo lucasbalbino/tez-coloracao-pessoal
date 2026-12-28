@@ -349,6 +349,12 @@ export const LINES = {
     category: "BATOM LÍQUIDO · BRILHANTE",
     desc: "Batom líquido em duas etapas: a base de cor e o gloss transparente por cima.",
   },
+  "kiko-mdm": {
+    brand: "Kiko Milano",
+    name: "Matte Diaries The Mattest Lip Stylo",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento muito opaco.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1003,6 +1009,12 @@ export const PRODUCTS: Product[] = [
     ["01", "Classic Nude Whisper", "#b6645d", "marrom rosado"],
     ["04", "Cozy Café Kiss", "#64323e", "vinho escuro"],
     ["05", "Velvet Wine Rush", "#6d2f42", "ameixa escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-mdm", "estimada", [
+    ["01", "Madison Ave Nude", "#d49483", "nude pêssego"],
+    ["02", "Gossip Clay", "#b66d5f", "marrom rosado"],
+    ["03", "Red Heels", "#cd3d40", "vermelho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
