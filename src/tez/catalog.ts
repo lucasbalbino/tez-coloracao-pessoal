@@ -131,6 +131,12 @@ export const LINES = {
     desc: "Gloss de cobertura leve, com versões cremosas e peroladas.",
     sheer: true,
   },
+  "kiko-omt": {
+    brand: "Kiko Milano",
+    name: "One Magic Touch Lip Stylo",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão fino de acabamento semimatte, com embalagem que abre com uma mão.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -559,6 +565,21 @@ export const PRODUCTS: Product[] = [
     ["09", "Midnight Crush", "#e92e86", "pink"],
     ["10", "Night Spark", "#7c2843", "vinho"],
     ["11", "Club Coded", "#ca91b1", "lilás"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-omt", "estimada", [
+    ["01", "Melted Sienna", "#ac7c70", "nude terracota"],
+    ["02", "Almond vibes", "#c68974", "nude"],
+    ["03", "Wild Savana", "#9b6158", "marrom rosado"],
+    ["04", "Posh Bite", "#ba7274", "nude rosado"],
+    ["05", "Brick the rules", "#ae5654", "rosa queimado"],
+    ["06", "Sweet Sorbetto", "#e2696f", "rosa coral"],
+    ["07", "Coral cue", "#f6695d", "coral"],
+    ["08", "Magenta", "#e45379", "rosa pink"],
+    ["09", "The Diva", "#c93f39", "vermelho"],
+    ["10", "Chili kiss", "#c53840", "vermelho rosado"],
+    ["11", "At the Opera", "#a03543", "vermelho queimado"],
+    ["12", "Under my spell", "#6a383d", "vinho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

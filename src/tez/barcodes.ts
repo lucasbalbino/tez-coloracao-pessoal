@@ -382,6 +382,18 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ckg-10": [{ code: "8059385061252", source: "marca" }], // Night Spark
   "kiko-ckg-11": [{ code: "8059385061269", source: "marca" }], // Club Coded
   "kiko-ckg-12": [{ code: "8059385061276", source: "marca" }], // Legendary Plastic
+  "kiko-omt-01": [{ code: "8059385035000", source: "marca" }], // Melted Sienna
+  "kiko-omt-02": [{ code: "8059385035017", source: "marca" }], // Almond vibes
+  "kiko-omt-03": [{ code: "8059385035024", source: "marca" }], // Wild Savana
+  "kiko-omt-04": [{ code: "8059385035031", source: "marca" }], // Posh Bite
+  "kiko-omt-05": [{ code: "8059385035048", source: "marca" }], // Brick the rules
+  "kiko-omt-06": [{ code: "8059385035055", source: "marca" }], // Sweet Sorbetto
+  "kiko-omt-07": [{ code: "8059385035062", source: "marca" }], // Coral cue
+  "kiko-omt-08": [{ code: "8059385035079", source: "marca" }], // Magenta
+  "kiko-omt-09": [{ code: "8059385035086", source: "marca" }], // The Diva
+  "kiko-omt-10": [{ code: "8059385035093", source: "marca" }], // Chili kiss
+  "kiko-omt-11": [{ code: "8059385035109", source: "marca" }], // At the Opera
+  "kiko-omt-12": [{ code: "8059385035116", source: "marca" }], // Under my spell
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
