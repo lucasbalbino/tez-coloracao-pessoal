@@ -424,6 +424,14 @@ export const LINES = {
     category: "BATOM · ACETINADO",
     desc: "Batom em bastão de acabamento acetinado.",
   },
+  "kiko-fab": {
+    brand: "Kiko Milano",
+    name: "Flirt Alert Kiss Me Softly Peptide Lip Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo em bastão, transparente e com brilho.",
+    bareNames: true,
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
