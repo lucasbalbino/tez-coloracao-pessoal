@@ -518,6 +518,14 @@ export const LINES = {
     category: "BATOM LÍQUIDO · BRILHANTE",
     desc: "Batom líquido em duas etapas: a base de cor e o gloss transparente por cima.",
   },
+  "kiko-ttb": {
+    brand: "Kiko Milano",
+    name: "Twist 'N Twinkle Glitter Glide Lip Balm",
+    category: "BÁLSAMO LABIAL · COM BRILHO",
+    desc: "Bálsamo em bastão, de cor leve e com partículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1268,6 +1276,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-tou", "estimada", [
     ["02", "Nutty Nude", "#c5654c", "nude terracota"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ttb", "estimada", [
+    ["01", "Tom único", "#d5a08e", "nude"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
