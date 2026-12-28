@@ -297,6 +297,13 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão fino de acabamento matte.",
   },
+  "kiko-ccb": {
+    brand: "Kiko Milano",
+    name: "Candy Crush Luminous Lip Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo com cor, de acabamento luminoso.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -912,6 +919,13 @@ export const PRODUCTS: Product[] = [
     ["03", "Pink", "#be4a58", "vermelho queimado"],
     ["04", "Red", "#a02135", "vermelho queimado"],
     ["05", "Bordeaux", "#7c2527", "vermelho escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ccb", "estimada", [
+    ["01", "Joyful Jujube", "#7f195b", "roxo"],
+    ["02", "Cherry Charm", "#d41e37", "vermelho"],
+    ["03", "Rose Sundrop", "#db636e", "rosa coral"],
+    ["04", "Toffee Twirl", "#de6a5a", "rosa coral"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
