@@ -206,6 +206,13 @@ export const LINES = {
     desc: "Óleo labial de acabamento luminoso, com um toque de cor.",
     sheer: true,
   },
+  "kiko-cb": {
+    brand: "Kiko Milano",
+    name: "Coloured Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão com cor.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -749,6 +756,13 @@ export const PRODUCTS: Product[] = [
     ["02", "Atomic Orange", "#fa9388", "rosa pêssego"],
     ["03", "Glossed Glass", "#f1c2c7", "rosa claro"],
     ["04", "Cherry Cherry", "#f86382", "rosa pink"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-cb", "estimada", [
+    ["02", "Vanilla", "#f9a591", "rosa pêssego"],
+    ["04", "Tutti Frutti", "#ff8a9d", "rosa claro"],
+    ["06", "Blackberry", "#862738", "vinho"],
+    ["08", "Almond", "#683834", "marrom escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
