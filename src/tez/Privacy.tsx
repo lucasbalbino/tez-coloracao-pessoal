@@ -4,7 +4,7 @@ import React from "react";
 import { LegalPage, TermsLink, type LegalSection } from "./LegalPage";
 import type { Theme } from "./logic";
 
-const UPDATED = "Atualizada em 27 de dezembro de 2026.";
+const UPDATED = "Atualizada em 28 de dezembro de 2026.";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -34,7 +34,7 @@ const SECTIONS: LegalSection[] = [
       ["Manter a sua conta", "Reconhecer você no login e mostrar a sua cartela em qualquer aparelho. Tratamos esses dados para prestar o serviço que você pediu ao criar a conta."],
       ["Manter o site seguro", "Identificar falhas e acessos indevidos. Tratamos esses dados com base no nosso interesse legítimo em proteger o serviço e quem o usa."],
     ],
-    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada, os termos de uso e esta política abrem sem ela. A data de aniversário e a foto são opcionais e aparecem só para você. A foto não é usada para analisar as suas cores. A imagem de “compartilhar cartela”, com o seu nome e a sua foto, é criada no seu aparelho e só vai para onde você a enviar.",
+    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada, os termos de uso e esta política abrem sem ela. A data de aniversário e a foto são opcionais e aparecem só para você. A foto não é usada para analisar as suas cores. A imagem de “compartilhar cartela”, com a sua foto ou a inicial do seu nome, é criada no seu aparelho e só vai para onde você a enviar.",
   },
   {
     title: "quem mais recebe dados",

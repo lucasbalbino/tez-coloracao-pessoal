@@ -29,7 +29,7 @@ function roundedStar(N: number, Re: number, Ri: number): string {
   return d + " Z";
 }
 
-const SHAPES: Record<FamilyKey, string> = {
+export const SHAPES: Record<FamilyKey, string> = {
   primavera: roundedStar(5, 37, 19),
   verao: roundedStar(12, 40, 31),
   outono: roundedStar(3, 39, 15),
