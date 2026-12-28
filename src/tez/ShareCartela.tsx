@@ -12,6 +12,10 @@ import { prepareStory, SHARE_MODELS, type ShareModel, type ShareTone } from "./s
 type Props = { season: string; name: string; photo: string; T: Theme };
 type Image = { file: File; url: string };
 
+// Os ícones do toggle: sol para o fundo claro, lua para o escuro.
+const SUN = "M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21M5.6 5.6l1.1 1.1M17.3 17.3l1.1 1.1M5.6 18.4l1.1-1.1M17.3 6.7l1.1-1.1";
+const MOON = "M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z";
+
 export function ShareCartela(props: Props) {
   const [open, setOpen] = useState(false);
   return (
@@ -167,9 +171,10 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
           })}
         </div>
 
-        <button type="button" role="switch" aria-checked={tone === "escuro"} className="tez-share-tone" onClick={() => setTone(tone === "escuro" ? "claro" : "escuro")}>
-          fundo escuro
-          <span aria-hidden="true" />
+        <button type="button" role="switch" aria-checked={tone === "escuro"} aria-label="Fundo escuro" className="tez-share-tone" onClick={() => setTone(tone === "escuro" ? "claro" : "escuro")}>
+          <span aria-hidden="true">
+            {[SUN, MOON].map((d) => <svg key={d} viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>)}
+          </span>
         </button>
 
         <div className="tez-share-actions">

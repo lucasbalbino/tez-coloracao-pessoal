@@ -119,12 +119,14 @@ body {
 .tez-share-thumbs span { display: block; box-sizing: border-box; aspect-ratio: 9 / 16; border: 1px solid #ddd6d9; background: #f8f6f7; }
 .tez-share img { display: block; width: 100%; height: 100%; }
 .tez-share[data-tone="escuro"] :is(.tez-share-slide, .tez-share-thumbs span) { background: #3c3a3d; border-color: #3c3a3d; }
-/* O mesmo interruptor das notificações, na conta. */
-.tez-share-tone { align-self: center; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; margin: 8px 24px 0; padding: 0; border: 0; background: none; color: #1f1519; font: inherit; font-size: 15px; cursor: pointer; }
-.tez-share-tone span { position: relative; width: 46px; height: 26px; border-radius: 30px; background: #8a7e84; transition: background 0.18s ease; }
-.tez-share-tone span::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #ffffff; transition: transform 0.18s ease; }
-.tez-share-tone[aria-checked="true"] span { background: #1f1519; }
-.tez-share-tone[aria-checked="true"] span::after { transform: translateX(20px); }
+/* Sol e lua sempre à vista; o círculo grafite fica atrás do fundo escolhido. */
+.tez-share-tone { align-self: center; min-height: 44px; margin: 8px 24px 0; padding: 0; border: 0; background: none; cursor: pointer; }
+.tez-share-tone span { position: relative; display: flex; box-sizing: border-box; width: 76px; height: 40px; padding: 3px; border: 1px solid #8a7e84; border-radius: 30px; background: #ffffff; }
+.tez-share-tone span::before { content: ""; position: absolute; top: 3px; left: 3px; width: 32px; height: 32px; border-radius: 50%; background: #3c3a3d; transition: transform 0.18s ease; }
+.tez-share-tone[aria-checked="true"] span::before { transform: translateX(36px); }
+.tez-share-tone svg { position: relative; box-sizing: border-box; width: 32px; height: 32px; padding: 7px; color: #5e5459; transition: color 0.18s ease; }
+.tez-share-tone svg + svg { margin-left: 4px; }
+.tez-share-tone[aria-checked="false"] svg:first-child, .tez-share-tone[aria-checked="true"] svg:last-child { color: #ffffff; }
 .tez-share-actions { display: flex; flex-direction: column; gap: 10px; padding: 16px 24px calc(22px + env(safe-area-inset-bottom)); }
 @media (min-width: 768px) {
   .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 306px); --gap: 40px; width: min(900px, calc(100vw - 72px)); height: fit-content; max-height: calc(100dvh - 48px); margin: auto; border: 1px solid #ddd6d9; }
@@ -144,7 +146,7 @@ body {
   .tez-share-view { padding: 46px; }
   .tez-share-thumbs button { flex-basis: 78px; }
 }
-@media (prefers-reduced-motion: reduce) { .tez-share-strip, .tez-share-slide, .tez-share-tone span, .tez-share-tone span::after { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .tez-share-strip, .tez-share-slide, .tez-share-tone span::before, .tez-share-tone svg { transition: none; } }
 
 /* Roda das estações. */
 .tez-slice { transition: transform 0.25s ease, opacity 0.25s ease; }
