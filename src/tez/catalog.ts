@@ -144,6 +144,12 @@ export const LINES = {
     desc: "Gloss de acabamento espelhado.",
     sheer: true,
   },
+  "kiko-js": {
+    brand: "Kiko Milano",
+    name: "Jelly Stylo",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de textura em gel, com brilho de efeito molhado e cobertura leve a média.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -600,6 +606,17 @@ export const PRODUCTS: Product[] = [
     ["09", "Sunset Blossom", "#ff7f5a", "pêssego"],
     ["10", "Pink Pulse", "#f74f8b", "pink"],
     ["11", "Crimson Veil", "#d03744", "vermelho cereja"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-js", "estimada", [
+    ["501", "Starry Rose", "#f4c3c1", "rosa claro"],
+    ["502", "Natural Rose", "#e29a82", "nude pêssego"],
+    ["507", "Hibiscus", "#e47073", "rosa coral"],
+    ["508", "Rosy Mauve", "#9b4d52", "malva escuro"],
+    ["509", "Persian Red", "#8e383c", "marrom avermelhado"],
+    ["511", "Fuchsia", "#ff3a86", "pink"],
+    ["512", "Magenta", "#621939", "ameixa escuro"],
+    ["513", "Purple", "#531852", "roxo"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
