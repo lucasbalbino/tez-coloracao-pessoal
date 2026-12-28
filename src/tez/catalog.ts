@@ -150,6 +150,12 @@ export const LINES = {
     category: "BATOM · BRILHANTE",
     desc: "Batom em bastão de textura em gel, com brilho de efeito molhado e cobertura leve a média.",
   },
+  "kiko-llm": {
+    brand: "Kiko Milano",
+    name: "Long Lasting Colour Lip Marker",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial à base de água, de acabamento matte natural.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -617,6 +623,17 @@ export const PRODUCTS: Product[] = [
     ["511", "Fuchsia", "#ff3a86", "pink"],
     ["512", "Magenta", "#621939", "ameixa escuro"],
     ["513", "Purple", "#531852", "roxo"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-llm", "estimada", [
+    ["103", "Peach Red", "#fe837d", "rosa coral"],
+    ["104", "Deep Pink", "#e06b87", "rosa pink"],
+    ["105", "True Red", "#c82933", "vermelho"],
+    ["106", "Apple Red", "#9a113e", "vinho"],
+    ["107", "Plum", "#b15666", "malva rosado"],
+    ["109", "Natural Rose", "#b97576", "nude rosado"],
+    ["110", "Magenta Pink", "#ff4a5b", "coral"],
+    ["111", "Brick Red", "#904543", "marrom avermelhado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
