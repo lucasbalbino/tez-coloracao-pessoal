@@ -450,6 +450,13 @@ export const LINES = {
     category: "MOUSSE LABIAL · MATTE",
     desc: "Mousse labial de acabamento matte.",
   },
+  "kiko-hcv": {
+    brand: "Kiko Milano",
+    name: "Hug Couture Lip Volume Shimmery",
+    category: "BÁLSAMO LABIAL · EM CREME",
+    desc: "Creme labial quase transparente, com brilho.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
