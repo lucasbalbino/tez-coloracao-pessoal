@@ -174,6 +174,13 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial de alta pigmentação.",
   },
+  "kiko-kpc": {
+    brand: "Kiko Milano",
+    name: "Kissable Lip Volume Plumping Lip Cream",
+    category: "BÁLSAMO LABIAL · EM CREME",
+    desc: "Creme labial com aplicador, em versões com e sem cor.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -679,6 +686,11 @@ export const PRODUCTS: Product[] = [
     ["104", "All The Rizz", "#b95451", "rosa queimado"],
     ["105", "Just Me", "#bf6577", "malva rosado"],
     ["106", "West Hollywood", "#912831", "vermelho escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-kpc", "estimada", [
+    ["03", "Bloomberry", "#934042", "marrom avermelhado"],
+    ["04", "Nude Ever", "#b56a54", "nude terracota"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
