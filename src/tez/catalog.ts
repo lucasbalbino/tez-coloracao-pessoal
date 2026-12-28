@@ -399,6 +399,13 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial cremoso.",
   },
+  "kiko-ccg": {
+    brand: "Kiko Milano",
+    name: "Candy Crush Sparkle Lip Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com partículas de brilho.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1097,6 +1104,10 @@ export const PRODUCTS: Product[] = [
   ...shades("kiko-jfp", "estimada", [
     ["04", "Coral Celebration", "#f6615c", "coral"],
     ["05", "Pinky Promise", "#ff6464", "coral"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ccg", "estimada", [
+    ["01", "Lollipop Love", "#f99db4", "rosa claro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
