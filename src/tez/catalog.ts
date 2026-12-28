@@ -193,6 +193,12 @@ export const LINES = {
     category: "BATOM EM LÁPIS · MATTE",
     desc: "Batom em formato de lápis, de acabamento matte.",
   },
+  "kiko-vl": {
+    brand: "Kiko Milano",
+    name: "Vinyl Lock Lip Lacquer",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido de acabamento vinílico.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -721,6 +727,15 @@ export const PRODUCTS: Product[] = [
     ["04", "Intense Magenta", "#cb2e56", "vermelho rosado"],
     ["05", "Strawberry Red", "#c92b3a", "vermelho"],
     ["06", "Cherry Red", "#a6304a", "vinho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-vl", "estimada", [
+    ["01", "Rebel Russett", "#8a353b", "vinho"],
+    ["02", "Back To Brick", "#9d3733", "vermelho queimado"],
+    ["03", "Coral Sketch", "#a13c43", "vinho"],
+    ["04", "Taste Of Mauve", "#952a43", "vinho"],
+    ["05", "I See Red", "#a30f1a", "vermelho cereja"],
+    ["06", "Berry Crush", "#702137", "ameixa escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
