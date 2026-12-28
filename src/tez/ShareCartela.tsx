@@ -22,6 +22,11 @@ export function ShareCartela(props: Props) {
   );
 }
 
+/** O aparelho compartilha imagens? Basta o tipo do arquivo, então dá para saber antes de pintar. */
+function sharesImages(): boolean {
+  return !!navigator.canShare?.({ files: [new File([""], "tez.png", { type: "image/png" })] });
+}
+
 /** Embaralha sem mexer no original (Fisher-Yates). */
 function shuffled<A>(list: readonly A[]): A[] {
   const out = [...list];
@@ -36,6 +41,7 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
   // A ordem é sorteada a cada abertura e não muda mais; a primeira já vem escolhida.
   const [models] = useState(() => shuffled(SHARE_MODELS));
   const [at, setAt] = useState(0);
+  const [canShare] = useState(sharesImages);
   const [images, setImages] = useState<Partial<Record<ShareModel, Image | "failed">>>({});
   const dialog = useRef<HTMLDialogElement>(null);
   const drag = useRef<number | null>(null);
@@ -43,6 +49,8 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
   // showModal cuida do foco, do Esc e de travar o resto da página.
   useEffect(() => {
     dialog.current?.showModal();
+    // O foco começa na janela: numa miniatura, o contorno do navegador cobriria a borda da escolhida.
+    dialog.current?.focus();
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => { document.body.style.overflow = prev; };
@@ -78,8 +86,6 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
   const pick = (i: number) => setAt(Math.max(0, Math.min(models.length - 1, i)));
   const current = images[models[at].key];
   const image = current && current !== "failed" ? current : null;
-  const anyFile = Object.values(images).find((i): i is Image => !!i && i !== "failed")?.file;
-  const canShare = !!anyFile && !!navigator.canShare?.({ files: [anyFile] });
   // Fechar o painel do aparelho sem escolher um app também cai no catch.
   const share = () => navigator.share({ files: [image!.file] }).catch(() => {});
   const download = () => {
@@ -92,6 +98,7 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
   return (
     <dialog
       ref={dialog}
+      tabIndex={-1}
       aria-labelledby="tez-share-title"
       onClose={onClose}
       onClick={(e) => e.target === e.currentTarget && dialog.current?.close()}
@@ -100,7 +107,7 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
     >
       <div className="tez-share-body">
         <div className="tez-share-head">
-          <h2 id="tez-share-title" style={{ fontFamily: FONT_DISPLAY, fontWeight: 400, fontSize: "clamp(24px, 4.4vw + 12px, 44px)", lineHeight: 1.1, margin: 0, textWrap: "balance" }}>compartilhe com seus amigos</h2>
+          <h2 id="tez-share-title" style={{ fontFamily: FONT_DISPLAY, fontWeight: 400, lineHeight: 1.1, margin: 0, textWrap: "balance" }}>compartilhe com seus amigos</h2>
           <p style={{ margin: "10px 0 0", fontSize: "clamp(15px, 2vw, 17px)", lineHeight: 1.45, color: T.muted }}>Escolha uma imagem e mostre as cores que combinam com você.</p>
         </div>
 
@@ -148,7 +155,7 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
           <Button variant={canShare ? "primary" : "emphasis"} full disabled={!image} onClick={download}>baixar imagem</Button>
         </div>
 
-        {/* Por último no DOM: ao abrir, o foco vai para a escolha, não para o fechar. */}
+        {/* Por último no DOM: o Tab chega primeiro à escolha, não ao fechar. */}
         <QuietButton className="tez-share-close" onClick={() => dialog.current?.close()} aria-label="Fechar" style={{ width: 44, margin: 0, fontSize: 22 }}>×</QuietButton>
       </div>
     </dialog>

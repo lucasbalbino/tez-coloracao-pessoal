@@ -338,8 +338,8 @@ const DRAW: Record<ShareModel, (sc: Scene) => void> = { riscos, espelho, retrato
 /** Carrega a foto e as fontes uma vez e devolve quem pinta cada modelo. */
 export async function prepareStory({ season, name, photo }: { season: string; name: string; photo: string }): Promise<(model: ShareModel) => Promise<Blob>> {
   const [picture] = await Promise.all([
-    // Sem foto, ou se o servidor dela não deixar, entra a inicial.
-    photo ? loadImage(photo.replace(/=s\d+-c$/, "=s512-c")).catch(() => null) : null,
+    // A do Google vem maior; se falhar, vale a mesma do perfil. Sem nenhuma, entra a inicial.
+    photo ? loadImage(photo.replace(/=s\d+-c$/, "=s512-c")).catch(() => loadImage(photo)).catch(() => null) : null,
     // O canvas não espera a fonte: sem isto sairia em Georgia.
     ...[displayFont, `400 21px ${FONT_MONO}`, `600 21px ${FONT_MONO}`].map((f) => document.fonts.load(f, "ção").catch(() => null)),
   ]);

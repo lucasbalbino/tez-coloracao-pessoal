@@ -26,6 +26,8 @@ export function loadImage(src: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.crossOrigin = "anonymous";
+    // Como no Avatar: o Google pode recusar a foto quando sabe de que site vem o pedido.
+    img.referrerPolicy = "no-referrer";
     img.onload = () => (img.naturalWidth ? resolve(img) : reject(new Error("imagem vazia")));
     img.onerror = () => reject(new Error("imagem inválida"));
     img.src = src;

@@ -102,10 +102,11 @@ body {
   --w: clamp(110px, calc((100dvh - 430px) * 0.5625), 234px);
   --gap: 16px;
   width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0;
-  padding: 0; border: 0; overflow-x: hidden; overflow-y: auto;
+  padding: 0; border: 0; outline: none; overflow-x: hidden; overflow-y: auto;
 }
 .tez-share-body { position: relative; min-height: 100%; display: flex; flex-direction: column; box-sizing: border-box; }
 .tez-share-head { padding: 18px 68px 0 24px; }
+.tez-share-head h2 { font-size: clamp(24px, 4.4vw + 12px, 44px); }
 .tez-share-close { position: absolute !important; top: 12px; right: 12px; z-index: 1; }
 .tez-share-view { margin: auto 0; padding: 14px 0; overflow: hidden; touch-action: pan-y; }
 .tez-share-strip { display: flex; gap: var(--gap); margin-left: 50%; transform: translateX(calc(var(--w) * -0.5 - var(--at) * (var(--w) + var(--gap)))); transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
@@ -121,6 +122,8 @@ body {
   .tez-share { --w: clamp(150px, calc((100dvh - 164px) * 0.5625), 306px); --gap: 40px; width: min(900px, calc(100vw - 72px)); height: fit-content; max-height: calc(100dvh - 48px); margin: auto; border: 1px solid #ddd6d9; }
   .tez-share-body { display: grid; grid-template: "view head" 1fr "view thumbs" auto "view actions" 1fr / auto minmax(0, 1fr); }
   .tez-share-head { grid-area: head; align-self: end; padding: 32px 32px 0; }
+  /* O maior corpo em que o título cabe em duas linhas ao lado da prévia. */
+  .tez-share-head h2 { font-size: clamp(34px, 4.4vw, 44px); }
   .tez-share-view { grid-area: view; margin: 0; padding: 40px 28px; background: #f8f6f7; }
   .tez-share-strip { width: var(--w); margin: 0; transform: translateX(calc(var(--at) * -1 * (var(--w) + var(--gap)))); }
   .tez-share-slide:not([data-on]) { opacity: 0; }
