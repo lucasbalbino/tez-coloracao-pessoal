@@ -562,6 +562,7 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ccg-01": [{ code: "8059385023236", source: "marca" }], // Lollipop Love
   "kiko-ccs-03": [{ code: "8059385023175", source: "marca" }], // Daydream Frosting
   "kiko-dlo-04": [{ code: "8059385031286", source: "marca" }], // Peach Me
+  "kiko-dss-01": [{ code: "8059385030241", source: "marca" }], // Ethereal Nude
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
