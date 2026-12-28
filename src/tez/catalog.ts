@@ -381,6 +381,12 @@ export const LINES = {
     desc: "Gloss de acabamento espelhado, com partículas douradas.",
     sheer: true,
   },
+  "kiko-ttm": {
+    brand: "Kiko Milano",
+    name: "Twist 'N Twinkle Sparkling Matte Liquid Lipstick",
+    category: "BATOM LÍQUIDO · MATTE COM BRILHO",
+    desc: "Batom líquido matte que ganha brilho quando os lábios se tocam.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1063,6 +1069,12 @@ export const PRODUCTS: Product[] = [
   ...shades("kiko-ttg", "estimada", [
     ["02", "Warm Mauve", "#9e5246", "marrom avermelhado"],
     ["03", "Mauve", "#9e454e", "vinho"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ttm", "estimada", [
+    ["01", "Festive Red", "#bd1037", "vermelho cereja"],
+    ["02", "Magnolia Rose", "#e66a7c", "rosa pink"],
+    ["03", "Pecan Pie", "#cd907c", "nude pêssego"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
