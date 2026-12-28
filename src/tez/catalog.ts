@@ -260,6 +260,13 @@ export const LINES = {
     desc: "Lápis labial sem cor, para o contorno dos lábios.",
     bareNames: true,
   },
+  "kiko-ph": {
+    brand: "Kiko Milano",
+    name: "Ph Glow Lipstick",
+    category: "BATOM · MUDA DE COR",
+    desc: "Batom de tom único, que reage aos lábios de cada pessoa.",
+    bareNames: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
