@@ -508,6 +508,11 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-mds-04": [{ code: "8059385060644", source: "marca" }], // Autumn Jam
   "kiko-mds-05": [{ code: "8059385060651", source: "marca" }], // Library Plum
   "kiko-mds-06": [{ code: "8059385060668", source: "marca" }], // Cafeteria Mauve
+  "kiko-ttv-01": [{ code: "8059385060774", source: "marca" }], // Nude
+  "kiko-ttv-02": [{ code: "8059385060781", source: "marca" }], // Rose Gold
+  "kiko-ttv-03": [{ code: "8059385060798", source: "marca" }], // Pink
+  "kiko-ttv-04": [{ code: "8059385060903", source: "marca" }], // Red
+  "kiko-ttv-05": [{ code: "8059385060910", source: "marca" }], // Bordeaux
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

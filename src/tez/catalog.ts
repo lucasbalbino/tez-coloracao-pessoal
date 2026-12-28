@@ -291,6 +291,12 @@ export const LINES = {
     category: "CANETA LABIAL · MATTE",
     desc: "Caneta labial criada com a Stabilo.",
   },
+  "kiko-ttv": {
+    brand: "Kiko Milano",
+    name: "Twist 'N Twinkle Velvet Vice Lip Stylo",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino de acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -898,6 +904,14 @@ export const PRODUCTS: Product[] = [
     ["03", "Don't Quote Me", "#ff556f", "rosa morango"],
     ["04", "On My Radar", "#bb2d45", "vermelho rosado"],
     ["05", "Pink(er)", "#ff5db2", "pink fúcsia"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-ttv", "estimada", [
+    ["01", "Nude", "#8b4d4b", "marrom avermelhado"],
+    ["02", "Rose Gold", "#ab6166", "nude rosado"],
+    ["03", "Pink", "#be4a58", "vermelho queimado"],
+    ["04", "Red", "#a02135", "vermelho queimado"],
+    ["05", "Bordeaux", "#7c2527", "vermelho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
