@@ -253,6 +253,13 @@ export const LINES = {
     desc: "Gloss com protetor solar, de cor leve.",
     sheer: true,
   },
+  "kiko-inv": {
+    brand: "Kiko Milano",
+    name: "Invisible Lip Liner",
+    category: "LÁPIS LABIAL · INCOLOR",
+    desc: "Lápis labial sem cor, para o contorno dos lábios.",
+    bareNames: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
