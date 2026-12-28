@@ -6,7 +6,7 @@ import { PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
 import { isColorGroup, normalize, type ColorGroup } from "./search";
 
 export type Route =
-  | { name: "welcome" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "terms" | "notfound" }
+  | { name: "welcome" | "intro" | "pick" | "home" | "cartela" | "curation" | "account" | "privacy" | "terms" | "notfound" }
   /** Texto ou cor, nunca os dois. */
   | { name: "search"; q: string; color?: ColorGroup }
   | { name: "product" | "post"; id: string };
@@ -21,6 +21,7 @@ const STATIC = {
   "/": "welcome",
   // Endereço antigo do login, hoje na própria entrada (ver useTez.ts).
   "/entrar": "welcome",
+  "/boas-vindas": "intro",
   "/estacao": "pick",
   "/inicio": "home",
   "/cartela": "cartela",
@@ -32,6 +33,7 @@ const STATIC = {
 
 export const PATHS = {
   welcome: "/",
+  intro: "/boas-vindas",
   pick: "/estacao",
   home: "/inicio",
   cartela: "/cartela",

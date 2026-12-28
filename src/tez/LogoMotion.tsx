@@ -30,6 +30,9 @@ const BACK_TO_FRONT = [3, 2, 1, 0];
 type Props = { invert?: boolean; season?: string[] | null; style?: React.CSSProperties };
 const fanOf = (season?: string[] | null) => (season && season.length >= 4 ? season : INST_FAN);
 
+/** A área de desenho da abertura, nas mesmas unidades do logo grande (Logo.tsx). */
+export const INTRO_BOX = { x: -27, y: -1240, w: 3171 };
+
 /** Abertura: a gota desenha "tez" de trás para a frente e o leque estala. Toca uma vez, em 3 segundos. */
 export function LogoIntro({ width = 320, invert, season, style }: Props & { width?: number | string }) {
   const id = useId().replace(/[^a-zA-Z0-9]/g, "");

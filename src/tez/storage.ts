@@ -42,6 +42,25 @@ export function saveSaved(v: Saved) {
 export function clearSaved() {
   try {
     localStorage.removeItem(KEY);
+    localStorage.removeItem(INTRO);
+  } catch {
+    /* sem armazenamento */
+  }
+}
+
+// A apresentação do primeiro acesso aparece uma vez, a quem ainda não tem cartela.
+const INTRO = "tez:intro";
+export function introSeen(): boolean {
+  try {
+    return localStorage.getItem(INTRO) === "1";
+  } catch {
+    // Sem onde lembrar, melhor não repetir a cada visita.
+    return true;
+  }
+}
+export function markIntroSeen() {
+  try {
+    localStorage.setItem(INTRO, "1");
   } catch {
     /* sem armazenamento */
   }
