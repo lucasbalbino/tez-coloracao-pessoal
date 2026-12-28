@@ -91,6 +91,13 @@ export function didYouMean(query: string, n = 3): string[] {
   return near.filter((x) => x.cost <= near[0].cost + 0.5).slice(0, n).map((x) => x.label);
 }
 
+// ── produto não encontrado ─────────────────────────────────────────────────────
+/** O mesmo limite das colunas de `product_requests` (supabase/migrations). */
+export const MISSING_MAX = 200;
+export const clip = (s: string) => [...s.trim()].slice(0, MISSING_MAX).join("");
+/** O que já vem escrito ao informar o produto: a busca, a não ser que seja só um código. */
+export const missingDraft = (query: string) => (/\p{L}/u.test(query) ? clip(query) : "");
+
 /**
  * Os grupos de "Explorar por cor", pelo campo `color` do catálogo, nunca pelo
  * nome comercial. Uma cor nova precisa entrar em um deles (ver tez.test.ts).

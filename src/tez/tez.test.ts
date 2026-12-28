@@ -10,7 +10,7 @@ import { compatible, contrast, makeTheme, mix, ranking, GREAT, scoreOf, USABLE }
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { COLOR_GROUPS, editionProducts, homePicks, suggestions, didYouMean, brandPicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, suggestions, didYouMean, brandPicks, lineTonesFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -65,6 +65,14 @@ test("você quis dizer: acha marca, linha e tom com erro de digitação, e só q
   for (const p of PRODUCTS)
     for (const w of [p.brand, p.line, p.name, p.color])
       for (const s of didYouMean(w.slice(0, -2) + "x")) assert.ok(searchProducts(s).length, s);
+});
+
+test("ao informar um produto, a busca já vem escrita, menos quando é um código", () => {
+  assert.equal(missingDraft(" ruby woo mac "), "ruby woo mac");
+  for (const code of ["4006381333931", "4 006381-333931", ""]) assert.equal(missingDraft(code), "", code);
+  assert.equal(missingDraft("a".repeat(500)).length, MISSING_MAX);
+  // Um emoji no limite não é cortado ao meio.
+  assert.ok(missingDraft("a".repeat(199) + "💄💄").endsWith("💄"));
 });
 
 test("clicar na marca ou na linha acha todos os produtos dela", () => {

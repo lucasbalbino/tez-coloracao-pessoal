@@ -4,6 +4,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { SEASON_BY_KEY } from "./data";
 import { PATHS } from "./route";
+import { clip } from "./search";
 
 export interface Account {
   id: string;
@@ -52,6 +53,11 @@ export async function signInWithEmail(email: string) {
 
 export async function saveProfile(id: string, patch: { name?: string; season?: string; birthday?: string | null; photo?: string | null }) {
   check(await (await db()).from("profiles").upsert({ id, ...patch }));
+}
+
+/** Guarda o produto que a pessoa procurava e não encontrou. O site não lê esses pedidos. */
+export async function reportMissing(query: string, product: string) {
+  check(await (await db()).from("product_requests").insert({ query: clip(query), product: clip(product) }));
 }
 
 export async function signOut() {

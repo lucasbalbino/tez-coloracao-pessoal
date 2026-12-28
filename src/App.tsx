@@ -46,6 +46,7 @@ import { Copyright } from "./tez/LegalPage";
 import { Privacy } from "./tez/Privacy";
 import { Terms } from "./tez/Terms";
 import { NoResults, NotFound } from "./tez/Notice";
+import { ResultAnchor } from "./tez/ResultAnchor";
 import { AccountExit, EntryIntro, Gate, LegalLinks, LoginForm, SeasonSaveError } from "./tez/AccountParts";
 import { EditFields } from "./tez/EditFields";
 import { useTez, profileOf, editChanged, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
@@ -268,15 +269,15 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
         </div>
       )}
 
-      <div style={{ marginTop: 24 }}><SearchBox T={T} compact value={st.searchQuery} searched={st.submittedQuery} onChange={actions.onQuery} onSearch={actions.doSearch} /></div>
+      <div style={{ marginTop: 24 }}><SearchBox T={T} compact value={st.searchQuery} onChange={actions.onQuery} onSearch={actions.doSearch} /></div>
       <ColorFilter active={st.color} T={T} />
       <BrandFilter query={st.submittedQuery} T={T} />
 
-      {st.submittedQuery && !results.length && <div style={{ marginTop: 32 }}><NoResults query={st.submittedQuery} T={T} fd={fd} /></div>}
+      {st.submittedQuery && !results.length && <ResultAnchor offset={GUTTER} style={{ marginTop: 32 }}><NoResults query={st.submittedQuery} T={T} fd={fd} onSearch={actions.doSearch} /></ResultAnchor>}
       {results.length > 0 && (
-        <div style={{ marginTop: section() }}>
+        <ResultAnchor offset={GUTTER} style={{ marginTop: section() }}>
           <div style={{ display: "flex", alignItems: "center", gap: 9, marginBottom: afterLabel() }}>
-            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`} · TOQUE PARA ANÁLISE</span>
+            <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>{st.color ? `${st.color.toUpperCase()} · ${results.length} TONS` : only ? "ENCONTRADO" : `${results.length} ENCONTRADOS`}</span>
             <span style={{ flex: 1, height: 1, background: T.line }} />
           </div>
           <div style={cardGrid(only ? 1 : 4)}>
@@ -288,7 +289,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
               <ProductRow pick={(n) => similarTo(only, n)} base={2} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
             </>
           )}
-        </div>
+        </ResultAnchor>
       )}
 
       {!results.length && (

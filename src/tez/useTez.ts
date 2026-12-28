@@ -300,7 +300,11 @@ export function useTez(): Tez {
     if (st.account && st.season) pushSeason(st.account, st.season);
   };
   const setTab = (t: Tab) => navigate(TAB_PATH[t]);
-  const doSearch = (name?: string) => navigate(PATHS.search(typeof name === "string" ? name : st.searchQuery));
+  const doSearch = (name?: string) => {
+    navigate(PATHS.search(typeof name === "string" ? name : st.searchQuery), { toResult: true });
+    // Repetir a busca não muda o endereço: sem isto a tela não rolaria de novo.
+    set({});
+  };
   const openProductFn = (id: string) => navigate(PATHS.product(id));
   const closeProduct = () => goBack(PATHS.search());
   const openPostFn = (id: string) => navigate(PATHS.post(id));

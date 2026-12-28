@@ -35,7 +35,7 @@ export function BrandFilter({ query, T }: { query: string; T: Theme }) {
               type="button"
               aria-label={brand}
               aria-pressed={on}
-              onClick={() => navigate(PATHS.search(on ? "" : brand))}
+              onClick={() => navigate(PATHS.search(on ? "" : brand), { toResult: !on })}
               style={{
                 display: "inline-flex", alignItems: "center", minHeight: 54, padding: "0 24px", border: `1px solid ${on ? T.accent : T.field}`, borderRadius: 30, cursor: "pointer",
                 background: on ? T.btnBg : T.bg, color: on ? T.btnFg : T.ink, fontFamily: FONT_MONO, fontSize: 15,
