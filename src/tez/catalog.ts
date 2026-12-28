@@ -324,6 +324,12 @@ export const LINES = {
     category: "BATOM · METÁLICO",
     desc: "Batom em bastão metálico, com partículas de brilho.",
   },
+  "kiko-gsl": {
+    brand: "Kiko Milano",
+    name: "Gloss Supreme Color Glaze Lip Lacquer",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido de cor intensa e muito brilho.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -960,6 +966,12 @@ export const PRODUCTS: Product[] = [
     ["02", "Mauve", "#b56b76", "malva rosado"],
     ["03", "Red", "#8b2526", "vermelho escuro"],
     ["04", "Bordeaux", "#702a47", "ameixa escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-gsl", "estimada", [
+    ["03", "Dazzling Coral", "#c5444b", "rosa queimado"],
+    ["06", "Liquid Amber", "#be1233", "vermelho cereja"],
+    ["08", "Iced Brown", "#773f39", "marrom avermelhado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
