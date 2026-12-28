@@ -307,6 +307,30 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-udt-130": [{ code: "8059385039916", source: "marca" }], // Antique Brass
   "kiko-udt-131": [{ code: "8059385039923", source: "marca" }], // Spiced Tea
   "kiko-udt-157": [{ code: "8059385021263", source: "marca" }], // Starry Groove
+  "kiko-ccc-01": [{ code: "8025272987615", source: "marca" }], // Natural Rose
+  "kiko-ccc-02": [{ code: "8025272987622", source: "marca" }], // Pink Sand
+  "kiko-ccc-03": [{ code: "8025272987639", source: "marca" }], // Powder Pink
+  "kiko-ccc-04": [{ code: "8025272987646", source: "marca" }], // Vintage Rose
+  "kiko-ccc-05": [{ code: "8025272987653", source: "marca" }], // Pinkish Brown
+  "kiko-ccc-06": [{ code: "8059385021577", source: "marca" }], // Mauve
+  "kiko-ccc-07": [{ code: "8025272987776", source: "marca" }], // Mocaccino
+  "kiko-ccc-08": [{ code: "8059385021584", source: "marca" }], // Marsala
+  "kiko-ccc-09": [{ code: "8025272987790", source: "marca" }], // Amaranth
+  "kiko-ccc-10": [{ code: "8025272987806", source: "marca" }], // Rose Tea
+  "kiko-ccc-11": [{ code: "8025272987813", source: "marca" }], // Sangria
+  "kiko-ccc-12": [{ code: "8025272987820", source: "marca" }], // Cremisi
+  "kiko-ccc-13": [{ code: "8025272987837", source: "marca" }], // Pearly Tulip Red
+  "kiko-ccc-14": [{ code: "8025272987844", source: "marca" }], // Litchi
+  "kiko-ccc-15": [{ code: "8025272987851", source: "marca" }], // Raspberry
+  "kiko-ccc-16": [{ code: "8025272987868", source: "marca" }], // Coral
+  "kiko-ccc-17": [{ code: "8025272987875", source: "marca" }], // Papaya
+  "kiko-ccc-18": [{ code: "8025272987882", source: "marca" }], // Dark Mauve
+  "kiko-ccc-19": [{ code: "8025272987899", source: "marca" }], // Orange
+  "kiko-ccc-20": [{ code: "8059385021591", source: "marca" }], // Sesame Crunch
+  "kiko-ccc-21": [{ code: "8025272987912", source: "marca" }], // Cinnamon Honey
+  "kiko-ccc-22": [{ code: "8025272987929", source: "marca" }], // Red Amber
+  "kiko-ccc-23": [{ code: "8059385021607", source: "marca" }], // Light Mauve
+  "kiko-ccc-24": [{ code: "8025272987943", source: "marca" }], // Geranium
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
