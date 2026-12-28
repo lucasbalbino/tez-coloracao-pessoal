@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
 import { failureOf } from "./camera";
-import { BRAND_INFO, PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
+import { BRAND_INFO, LINES, PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
@@ -50,8 +50,8 @@ test("só a entrada e as páginas legais abrem sem conta", () => {
 
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("veil PESSEGO").map((p) => p.id), ["kiko-lmv-09"]);
-  assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13"]);
-  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317"]);
+  assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13", "kiko-3dx-11"]);
+  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06"]);
   assert.deepEqual(searchProducts("ruby woo mac"), []);
   assert.deepEqual(searchProducts("  "), []);
 });
@@ -293,7 +293,8 @@ test("as 12 cartelas têm um par para treinar o olhar, com a maior diferença en
     const [good, off] = [scoreOf(pair.good, key), scoreOf(pair.off, key)];
     assert.ok(good >= GREAT && off < USABLE, `${key}: ${good} e ${off}`);
     assert.ok(GROUPS.some((g) => ofColor(g).includes(pair.good) && ofColor(g).includes(pair.off)), key);
-    const gaps = GROUPS.map((g) => ofColor(g).map((p) => scoreOf(p, key)))
+    // Produto de duas cores não entra no treino.
+    const gaps = GROUPS.map((g) => ofColor(g).filter((p) => !p.shade2).map((p) => scoreOf(p, key)))
       .filter((s) => Math.max(...s) >= GREAT && Math.min(...s) < USABLE)
       .map((s) => Math.max(...s) - Math.min(...s));
     assert.equal(good - off, Math.max(...gaps), key);
@@ -337,7 +338,9 @@ test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparec
 });
 
 test("todo tom com nota tem código de barras, válido e só dele", () => {
-  for (const p of PRODUCTS) assert.ok(EANS[p.id]?.length, p.id);
+  // As lojas da Kiko não mostram o código da Stabilo: só esses cinco podem faltar.
+  const stabilo = ["01", "02", "03", "04", "05"].map((n) => `kiko-stb-${n}`);
+  assert.deepEqual(PRODUCTS.filter((p) => !EANS[p.id]?.length).map((p) => p.id), stabilo);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
@@ -355,7 +358,7 @@ test("o código de barras acha o produto, de qualquer origem e formato", () => {
   for (const [source, code, id] of [
     ["marca", "8059385002231", "kiko-lmv-01"],
     ["varejo", "8025272978736", "kiko-lmv-01"],
-    ["deduzido", "8059385034348", "kiko-vp-327"],
+    ["deduzido", "8059385026190", "kiko-sf-403"],
   ]) {
     assert.equal(EANS[id].find((e) => e.code === code)?.source, source, code);
     assert.equal(findByEan(code)?.id, id, code);
@@ -387,7 +390,7 @@ test("os sem nota têm id, endereço e motivo próprios, e nenhum hex", () => {
   for (const p of UNRATED) {
     assert.ok(Object.hasOwn(REASONS, p.reason), p.id);
     assert.ok(!("shade" in p), p.id);
-    assert.ok(PRODUCTS.some((x) => x.line === p.line && x.brand === p.brand && x.category === p.category), p.id);
+    assert.ok(Object.values(LINES).some((x) => x.name === p.line && x.brand === p.brand && x.category === p.category), p.id);
     assert.deepEqual(parseRoute(PATHS.product(p.id)), { name: "product", id: p.id });
   }
   for (const { title, text, short } of Object.values(REASONS)) assert.ok(!/[—–]/.test(title + text + short), title);
@@ -445,7 +448,7 @@ test("código válido desconhecido e código errado têm avisos diferentes", () 
 });
 
 test("o código de barras de um sem nota leva até ele", () => {
-  // Nenhum tem código por enquanto: quando tiver, precisa funcionar.
+  assert.ok(UNRATED.some((p) => EANS[p.id]));
   for (const p of UNRATED) for (const e of EANS[p.id] ?? []) assert.equal(findByEan(e.code), p, e.code);
 });
 

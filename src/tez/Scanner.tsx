@@ -311,7 +311,7 @@ function Result({ p, score, season, T, onPick, onAnother }: { p: Item; score: nu
   const rated = isRated(p) ? p : null;
   const tip = rated && scanSuggestion(rated, season);
   const label: React.CSSProperties = { fontSize: 13, letterSpacing: ".08em", color: T.muted, textTransform: "uppercase" };
-  const code = (x: Item) => EANS[x.id][0].code;
+  const code = (x: Item) => EANS[x.id]?.[0].code;
   return (
     <>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", margin: "-14px -10px 8px 0" }}>
@@ -320,7 +320,7 @@ function Result({ p, score, season, T, onPick, onAnother }: { p: Item; score: nu
           type="button"
           aria-label="Expandir: abrir na busca"
           title="Abrir na busca"
-          onClick={() => navigate(PATHS.search(code(p)), { toResult: true })}
+          onClick={() => navigate(PATHS.search(code(p) ?? p.name), { toResult: true })}
           style={{ width: 44, height: 44, display: "flex", alignItems: "center", justifyContent: "center", padding: 0, border: 0, background: "none", color: T.ink, cursor: "pointer" }}
         >
           <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" /></svg>
@@ -363,7 +363,12 @@ function Result({ p, score, season, T, onPick, onAnother }: { p: Item; score: nu
       {tip && (
         <button
           type="button"
-          onClick={() => navigate(PATHS.scanner(code(tip.product)), { replace: true })}
+          onClick={() => {
+            // Alguns produtos não têm código de barras: esses abrem a própria página.
+            const ean = code(tip.product);
+            if (ean) navigate(PATHS.scanner(ean), { replace: true });
+            else navigate(PATHS.product(tip.product.id));
+          }}
           style={{ width: "100%", display: "flex", alignItems: "center", gap: 14, marginTop: 18, padding: 14, border: `1px solid ${T.line}`, borderRadius: 0, background: T.surface, color: T.ink, font: "inherit", textAlign: "left", cursor: "pointer" }}
         >
           <span style={{ flex: "none", width: 34, height: 34, background: tip.product.shade, border: `1px solid ${T.ink}` }} />

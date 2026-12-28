@@ -2,7 +2,7 @@
 // busca com a curadoria. São cenas animadas, que rodam sozinhas; as notas e as
 // buscas são as de verdade. A escolha da cartela vem depois, na roda.
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { PRODUCTS, type Product } from "./catalog";
+import { type LineId, type Product } from "./catalog";
 import { FONT_DISPLAY, FONT_MONO, SEASON_BY_KEY } from "./data";
 import { ColorScene } from "./ColorScene";
 import { Button, Logo, QuietButton } from "./ds";
@@ -10,7 +10,7 @@ import { SeasonIconEl } from "./icons";
 import { Bullet, MARKS, type Item } from "./Makeup";
 import { GREAT, scoreOf, type Theme } from "./logic";
 import { POSTS } from "./posts";
-import { searchProducts } from "./search";
+import { ofLine, searchProducts } from "./search";
 import { isRated } from "./unrated";
 import { GUTTER } from "./space";
 import type { Tez } from "./useTez";
@@ -123,6 +123,8 @@ function ScoreStage({ T, layout }: StageProps) {
 /** Buscas de verdade: nome de cor, marca e linha. */
 const QUERIES = ["vermelho", "Velvet Passion", "coral", "Berenice", "nude"];
 const SHELF_SEASON = "pri-pur";
+/** Só algumas linhas: com o catálogo inteiro, cada batom ficaria minúsculo. */
+const SHELF = (["kiko-lmv", "kiko-sf", "kiko-vp", "qdb-im"] satisfies LineId[]).flatMap(ofLine);
 const KEY_MS = 85;
 
 function FindStage({ T, layout }: StageProps) {
@@ -142,7 +144,7 @@ function FindStage({ T, layout }: StageProps) {
   }, [typed, i, done, calm]);
 
   const phone = layout === "phone";
-  const list = searchProducts(query).filter(isRated);
+  const list = searchProducts(query).filter(isRated).filter((p) => SHELF.includes(p));
   const fits = new Set(list.filter((p) => scoreOf(p, SHELF_SEASON) >= GREAT).map((p) => p.id));
   const found = new Set(list.map((p) => p.id));
   return (
@@ -152,7 +154,7 @@ function FindStage({ T, layout }: StageProps) {
         <span>{query.slice(0, typed)}<span className="tez-caret" style={{ display: "inline-block", width: 1.5, height: 20, marginLeft: 2, verticalAlign: "-4px", background: T.accent }} /></span>
       </div>
       <div style={{ display: "grid", gridTemplateColumns: `repeat(${phone ? 14 : 18}, 1fr)`, gap: phone ? "7px 5px" : "10px 8px", marginTop: phone ? 20 : 28 }}>
-        {PRODUCTS.map((p, n) => {
+        {SHELF.map((p, n) => {
           const [scale, opacity] = !done || fits.has(p.id) ? [1, 1] : found.has(p.id) ? [0.62, 0.8] : [0.34, 0.28];
           return (
             <span key={p.id} className="tez-rise" style={{ "--i": n * 0.16 } as React.CSSProperties}>

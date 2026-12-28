@@ -8,17 +8,23 @@ import { isRated, UNRATED, type Item, type Unrated } from "./unrated";
 /** Minúsculas e sem acento: "Pêssego" e "pessego" são a mesma busca. */
 export const normalize = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const wordsOf = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter(Boolean);
 
 /**
- * O produto do código de barras digitado ou, se não for um código do catálogo, os
- * produtos que contêm todos os termos, em qualquer ordem. Os sem nota vêm no fim.
+ * O produto do código de barras digitado; se não for um código do catálogo, os da
+ * marca ou da linha com exatamente esse nome; senão, os que contêm todos os termos,
+ * em qualquer ordem. Os sem nota vêm no fim.
  */
 export function searchProducts(query: string): Item[] {
   const scanned = findByEan(query);
   if (scanned) return [scanned];
-  const terms = normalize(query).split(/[^a-z0-9]+/).filter(Boolean);
+  const terms = wordsOf(query);
   if (!terms.length) return [];
-  return [...PRODUCTS, ...UNRATED].filter((p) => {
+  const all: Item[] = [...PRODUCTS, ...UNRATED];
+  // "Smart Fusion" é uma linha: não traz os lápis Smart Fusion Lip Pencil.
+  const named = all.filter((p) => [p.brand, p.line].some((name) => wordsOf(name).join(" ") === terms.join(" ")));
+  if (named.length) return named;
+  return all.filter((p) => {
     const text = normalize([p.name, p.brand, p.line, p.category, p.color, isRated(p) && p.color2].filter(Boolean).join(" "));
     return terms.every((t) => text.includes(t));
   });
@@ -32,8 +38,6 @@ export function noResultText(query: string): { title: string; text: string } {
 }
 
 // ── "Você quis dizer" ──────────────────────────────────────────────────────────
-const wordsOf = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter(Boolean);
-
 /** Grafias que soam igual em português viram uma só: "quico" e "kiko". */
 const sound = (w: string) =>
   w.replace(/ph/g, "f").replace(/qu(?=[ei])/g, "k").replace(/c(?![ei])/g, "k").replace(/y/g, "i").replace(/w/g, "v").replace(/(.)\1+/g, "$1");
@@ -115,9 +119,9 @@ export const missingDraft = (query: string) => (/\p{L}/u.test(query) ? clip(quer
  */
 export const COLOR_GROUPS = {
   nudes: ["nude", "nude rosado", "rosa nude", "nude terracota", "nude pêssego"],
-  rosados: ["malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa claro", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
+  rosados: ["lilás", "malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa claro", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
   corais: ["coral", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego"],
-  marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe"],
+  marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe", "marrom escuro"],
   vermelhos: ["vermelho", "vermelho rosado", "vermelho queimado", "vermelho alaranjado", "vermelho cereja", "vermelho escuro", "laranja queimado"],
   vinhos: ["vinho", "vinho escuro", "ameixa", "ameixa escuro", "roxo", "roxo amora", "roxo escuro"],
 };

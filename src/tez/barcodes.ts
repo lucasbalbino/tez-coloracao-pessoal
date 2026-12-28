@@ -29,6 +29,7 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-lmv-14": [{ code: "8059385003320", source: "marca" }, { code: "8025272979368", source: "varejo" }], // Magenta
   "kiko-lmv-15": [{ code: "8059385003337", source: "marca" }], // Vivid Plum
   "kiko-lmv-16": [{ code: "8059385003344", source: "marca" }], // Deep Amaranth
+  "kiko-lmv-17": [{ code: "8059385026121", source: "marca" }], // Black
   "kiko-sf-401": [{ code: "8059385026176", source: "marca" }], // Cachemire Beige
   "kiko-sf-402": [{ code: "8059385026183", source: "marca" }], // Peachy Nude
   "kiko-sf-403": [{ code: "8059385026190", source: "deduzido" }], // Soft Rose
@@ -78,8 +79,11 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-vp-316": [{ code: "8059385034270", source: "marca" }, { code: "8025272630283", source: "varejo" }], // Vintage Rose
   "kiko-vp-317": [{ code: "8059385034287", source: "marca" }, { code: "8025272648042", source: "varejo" }, { code: "8025272630290", source: "varejo" }], // Wine
   "kiko-vp-319": [{ code: "8059385034294", source: "marca" }, { code: "8025272648066", source: "varejo" }], // Chocolate
+  "kiko-vp-322": [{ code: "8059385013954", source: "marca" }], // Sapphire Green
+  "kiko-vp-323": [{ code: "8059385034317", source: "marca" }, { code: "8059385013961", source: "marca" }], // Imperial Blu
+  "kiko-vp-325": [{ code: "8059385013978", source: "marca" }], // Black
   "kiko-vp-326": [{ code: "8059385034331", source: "marca" }, { code: "8025272648134", source: "varejo" }, { code: "8025272629836", source: "varejo" }], // Natural Rose
-  "kiko-vp-327": [{ code: "8059385034348", source: "deduzido" }], // Warm Nude
+  "kiko-vp-327": [{ code: "8059385034348", source: "marca" }], // Warm Nude
   "kiko-vp-328": [{ code: "8059385034355", source: "marca" }], // Rosy Brown
   "kiko-vp-329": [{ code: "8059385034362", source: "marca" }], // Persian Red
   "kiko-vp-330": [{ code: "8059385034379", source: "marca" }], // Coral
@@ -90,6 +94,490 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-vp-344": [{ code: "8059385034423", source: "marca" }], // Intense Mauve
   "kiko-vp-345": [{ code: "8059385034430", source: "marca" }], // Lacquer Red
   "kiko-vp-346": [{ code: "8059385034447", source: "marca" }], // Intense Red
+  "kiko-3dh-01": [{ code: "8025272603874", source: "marca" }], // Clear
+  "kiko-3dh-02": [{ code: "8059385035376", source: "marca" }], // Natural Beige
+  "kiko-3dh-03": [{ code: "8059385035383", source: "marca" }], // Pearly Apricot
+  "kiko-3dh-04": [{ code: "8025272603904", source: "marca" }], // Pearly Peach Rose
+  "kiko-3dh-05": [{ code: "8059385035406", source: "marca" }], // Pearly Pink
+  "kiko-3dh-06": [{ code: "8025272603928", source: "marca" }], // Candy Rose
+  "kiko-3dh-07": [{ code: "8059385035420", source: "marca" }], // Pink Magnolia
+  "kiko-3dh-08": [{ code: "8025272603942", source: "marca" }], // Natural Rosewood
+  "kiko-3dh-09": [{ code: "8025272603959", source: "marca" }], // Soft Coral
+  "kiko-3dh-10": [{ code: "8059385035451", source: "marca" }], // Sparkling Strawberry
+  "kiko-3dh-11": [{ code: "8059385035468", source: "marca" }], // Golden Red
+  "kiko-3dh-12": [{ code: "8059385035475", source: "marca" }], // Pearly Amaryllis Red
+  "kiko-3dh-13": [{ code: "8059385035482", source: "marca" }], // Fire Red
+  "kiko-3dh-15": [{ code: "8059385035499", source: "marca" }], // Cherry Red
+  "kiko-3dh-16": [{ code: "8059385035505", source: "marca" }], // Iridescent Ruby
+  "kiko-3dh-17": [{ code: "8059385035512", source: "marca" }], // Pearly Mauve
+  "kiko-3dh-18": [{ code: "8059385035529", source: "marca" }], // Golden Sparkle
+  "kiko-3dh-19": [{ code: "8059385035536", source: "marca" }], // Cream Cashmere
+  "kiko-3dh-20": [{ code: "8059385035543", source: "marca" }], // Chestnut
+  "kiko-3dh-21": [{ code: "8059385035550", source: "marca" }], // Brun Rose
+  "kiko-3dh-22": [{ code: "8059385035567", source: "marca" }], // Sparkling Red Garnet
+  "kiko-3dh-23": [{ code: "8059385035574", source: "marca" }], // Magenta
+  "kiko-3dh-26": [{ code: "8059385035581", source: "marca" }], // Sparkling Hibiscus Pink
+  "kiko-3dh-27": [{ code: "8025272604130", source: "marca" }], // Pearly Lavender
+  "kiko-3dh-30": [{ code: "8059385035604", source: "marca" }], // Deep Purple
+  "kiko-3dh-31": [{ code: "8059385035611", source: "marca" }], // Pearly Shell
+  "kiko-3dh-32": [{ code: "8059385035628", source: "marca" }], // Pearly Natural Rose
+  "kiko-3dh-33": [{ code: "8059385035635", source: "marca" }], // Pearly Watermelon
+  "kiko-3dh-34": [{ code: "8059385035642", source: "marca" }], // Pearly Blood Orange
+  "kiko-3dh-35": [{ code: "8059385035659", source: "marca" }], // Pearly Warm Mauve
+  "kiko-3dh-41": [{ code: "8059385005003", source: "marca" }], // Rosy Glares
+  "kiko-3dh-42": [{ code: "8059385005010", source: "marca" }], // Charming Copper
+  "kiko-3dh-43": [{ code: "8059385005027", source: "marca" }], // Timeless Rose
+  "kiko-3dh-44": [{ code: "8059385005034", source: "marca" }], // Disruptive Brown
+  "kiko-3dh-45": [{ code: "8059385005041", source: "marca" }], // Enchanting Rosewood
+  "kiko-3dh-46": [{ code: "8059385005058", source: "marca" }], // Marvellous Mauve
+  "kiko-3dh-47": [{ code: "8059385021706", source: "marca" }], // White Unicorn
+  "kiko-3dh-48": [{ code: "8059385021713", source: "marca" }], // Pink Metaverse
+  "kiko-3dh-49": [{ code: "8059385021720", source: "marca" }], // Rose In The House
+  "kiko-3dh-50": [{ code: "8059385021737", source: "marca" }], // Sparkling Mauve
+  "kiko-3dh-51": [{ code: "8059385021744", source: "marca" }], // Frozen Light Blue
+  "kiko-sfp-01": [{ code: "8059385018911", source: "marca" }], // Cachemire Beige
+  "kiko-sfp-02": [{ code: "8059385018928", source: "marca" }], // Peachy Nude
+  "kiko-sfp-03": [{ code: "8059385018935", source: "marca" }], // Soft Rose
+  "kiko-sfp-04": [{ code: "8059385018942", source: "marca" }], // Rosy Biscuit
+  "kiko-sfp-05": [{ code: "8059385018959", source: "marca" }], // Vintage Rose
+  "kiko-sfp-06": [{ code: "8059385018966", source: "marca" }], // Warm Rose
+  "kiko-sfp-07": [{ code: "8059385018973", source: "marca" }], // Rosewood
+  "kiko-sfp-08": [{ code: "8059385018980", source: "marca" }], // Candy Rose
+  "kiko-sfp-09": [{ code: "8059385018997", source: "marca" }], // Peach
+  "kiko-sfp-10": [{ code: "8059385019000", source: "marca" }], // Watermelon
+  "kiko-sfp-11": [{ code: "8059385019017", source: "marca" }, { code: "8059385044217", source: "marca" }], // Coral
+  "kiko-sfp-12": [{ code: "8025272985635", source: "marca" }, { code: "8059385019024", source: "marca" }], // Strawberry Pink
+  "kiko-sfp-13": [{ code: "8059385019031", source: "marca" }], // Red Papaya
+  "kiko-sfp-14": [{ code: "8059385019048", source: "marca" }], // Poppy Red
+  "kiko-sfp-15": [{ code: "8059385019055", source: "marca" }], // Raspberry
+  "kiko-sfp-16": [{ code: "8059385019062", source: "marca" }], // Cherry Red
+  "kiko-sfp-17": [{ code: "8059385044248", source: "marca" }], // Burgundy
+  "kiko-sfp-18": [{ code: "8059385044255", source: "marca" }], // Blackberry
+  "kiko-sfp-19": [{ code: "8059385019079", source: "marca" }], // Baby Pink
+  "kiko-sfp-20": [{ code: "8059385019086", source: "marca" }], // Light Rosy Mauve
+  "kiko-sfp-21": [{ code: "8059385019093", source: "marca" }], // Fuchsia
+  "kiko-sfp-22": [{ code: "8059385019109", source: "marca" }], // Crimson Red
+  "kiko-sfp-23": [{ code: "8059385019116", source: "marca" }], // Magenta
+  "kiko-sfp-24": [{ code: "8059385044279", source: "marca" }], // Peony Violet
+  "kiko-sfp-25": [{ code: "8059385044286", source: "marca" }], // Deep Violet
+  "kiko-sfp-26": [{ code: "8059385019123", source: "marca" }], // Orchid Pink
+  "kiko-sfp-27": [{ code: "8059385044293", source: "marca" }], // Lively Pink
+  "kiko-sfp-28": [{ code: "8059385019130", source: "marca" }], // Grape
+  "kiko-sfp-29": [{ code: "8059385019147", source: "marca" }], // Pearly Mauve
+  "kiko-sfp-30": [{ code: "8059385019154", source: "marca" }], // Amaranth
+  "kiko-sfp-31": [{ code: "8059385019161", source: "marca" }], // Chocolate
+  "kiko-sfp-32": [{ code: "8059385019178", source: "marca" }], // Hazelnut
+  "kiko-sfp-35": [{ code: "8059385019208", source: "marca" }], // Scarlet Red
+  "kiko-ckl-01": [{ code: "8059385060873", source: "marca" }], // Warm-Up Set
+  "kiko-ckl-02": [{ code: "8059385060880", source: "marca" }], // Won't Ghost You
+  "kiko-ckl-03": [{ code: "8059385060897", source: "marca" }], // In Her Prime
+  "kiko-ckl-04": [{ code: "8059385061306", source: "marca" }], // Sweet Diss
+  "kiko-ckl-05": [{ code: "8059385061313", source: "marca" }], // Spill The Tea
+  "kiko-ckl-06": [{ code: "8059385061320", source: "marca" }], // Can't Miss
+  "kiko-ckl-07": [{ code: "8059385061337", source: "marca" }], // Giga Bite
+  "kiko-ckl-08": [{ code: "8059385061344", source: "marca" }], // Night Nectar
+  "kiko-ckl-09": [{ code: "8059385061351", source: "marca" }], // Chill Talk
+  "kiko-ckl-10": [{ code: "8059385061368", source: "marca" }], // Juicy Drop
+  "kiko-ckl-11": [{ code: "8059385061375", source: "marca" }], // In My Zone
+  "kiko-ckl-12": [{ code: "8059385061382", source: "marca" }], // Happy Hour Kiss
+  "kiko-ckl-13": [{ code: "8059385061399", source: "marca" }], // Club Royalty
+  "kiko-ckl-14": [{ code: "8059385061405", source: "marca" }], // Love Bomb
+  "kiko-ckl-15": [{ code: "8059385061412", source: "marca" }], // Scene Stealer
+  "kiko-ckl-16": [{ code: "8059385061429", source: "marca" }], // For The Plot
+  "kiko-ckl-17": [{ code: "8059385061436", source: "marca" }], // Extra Vibes
+  "kiko-ckl-18": [{ code: "8059385061443", source: "marca" }], // Club Coded
+  "kiko-ckl-19": [{ code: "8059385061450", source: "marca" }], // Club Kid
+  "kiko-ckl-20": [{ code: "8059385061467", source: "marca" }], // Ate O'Clock
+  "kiko-ckl-21": [{ code: "8059385061474", source: "marca" }], // Opps Out
+  "kiko-ckl-22": [{ code: "8059385061481", source: "marca" }], // It's Giving
+  "kiko-ckl-23": [{ code: "8059385061498", source: "marca" }], // Lowkey Icon
+  "kiko-ckl-24": [{ code: "8059385061504", source: "marca" }], // Smoked Drip
+  "kiko-ckl-25": [{ code: "8059385061511", source: "marca" }], // No Cap
+  "kiko-ckl-26": [{ code: "8059385061528", source: "marca" }], // Mystic Aura
+  "kiko-ckl-27": [{ code: "8059385061535", source: "marca" }], // Club Ink
+  "kiko-ckl-28": [{ code: "8059385061542", source: "marca" }], // Rave Reviews
+  "kiko-ckl-29": [{ code: "8059385061559", source: "marca" }], // She's Savage
+  "kiko-ckl-30": [{ code: "8059385061566", source: "marca" }], // Silent Drop
+  "kiko-ckq-01": [{ code: "8059385059846", source: "marca" }], // Warm-Up Set
+  "kiko-ckq-02": [{ code: "8059385059853", source: "marca" }], // Won't Ghost You
+  "kiko-ckq-03": [{ code: "8059385059860", source: "marca" }], // In Her Prime
+  "kiko-ckq-04": [{ code: "8059385059877", source: "marca" }], // Sweet Diss
+  "kiko-ckq-05": [{ code: "8059385059884", source: "marca" }], // Spill The Tea
+  "kiko-ckq-06": [{ code: "8059385059891", source: "marca" }], // Can't Miss
+  "kiko-ckq-07": [{ code: "8059385060002", source: "marca" }], // Giga Bite
+  "kiko-ckq-08": [{ code: "8059385060019", source: "marca" }], // Night Nectar
+  "kiko-ckq-09": [{ code: "8059385060026", source: "marca" }], // Chill Talk
+  "kiko-ckq-10": [{ code: "8059385060033", source: "marca" }], // Juicy Drop
+  "kiko-ckq-11": [{ code: "8059385060040", source: "marca" }], // In My Zone
+  "kiko-ckq-12": [{ code: "8059385060057", source: "marca" }], // Happy Hour Kiss
+  "kiko-ckq-13": [{ code: "8059385060415", source: "marca" }], // Club Royalty
+  "kiko-ckq-14": [{ code: "8059385060422", source: "marca" }], // Love Bomb
+  "kiko-ckq-15": [{ code: "8059385060439", source: "marca" }], // Scene Stealer
+  "kiko-ckq-16": [{ code: "8059385060446", source: "marca" }], // For The Plot
+  "kiko-ckq-17": [{ code: "8059385060453", source: "marca" }], // Extra Vibes
+  "kiko-ckq-18": [{ code: "8059385060460", source: "marca" }], // Club Coded
+  "kiko-ckq-19": [{ code: "8059385060477", source: "marca" }], // Club Kid
+  "kiko-ckq-20": [{ code: "8059385060484", source: "marca" }], // Ate O'Clock
+  "kiko-ckq-21": [{ code: "8059385060491", source: "marca" }], // Opps Out
+  "kiko-ckq-22": [{ code: "8059385060507", source: "marca" }], // It's Giving
+  "kiko-ckq-23": [{ code: "8059385060514", source: "marca" }], // Lowkey Icon
+  "kiko-ckq-24": [{ code: "8059385060521", source: "marca" }], // Smoked Drip
+  "kiko-ckq-25": [{ code: "8059385060538", source: "marca" }], // No Cap
+  "kiko-ckq-26": [{ code: "8059385060545", source: "marca" }], // Mystic Aura
+  "kiko-ckq-27": [{ code: "8059385060552", source: "marca" }], // Club Ink
+  "kiko-ckq-28": [{ code: "8059385060569", source: "marca" }], // Rave Reviews
+  "kiko-ckq-29": [{ code: "8059385060576", source: "marca" }], // She's Savage
+  "kiko-ckq-30": [{ code: "8059385060583", source: "marca" }], // Silent Drop
+  "kiko-ge-101": [{ code: "8059385033907", source: "marca" }], // Natural Rose
+  "kiko-ge-102": [{ code: "8059385033914", source: "marca" }], // Pink Sand
+  "kiko-ge-103": [{ code: "8059385033921", source: "marca" }], // Powder Pink
+  "kiko-ge-104": [{ code: "8059385033938", source: "marca" }], // Vintage Rose
+  "kiko-ge-105": [{ code: "8059385033945", source: "marca" }], // Pinkish Brown
+  "kiko-ge-106": [{ code: "8059385033952", source: "marca" }], // Mauve
+  "kiko-ge-107": [{ code: "8059385033969", source: "marca" }], // Mocaccino
+  "kiko-ge-109": [{ code: "8059385033976", source: "marca" }], // Amaranth
+  "kiko-ge-111": [{ code: "8059385033983", source: "marca" }], // Sangria
+  "kiko-ge-113": [{ code: "8059385033990", source: "marca" }], // Pearly Tulip Red
+  "kiko-ge-114": [{ code: "8059385034003", source: "marca" }], // Litchi
+  "kiko-ge-115": [{ code: "8059385034010", source: "marca" }], // Geranium
+  "kiko-ge-116": [{ code: "8059385014203", source: "marca" }], // Coral
+  "kiko-ge-117": [{ code: "8059385014210", source: "marca" }], // Papaya
+  "kiko-ge-119": [{ code: "8059385034041", source: "marca" }], // Wild Rose
+  "kiko-ge-124": [{ code: "8059385014234", source: "marca" }], // Azalea
+  "kiko-ge-125": [{ code: "8059385014241", source: "marca" }], // Cyclamen
+  "kiko-ge-128": [{ code: "8059385014258", source: "marca" }], // Marsala
+  "kiko-ge-131": [{ code: "8059385034089", source: "marca" }], // Tea Rose
+  "kiko-ge-132": [{ code: "8059385034096", source: "marca" }], // Crimson
+  "kiko-ge-136": [{ code: "8059385034102", source: "marca" }], // Sesame Crunch
+  "kiko-ge-137": [{ code: "8059385034119", source: "marca" }], // Cinnamon Honey
+  "kiko-ge-138": [{ code: "8059385034126", source: "marca" }], // Red Amber
+  "kiko-ge-139": [{ code: "8059385034133", source: "marca" }], // Burnt Orange
+  "kiko-ge-140": [{ code: "8059385034140", source: "marca" }], // Light Mauve
+  "kiko-ge-141": [{ code: "8059385034157", source: "marca" }], // Raspberry
+  "kiko-ge-142": [{ code: "8059385034164", source: "marca" }], // Deep Mauve
+  "kiko-us-01": [{ code: "8059385040042", source: "marca" }], // Warm Neutral
+  "kiko-us-02": [{ code: "8059385040059", source: "marca" }], // Cappuccino
+  "kiko-us-03": [{ code: "8059385040066", source: "marca" }], // Rosy Nude
+  "kiko-us-04": [{ code: "8059385040073", source: "marca" }], // Vintage Rose
+  "kiko-us-05": [{ code: "8059385040080", source: "marca" }], // Light Mauve
+  "kiko-us-06": [{ code: "8059385040097", source: "marca" }], // Warm Rose
+  "kiko-us-07": [{ code: "8059385040103", source: "marca" }], // Taupe Brown
+  "kiko-us-08": [{ code: "8059385040110", source: "marca" }], // Milky Chocolate
+  "kiko-us-09": [{ code: "8059385040127", source: "marca" }], // Rosy Brown
+  "kiko-us-10": [{ code: "8059385040134", source: "marca" }], // Universal Rose
+  "kiko-us-11": [{ code: "8059385040141", source: "marca" }], // Rosy Mauve
+  "kiko-us-12": [{ code: "8059385040158", source: "marca" }], // Strawberry Pink
+  "kiko-us-13": [{ code: "8025272983471", source: "marca" }], // Fuchsia
+  "kiko-us-14": [{ code: "8025272983488", source: "marca" }], // Orange Red
+  "kiko-us-15": [{ code: "8025272983495", source: "marca" }], // Classic Red
+  "kiko-us-16": [{ code: "8025272983501", source: "marca" }], // Poppy Red
+  "kiko-us-17": [{ code: "8025272983518", source: "marca" }], // Cherry Red
+  "kiko-us-18": [{ code: "8059385040165", source: "marca" }], // Pumpkin
+  "kiko-us-19": [{ code: "8059385019659", source: "marca" }], // Brick Red
+  "kiko-us-20": [{ code: "8059385040189", source: "marca" }], // Classic Mauve
+  "kiko-us-21": [{ code: "8059385040196", source: "marca" }], // Intense Magenta
+  "kiko-us-22": [{ code: "8059385019666", source: "marca" }], // Intense Mauve
+  "kiko-us-23": [{ code: "8025272983570", source: "marca" }], // Violet
+  "kiko-us-24": [{ code: "8059385040219", source: "marca" }], // Burgundy
+  "kiko-us-25": [{ code: "8059385064581", source: "marca" }], // Hazelnut
+  "kiko-us-26": [{ code: "8059385064598", source: "marca" }], // Gingerbread
+  "kiko-us-27": [{ code: "8059385065007", source: "marca" }], // Bluish Brown
+  "kiko-udt-101": [{ code: "8059385039763", source: "marca" }], // Soft Rose
+  "kiko-udt-102": [{ code: "8059385019437", source: "marca" }], // Satin Rosy Beige
+  "kiko-udt-103": [{ code: "8059385039787", source: "marca" }], // Natural Rose
+  "kiko-udt-104": [{ code: "8059385039794", source: "marca" }], // Sangria
+  "kiko-udt-105": [{ code: "8059385039800", source: "marca" }], // Scarlet Red
+  "kiko-udt-106": [{ code: "8059385039817", source: "marca" }], // Satin Ruby Red
+  "kiko-udt-107": [{ code: "8025272623353", source: "marca" }], // Cherry Red
+  "kiko-udt-108": [{ code: "8059385039824", source: "marca" }], // Satin Currant Red
+  "kiko-udt-109": [{ code: "8025272623377", source: "marca" }], // Strawberry Red
+  "kiko-udt-110": [{ code: "8059385039831", source: "marca" }], // Spicy Rose
+  "kiko-udt-111": [{ code: "8059385019482", source: "marca" }], // Satin Pink Camellia
+  "kiko-udt-112": [{ code: "8059385039848", source: "marca" }], // Satin Peach Rose
+  "kiko-udt-113": [{ code: "8059385019703", source: "marca" }], // Satin Coral
+  "kiko-udt-114": [{ code: "8025272623421", source: "marca" }], // Orange Red
+  "kiko-udt-115": [{ code: "8025272623438", source: "marca" }], // Fire Red
+  "kiko-udt-118": [{ code: "8059385019710", source: "marca" }], // Orchid
+  "kiko-udt-119": [{ code: "8025272623476", source: "marca" }], // Rhododendron Pink
+  "kiko-udt-120": [{ code: "8059385039862", source: "marca" }], // Rosy Mauve
+  "kiko-udt-121": [{ code: "8059385039879", source: "marca" }], // Dark Rosy Chestnut
+  "kiko-udt-122": [{ code: "8059385039886", source: "marca" }], // Bordeaux
+  "kiko-udt-123": [{ code: "8059385039893", source: "marca" }, { code: "8025272623513", source: "marca" }], // Satin Grape
+  "kiko-udt-129": [{ code: "8059385039909", source: "marca" }], // Burnt Tangerine
+  "kiko-udt-130": [{ code: "8059385039916", source: "marca" }], // Antique Brass
+  "kiko-udt-131": [{ code: "8059385039923", source: "marca" }], // Spiced Tea
+  "kiko-udt-157": [{ code: "8059385021263", source: "marca" }], // Starry Groove
+  "kiko-ccc-01": [{ code: "8025272987615", source: "marca" }], // Natural Rose
+  "kiko-ccc-02": [{ code: "8025272987622", source: "marca" }], // Pink Sand
+  "kiko-ccc-03": [{ code: "8025272987639", source: "marca" }], // Powder Pink
+  "kiko-ccc-04": [{ code: "8025272987646", source: "marca" }], // Vintage Rose
+  "kiko-ccc-05": [{ code: "8025272987653", source: "marca" }], // Pinkish Brown
+  "kiko-ccc-06": [{ code: "8059385021577", source: "marca" }], // Mauve
+  "kiko-ccc-07": [{ code: "8025272987776", source: "marca" }], // Mocaccino
+  "kiko-ccc-08": [{ code: "8059385021584", source: "marca" }], // Marsala
+  "kiko-ccc-09": [{ code: "8025272987790", source: "marca" }], // Amaranth
+  "kiko-ccc-10": [{ code: "8025272987806", source: "marca" }], // Rose Tea
+  "kiko-ccc-11": [{ code: "8025272987813", source: "marca" }], // Sangria
+  "kiko-ccc-12": [{ code: "8025272987820", source: "marca" }], // Cremisi
+  "kiko-ccc-13": [{ code: "8025272987837", source: "marca" }], // Pearly Tulip Red
+  "kiko-ccc-14": [{ code: "8025272987844", source: "marca" }], // Litchi
+  "kiko-ccc-15": [{ code: "8025272987851", source: "marca" }], // Raspberry
+  "kiko-ccc-16": [{ code: "8025272987868", source: "marca" }], // Coral
+  "kiko-ccc-17": [{ code: "8025272987875", source: "marca" }], // Papaya
+  "kiko-ccc-18": [{ code: "8025272987882", source: "marca" }], // Dark Mauve
+  "kiko-ccc-19": [{ code: "8025272987899", source: "marca" }], // Orange
+  "kiko-ccc-20": [{ code: "8059385021591", source: "marca" }], // Sesame Crunch
+  "kiko-ccc-21": [{ code: "8025272987912", source: "marca" }], // Cinnamon Honey
+  "kiko-ccc-22": [{ code: "8025272987929", source: "marca" }], // Red Amber
+  "kiko-ccc-23": [{ code: "8059385021607", source: "marca" }], // Light Mauve
+  "kiko-ccc-24": [{ code: "8025272987943", source: "marca" }], // Geranium
+  "kiko-ecp-501": [{ code: "8059385016207", source: "marca" }], // Cyclamen pink
+  "kiko-ecp-502": [{ code: "8059385016214", source: "marca" }], // Rose
+  "kiko-ecp-503": [{ code: "8059385016221", source: "marca" }], // Warm nude
+  "kiko-ecp-504": [{ code: "8059385016238", source: "marca" }], // Dark mauve
+  "kiko-ecp-505": [{ code: "8059385016245", source: "marca" }], // Gingerbread
+  "kiko-ecp-506": [{ code: "8059385016252", source: "marca" }], // Coral
+  "kiko-ecp-507": [{ code: "8059385016269", source: "marca" }], // Tulip red
+  "kiko-ecp-508": [{ code: "8059385016276", source: "marca" }], // Brick
+  "kiko-ecp-509": [{ code: "8059385016283", source: "marca" }], // Persian red
+  "kiko-ecp-510": [{ code: "8059385016290", source: "marca" }], // Beige rose
+  "kiko-ecp-511": [{ code: "8059385016306", source: "marca" }], // Rosewood
+  "kiko-ecp-512": [{ code: "8059385016313", source: "marca" }], // Mauve
+  "kiko-ecp-513": [{ code: "8059385016320", source: "marca" }], // Almond
+  "kiko-ecp-514": [{ code: "8059385016337", source: "marca" }], // Red
+  "kiko-ecp-515": [{ code: "8059385016344", source: "marca" }], // Plum
+  "kiko-ecp-516": [{ code: "8059385016351", source: "marca" }], // Deep red
+  "kiko-ecp-517": [{ code: "8059385016368", source: "marca" }], // Rosy Brown
+  "kiko-ecp-518": [{ code: "8059385016375", source: "marca" }], // Dark Brown
+  "kiko-ecp-519": [{ code: "8059385065083", source: "marca" }], // Hazelnut
+  "kiko-ecp-520": [{ code: "8059385065090", source: "marca" }], // Warm Rose
+  "kiko-ecp-521": [{ code: "8059385065205", source: "marca" }], // Bluish Brown
+  "kiko-3ds-01": [{ code: "8059385036731", source: "marca" }], // Coquette
+  "kiko-3ds-02": [{ code: "8059385036748", source: "marca" }], // Peanut Better
+  "kiko-3ds-03": [{ code: "8059385036755", source: "marca" }], // Tea Time
+  "kiko-3ds-04": [{ code: "8059385036762", source: "marca" }], // Bespoke
+  "kiko-3ds-05": [{ code: "8059385036779", source: "marca" }], // Ribbon
+  "kiko-3ds-06": [{ code: "8059385036786", source: "marca" }], // Dolce Vita
+  "kiko-3ds-07": [{ code: "8059385036793", source: "marca" }], // Amalfi
+  "kiko-3ds-08": [{ code: "8059385036809", source: "marca" }], // Partner In Crime
+  "kiko-3ds-09": [{ code: "8059385036816", source: "marca" }], // Candy Shop
+  "kiko-3ds-10": [{ code: "8059385036823", source: "marca" }], // Hue Me More
+  "kiko-3ds-11": [{ code: "8059385036830", source: "marca" }], // Taste Me
+  "kiko-3ds-12": [{ code: "8059385036847", source: "marca" }], // XOXO
+  "kiko-3ds-13": [{ code: "8059385036854", source: "marca" }], // Marilyn
+  "kiko-3ds-14": [{ code: "8059385036861", source: "marca" }], // Cherry On Top
+  "kiko-3ds-15": [{ code: "8059385036878", source: "marca" }], // Alter Ego
+  "kiko-3ds-16": [{ code: "8059385036885", source: "marca" }], // Prêt-à-porter
+  "kiko-3ds-17": [{ code: "8059385036892", source: "marca" }], // Wicked
+  "kiko-3ds-18": [{ code: "8059385036908", source: "marca" }], // Haute Couture
+  "kiko-ckg-01": [{ code: "8059385061160", source: "marca" }], // Instaflirt
+  "kiko-ckg-02": [{ code: "8059385061177", source: "marca" }], // Pearl Girl
+  "kiko-ckg-03": [{ code: "8059385061184", source: "marca" }], // Tipsy Talk
+  "kiko-ckg-04": [{ code: "8059385061191", source: "marca" }], // It Slaps
+  "kiko-ckg-05": [{ code: "8059385061207", source: "marca" }], // Bouncer's Crush
+  "kiko-ckg-06": [{ code: "8059385061214", source: "marca" }], // Just Me
+  "kiko-ckg-07": [{ code: "8059385061221", source: "marca" }], // 3AM Energy
+  "kiko-ckg-08": [{ code: "8059385061238", source: "marca" }], // Afters Glow
+  "kiko-ckg-09": [{ code: "8059385061245", source: "marca" }], // Midnight Crush
+  "kiko-ckg-10": [{ code: "8059385061252", source: "marca" }], // Night Spark
+  "kiko-ckg-11": [{ code: "8059385061269", source: "marca" }], // Club Coded
+  "kiko-ckg-12": [{ code: "8059385061276", source: "marca" }], // Legendary Plastic
+  "kiko-omt-01": [{ code: "8059385035000", source: "marca" }], // Melted Sienna
+  "kiko-omt-02": [{ code: "8059385035017", source: "marca" }], // Almond vibes
+  "kiko-omt-03": [{ code: "8059385035024", source: "marca" }], // Wild Savana
+  "kiko-omt-04": [{ code: "8059385035031", source: "marca" }], // Posh Bite
+  "kiko-omt-05": [{ code: "8059385035048", source: "marca" }], // Brick the rules
+  "kiko-omt-06": [{ code: "8059385035055", source: "marca" }], // Sweet Sorbetto
+  "kiko-omt-07": [{ code: "8059385035062", source: "marca" }], // Coral cue
+  "kiko-omt-08": [{ code: "8059385035079", source: "marca" }], // Magenta
+  "kiko-omt-09": [{ code: "8059385035086", source: "marca" }], // The Diva
+  "kiko-omt-10": [{ code: "8059385035093", source: "marca" }], // Chili kiss
+  "kiko-omt-11": [{ code: "8059385035109", source: "marca" }], // At the Opera
+  "kiko-omt-12": [{ code: "8059385035116", source: "marca" }], // Under my spell
+  "kiko-3dx-01": [{ code: "8059385037127", source: "marca" }], // Pink Glacier
+  "kiko-3dx-02": [{ code: "8059385037134", source: "marca" }], // Lips Don't Lie
+  "kiko-3dx-03": [{ code: "8059385037141", source: "marca" }], // Cocoaquake
+  "kiko-3dx-04": [{ code: "8059385037158", source: "marca" }], // Irish Coffee
+  "kiko-3dx-05": [{ code: "8059385037165", source: "marca" }], // Catch Me Cupid
+  "kiko-3dx-06": [{ code: "8059385037172", source: "marca" }], // Color Affair
+  "kiko-3dx-07": [{ code: "8059385047232", source: "marca" }], // Pearl Bloom
+  "kiko-3dx-08": [{ code: "8059385047249", source: "marca" }], // Amber Kiss
+  "kiko-3dx-09": [{ code: "8059385047256", source: "marca" }], // Sunset Blossom
+  "kiko-3dx-10": [{ code: "8059385047263", source: "marca" }], // Pink Pulse
+  "kiko-3dx-11": [{ code: "8059385047270", source: "marca" }], // Crimson Veil
+  "kiko-js-501": [{ code: "8059385034461", source: "marca" }], // Starry Rose
+  "kiko-js-502": [{ code: "8059385034478", source: "marca" }], // Natural Rose
+  "kiko-js-507": [{ code: "8059385034485", source: "marca" }], // Hibiscus
+  "kiko-js-508": [{ code: "8059385034492", source: "marca" }], // Rosy Mauve
+  "kiko-js-509": [{ code: "8059385034706", source: "marca" }], // Persian Red
+  "kiko-js-511": [{ code: "8059385034713", source: "marca" }], // Fuchsia
+  "kiko-js-512": [{ code: "8059385034720", source: "marca" }], // Magenta
+  "kiko-js-513": [{ code: "8059385020174", source: "marca" }], // Purple
+  "kiko-llm-103": [{ code: "8059385043296", source: "marca" }], // Peach Red
+  "kiko-llm-104": [{ code: "8059385043302", source: "marca" }], // Deep Pink
+  "kiko-llm-105": [{ code: "8025272609098", source: "marca" }], // True Red
+  "kiko-llm-106": [{ code: "8025272609104", source: "marca" }], // Apple Red
+  "kiko-llm-107": [{ code: "8059385043333", source: "marca" }], // Plum
+  "kiko-llm-109": [{ code: "8059385043340", source: "marca" }], // Natural Rose
+  "kiko-llm-110": [{ code: "8059385043357", source: "marca" }], // Magenta Pink
+  "kiko-llm-111": [{ code: "8059385043364", source: "marca" }], // Brick Red
+  "kiko-sfc-03": [{ code: "8025272926249", source: "marca" }], // Golden Coral
+  "kiko-sfc-04": [{ code: "8025272926256", source: "marca" }], // Intense Hazelnut
+  "kiko-sfc-05": [{ code: "8025272926263", source: "marca" }], // Deep Pink
+  "kiko-sfc-06": [{ code: "8025272926270", source: "marca" }], // Rosy Pink
+  "kiko-sfc-07": [{ code: "8025272926287", source: "marca" }], // Cherry Red
+  "kiko-sfc-09": [{ code: "8025272926300", source: "marca" }], // Dark Cinnamon
+  "kiko-cko-101": [{ code: "8059385060972", source: "marca" }], // Old Fashion
+  "kiko-cko-102": [{ code: "8059385060989", source: "marca" }], // It Girl
+  "kiko-cko-103": [{ code: "8059385060996", source: "marca" }], // Pick-Me
+  "kiko-cko-104": [{ code: "8059385061108", source: "marca" }], // All The Rizz
+  "kiko-cko-105": [{ code: "8059385061115", source: "marca" }], // Just Me
+  "kiko-cko-106": [{ code: "8059385061122", source: "marca" }], // West Hollywood
+  "kiko-ckp-101": [{ code: "8059385060187", source: "marca" }], // Old Fashion
+  "kiko-ckp-102": [{ code: "8059385060194", source: "marca" }], // It Girl
+  "kiko-ckp-103": [{ code: "8059385060200", source: "marca" }], // Pick-Me
+  "kiko-ckp-104": [{ code: "8059385060217", source: "marca" }], // All The Rizz
+  "kiko-ckp-105": [{ code: "8059385060224", source: "marca" }], // Just Me
+  "kiko-ckp-106": [{ code: "8059385060231", source: "marca" }], // West Hollywood
+  "kiko-kpc-01": [{ code: "8059385046501", source: "marca" }], // Tutu Rose
+  "kiko-kpc-02": [{ code: "8059385046518", source: "marca" }], // Cloud Dew
+  "kiko-kpc-03": [{ code: "8059385046525", source: "marca" }], // Bloomberry
+  "kiko-kpc-04": [{ code: "8059385046532", source: "marca" }], // Nude Ever
+  "kiko-kpc-05": [{ code: "8059385046549", source: "marca" }], // Bluetopia
+  "kiko-kpc-06": [{ code: "8059385046556", source: "marca" }], // Sunbeam
+  "kiko-mll-01": [{ code: "8025272639859", source: "marca" }], // Rosy Nude
+  "kiko-mll-02": [{ code: "8025272639866", source: "marca" }], // Vintage Rose
+  "kiko-mll-03": [{ code: "8025272639873", source: "marca" }], // Copper
+  "kiko-mll-04": [{ code: "8025272639880", source: "marca" }], // Bronze
+  "kiko-mll-05": [{ code: "8025272639897", source: "marca" }], // Classic Red
+  "kiko-mll-06": [{ code: "8025272639903", source: "marca" }], // Bordeaux
+  "kiko-sfm-01": [{ code: "8059385009568", source: "marca" }], // Light Hazelnut
+  "kiko-sfm-02": [{ code: "8059385009575", source: "marca" }], // Tom 02
+  "kiko-sfm-03": [{ code: "8059385009582", source: "marca" }], // Pink Mauve
+  "kiko-sfm-04": [{ code: "8059385009599", source: "marca" }], // Intense Magenta
+  "kiko-sfm-05": [{ code: "8059385009605", source: "marca" }], // Strawberry Red
+  "kiko-sfm-06": [{ code: "8059385009612", source: "marca" }], // Cherry Red
+  "kiko-vl-01": [{ code: "8059385044774", source: "marca" }], // Rebel Russett
+  "kiko-vl-02": [{ code: "8059385044781", source: "marca" }], // Back To Brick
+  "kiko-vl-03": [{ code: "8059385044798", source: "marca" }], // Coral Sketch
+  "kiko-vl-04": [{ code: "8059385045009", source: "marca" }], // Taste Of Mauve
+  "kiko-vl-05": [{ code: "8059385045016", source: "marca" }], // I See Red
+  "kiko-vl-06": [{ code: "8059385045023", source: "marca" }], // Berry Crush
+  "kiko-3do-01": [{ code: "8059385020679", source: "marca" }], // Milky Way
+  "kiko-3do-02": [{ code: "8059385020686", source: "marca" }], // Atomic Orange
+  "kiko-3do-03": [{ code: "8059385020693", source: "marca" }], // Glossed Glass
+  "kiko-3do-04": [{ code: "8059385020709", source: "marca" }], // Cherry Cherry
+  "kiko-cb-02": [{ code: "8059385040417", source: "marca" }], // Vanilla
+  "kiko-cb-04": [{ code: "8059385049465", source: "marca" }], // Tutti Frutti
+  "kiko-cb-06": [{ code: "8059385049472", source: "marca" }], // Blackberry
+  "kiko-cb-08": [{ code: "8059385049489", source: "marca" }], // Almond
+  "kiko-kho-01": [{ code: "8059385030807", source: "marca" }], // Pure Allure
+  "kiko-kho-02": [{ code: "8059385030814", source: "marca" }], // Kind Kisses
+  "kiko-kho-03": [{ code: "8059385030821", source: "marca" }], // Tender Rosewood
+  "kiko-kho-04": [{ code: "8059385030838", source: "marca" }], // Mauve-r Nature
+  "kiko-ksm-01": [{ code: "8059385029443", source: "marca" }], // Woodland
+  "kiko-ksm-02": [{ code: "8059385029450", source: "marca" }], // Embrace Me
+  "kiko-ksm-03": [{ code: "8059385029467", source: "marca" }], // Mauve Harmony
+  "kiko-ksm-04": [{ code: "8059385029474", source: "marca" }], // Scarlet Earth
+  "kiko-soc-01": [{ code: "8059385037318", source: "marca" }], // Pout Perfection
+  "kiko-soc-02": [{ code: "8059385037325", source: "marca" }], // Hydra Kiss
+  "kiko-soc-03": [{ code: "8059385037332", source: "marca" }], // Cocoaquake
+  "kiko-hs-10": [{ code: "8059385009957", source: "marca" }], // Poppy Red
+  "kiko-hs-12": [{ code: "8059385009971", source: "marca" }], // Watermelon
+  "kiko-kpb-01": [{ code: "8059385045825", source: "marca" }], // Tutu Rose
+  "kiko-kpb-02": [{ code: "8059385045832", source: "marca" }], // Cloud Dew
+  "kiko-spf-01": [{ code: "8059385035802", source: "marca" }], // Honey Guard
+  "kiko-spf-02": [{ code: "8059385035819", source: "marca" }], // Berry Barrier
+  "kiko-inv-01": [{ code: "8059385042138", source: "marca" }], // Tom único
+  "kiko-ph-01": [{ code: "8025272977852", source: "marca" }, { code: "8059385033754", source: "marca" }], // Tom único
+  "kiko-fal-01": [{ code: "8059385047461", source: "marca" }], // No Filter Nude
+  "kiko-fal-02": [{ code: "8059385047478", source: "marca" }], // Nut About U
+  "kiko-fal-03": [{ code: "8059385047485", source: "marca" }], // Gimme A Mauve.Ment
+  "kiko-fal-04": [{ code: "8059385047492", source: "marca" }], // Heartbreaker Red
+  "kiko-fal-05": [{ code: "8059385047508", source: "marca" }], // Burgundy Babe
+  "kiko-fal-06": [{ code: "8059385047515", source: "marca" }], // Blackberry Velvet
+  "kiko-jcl-01": [{ code: "8059385048369", source: "marca" }], // Rebel Mauve
+  "kiko-jcl-02": [{ code: "8059385048376", source: "marca" }], // Desert Tribe
+  "kiko-jcl-03": [{ code: "8059385048383", source: "marca" }], // No Rulez
+  "kiko-jcl-04": [{ code: "8059385048390", source: "marca" }], // Heat Game
+  "kiko-jcl-05": [{ code: "8059385049502", source: "marca" }], // Be Fierce
+  "kiko-jcl-06": [{ code: "8059385049519", source: "marca" }], // Stay Wild
+  "kiko-mds-01": [{ code: "8059385060613", source: "marca" }], // Cinnamon Latte Nude
+  "kiko-mds-02": [{ code: "8059385060620", source: "marca" }], // Fall Festival Scarlet
+  "kiko-mds-03": [{ code: "8059385060637", source: "marca" }], // Manhattan Red Velvet
+  "kiko-mds-04": [{ code: "8059385060644", source: "marca" }], // Autumn Jam
+  "kiko-mds-05": [{ code: "8059385060651", source: "marca" }], // Library Plum
+  "kiko-mds-06": [{ code: "8059385060668", source: "marca" }], // Cafeteria Mauve
+  "kiko-ttv-01": [{ code: "8059385060774", source: "marca" }], // Nude
+  "kiko-ttv-02": [{ code: "8059385060781", source: "marca" }], // Rose Gold
+  "kiko-ttv-03": [{ code: "8059385060798", source: "marca" }], // Pink
+  "kiko-ttv-04": [{ code: "8059385060903", source: "marca" }], // Red
+  "kiko-ttv-05": [{ code: "8059385060910", source: "marca" }], // Bordeaux
+  "kiko-ccb-01": [{ code: "8059385023113", source: "marca" }], // Joyful Jujube
+  "kiko-ccb-02": [{ code: "8059385023120", source: "marca" }], // Cherry Charm
+  "kiko-ccb-03": [{ code: "8059385023137", source: "marca" }], // Rose Sundrop
+  "kiko-ccb-04": [{ code: "8059385023144", source: "marca" }], // Toffee Twirl
+  "kiko-tog-02": [{ code: "8059385047140", source: "marca" }], // Nude Bloom
+  "kiko-tog-03": [{ code: "8059385047157", source: "marca" }], // Tofee Touch
+  "kiko-tog-04": [{ code: "8059385047164", source: "marca" }], // Glazed Mauve
+  "kiko-tog-05": [{ code: "8059385047171", source: "marca" }], // Dark Rosewood
+  "kiko-tts-01": [{ code: "8059385060927", source: "marca" }], // Nude
+  "kiko-tts-02": [{ code: "8059385060934", source: "marca" }], // Mauve
+  "kiko-tts-03": [{ code: "8059385060941", source: "marca" }], // Red
+  "kiko-tts-04": [{ code: "8059385060958", source: "marca" }], // Bordeaux
+  "kiko-gsl-03": [{ code: "8059385024769", source: "marca" }], // Dazzling Coral
+  "kiko-gsl-06": [{ code: "8059385024790", source: "marca" }], // Liquid Amber
+  "kiko-gsl-08": [{ code: "8059385024813", source: "marca" }], // Iced Brown
+  "kiko-hcl-01": [{ code: "8059385047676", source: "marca" }], // Nectar Nude
+  "kiko-hcl-03": [{ code: "8059385047690", source: "marca" }], // Air Kisses
+  "kiko-hcl-04": [{ code: "8059385048208", source: "marca" }], // Red Ritual
+  "kiko-lhc-01": [{ code: "8059385036656", source: "marca" }], // Starlit Blue Aura
+  "kiko-lhc-02": [{ code: "8059385036663", source: "marca" }], // Splash of Violet
+  "kiko-lhc-03": [{ code: "8059385036670", source: "marca" }], // Pink Illusion
+  "kiko-mdu-01": [{ code: "8059385059556", source: "marca" }], // Classic Nude Whisper
+  "kiko-mdu-04": [{ code: "8059385059587", source: "marca" }], // Cozy Café Kiss
+  "kiko-mdu-05": [{ code: "8059385059594", source: "marca" }], // Velvet Wine Rush
+  "kiko-mdm-01": [{ code: "8059385061948", source: "marca" }], // Madison Ave Nude
+  "kiko-mdm-02": [{ code: "8059385061955", source: "marca" }], // Gossip Clay
+  "kiko-mdm-03": [{ code: "8059385061962", source: "marca" }], // Red Heels
+  "kiko-skg-01": [{ code: "8059385039305", source: "marca" }], // Northern Shimmer
+  "kiko-skg-02": [{ code: "8059385039312", source: "marca" }], // Candycane Crush
+  "kiko-skg-04": [{ code: "8059385039336", source: "marca" }], // Warm Kissmas
+  "kiko-skt-01": [{ code: "8059385039985", source: "marca" }], // Rose Retreat
+  "kiko-skt-02": [{ code: "8059385039992", source: "marca" }], // Mulled Mauve
+  "kiko-skt-03": [{ code: "8059385040004", source: "marca" }], // Wrapped In Pink
+  "kiko-tol-01": [{ code: "8059385046211", source: "marca" }], // Soft Chestnut
+  "kiko-tol-02": [{ code: "8059385046228", source: "marca" }], // Nutty Nude
+  "kiko-tol-03": [{ code: "8059385046235", source: "marca" }], // Mauve Statement
+  "kiko-ttg-01": [{ code: "8059385062228", source: "marca" }], // Transparent With Golden Pearls
+  "kiko-ttg-02": [{ code: "8059385062235", source: "marca" }], // Warm Mauve
+  "kiko-ttg-03": [{ code: "8059385062242", source: "marca" }], // Mauve
+  "kiko-ttm-01": [{ code: "8059385063331", source: "marca" }], // Festive Red
+  "kiko-ttm-02": [{ code: "8059385063348", source: "marca" }], // Magnolia Rose
+  "kiko-ttm-03": [{ code: "8059385063355", source: "marca" }], // Pecan Pie
+  "kiko-hrs-03": [{ code: "8059385048086", source: "marca" }], // Standout Fuchsia
+  "kiko-hrs-04": [{ code: "8059385048093", source: "marca" }], // Mauve On
+  "kiko-jfp-04": [{ code: "8059385033549", source: "marca" }], // Coral Celebration
+  "kiko-jfp-05": [{ code: "8059385033556", source: "marca" }], // Pinky Promise
+  "kiko-ccg-01": [{ code: "8059385023236", source: "marca" }], // Lollipop Love
+  "kiko-ccs-03": [{ code: "8059385023175", source: "marca" }], // Daydream Frosting
+  "kiko-dlo-04": [{ code: "8059385031286", source: "marca" }], // Peach Me
+  "kiko-dss-01": [{ code: "8059385030241", source: "marca" }], // Ethereal Nude
+  "kiko-fab-01": [{ code: "8059385045795", source: "marca" }], // Tom único
+  "kiko-fah-05": [{ code: "8059385045948", source: "marca" }], // Burgundy Babe
+  "kiko-hcm-01": [{ code: "8059385046617", source: "marca" }], // Nectar Nude
+  "kiko-hcp-01": [{ code: "8059385046846", source: "marca" }], // Kissed Earth
+  "kiko-hcv-01": [{ code: "8059385046686", source: "marca" }], // Prisma Haze
+  "kiko-jcg-01": [{ code: "8059385058528", source: "marca" }], // Citrus Flame
+  "kiko-jco-01": [{ code: "8059385059150", source: "marca" }], // Leopard Rush
+  "kiko-jfl-05": [{ code: "8059385034669", source: "marca" }], // Pinky Promise
+  "kiko-lso-03": [{ code: "8059385037363", source: "marca" }], // Ruby Bite
+  "kiko-mdb-01": [{ code: "8059385059129", source: "marca" }], // Tom único
+  "kiko-mdp-06": [{ code: "8059385059396", source: "marca" }], // Plum Couture
+  "kiko-shg-03": [{ code: "8059385028569", source: "marca" }], // My Red Tag
+  "kiko-too-01": [{ code: "8059385046006", source: "marca" }], // Tom único
+  "kiko-tou-02": [{ code: "8059385047935", source: "marca" }], // Nutty Nude
+  "kiko-ttb-01": [{ code: "8059385061061", source: "marca" }], // Tom único
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
