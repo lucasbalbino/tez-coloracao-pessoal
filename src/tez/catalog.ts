@@ -330,6 +330,12 @@ export const LINES = {
     category: "BATOM LÍQUIDO · BRILHANTE",
     desc: "Batom líquido de cor intensa e muito brilho.",
   },
+  "kiko-hcl": {
+    brand: "Kiko Milano",
+    name: "Hug Couture Over The Line Blurring Lip Liner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial de ponta arredondada e acabamento matte.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -972,6 +978,12 @@ export const PRODUCTS: Product[] = [
     ["03", "Dazzling Coral", "#c5444b", "rosa queimado"],
     ["06", "Liquid Amber", "#be1233", "vermelho cereja"],
     ["08", "Iced Brown", "#773f39", "marrom avermelhado"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-hcl", "estimada", [
+    ["01", "Nectar Nude", "#a15442", "nude terracota"],
+    ["03", "Air Kisses", "#ab4850", "vinho"],
+    ["04", "Red Ritual", "#af483d", "vermelho queimado"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
