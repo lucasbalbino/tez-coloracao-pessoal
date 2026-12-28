@@ -464,6 +464,13 @@ export const LINES = {
     desc: "Gloss de acabamento brilhante, criado com a Just Cavalli.",
     sheer: true,
   },
+  "kiko-jco": {
+    brand: "Kiko Milano",
+    name: "Just Cavalli Wild Beats Solid Lip Oil",
+    category: "ÓLEO LABIAL · EM BASTÃO",
+    desc: "Óleo labial em bastão, transparente e com brilho.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
