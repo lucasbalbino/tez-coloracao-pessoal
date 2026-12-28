@@ -115,11 +115,11 @@ export const missingDraft = (query: string) => (/\p{L}/u.test(query) ? clip(quer
  */
 export const COLOR_GROUPS = {
   nudes: ["nude", "nude rosado", "rosa nude", "nude terracota", "nude pêssego"],
-  rosados: ["malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
+  rosados: ["malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa claro", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
   corais: ["coral", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego"],
   marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe"],
   vermelhos: ["vermelho", "vermelho rosado", "vermelho queimado", "vermelho alaranjado", "vermelho cereja", "vermelho escuro", "laranja queimado"],
-  vinhos: ["vinho", "vinho escuro", "ameixa", "ameixa escuro", "roxo amora", "roxo escuro"],
+  vinhos: ["vinho", "vinho escuro", "ameixa", "ameixa escuro", "roxo", "roxo amora", "roxo escuro"],
 };
 export type ColorGroup = keyof typeof COLOR_GROUPS;
 

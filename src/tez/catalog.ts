@@ -113,18 +113,46 @@ export const PRODUCTS: Product[] = [
     ["15", "Vivid Plum", "#c5355b", "ameixa"],
     ["16", "Deep Amaranth", "#a2454e", "vinho"],
   ]),
-  // Só os tons à venda nos sites americano e europeu em 24/12/2026: a linha parece
-  // estar saindo de catálogo. Esgotados naquele dia: 401, 402, 419, 420 e 432.
+  // Os 36 tons da linha, que parece estar saindo de catálogo: em 24/12/2026, só dez
+  // estavam à venda nos sites americano e europeu. Os outros 26 foram lidos em
+  // 28/12/2026 nas amostras da Kiko do Oriente Médio e conferidos na foto do batom.
+  // Do 401 ao 435 as amostras são Adobe RGB, mesmo sem o perfil no arquivo.
   ...shades("kiko-sf", "estimada", [
+    ["401", "Cachemire Beige", "#ffb4a8", "nude pêssego"],
+    ["402", "Peachy Nude", "#f8a992", "nude pêssego"],
+    ["403", "Soft Rose", "#feaca9", "nude rosado"],
+    ["404", "Rosy Biscuit", "#cf7c71", "nude terracota"],
+    ["405", "Vintage Rose", "#df767a", "rosa nude"],
+    ["406", "Warm Rose", "#ec8f94", "rosa nude"],
+    ["407", "Rosewood", "#cb5460", "rosa queimado"],
+    ["408", "Candy Rose", "#f86b78", "rosa coral"],
     ["409", "Peach", "#ff9175", "pêssego"],
+    ["410", "Watermelon", "#ff7173", "coral"],
     ["411", "Coral", "#ff4d53", "coral"],
     ["412", "Strawberry Pink", "#ff4868", "rosa morango"],
     ["413", "Red Papaya", "#ff5433", "coral alaranjado"],
     ["414", "Poppy Red", "#ef2f35", "vermelho"],
+    ["415", "Raspberry", "#b50912", "vermelho"],
+    ["416", "Cherry Red", "#ad0925", "vermelho cereja"],
+    ["419", "Baby Pink", "#ff90aa", "rosa claro"],
+    ["420", "Light Rosy Mauve", "#ea98ae", "malva rosa"],
     ["421", "Fuchsia", "#ff4ca6", "pink fúcsia"],
     ["422", "Crimson Red", "#e52751", "vermelho rosado"],
     ["423", "Magenta", "#ff1e87", "pink magenta"],
+    ["425", "Deep Violet", "#8f3284", "roxo"],
     ["427", "Lively Pink", "#e95a88", "rosa pink"],
+    ["428", "Grape", "#972739", "vinho"],
+    ["429", "Pearly Mauve", "#9f435e", "malva escuro"],
+    ["430", "Amaranth", "#a02049", "vinho"],
+    ["431", "Chocolate", "#8b493e", "marrom"],
+    ["432", "Hazelnut", "#a65340", "marrom avermelhado"],
+    ["433", "Light Rosy Brown", "#c88a77", "nude"],
+    ["434", "Chestnut", "#a55954", "marrom rosado"],
+    ["435", "Scarlet Red", "#8e312a", "vermelho queimado"],
+    ["457", "Light Mauve", "#c08b83", "nude rosado"],
+    ["458", "Classic Mauve", "#b2707e", "malva rosado"],
+    ["459", "Strawberry Red", "#911e2f", "vermelho escuro"],
+    ["460", "Orange Red", "#ba2e21", "vermelho alaranjado"],
     ["461", "Burnt Red", "#850c1f", "vermelho queimado"],
   ]),
   // Cores lidas em www.kikocosmetics.com/en-bg em 24/12/2026.
