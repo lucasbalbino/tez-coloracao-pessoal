@@ -267,6 +267,12 @@ export const LINES = {
     desc: "Batom de tom único, que reage aos lábios de cada pessoa.",
     bareNames: true,
   },
+  "kiko-fal": {
+    brand: "Kiko Milano",
+    name: "Flirt Alert Micro Sculpting Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial automático, de ponta fina.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -839,6 +845,15 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-spf", "estimada", [
     ["02", "Berry Barrier", "#ff8671", "pêssego"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-fal", "estimada", [
+    ["01", "No Filter Nude", "#db8e7a", "nude pêssego"],
+    ["02", "Nut About U", "#c4816e", "nude"],
+    ["03", "Gimme A Mauve.Ment", "#c65b68", "malva rosado"],
+    ["04", "Heartbreaker Red", "#de1833", "vermelho"],
+    ["05", "Burgundy Babe", "#7b274b", "ameixa escuro"],
+    ["06", "Blackberry Velvet", "#602d32", "vinho escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

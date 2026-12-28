@@ -490,6 +490,12 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-spf-02": [{ code: "8059385035819", source: "marca" }], // Berry Barrier
   "kiko-inv-01": [{ code: "8059385042138", source: "marca" }], // Tom único
   "kiko-ph-01": [{ code: "8025272977852", source: "marca" }, { code: "8059385033754", source: "marca" }], // Tom único
+  "kiko-fal-01": [{ code: "8059385047461", source: "marca" }], // No Filter Nude
+  "kiko-fal-02": [{ code: "8059385047478", source: "marca" }], // Nut About U
+  "kiko-fal-03": [{ code: "8059385047485", source: "marca" }], // Gimme A Mauve.Ment
+  "kiko-fal-04": [{ code: "8059385047492", source: "marca" }], // Heartbreaker Red
+  "kiko-fal-05": [{ code: "8059385047508", source: "marca" }], // Burgundy Babe
+  "kiko-fal-06": [{ code: "8059385047515", source: "marca" }], // Blackberry Velvet
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
