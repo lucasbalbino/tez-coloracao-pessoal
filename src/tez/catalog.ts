@@ -156,6 +156,12 @@ export const LINES = {
     category: "CANETA LABIAL · MATTE",
     desc: "Caneta labial à base de água, de acabamento matte natural.",
   },
+  "kiko-sfc": {
+    brand: "Kiko Milano",
+    name: "Smart Fusion Creamy Lip Crayon",
+    category: "BATOM EM LÁPIS · CREMOSO",
+    desc: "Batom cremoso em formato de lápis, de cobertura leve a média.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -634,6 +640,15 @@ export const PRODUCTS: Product[] = [
     ["109", "Natural Rose", "#b97576", "nude rosado"],
     ["110", "Magenta Pink", "#ff4a5b", "coral"],
     ["111", "Brick Red", "#904543", "marrom avermelhado"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-sfc", "estimada", [
+    ["03", "Golden Coral", "#ce897a", "nude"],
+    ["04", "Intense Hazelnut", "#b2655f", "marrom rosado"],
+    ["05", "Deep Pink", "#ce6986", "malva rosa"],
+    ["06", "Rosy Pink", "#e0455a", "vermelho rosado"],
+    ["07", "Cherry Red", "#c51a2c", "vermelho"],
+    ["09", "Dark Cinnamon", "#9c4a51", "vinho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
