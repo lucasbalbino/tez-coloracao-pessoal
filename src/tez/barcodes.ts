@@ -496,6 +496,12 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-fal-04": [{ code: "8059385047492", source: "marca" }], // Heartbreaker Red
   "kiko-fal-05": [{ code: "8059385047508", source: "marca" }], // Burgundy Babe
   "kiko-fal-06": [{ code: "8059385047515", source: "marca" }], // Blackberry Velvet
+  "kiko-jcl-01": [{ code: "8059385048369", source: "marca" }], // Rebel Mauve
+  "kiko-jcl-02": [{ code: "8059385048376", source: "marca" }], // Desert Tribe
+  "kiko-jcl-03": [{ code: "8059385048383", source: "marca" }], // No Rulez
+  "kiko-jcl-04": [{ code: "8059385048390", source: "marca" }], // Heat Game
+  "kiko-jcl-05": [{ code: "8059385049502", source: "marca" }], // Be Fierce
+  "kiko-jcl-06": [{ code: "8059385049519", source: "marca" }], // Stay Wild
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli

@@ -273,6 +273,12 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial automático, de ponta fina.",
   },
+  "kiko-jcl": {
+    brand: "Kiko Milano",
+    name: "Just Cavalli Wild-Kisser Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial automático, criado com a Just Cavalli.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -854,6 +860,15 @@ export const PRODUCTS: Product[] = [
     ["04", "Heartbreaker Red", "#de1833", "vermelho"],
     ["05", "Burgundy Babe", "#7b274b", "ameixa escuro"],
     ["06", "Blackberry Velvet", "#602d32", "vinho escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-jcl", "estimada", [
+    ["01", "Rebel Mauve", "#df9596", "rosa nude"],
+    ["02", "Desert Tribe", "#d6858c", "rosa nude"],
+    ["03", "No Rulez", "#de595f", "rosa queimado"],
+    ["04", "Heat Game", "#fe5750", "coral"],
+    ["05", "Be Fierce", "#eb304d", "vermelho rosado"],
+    ["06", "Stay Wild", "#933253", "vinho"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
