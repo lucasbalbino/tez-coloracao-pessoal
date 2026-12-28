@@ -1,0 +1,112 @@
+// Tez - os códigos de barras do catálogo e a procura por eles.
+//
+// Não use os códigos de server.ts: são de um catálogo de exemplo.
+import { PRODUCT_BY_ID, type Product } from "./catalog";
+
+/**
+ * De onde veio o código. Não aparece no site.
+ * "embalagem": lido na embalagem. "gs1": confirmado no Verified by GS1.
+ * "marca": lido na loja oficial. "varejo": publicado por revendedor, provavelmente
+ * de lotes mais antigos. "deduzido": calculado pela regra da marca; CONFIRMAR.
+ */
+export interface Ean { code: string; source: "embalagem" | "gs1" | "marca" | "varejo" | "deduzido" }
+
+/** Um tom pode ter mais de um código. Sempre com 13 dígitos. */
+export const EANS: Record<string, Ean[]> = {
+  "kiko-lmv-01": [{ code: "8059385002231", source: "marca" }, { code: "8025272978736", source: "varejo" }], // Caffelatte
+  "kiko-lmv-02": [{ code: "8059385002248", source: "marca" }], // Cappuccino
+  "kiko-lmv-03": [{ code: "8059385002255", source: "marca" }, { code: "8025272978750", source: "varejo" }], // Mocha
+  "kiko-lmv-04": [{ code: "8059385002262", source: "marca" }, { code: "8025272979269", source: "varejo" }], // Milk Chocolate
+  "kiko-lmv-05": [{ code: "8059385002279", source: "marca" }, { code: "8025272979276", source: "varejo" }], // Natural Mauve
+  "kiko-lmv-06": [{ code: "8059385003047", source: "marca" }, { code: "8025272979283", source: "varejo" }], // Nude Rose
+  "kiko-lmv-07": [{ code: "8059385003054", source: "marca" }, { code: "8025272979290", source: "varejo" }], // Warm Mauve
+  "kiko-lmv-08": [{ code: "8059385003061", source: "marca" }, { code: "8025272979306", source: "varejo" }], // Universal Mauve
+  "kiko-lmv-09": [{ code: "8059385003078", source: "marca" }, { code: "8025272979313", source: "varejo" }], // Warm Rose
+  "kiko-lmv-10": [{ code: "8059385003085", source: "marca" }], // Magnetic Coral
+  "kiko-lmv-11": [{ code: "8059385003092", source: "marca" }], // Classic Red
+  "kiko-lmv-12": [{ code: "8059385003306", source: "marca" }], // Crimson Red
+  "kiko-lmv-13": [{ code: "8059385003313", source: "marca" }], // Cherry Red
+  "kiko-lmv-14": [{ code: "8059385003320", source: "marca" }, { code: "8025272979368", source: "varejo" }], // Magenta
+  "kiko-lmv-15": [{ code: "8059385003337", source: "marca" }], // Vivid Plum
+  "kiko-lmv-16": [{ code: "8059385003344", source: "marca" }], // Deep Amaranth
+  "kiko-sf-409": [{ code: "8059385026251", source: "marca" }], // Peach
+  "kiko-sf-411": [{ code: "8059385026275", source: "marca" }, { code: "8025272631488", source: "varejo" }], // Coral
+  "kiko-sf-412": [{ code: "8059385026282", source: "marca" }], // Strawberry Pink
+  "kiko-sf-413": [{ code: "8059385026299", source: "marca" }], // Red Papaya
+  "kiko-sf-414": [{ code: "8059385026305", source: "marca" }, { code: "8025272631518", source: "varejo" }], // Poppy Red
+  "kiko-sf-421": [{ code: "8059385026350", source: "marca" }], // Fuchsia
+  "kiko-sf-422": [{ code: "8059385026367", source: "marca" }], // Crimson Red
+  "kiko-sf-423": [{ code: "8059385026374", source: "marca" }], // Magenta
+  "kiko-sf-427": [{ code: "8059385026398", source: "marca" }], // Lively Pink
+  "kiko-sf-461": [{ code: "8059385026527", source: "marca" }], // Burnt Red
+  "kiko-vp-301": [{ code: "8059385013800", source: "marca" }], // Beige
+  "kiko-vp-302": [{ code: "8059385034188", source: "marca" }], // Beige Rose
+  "kiko-vp-303": [{ code: "8059385034195", source: "marca" }], // Rose
+  "kiko-vp-306": [{ code: "8059385013831", source: "marca" }, { code: "8025272647953", source: "varejo" }], // Fuchsia
+  "kiko-vp-307": [{ code: "8059385013848", source: "marca" }], // Cyclamen Pink
+  "kiko-vp-309": [{ code: "8059385034225", source: "marca" }], // Tulip Red
+  "kiko-vp-311": [{ code: "8059385034232", source: "marca" }, { code: "8025272630245", source: "varejo" }], // Poppy Red
+  "kiko-vp-312": [{ code: "8059385034249", source: "marca" }, { code: "8025272648004", source: "varejo" }], // Cherry
+  "kiko-vp-314": [{ code: "8059385013893", source: "marca" }, { code: "8025272648011", source: "varejo" }], // Plum
+  "kiko-vp-315": [{ code: "8059385034263", source: "marca" }], // Mauve
+  "kiko-vp-316": [{ code: "8059385034270", source: "marca" }, { code: "8025272630283", source: "varejo" }], // Vintage Rose
+  "kiko-vp-317": [{ code: "8059385034287", source: "marca" }, { code: "8025272648042", source: "varejo" }, { code: "8025272630290", source: "varejo" }], // Wine
+  "kiko-vp-319": [{ code: "8059385034294", source: "marca" }, { code: "8025272648066", source: "varejo" }], // Chocolate
+  "kiko-vp-326": [{ code: "8059385034331", source: "marca" }, { code: "8025272648134", source: "varejo" }, { code: "8025272629836", source: "varejo" }], // Natural Rose
+  "kiko-vp-327": [{ code: "8059385034348", source: "deduzido" }], // Warm Nude
+  "kiko-vp-328": [{ code: "8059385034355", source: "marca" }], // Rosy Brown
+  "kiko-vp-329": [{ code: "8059385034362", source: "marca" }], // Persian Red
+  "kiko-vp-330": [{ code: "8059385034379", source: "marca" }], // Coral
+  "kiko-vp-331": [{ code: "8059385034386", source: "marca" }], // Blackberry
+  "kiko-vp-332": [{ code: "8059385034393", source: "marca" }], // Taupe Brown
+  "kiko-vp-341": [{ code: "8059385034409", source: "marca" }], // Orange Ochre
+  "kiko-vp-342": [{ code: "8059385034416", source: "marca" }], // Gingerbread
+  "kiko-vp-344": [{ code: "8059385034423", source: "marca" }], // Intense Mauve
+  "kiko-vp-345": [{ code: "8059385034430", source: "marca" }], // Lacquer Red
+  "kiko-vp-346": [{ code: "8059385034447", source: "marca" }], // Intense Red
+  "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
+  "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
+  "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
+  "qdb-im-q56862": [{ code: "7891033568628", source: "marca" }], // Carameli
+  "qdb-im-q56865": [{ code: "7891033568659", source: "deduzido" }], // Amendoli
+  "qdb-im-q56944": [{ code: "7891033569441", source: "marca" }], // Damascoli
+  "qdb-im-q56860": [{ code: "7891033568604", source: "deduzido" }], // Terracotali
+  "qdb-im-q56947": [{ code: "7891033569472", source: "deduzido" }], // Cafeli
+  "qdb-im-q56962": [{ code: "7891033569625", source: "marca" }], // Vermeli
+  "qdb-im-q56943": [{ code: "7891033569434", source: "deduzido" }], // Vermelholi
+  "qdb-im-q56850": [{ code: "7891033568505", source: "marca" }], // Vinheli
+  "qdb-im-q56945": [{ code: "7891033569458", source: "deduzido" }], // Avelali
+  "qdb-im-q56855": [{ code: "7891033568550", source: "deduzido" }], // Bordoli
+  "qdb-im-q57616": [{ code: "7891033576166", source: "marca" }], // Azaleiali
+  "qdb-im-q56859": [{ code: "7891033568598", source: "deduzido" }], // Lilali
+  "qdb-im-q56854": [{ code: "7891033568543", source: "marca" }], // Uvali
+  "qdb-im-q56941": [{ code: "7891033569410", source: "deduzido" }], // Malvali
+  "qdb-im-q56948": [{ code: "7891033569489", source: "deduzido" }], // Jabuticali
+};
+
+/** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
+const validCheckDigit = (ean13: string) =>
+  [...ean13].reduce((sum, d, i) => sum + Number(d) * (i % 2 ? 3 : 1), 0) % 10 === 0;
+
+/**
+ * O código com 13 dígitos, ou null se não for um código válido. Aceita espaços e
+ * hifens. Os de 8 e 12 ganham zeros à esquerda; o de 14 só vale se começar com
+ * zero, porque os outros são de caixa fechada, não do produto.
+ */
+export function toEan13(input: string): string | null {
+  if (!/^[\d\s-]+$/.test(input)) return null;
+  const digits = input.replace(/\D/g, "");
+  if (![8, 12, 13, 14].includes(digits.length)) return null;
+  if (digits.length === 14 && digits[0] !== "0") return null;
+  const code = digits.length === 14 ? digits.slice(1) : digits.padStart(13, "0");
+  return validCheckDigit(code) ? code : null;
+}
+
+const ID_BY_EAN = new Map(Object.entries(EANS).flatMap(([id, list]) => list.map((e) => [e.code, id] as const)));
+
+/** O produto de um código de barras, ou null se o código for inválido ou desconhecido. */
+export function findByEan(input: string): Product | null {
+  const code = toEan13(input);
+  const id = code && ID_BY_EAN.get(code);
+  return id ? PRODUCT_BY_ID[id] : null;
+}

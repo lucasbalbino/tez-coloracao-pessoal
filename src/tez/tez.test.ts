@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
+import { EANS, findByEan, toEan13 } from "./barcodes";
 import { BRAND_INFO, PRODUCTS, PRODUCT_BY_ID } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
@@ -323,4 +324,45 @@ test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparec
   assert.ok(list.every((b) => all.includes(b)));
   assert.deepEqual(brandPicks(""), list);
   for (const b of all) assert.deepEqual(brandPicks(b, 1), [b]);
+});
+
+test("todo tom tem código de barras, válido e só dele", () => {
+  assert.deepEqual(Object.keys(EANS).sort(), PRODUCTS.map((p) => p.id).sort());
+  const codes = Object.values(EANS).flat().map((e) => e.code);
+  for (const c of codes) {
+    assert.match(c, /^\d{13}$/, c);
+    // Conta feita à parte da de barcodes.ts: o último dígito completa a dezena.
+    let sum = 0;
+    for (let i = 0; i < 12; i++) sum += Number(c[i]) * (i % 2 === 0 ? 1 : 3);
+    assert.equal(Number(c[12]), (10 - (sum % 10)) % 10, c);
+  }
+  assert.equal(new Set(codes).size, codes.length);
+});
+
+test("o código de barras acha o produto, de qualquer origem e formato", () => {
+  for (const [source, code, id] of [
+    ["marca", "8059385002231", "kiko-lmv-01"],
+    ["varejo", "8025272978736", "kiko-lmv-01"],
+    ["deduzido", "8059385034348", "kiko-vp-327"],
+  ]) {
+    assert.equal(EANS[id].find((e) => e.code === code)?.source, source, code);
+    assert.equal(findByEan(code)?.id, id, code);
+  }
+  for (const [id, list] of Object.entries(EANS)) for (const e of list) assert.equal(findByEan(e.code)?.id, id, e.code);
+  for (const typed of [" 8 059385 002231 ", "8-059385-002231", "08059385002231"]) assert.equal(findByEan(typed)?.id, "kiko-lmv-01", typed);
+  // 8 e 12 dígitos ganham zeros à esquerda.
+  assert.equal(toEan13("96385074"), "0000096385074");
+  assert.equal(toEan13("036000291452"), "0036000291452");
+  // Dígito errado, caixa fechada, tamanho errado, letras e válido fora do catálogo.
+  for (const bad of ["8059385002232", "18059385002238", "805938500223", "", " - ", "EAN 8059385002231", "4006381333931"])
+    assert.equal(findByEan(bad), null, bad);
+});
+
+test("a busca aceita o código de barras e não sugere nada quando não o conhece", () => {
+  assert.deepEqual(searchProducts("8 025272 978736").map((p) => p.id), ["kiko-lmv-01"]);
+  for (const code of ["4006381333931", "8059385002232"]) {
+    assert.deepEqual(searchProducts(code), [], code);
+    assert.deepEqual(didYouMean(code), [], code);
+  }
+  assert.deepEqual(searchProducts("327").map((p) => p.id), ["kiko-vp-327"]);
 });
