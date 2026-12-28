@@ -1,4 +1,5 @@
 // Tez - busca no catálogo e produtos próximos.
+import { findByEan } from "./barcodes";
 import { BRAND_INFO, PRODUCTS, type Product } from "./catalog";
 import { distance, labOf } from "./color";
 import { GREAT, scoreOf, USABLE } from "./logic";
@@ -7,8 +8,13 @@ import { GREAT, scoreOf, USABLE } from "./logic";
 export const normalize = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
-/** Produtos que contêm todos os termos digitados, em qualquer ordem. */
+/**
+ * O produto do código de barras digitado ou, se não for um código do catálogo, os
+ * produtos que contêm todos os termos, em qualquer ordem.
+ */
 export function searchProducts(query: string): Product[] {
+  const scanned = findByEan(query);
+  if (scanned) return [scanned];
   const terms = normalize(query).split(/[^a-z0-9]+/).filter(Boolean);
   if (!terms.length) return [];
   return PRODUCTS.filter((p) => {
