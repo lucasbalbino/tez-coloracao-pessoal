@@ -432,6 +432,12 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "kiko-fah": {
+    brand: "Kiko Milano",
+    name: "Flirt Alert Heartstopper Shiny Lipstick",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de acabamento brilhante.",
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -1146,6 +1152,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
   ...shades("kiko-dss", "estimada", [
     ["01", "Ethereal Nude", "#c37657", "nude terracota"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-fah", "estimada", [
+    ["05", "Burgundy Babe", "#6b3042", "ameixa escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.
