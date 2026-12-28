@@ -58,6 +58,12 @@ export const UNRATED: Unrated[] = [
     ["323", "323 Imperial Blu", "azul imperial"],
     ["325", "325 Black", "preto"],
   ]),
+  ...tones("kiko-3dh", "transparente", [
+    ["01", "01 Clear"],
+    ["41", "41 Rosy Glares"],
+    ["47", "47 White Unicorn"],
+  ]),
+  ...tones("kiko-3dh", "fantasia", [["51", "51 Frozen Light Blue"]]),
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),

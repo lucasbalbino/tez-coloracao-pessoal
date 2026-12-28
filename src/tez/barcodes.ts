@@ -94,6 +94,47 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-vp-344": [{ code: "8059385034423", source: "marca" }], // Intense Mauve
   "kiko-vp-345": [{ code: "8059385034430", source: "marca" }], // Lacquer Red
   "kiko-vp-346": [{ code: "8059385034447", source: "marca" }], // Intense Red
+  "kiko-3dh-01": [{ code: "8025272603874", source: "marca" }], // Clear
+  "kiko-3dh-02": [{ code: "8059385035376", source: "marca" }], // Natural Beige
+  "kiko-3dh-03": [{ code: "8059385035383", source: "marca" }], // Pearly Apricot
+  "kiko-3dh-04": [{ code: "8025272603904", source: "marca" }], // Pearly Peach Rose
+  "kiko-3dh-05": [{ code: "8059385035406", source: "marca" }], // Pearly Pink
+  "kiko-3dh-06": [{ code: "8025272603928", source: "marca" }], // Candy Rose
+  "kiko-3dh-07": [{ code: "8059385035420", source: "marca" }], // Pink Magnolia
+  "kiko-3dh-08": [{ code: "8025272603942", source: "marca" }], // Natural Rosewood
+  "kiko-3dh-09": [{ code: "8025272603959", source: "marca" }], // Soft Coral
+  "kiko-3dh-10": [{ code: "8059385035451", source: "marca" }], // Sparkling Strawberry
+  "kiko-3dh-11": [{ code: "8059385035468", source: "marca" }], // Golden Red
+  "kiko-3dh-12": [{ code: "8059385035475", source: "marca" }], // Pearly Amaryllis Red
+  "kiko-3dh-13": [{ code: "8059385035482", source: "marca" }], // Fire Red
+  "kiko-3dh-15": [{ code: "8059385035499", source: "marca" }], // Cherry Red
+  "kiko-3dh-16": [{ code: "8059385035505", source: "marca" }], // Iridescent Ruby
+  "kiko-3dh-17": [{ code: "8059385035512", source: "marca" }], // Pearly Mauve
+  "kiko-3dh-18": [{ code: "8059385035529", source: "marca" }], // Golden Sparkle
+  "kiko-3dh-19": [{ code: "8059385035536", source: "marca" }], // Cream Cashmere
+  "kiko-3dh-20": [{ code: "8059385035543", source: "marca" }], // Chestnut
+  "kiko-3dh-21": [{ code: "8059385035550", source: "marca" }], // Brun Rose
+  "kiko-3dh-22": [{ code: "8059385035567", source: "marca" }], // Sparkling Red Garnet
+  "kiko-3dh-23": [{ code: "8059385035574", source: "marca" }], // Magenta
+  "kiko-3dh-26": [{ code: "8059385035581", source: "marca" }], // Sparkling Hibiscus Pink
+  "kiko-3dh-27": [{ code: "8025272604130", source: "marca" }], // Pearly Lavender
+  "kiko-3dh-30": [{ code: "8059385035604", source: "marca" }], // Deep Purple
+  "kiko-3dh-31": [{ code: "8059385035611", source: "marca" }], // Pearly Shell
+  "kiko-3dh-32": [{ code: "8059385035628", source: "marca" }], // Pearly Natural Rose
+  "kiko-3dh-33": [{ code: "8059385035635", source: "marca" }], // Pearly Watermelon
+  "kiko-3dh-34": [{ code: "8059385035642", source: "marca" }], // Pearly Blood Orange
+  "kiko-3dh-35": [{ code: "8059385035659", source: "marca" }], // Pearly Warm Mauve
+  "kiko-3dh-41": [{ code: "8059385005003", source: "marca" }], // Rosy Glares
+  "kiko-3dh-42": [{ code: "8059385005010", source: "marca" }], // Charming Copper
+  "kiko-3dh-43": [{ code: "8059385005027", source: "marca" }], // Timeless Rose
+  "kiko-3dh-44": [{ code: "8059385005034", source: "marca" }], // Disruptive Brown
+  "kiko-3dh-45": [{ code: "8059385005041", source: "marca" }], // Enchanting Rosewood
+  "kiko-3dh-46": [{ code: "8059385005058", source: "marca" }], // Marvellous Mauve
+  "kiko-3dh-47": [{ code: "8059385021706", source: "marca" }], // White Unicorn
+  "kiko-3dh-48": [{ code: "8059385021713", source: "marca" }], // Pink Metaverse
+  "kiko-3dh-49": [{ code: "8059385021720", source: "marca" }], // Rose In The House
+  "kiko-3dh-50": [{ code: "8059385021737", source: "marca" }], // Sparkling Mauve
+  "kiko-3dh-51": [{ code: "8059385021744", source: "marca" }], // Frozen Light Blue
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
