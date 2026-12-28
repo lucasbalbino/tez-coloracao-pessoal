@@ -213,6 +213,13 @@ export const LINES = {
     desc: "Bálsamo em bastão com cor.",
     sheer: true,
   },
+  "kiko-kho": {
+    brand: "Kiko Milano",
+    name: "Kind by Kiko Hydra Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho luminoso e cor sutil.",
+    sheer: true,
+  },
   "qdb-im": {
     brand: "Quem Disse, Berenice?",
     name: "Instamatte",
@@ -763,6 +770,12 @@ export const PRODUCTS: Product[] = [
     ["04", "Tutti Frutti", "#ff8a9d", "rosa claro"],
     ["06", "Blackberry", "#862738", "vinho"],
     ["08", "Almond", "#683834", "marrom escuro"],
+  ]),
+  // Cores lidas em us.kikocosmetics.com e www.kikocosmetics.com/en-bg em 28/12/2026.
+  ...shades("kiko-kho", "estimada", [
+    ["02", "Kind Kisses", "#f7d0df", "rosa claro"],
+    ["03", "Tender Rosewood", "#b2473a", "vermelho queimado"],
+    ["04", "Mauve-r Nature", "#9f585f", "malva escuro"],
   ]),
   // Cores lidas em quemdisseberenice.com.br em 26/12/2026, na foto da textura.
   // Falta o Rosadoli (unrated.ts): a página dele mostra as fotos do Lilali.

@@ -471,6 +471,10 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-cb-04": [{ code: "8059385049465", source: "marca" }], // Tutti Frutti
   "kiko-cb-06": [{ code: "8059385049472", source: "marca" }], // Blackberry
   "kiko-cb-08": [{ code: "8059385049489", source: "marca" }], // Almond
+  "kiko-kho-01": [{ code: "8059385030807", source: "marca" }], // Pure Allure
+  "kiko-kho-02": [{ code: "8059385030814", source: "marca" }], // Kind Kisses
+  "kiko-kho-03": [{ code: "8059385030821", source: "marca" }], // Tender Rosewood
+  "kiko-kho-04": [{ code: "8059385030838", source: "marca" }], // Mauve-r Nature
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
