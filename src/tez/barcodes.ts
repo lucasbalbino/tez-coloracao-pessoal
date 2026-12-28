@@ -198,6 +198,36 @@ export const EANS: Record<string, Ean[]> = {
   "kiko-ckl-28": [{ code: "8059385061542", source: "marca" }], // Rave Reviews
   "kiko-ckl-29": [{ code: "8059385061559", source: "marca" }], // She's Savage
   "kiko-ckl-30": [{ code: "8059385061566", source: "marca" }], // Silent Drop
+  "kiko-ckq-01": [{ code: "8059385059846", source: "marca" }], // Warm-Up Set
+  "kiko-ckq-02": [{ code: "8059385059853", source: "marca" }], // Won't Ghost You
+  "kiko-ckq-03": [{ code: "8059385059860", source: "marca" }], // In Her Prime
+  "kiko-ckq-04": [{ code: "8059385059877", source: "marca" }], // Sweet Diss
+  "kiko-ckq-05": [{ code: "8059385059884", source: "marca" }], // Spill The Tea
+  "kiko-ckq-06": [{ code: "8059385059891", source: "marca" }], // Can't Miss
+  "kiko-ckq-07": [{ code: "8059385060002", source: "marca" }], // Giga Bite
+  "kiko-ckq-08": [{ code: "8059385060019", source: "marca" }], // Night Nectar
+  "kiko-ckq-09": [{ code: "8059385060026", source: "marca" }], // Chill Talk
+  "kiko-ckq-10": [{ code: "8059385060033", source: "marca" }], // Juicy Drop
+  "kiko-ckq-11": [{ code: "8059385060040", source: "marca" }], // In My Zone
+  "kiko-ckq-12": [{ code: "8059385060057", source: "marca" }], // Happy Hour Kiss
+  "kiko-ckq-13": [{ code: "8059385060415", source: "marca" }], // Club Royalty
+  "kiko-ckq-14": [{ code: "8059385060422", source: "marca" }], // Love Bomb
+  "kiko-ckq-15": [{ code: "8059385060439", source: "marca" }], // Scene Stealer
+  "kiko-ckq-16": [{ code: "8059385060446", source: "marca" }], // For The Plot
+  "kiko-ckq-17": [{ code: "8059385060453", source: "marca" }], // Extra Vibes
+  "kiko-ckq-18": [{ code: "8059385060460", source: "marca" }], // Club Coded
+  "kiko-ckq-19": [{ code: "8059385060477", source: "marca" }], // Club Kid
+  "kiko-ckq-20": [{ code: "8059385060484", source: "marca" }], // Ate O'Clock
+  "kiko-ckq-21": [{ code: "8059385060491", source: "marca" }], // Opps Out
+  "kiko-ckq-22": [{ code: "8059385060507", source: "marca" }], // It's Giving
+  "kiko-ckq-23": [{ code: "8059385060514", source: "marca" }], // Lowkey Icon
+  "kiko-ckq-24": [{ code: "8059385060521", source: "marca" }], // Smoked Drip
+  "kiko-ckq-25": [{ code: "8059385060538", source: "marca" }], // No Cap
+  "kiko-ckq-26": [{ code: "8059385060545", source: "marca" }], // Mystic Aura
+  "kiko-ckq-27": [{ code: "8059385060552", source: "marca" }], // Club Ink
+  "kiko-ckq-28": [{ code: "8059385060569", source: "marca" }], // Rave Reviews
+  "kiko-ckq-29": [{ code: "8059385060576", source: "marca" }], // She's Savage
+  "kiko-ckq-30": [{ code: "8059385060583", source: "marca" }], // Silent Drop
   "qdb-im-q56852": [{ code: "7891033568529", source: "marca" }], // Cacauli
   "qdb-im-q56844": [{ code: "7891033568444", source: "marca" }], // Rosetali
   "qdb-im-q56858": [{ code: "7891033568581", source: "marca" }], // Begeli
