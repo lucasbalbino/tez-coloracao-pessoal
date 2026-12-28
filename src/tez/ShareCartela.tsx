@@ -117,7 +117,10 @@ function ShareDialog({ season, name, photo, T, onClose }: Props & { onClose: () 
           onPointerUp={(e) => {
             const dx = e.clientX - (drag.current ?? e.clientX);
             drag.current = null;
-            if (Math.abs(dx) > 40) pick(at + (dx < 0 ? 1 : -1));
+            if (Math.abs(dx) > 40) return pick(at + (dx < 0 ? 1 : -1));
+            // Sem arrastar, é um toque: na imagem do lado, ela passa a ser a escolhida.
+            const slide = (e.target as Element).closest(".tez-share-slide");
+            if (slide && Math.abs(dx) < 10) pick([...slide.parentElement!.children].indexOf(slide));
           }}
           onPointerCancel={() => { drag.current = null; }}
         >
