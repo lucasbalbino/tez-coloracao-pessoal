@@ -848,6 +848,8 @@ export const EANS: Record<string, Ean[]> = {
   "bt-cot-bcot02b": [{ code: "7908985910440", source: "marca" }], // Harmony
   "bt-cot-bcot03b": [{ code: "7908985910457", source: "marca" }], // Bold
   "bt-cot-bcot04b": [{ code: "7908985910464", source: "marca" }], // Iconic
+  "bt-cgs-bclg01b": [{ code: "7908985910419", source: "marca" }], // Brown Fizz
+  "bt-cgs-bclg02b": [{ code: "7908985910426", source: "marca" }], // Black Bubbles
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

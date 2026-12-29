@@ -843,6 +843,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-cgs": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Gloss Sérum",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura fina e cor translúcida, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1958,6 +1966,10 @@ export const PRODUCTS: Product[] = [
     ["bcot02b", "Harmony", "#4a362f", "marrom escuro"],
     ["bcot03b", "Bold", "#c71837", "vermelho cereja"],
     ["bcot04b", "Iconic", "#c82528", "vermelho"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-cgs", "estimada", [
+    ["bclg01b", "Brown Fizz", "#733e2c", "marrom"],
   ]),
 ];
 
