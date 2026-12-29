@@ -794,4 +794,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-ms-q86975": qdb("Q86975/9494c05d-9145-43c5-ad40-647d2b80ccac-bot-86975-meninas-superpoderosas-lip-oil-lindinha-06.jpg"),
   "qdb-ms-q86977": qdb("Q86977/768fc175-74dd-4806-8034-3717160af2f1-bot-86977-meninas-superpoderosas-lip-oil-docinho-06.jpg"),
   "qdb-ms-q59838": qdb("Q59838/48189493-916c-4556-a594-a52095d214b9-bot-59838-meninas-superpoderosas-hidratante-labial-04.jpg"),
+  "qdb-pd-q52814": qdb("Q52814/e1f98ac8-4255-4012-834d-72e5b2349723-qdb-poddelas-duo-labial-52814-batom-gloss-frontal-3.jpg"),
+  "qdb-pd-q52811": qdb("Q52811/c7ff431d-59ca-4df2-a30c-17b978378a40-qdb-poddelas-balm-tint-52811-frontal-color-1.jpg"),
 };

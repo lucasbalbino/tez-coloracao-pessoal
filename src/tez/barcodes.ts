@@ -791,6 +791,8 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-ms-q86975": [{ code: "7891033869756", source: "marca" }], // Lip Oil Podemos Ser Duronas
   "qdb-ms-q86977": [{ code: "7891033869770", source: "marca" }], // Lip Oil É o Meu Jeito
   "qdb-ms-q59838": [{ code: "7891033598380", source: "marca" }], // Hidratante Uma Heroína o Tempo Todo
+  "qdb-pd-q52814": [{ code: "7891033528141", source: "marca" }], // Vermelho Se Inscreve
+  "qdb-pd-q52811": [{ code: "7891033528110", source: "marca" }], // Vermelho ao Vivo
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

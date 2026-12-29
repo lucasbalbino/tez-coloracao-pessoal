@@ -769,6 +769,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-pd": {
+    brand: "Quem Disse, Berenice?",
+    name: "PodDelas",
+    category: "LÁBIOS · COR E BRILHO",
+    desc: "Batom líquido com gloss e tint em gel da coleção PodDelas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1806,6 +1814,12 @@ export const PRODUCTS: Product[] = [
   ...shades("qdb-ms", "estimada", [
     ["q88723", "Balm Toda Docinho", "#7b1d1d", "vermelho escuro"],
     ["q88721", "Balm Toda Lindinha", "#d2475b", "vermelho rosado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // O gloss do Vermelho Se Inscreve é transparente: a nota vale só para o batom.
+  ...shades("qdb-pd", "estimada", [
+    ["q52814", "Vermelho Se Inscreve", "#941917", "vermelho escuro"],
+    ["q52811", "Vermelho ao Vivo", "#c62e26", "vermelho"],
   ]),
 ];
 
