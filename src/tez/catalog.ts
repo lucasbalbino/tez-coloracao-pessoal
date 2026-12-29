@@ -44,6 +44,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
   "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
+  Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
   "Boca Rosa": "Marca brasileira de maquiagem criada por Bianca Andrade.",
 };
 
@@ -1226,6 +1227,37 @@ export const LINES = {
     desc: "Balm com cor para lábios e bochechas, em pote com tampa colecionável.",
     bareNames: true,
     sheer: true,
+  },
+  "mny-mi": {
+    brand: "Maybelline",
+    name: "Super Stay Matte Ink",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta pigmentação e acabamento matte.",
+  },
+  "mny-vi": {
+    brand: "Maybelline",
+    name: "Super Stay Vinyl Ink",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido de alta pigmentação e acabamento vinílico, com brilho espelhado.",
+  },
+  "mny-vs": {
+    brand: "Maybelline",
+    name: "Super Stay Vinyl Sauce",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido de acabamento vinílico, em seis tons inspirados em molhos.",
+  },
+  "mny-lg": {
+    brand: "Maybelline",
+    name: "Lifter Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com ácido hialurônico, de brilho intenso e cor translúcida.",
+    sheer: true,
+  },
+  "mny-mc": {
+    brand: "Maybelline",
+    name: "Super Stay Matte Ink Music Collection",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte da Super Stay Matte Ink em embalagem especial.",
   },
   "br-hl": {
     brand: "Boca Rosa",
@@ -2808,6 +2840,112 @@ export const PRODUCTS: Product[] = [
     ["285649", "Donut Delícia Nude Rosado", "#cf7b8a", "malva rosa"],
     ["285648", "Amarena Amore Vinho", "#bc3c63", "rosa pink"],
     ["285650", "Cookie Creme Marrom", "#c7868c", "nude rosado"],
+  ]),
+  // Cores lidas em maybelline.com.br e, para os tons que saíram de lá, nos sites da marca nos EUA,
+  // Canadá, Espanha e Reino Unido, em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: a textura nova do site dos EUA é bem mais saturada que a amostra usada aqui em
+  // Loyalist, Dreamer, Poet, Lover, Founder, Ground-Breaker, Dancer e Self-Starter. Fighter vem só
+  // do site da Espanha.
+  ...shades("mny-mi", "estimada", [
+    ["05", "Loyalist", "#bf9488", "nude"],
+    ["10", "Dreamer", "#c1818b", "malva rosado"],
+    ["15", "Lover", "#a65c6b", "malva rosado"],
+    ["20", "Pioneer", "#9e2530", "vermelho escuro"],
+    ["25", "Heroine", "#df3c35", "vermelho alaranjado"],
+    ["30", "Romantic", "#de4374", "pink"],
+    ["35", "Creator", "#ab4f97", "roxo"],
+    ["40", "Believer", "#71324e", "ameixa escuro"],
+    ["50", "Voyager", "#823939", "marrom avermelhado"],
+    ["60", "Poet", "#bc837c", "nude rosado"],
+    ["65", "Seductress", "#af7369", "marrom rosado"],
+    ["70", "Amazonian", "#a45649", "nude terracota"],
+    ["75", "Fighter", "#a35b45", "nude terracota"],
+    ["80", "Ruler", "#a23646", "vermelho rosado"],
+    ["95", "Visionary", "#936b74", "malva escuro"],
+    ["112", "Composer", "#622622", "marrom avermelhado"],
+    ["115", "Founder", "#7a2739", "vinho"],
+    ["117", "Ground-Breaker", "#882e24", "vermelho queimado"],
+    ["118", "Dancer", "#ac3122", "vermelho alaranjado"],
+    ["120", "Artist", "#97264f", "ameixa"],
+    ["125", "Inspirer", "#bb5b76", "malva rosa"],
+    ["130", "Self-Starter", "#b96365", "rosa queimado"],
+    ["135", "Globetrotter", "#aa4734", "laranja queimado"],
+    ["150", "Pathfinder", "#a53961", "ameixa"],
+    ["155", "Savant", "#92435c", "malva escuro"],
+    ["160", "Mover", "#714244", "marrom rosado"],
+    ["175", "Ringleader", "#a05a63", "malva escuro"],
+    ["180", "Revolutionary", "#ac6f80", "malva rosado"],
+    ["260", "Hazelnut Hypnotizer", "#be695c", "nude terracota"],
+    ["265", "Caramel Collector", "#c6603e", "caramelo"],
+    ["270", "Cocoa Connoisseur", "#903c27", "marrom"],
+    ["275", "Mocha Inventor", "#5c1f1d", "marrom escuro"],
+    ["280", "Espresso Enthusiast", "#2c1000", "marrom escuro"],
+    ["320", "Individualist", "#d61106", "vermelho"],
+    ["325", "Shot Caller", "#ca072a", "vermelho cereja"],
+    ["330", "Innovator", "#c41e14", "vermelho alaranjado"],
+    ["335", "Hustler", "#a72f2e", "vermelho queimado"],
+    ["340", "Exhilarator", "#9f040e", "vermelho"],
+    ["500", "Insider", "#a74d32", "nude terracota"],
+    ["505", "Entertainer", "#9b3c24", "laranja queimado"],
+    ["510", "Charmer", "#8b2e27", "vermelho queimado"],
+    ["515", "Renegade", "#722716", "marrom avermelhado"],
+    ["520", "Champion", "#652d14", "marrom"],
+  ]),
+  // Cores lidas em maybelline.com.br (Keen, em maybelline.es) em 28/12/2026: foto da textura do
+  // produto.
+  // CONFERIR: o brilho pode alterar a leitura. O site declara cores erradas para os nudes, por isso
+  // valeu a textura.
+  ...shades("mny-vi", "estimada", [
+    ["10", "Lippy", "#970f21", "vermelho escuro"],
+    ["15", "Peachy", "#c55554", "rosa queimado"],
+    ["20", "Coy", "#c54a66", "malva rosado"],
+    ["25", "Red-Hot", "#e21111", "vermelho"],
+    ["30", "Unrivaled", "#880a2d", "vinho"],
+    ["35", "Cheeky", "#b05a59", "rosa queimado"],
+    ["40", "Witty", "#8f464c", "marrom rosado"],
+    ["45", "Capricious", "#cd003b", "vermelho rosado"],
+    ["50", "Wicked", "#bb0028", "vermelho cereja"],
+    ["55", "Royal", "#790617", "vermelho escuro"],
+    ["95", "Captivated", "#c47d77", "nude rosado"],
+    ["100", "Charmed", "#c86f6c", "rosa nude"],
+    ["105", "Golden", "#d3675a", "nude terracota"],
+    ["115", "Peppy", "#aa4e4f", "rosa queimado"],
+    ["120", "Punchy", "#985951", "marrom rosado"],
+    ["125", "Keen", "#bc463c", "vermelho queimado"],
+    ["130", "Extra", "#993c2d", "vermelho queimado"],
+    ["135", "Fearless", "#4c282c", "vinho escuro"],
+  ]),
+  // Cores lidas em maybelline.com.br em 28/12/2026: foto oficial com a textura dos seis tons lado a
+  // lado.
+  // CONFERIR: o brilho pode alterar a leitura. A cor declarada de Salsa (#ba1f25) é mais clara que a
+  // textura.
+  ...shades("mny-vs", "estimada", [
+    ["185", "Caramel", "#b44f32", "caramelo"],
+    ["190", "Sweet n Sour", "#8c281f", "vermelho queimado"],
+    ["195", "Barbecue", "#91001f", "vermelho escuro"],
+    ["200", "Salsa", "#a40008", "vermelho"],
+    ["205", "Sriracha", "#b4220e", "vermelho alaranjado"],
+    ["210", "Pomodoro", "#df0036", "vermelho rosado"],
+  ]),
+  // Cores lidas em maybelline.com.br (Amber e Topaz, em maybelline.co.uk) em 28/12/2026: amostra
+  // chapada oficial de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve. Moon e Topaz têm partículas de brilho.
+  ...shades("mny-lg", "estimada", [
+    ["003", "Moon", "#d17070", "rosa nude"],
+    ["004", "Silk", "#e98386", "rosa claro"],
+    ["005", "Petal", "#dd6f7f", "rosa pink"],
+    ["007", "Amber", "#ee9685", "rosa pêssego"],
+    ["008", "Stone", "#cb806c", "nude pêssego"],
+    ["009", "Topaz", "#a84b3e", "nude terracota"],
+  ]),
+  // Cores lidas em maybelline.com.br em 28/12/2026: amostra chapada oficial do mesmo tom na Super
+  // Stay Matte Ink.
+  // CONFERIR: a página da coleção declara cores bem mais escuras, que não batem com as próprias
+  // fotos.
+  ...shades("mny-mc", "estimada", [
+    ["70", "Amazonian", "#a45649", "nude terracota"],
+    ["115", "Founder", "#7a2739", "vinho"],
+    ["120", "Artist", "#97264f", "ameixa"],
   ]),
   // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial do gloss, na parte de cor cheia.
   // CONFERIR: as amostras do Castanho e do Rosê vêm de kits e são mais grossas. Confirme primeiro o

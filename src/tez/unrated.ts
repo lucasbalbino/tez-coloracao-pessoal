@@ -221,6 +221,19 @@ export const UNRATED: Unrated[] = [
     ["167178", "Melancia e Água de Coco"],
     ["193723", "Amora Vermelha e Jabuticaba"],
   ]),
+  // Nenhum site oficial da Maybelline consultado tem amostra confiável destes.
+  ...tones("mny-mi", "amostra", [
+    ["45", "45 Escapist"],
+    ["55", "55 Driver"],
+    ["85", "85 Protector"],
+    ["90", "90 Huntress"],
+    ["100", "100 Philosopher"],
+    ["105", "105 Explorer"],
+    ["110", "110 Originator"],
+  ]),
+  ...tones("mny-lg", "transparente", [
+    ["001", "001 Pearl"],
+  ]),
   ...tones("br-hl", "transparente", [
     ["3016br00001", "Natural Translúcido"],
   ]),

@@ -346,9 +346,11 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   // As lojas da Kiko não mostram o código da Stabilo: só esses cinco podem faltar.
   const stabilo = ["01", "02", "03", "04", "05"].map((n) => `kiko-stb-${n}`);
   // A loja da Natura também não mostra: só entram os que o varejo publica.
+  // Na Maybelline, faltam os que os sites da marca trocam entre si ou não mostram.
+  const maybelline = ["mny-mi-510", "mny-vs-195", "mny-vs-200", "mny-vs-205", "mny-vs-210", "mny-mc-115"];
   // O trio Hidra Choco, da Boca Rosa, só tem o código da caixa, que não diz qual é o tom.
   const choco = ["caramelo", "ao-leite", "quente"].map((c) => `br-hc-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...choco]);
+  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
@@ -410,7 +412,7 @@ test("a busca acha os sem nota, sempre depois dos que têm", () => {
   assert.equal(rest.length, 0);
   assert.ok(!isRated(green));
   assert.equal(didYouMean("saphire gren")[0], "Sapphire Green");
-  assert.deepEqual(searchProducts("325").map((p) => p.id), ["kiko-vp-325"]);
+  assert.deepEqual(searchProducts("325").map((p) => p.id), ["mny-mi-325", "kiko-vp-325"]);
   assert.deepEqual(didYouMean("pretto"), ["Pretô", "Preto e Branco"]);
   for (const season of [null, ...SEASONS.map((s) => s.key)])
     for (const q of ["kiko", "velvet passion", "instamatte"]) {
