@@ -686,6 +686,10 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-vl-q56723": [{ code: "7891033567232", source: "deduzido" }], // Ameixali
   "qdb-vl-q56728": [{ code: "7891033567287", source: "deduzido" }], // Pinkli
   "qdb-vl-q56724": [{ code: "7891033567249", source: "deduzido" }], // Morangoli
+  "qdb-vq-q55991": [{ code: "7891033559916", source: "marca" }], // Tamarali
+  "qdb-vq-q85585": [{ code: "7891033855858", source: "deduzido" }], // Roseli
+  "qdb-vq-q56020": [{ code: "7891033560202", source: "deduzido" }], // Amorali
+  "qdb-vq-q56022": [{ code: "7891033560226", source: "deduzido" }], // Ameixali
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

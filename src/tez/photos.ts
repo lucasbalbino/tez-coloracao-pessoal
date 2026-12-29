@@ -695,4 +695,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-vl-q56723": qdb("Q56723/2c9b5125-f467-498f-86e2-42bf42f9f3b6-qdb-56723-batom-liquido-mate-volumao-roxo-ameixali-frontal-03.jpg"),
   "qdb-vl-q56728": qdb("Q56728/1e3bccba-a6c6-41ea-aaee-b8934e20db5b-qdb-56728-batom-liquido-mate-volumao-pinkli-frontal-03.jpg"),
   "qdb-vl-q56724": qdb("Q56724/74a6982d-ba73-4beb-a115-dc99305cf597-qdb-56724-batom-liquido-mate-volumao-vermelho-morangoli-frontal-03.jpg"),
+  "qdb-vq-q55991": qdb("Q55991/fa23bfae-5e76-4623-a677-0ee5c938cd5b-q55991.jpg"),
+  "qdb-vq-q85585": qdb("Q85585/121bd796-8a14-4ff8-ae1d-c2c62c302a72-qdb-85585-volumao-batom-liquido-roseli-06.jpg"),
+  "qdb-vq-q56020": qdb("Q56020/14912bb0-cfcf-470d-9f91-fb7db585b8e5-q56020.jpg"),
+  "qdb-vq-q56022": qdb("Q56022/14591f1d-435a-4adb-8d6f-0d29e96ab0d3-38d60b75-07c7-4819-9061-66e6ac09b291-batom-volumao-liquido-ameixali-q82499.jpg"),
 };

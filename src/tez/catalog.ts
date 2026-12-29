@@ -582,6 +582,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "qdb-vq": {
+    brand: "Quem Disse, Berenice?",
+    name: "Volumão Líquido 5,5 ml",
+    category: "BATOM LÍQUIDO",
+    desc: "Batom líquido na embalagem de 5,5 ml da linha Volumão.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1465,6 +1472,13 @@ export const PRODUCTS: Product[] = [
     ["q56723", "Ameixali", "#a55169", "malva escuro"],
     ["q56728", "Pinkli", "#ce2449", "vermelho rosado"],
     ["q56724", "Morangoli", "#bc2e22", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto do frasco.
+  ...shades("qdb-vq", "estimada", [
+    ["q55991", "Tamarali", "#934c42", "marrom avermelhado"],
+    ["q85585", "Roseli", "#ac5b60", "rosa queimado"],
+    ["q56020", "Amorali", "#8d324a", "vinho"],
+    ["q56022", "Ameixali", "#8d3666", "roxo"],
   ]),
 ];
 
