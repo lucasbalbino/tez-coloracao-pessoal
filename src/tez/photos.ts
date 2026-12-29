@@ -8,6 +8,8 @@
 const eva = (id: string) => (px: number) => `https://assets.joqhl8w6.on-eva.io/image/${px}/0/${id}.webp`;
 const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/shop/files/${file}&width=${px}`;
 const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
+/** As fotos mais antigas da loja ficam em outra pasta. */
+const qdbs = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/products/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),

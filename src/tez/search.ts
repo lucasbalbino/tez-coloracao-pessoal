@@ -118,10 +118,10 @@ export const missingDraft = (query: string) => (/\p{L}/u.test(query) ? clip(quer
  * nome comercial. Uma cor nova precisa entrar em um deles (ver tez.test.ts).
  */
 export const COLOR_GROUPS = {
-  nudes: ["nude", "nude rosado", "rosa nude", "nude terracota", "nude pêssego"],
+  nudes: ["nude", "nude rosado", "rosa nude", "nude terracota", "nude pêssego", "dourado"],
   rosados: ["lilás", "malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa claro", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
-  corais: ["coral", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego"],
-  marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe", "marrom escuro"],
+  corais: ["coral", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego", "laranja"],
+  marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe", "marrom escuro", "caramelo"],
   vermelhos: ["vermelho", "vermelho rosado", "vermelho queimado", "vermelho alaranjado", "vermelho cereja", "vermelho escuro", "laranja queimado"],
   vinhos: ["vinho", "vinho escuro", "ameixa", "ameixa escuro", "roxo", "roxo amora", "roxo escuro"],
 };
