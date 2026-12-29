@@ -719,6 +719,8 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-bf-q90510": [{ code: "7891033905102", source: "deduzido" }], // Vermelho Mônica
   "qdb-bf-q90519": [{ code: "7891033905195", source: "deduzido" }], // Canela Joey
   "qdb-bf-q90508": [{ code: "7891033905089", source: "deduzido" }], // Bordô Rachel
+  "qdb-bm-q94168": [{ code: "7891033941681", source: "deduzido" }], // Rosa Berê
+  "qdb-bm-q94169": [{ code: "7891033941698", source: "deduzido" }], // Vermelho Berê
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

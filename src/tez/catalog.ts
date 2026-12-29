@@ -618,6 +618,13 @@ export const LINES = {
     desc: "Bastão cremoso para lábios, bochechas e olhos.",
     bareNames: true,
   },
+  "qdb-bm": {
+    brand: "Quem Disse, Berenice?",
+    name: "Berêstick 2 Moods",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso de duas cores para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1548,6 +1555,11 @@ export const PRODUCTS: Product[] = [
     ["q90510", "Vermelho Mônica", "#741614", "vermelho escuro"],
     ["q90519", "Canela Joey", "#662627", "marrom avermelhado"],
     ["q90508", "Bordô Rachel", "#401e15", "marrom escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca, uma metade para cada cor.
+  ...shades("qdb-bm", "estimada", [
+    ["q94168", "Rosa Berê", "#b91635", "vermelho rosado", "#dfb092", "nude"],
+    ["q94169", "Vermelho Berê", "#8d1a17", "vermelho escuro", "#d8893e", "dourado"],
   ]),
 ];
 
