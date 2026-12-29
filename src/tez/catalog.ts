@@ -1056,6 +1056,14 @@ export const LINES = {
     desc: "Batom em formato de lápis, de acabamento matte.",
     bareNames: true,
   },
+  "nat-fb": {
+    brand: "Natura",
+    name: "Faces Balm Labial",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bisnaga, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2468,6 +2476,14 @@ export const PRODUCTS: Product[] = [
     ["151702", "Rosa", "#e4125b", "pink"],
     ["151705", "Vermelho", "#c01c40", "vermelho rosado"],
     ["151704", "Marrom", "#835244", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: é a cor na bisnaga. Nos lábios, tende a ficar mais leve.
+  ...shades("nat-fb", "estimada", [
+    ["209238", "Cookie Nude", "#c24f76", "rosa pink"],
+    ["209249", "Cherry Licor", "#8a0a23", "vermelho escuro"],
+    ["209254", "Caramel Macchiato", "#935330", "caramelo"],
   ]),
 ];
 
