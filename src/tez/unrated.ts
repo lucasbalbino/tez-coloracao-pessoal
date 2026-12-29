@@ -242,6 +242,7 @@ export const UNRATED: Unrated[] = [
     ["3016br00007", "Púrpura Translúcido"],
     ["3016br00008", "Pétala Translúcido"],
   ]),
+  ...tones("vic-fa", "transparente", [["vb01baf02", "Água"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

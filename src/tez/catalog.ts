@@ -1320,6 +1320,14 @@ export const LINES = {
     desc: "Batom cremoso em bastão, com FPS 30.",
     bareNames: true,
   },
+  "vic-fa": {
+    brand: "Vic Beauté",
+    name: "Facinho",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Hidratante labial em bastão, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3040,6 +3048,14 @@ export const PRODUCTS: Product[] = [
     ["vb01bsc01", "Prosa", "#b06f77", "malva rosado"],
     ["vb01bsc02", "Conto", "#ce7b69", "nude terracota"],
     ["vb01bsc03", "Soneto", "#895049", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Rosé. A textura é mais escura (#98343a) e dá outono profundo.
+  ...shades("vic-fa", "estimada", [
+    ["vb01baf01", "Porto", "#8a2a2b", "vermelho escuro"],
+    ["vb01baf03", "Negroni", "#b87062", "nude terracota"],
+    ["vb01baf04", "Bellini", "#d19d90", "nude"],
+    ["vb01baf05", "Rosé", "#b04e5b", "malva rosado"],
   ]),
 ];
 
