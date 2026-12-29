@@ -968,6 +968,41 @@ export const EANS: Record<string, Ean[]> = {
   "mny-lg-009": [{ code: "0041554583939", source: "marca" }, { code: "3600531609696", source: "marca" }], // Topaz
   "mny-mc-70": [{ code: "7509552919387", source: "marca" }], // Amazonian
   "mny-mc-120": [{ code: "7509552919400", source: "marca" }], // Artist
+  "br-hl-3016br00001": [{ code: "7908847801633", source: "marca" }], // Natural Translúcido
+  "br-hl-3016br00002": [{ code: "7908847801640", source: "marca" }], // Bege Translúcido
+  "br-hl-3016br00003": [{ code: "7908847801657", source: "marca" }], // Rosa Translúcido
+  "br-hl-3016br00004": [{ code: "7908847801664", source: "marca" }], // Vermelho Translúcido
+  "br-hl-3016br00005": [{ code: "7908847801671", source: "marca" }], // Marrom Translúcido
+  "br-hl-3016br00006": [{ code: "7908847802104", source: "marca" }], // Coral Translúcido
+  "br-hl-3016br00007": [{ code: "7908847802111", source: "marca" }], // Púrpura Translúcido
+  "br-hl-3016br00008": [{ code: "7908847802128", source: "marca" }], // Pétala Translúcido
+  "br-hl-3016br00009": [{ code: "7908847802135", source: "marca" }], // Castanho Translúcido
+  "br-hl-3016br00010": [{ code: "7908847802142", source: "marca" }], // Rosê Translúcido
+  "br-cl-3018br00001": [{ code: "7908847802333", source: "marca" }], // Rosê Intenso
+  "br-cl-3018br00002": [{ code: "7908847802340", source: "marca" }], // Rosa Intenso
+  "br-cl-3018br00003": [{ code: "7908847802357", source: "marca" }], // Vermelho Intenso
+  "br-cl-3018br00004": [{ code: "7908847802364", source: "marca" }], // Marrom Intenso
+  "br-cl-3018br00005": [{ code: "7908847802371", source: "marca" }], // Chocolate Intenso
+  "br-cl-3018br00006": [{ code: "7908847802388", source: "marca" }], // Castanho Intenso
+  "br-cl-3018br00007": [{ code: "7908847802395", source: "marca" }], // Cereja Intenso
+  "br-cl-3018br00008": [{ code: "7908847802401", source: "marca" }], // Amêndoa Intenso
+  "br-cl-3018br00009": [{ code: "7908847802418", source: "marca" }], // Pétala Intenso
+  "br-cl-3018br00010": [{ code: "7908847802425", source: "marca" }], // Púrpura Intenso
+  "br-lt-01303499": [{ code: "7908847803606", source: "marca" }], // Rosa
+  "br-lt-013034100": [{ code: "7908847803613", source: "marca" }], // Vermelho
+  "br-lt-013034101": [{ code: "7908847803620", source: "marca" }], // Marrom
+  "br-sc-1002br00010": [{ code: "7908847801879", source: "marca" }], // Jampa
+  "br-sc-1002br00011": [{ code: "7908847801886", source: "marca" }], // Jeri
+  "br-sc-1002br00012": [{ code: "7908847801893", source: "marca" }], // Beagá
+  "br-sc-1002br00013": [{ code: "7908847801909", source: "marca" }], // VIX
+  "br-sc-1002br00014": [{ code: "7908847801916", source: "marca" }], // Rildy
+  "br-sc-1002br00015": [{ code: "7908847801923", source: "marca" }], // POA
+  "br-sc-1002br00016": [{ code: "7908847801930", source: "marca" }], // Manaux
+  "br-sc-1002br00017": [{ code: "7908847801947", source: "marca" }], // Tapajós
+  "br-sc-1002br00018": [{ code: "7908847801954", source: "marca" }], // GYN
+  "br-sc-1002br00019": [{ code: "7908847802067", source: "marca" }], // Salvamor
+  "br-sc-1002br00020": [{ code: "7908847802302", source: "marca" }], // Paulixta
+  "br-ls-01303171": [{ code: "7908847803316", source: "marca" }], // Tom único
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

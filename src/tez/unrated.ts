@@ -234,6 +234,14 @@ export const UNRATED: Unrated[] = [
   ...tones("mny-lg", "transparente", [
     ["001", "001 Pearl"],
   ]),
+  ...tones("br-hl", "transparente", [
+    ["3016br00001", "Natural Translúcido"],
+  ]),
+  ...tones("br-hl", "amostra", [
+    ["3016br00006", "Coral Translúcido"],
+    ["3016br00007", "Púrpura Translúcido"],
+    ["3016br00008", "Pétala Translúcido"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

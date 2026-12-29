@@ -45,6 +45,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
   Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
+  "Boca Rosa": "Marca brasileira de maquiagem criada por Bianca Andrade.",
 };
 
 export const LINES = {
@@ -1257,6 +1258,52 @@ export const LINES = {
     name: "Super Stay Matte Ink Music Collection",
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido matte da Super Stay Matte Ink em embalagem especial.",
+  },
+  "br-hl": {
+    brand: "Boca Rosa",
+    name: "Hidra Lábios",
+    category: "GLOSS · TRANSLÚCIDO",
+    desc: "Gloss de textura leve, com brilho e um toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "br-cl": {
+    brand: "Boca Rosa",
+    name: "Contorno Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial retrátil de ponta chanfrada, cremoso e de cor intensa.",
+    bareNames: true,
+  },
+  "br-lt": {
+    brand: "Boca Rosa",
+    name: "Lip Tint",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido para lábios e bochechas, de cor construível.",
+    bareNames: true,
+    sheer: true,
+  },
+  "br-sc": {
+    brand: "Boca Rosa",
+    name: "Stick Cor",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
+  "br-ls": {
+    brand: "Boca Rosa",
+    name: "Lip Star",
+    category: "GLOSS · COM BRILHO",
+    desc: "Gloss de textura leve, com partículas finas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "br-hc": {
+    brand: "Boca Rosa",
+    name: "Hidra Choco",
+    category: "GLOSS · BRILHANTE",
+    desc: "Trio de glosses em tons de chocolate, cada um com sua fragrância.",
+    bareNames: true,
+    sheer: true,
   },
 } satisfies Record<string, Line>;
 
@@ -2899,6 +2946,68 @@ export const PRODUCTS: Product[] = [
     ["70", "Amazonian", "#a45649", "nude terracota"],
     ["115", "Founder", "#7a2739", "vinho"],
     ["120", "Artist", "#97264f", "ameixa"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial do gloss, na parte de cor cheia.
+  // CONFERIR: as amostras do Castanho e do Rosê vêm de kits e são mais grossas. Confirme primeiro o
+  // Castanho, que nos lábios pode ficar bem mais claro.
+  ...shades("br-hl", "estimada", [
+    ["3016br00002", "Bege Translúcido", "#c9705d", "nude terracota"],
+    ["3016br00003", "Rosa Translúcido", "#fe6893", "rosa pink"],
+    ["3016br00004", "Vermelho Translúcido", "#e15769", "vermelho rosado"],
+    ["3016br00005", "Marrom Translúcido", "#8a696b", "marrom taupe"],
+    ["3016br00009", "Castanho Translúcido", "#612415", "marrom escuro"],
+    ["3016br00010", "Rosê Translúcido", "#f38d6b", "coral alaranjado"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: traço do lápis, na textura oficial.
+  // CONFERIR: o traço é granulado e o hex é o pigmento cheio. O traço da Cereja é bem mais vivo do que
+  // a ponta do lápis: é a primeira a confirmar.
+  ...shades("br-cl", "estimada", [
+    ["3018br00001", "Rosê Intenso", "#d3685e", "nude terracota"],
+    ["3018br00002", "Rosa Intenso", "#b20c3a", "vermelho cereja"],
+    ["3018br00003", "Vermelho Intenso", "#d30127", "vermelho"],
+    ["3018br00004", "Marrom Intenso", "#532d2b", "marrom escuro"],
+    ["3018br00005", "Chocolate Intenso", "#7e2217", "marrom avermelhado"],
+    ["3018br00006", "Castanho Intenso", "#88372d", "marrom avermelhado"],
+    ["3018br00007", "Cereja Intenso", "#ca0433", "vermelho rosado"],
+    ["3018br00008", "Amêndoa Intenso", "#c3544b", "nude terracota"],
+    ["3018br00009", "Pétala Intenso", "#fa6582", "rosa morango"],
+    ["3018br00010", "Púrpura Intenso", "#891b39", "vinho"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial do tint, do filme fino à gota
+  // grossa.
+  // CONFERIR: com duas camadas, a marca mostra os três tons mais escuros, sobretudo o Marrom.
+  ...shades("br-lt", "estimada", [
+    ["01303499", "Rosa", "#f83b77", "rosa pink"],
+    ["013034100", "Vermelho", "#ee314e", "vermelho rosado"],
+    ["013034101", "Marrom", "#c0685d", "nude terracota"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: textura oficial do produto, no centro da amostra.
+  ...shades("br-sc", "estimada", [
+    ["1002br00010", "Jampa", "#ee5a78", "rosa pink"],
+    ["1002br00011", "Jeri", "#fa7873", "coral"],
+    ["1002br00012", "Beagá", "#e46d6a", "rosa coral"],
+    ["1002br00013", "VIX", "#f1968c", "coral claro"],
+    ["1002br00014", "Rildy", "#e97176", "rosa coral"],
+    ["1002br00015", "POA", "#fa9aac", "rosa claro"],
+    ["1002br00016", "Manaux", "#9e2f55", "ameixa"],
+    ["1002br00017", "Tapajós", "#f8444b", "coral"],
+    ["1002br00018", "GYN", "#f38a91", "rosa claro"],
+    ["1002br00019", "Salvamor", "#ea2b45", "vermelho rosado"],
+    ["1002br00020", "Paulixta", "#b7032f", "vermelho cereja"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial do gloss, na parte de cor cheia.
+  // CONFERIR: o brilho e as partículas alteram a leitura.
+  ...shades("br-ls", "estimada", [
+    ["01303171", "Tom único", "#e92c64", "pink"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial com os três tons, na parte de cor
+  // cheia.
+  // CONFERIR: o Chocolate Quente é quase preto na amostra, mas a marca o mostra marrom nos lábios. A
+  // loja não dá código a cada tom: estes são do Tez.
+  ...shades("br-hc", "estimada", [
+    ["caramelo", "Caramelo Salgado", "#b74a2e", "laranja queimado"],
+    ["ao-leite", "Chocolate ao Leite", "#622314", "marrom escuro"],
+    ["quente", "Chocolate Quente", "#290c09", "marrom escuro"],
   ]),
 ];
 
