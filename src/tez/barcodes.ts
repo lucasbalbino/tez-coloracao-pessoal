@@ -1313,6 +1313,10 @@ export const EANS: Record<string, Ean[]> = {
   "mac-dz-s9ds02": [{ code: "0773602773152", source: "marca" }], // Crown Jewel
   "mac-dz-s9ds03": [{ code: "0773602773169", source: "marca" }], // Cosmic Plum
   "mac-dz-s9ds12": [{ code: "0773602773251", source: "marca" }], // Candy Yum Yummy
+  "mac-gh-s5zb14": [{ code: "0773602753536", source: "marca" }], // Hint Of Mint
+  "mac-gh-sb6h30": [{ code: "0773602791866", source: "marca" }], // Snowbiz
+  "mac-gh-sb6h28": [{ code: "0773602791842", source: "marca" }], // Snowkissed
+  "mac-gh-sb6h29": [{ code: "0773602791859", source: "marca" }], // Ruby Whoa
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

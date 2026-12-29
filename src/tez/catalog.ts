@@ -1420,6 +1420,14 @@ export const LINES = {
     desc: "Batom cremoso em formato de lápis, com partículas de brilho.",
     bareNames: true,
   },
+  "mac-gh": {
+    brand: "MAC",
+    name: "Lipglass Air Holiday",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho alto, das edições de fim de ano.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3489,6 +3497,14 @@ export const PRODUCTS: Product[] = [
     ["s9ds11", "Grapeful", "#751732", "vinho"],
     ["s9ds03", "Cosmic Plum", "#996168", "malva escuro"],
     ["s9ds12", "Candy Yum Yummy", "#d22082", "pink magenta"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-gh", "estimada", [
+    ["sb6h29", "Ruby Whoa", "#dc0635", "vermelho"],
   ]),
 ];
 
