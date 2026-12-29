@@ -897,6 +897,48 @@ export const EANS: Record<string, Ean[]> = {
   "nat-fb-209249": [{ code: "7909883374617", source: "varejo" }], // Cherry Licor
   "nat-fb-209240": [{ code: "7909883374518", source: "varejo" }], // Praline Incolor
   "nat-tg-237765": [{ code: "7909883446895", source: "varejo" }], // Pistache em Creme
+  "mny-mi-05": [{ code: "0041554496895", source: "marca" }, { code: "3600531411091", source: "marca" }], // Loyalist
+  "mny-mi-10": [{ code: "0041554496901", source: "marca" }, { code: "3600531411183", source: "marca" }], // Dreamer
+  "mny-mi-15": [{ code: "0041554496918", source: "marca" }, { code: "3600531411107", source: "marca" }], // Lover
+  "mny-mi-20": [{ code: "0041554496925", source: "marca" }, { code: "3600531411114", source: "marca" }], // Pioneer
+  "mny-mi-25": [{ code: "0041554496932", source: "marca" }, { code: "3600531411121", source: "marca" }], // Heroine
+  "mny-mi-30": [{ code: "0041554496949", source: "marca" }, { code: "3600531411138", source: "marca" }], // Romantic
+  "mny-mi-35": [{ code: "3600531411145", source: "marca" }], // Creator
+  "mny-mi-40": [{ code: "0041554496963", source: "marca" }, { code: "3600531411152", source: "marca" }], // Believer
+  "mny-mi-50": [{ code: "0041554496987", source: "marca" }, { code: "3600531411176", source: "marca" }], // Voyager
+  "mny-mi-60": [{ code: "0041554543681", source: "marca" }, { code: "3600531469467", source: "marca" }], // Poet
+  "mny-mi-65": [{ code: "0041554543650", source: "marca" }, { code: "3600531469498", source: "marca" }], // Seductress
+  "mny-mi-70": [{ code: "0041554543711", source: "marca" }, { code: "3600531469412", source: "marca" }], // Amazonian
+  "mny-mi-75": [{ code: "3600531469436", source: "marca" }], // Fighter
+  "mny-mi-80": [{ code: "0041554543643", source: "marca" }, { code: "3600531469481", source: "marca" }], // Ruler
+  "mny-mi-95": [{ code: "0041554543704", source: "marca" }, { code: "3600531469504", source: "marca" }], // Visionary
+  "mny-mi-112": [{ code: "0041554554540", source: "marca" }], // Composer
+  "mny-mi-115": [{ code: "0041554554472", source: "marca" }, { code: "3600531513412", source: "marca" }], // Founder
+  "mny-mi-117": [{ code: "0041554554526", source: "marca" }, { code: "3600531513450", source: "marca" }], // Ground-Breaker
+  "mny-mi-118": [{ code: "0041554554533", source: "marca" }, { code: "3600531513474", source: "marca" }], // Dancer
+  "mny-mi-120": [{ code: "0041554554489", source: "marca" }, { code: "3600531513382", source: "marca" }], // Artist
+  "mny-mi-125": [{ code: "0041554554496", source: "marca" }, { code: "3600531513429", source: "marca" }], // Inspirer
+  "mny-mi-130": [{ code: "0041554554502", source: "marca" }, { code: "3600531513436", source: "marca" }], // Self-Starter
+  "mny-mi-135": [{ code: "0041554554519", source: "marca" }], // Globetrotter
+  "mny-mi-150": [{ code: "0041554577853", source: "marca" }, { code: "3600531579050", source: "marca" }], // Pathfinder
+  "mny-mi-155": [{ code: "0041554577860", source: "marca" }, { code: "3600531579067", source: "marca" }], // Savant
+  "mny-mi-160": [{ code: "0041554577822", source: "marca" }], // Mover
+  "mny-mi-175": [{ code: "0041554577839", source: "marca" }, { code: "3600531605674", source: "marca" }], // Ringleader
+  "mny-mi-180": [{ code: "0041554577846", source: "marca" }, { code: "3600531605681", source: "marca" }], // Revolutionary
+  "mny-mi-260": [{ code: "0041554581911", source: "marca" }, { code: "3600531623135", source: "marca" }], // Hazelnut Hypnotizer
+  "mny-mi-265": [{ code: "0041554581935", source: "marca" }], // Caramel Collector
+  "mny-mi-270": [{ code: "0041554581942", source: "marca" }, { code: "3600531623234", source: "marca" }], // Cocoa Connoisseur
+  "mny-mi-275": [{ code: "0041554581959", source: "marca" }, { code: "3600531623289", source: "marca" }], // Mocha Inventor
+  "mny-mi-280": [{ code: "0041554581966", source: "marca" }], // Espresso Enthusiast
+  "mny-mi-320": [{ code: "3600531631062", source: "marca" }], // Individualist
+  "mny-mi-325": [{ code: "0041554589498", source: "marca" }, { code: "3600531631116", source: "marca" }], // Shot Caller
+  "mny-mi-330": [{ code: "0041554589504", source: "marca" }, { code: "3600531631161", source: "marca" }], // Innovator
+  "mny-mi-335": [{ code: "0041554589511", source: "marca" }, { code: "3600531631215", source: "marca" }], // Hustler
+  "mny-mi-340": [{ code: "0041554589528", source: "marca" }, { code: "3600531631260", source: "marca" }], // Exhilarator
+  "mny-mi-500": [{ code: "6902395975267", source: "marca" }], // Insider
+  "mny-mi-505": [{ code: "6902395975274", source: "marca" }], // Entertainer
+  "mny-mi-515": [{ code: "6902395975298", source: "marca" }, { code: "0041554098242", source: "marca" }], // Renegade
+  "mny-mi-520": [{ code: "6902395975304", source: "marca" }, { code: "0041554098259", source: "marca" }], // Champion
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

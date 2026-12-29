@@ -1,7 +1,7 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares e da Natura:
-// para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização
+// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura e da
+// Maybelline: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização
 // de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
@@ -15,6 +15,8 @@ const bt = (id: number, file: string) => (px: number) => `https://brunatavares.v
 const nat = (code: number) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-${code}_1.jpg?sw=${px}&q=80`;
 /** Algumas fotos da Natura ficam fora da pasta "Produtos". */
 const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
+/** Os tons que saíram do site do Brasil usam a foto de outro país. O tamanho é um só. */
+const mny = (site: string, file: string) => () => `https://www.maybelline.${site}/-/media/project/loreal/brand-sites/mny/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1109,4 +1111,47 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "nat-kb-285649": nat(285649),
   "nat-kb-285648": nat(285648),
   "nat-kb-285650": nat(285650),
+  "mny-mi-05": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/loyalist/superstaymatteinkdmi_packshot_5_loyalist_4_1500x1500.jpg"),
+  "mny-mi-10": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/dreamer/imagem-matte-ink-dreamer-01.jpg"),
+  "mny-mi-15": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/lover/imagem-matte-ink-lover-01.jpg"),
+  "mny-mi-20": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/pioneer/imagem-matte-ink-pioneer-01.jpg"),
+  "mny-mi-25": mny("es", "emea/iberic/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/2025/25/maybelline-superstay-matte-ink-liquid-lipstick-25-heroine-eu-3600531411121-primary_760x1130.jpg"),
+  "mny-mi-30": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/romantic/superstaymatteink-packshot-30-romantic.jpg"),
+  "mny-mi-35": mny("es", "emea/iberic/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/2025/35/maybelline-superstay-matte-ink-liquid-lipstick-35-creator-eu-3600531411145-primary_760x1130.jpg"),
+  "mny-mi-40": mny("ca", "americas/ca/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/believer/superstaymatteink-ecomm-dmi-packshot-40-believer-2.jpg"),
+  "mny-mi-50": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/voyager/imagem-matte-ink-voyager-01.jpg"),
+  "mny-mi-60": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/poet/imagem-matte-ink-poeta-01.jpg"),
+  "mny-mi-65": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/seductress/imagem-matte-ink-seductress-01.jpg"),
+  "mny-mi-70": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/amazonian/imagem-matte-ink-amazonian-01.jpg"),
+  "mny-mi-75": mny("es", "emea/iberic/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/2025/75/maybelline-superstay-matte-ink-liquid-lipstick-75-fighter-em-6902395682820-primary_760x1130.jpg"),
+  "mny-mi-80": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/ruler/imagem-matte-ink-ruler-01.jpg"),
+  "mny-mi-95": mny("es", "emea/iberic/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/2025/95/maybelline-superstay-matte-ink-liquid-lipstick-95-visionary-eu-tbc-primary_760x1130.jpg"),
+  "mny-mi-112": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/composer/superstaymatteink-112-composer-4-1500x1500.jpg"),
+  "mny-mi-115": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/founder/superstaymatteink-115-founder-4-1500x1500.jpg"),
+  "mny-mi-117": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/ground-breaker/superstaymattein-117-ground-breaker-4-1500x1500.jpg"),
+  "mny-mi-118": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/dancer/superstaymatteink-118-dancer-4-1500x1500.jpg"),
+  "mny-mi-120": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-city-edition/artist/maybelline-lip-color-super-stay-city-edition-01.jpg"),
+  "mny-mi-125": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-city-edition/inspirer/maybelline-lip-color-super-stay-city-edition-01.jpg"),
+  "mny-mi-130": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/self-starter/superstaymatteink-130-self-starter-4-1500x1500.jpg"),
+  "mny-mi-135": mny("ca", "americas/ca/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/globetrotter/superstaymatteink-135-globetrotter-4-1500x1500.jpg"),
+  "mny-mi-150": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/pathfinder/imagem-matte-ink-pathfinder-01.jpg"),
+  "mny-mi-155": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/savant/imagem-matte-ink-savant-01.jpg"),
+  "mny-mi-160": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/mover/imagem-matte-ink-mover-01.jpg"),
+  "mny-mi-175": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/ringleader/imagem-matte-ink-ringleader-01.jpg"),
+  "mny-mi-180": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-matte-ink/revolutionary/imagem-matte-ink-revolutionary-01.jpg"),
+  "mny-mi-260": mny("co.uk", "emea/uk/products/lip-makeup/lip-color/superstay-matte-ink-liquid-lipstick-coffee-edition/maybelline-lip-super-stay-matte-ink-260-hazelnut-hypnotizer-041554581911-c.jpg"),
+  "mny-mi-265": mny("co.uk", "emea/uk/products/lip-makeup/lip-color/superstay-matte-ink-liquid-lipstick-coffee-edition/maybelline-lip-super-stay-matte-ink-265-caramel-collector-041554581935-c.jpg"),
+  "mny-mi-270": mny("co.uk", "emea/uk/products/lip-makeup/lip-color/superstay-matte-ink-liquid-lipstick-coffee-edition/maybelline-lip-super-stay-matte-ink-270-cocoa-connoisseur-041554581942-c.jpg"),
+  "mny-mi-275": mny("co.uk", "emea/uk/products/lip-makeup/lip-color/superstay-matte-ink-liquid-lipstick-coffee-edition/maybelline-lip-super-stay-matte-ink-275-mocha-inventor-041554581959-c.jpg"),
+  "mny-mi-280": mny("co.uk", "emea/uk/products/lip-makeup/lip-color/superstay-matte-ink-liquid-lipstick-coffee-edition/maybelline-lip-super-stay-matte-ink-280-espresso-enthusiast-041554581966-c.jpg"),
+  "mny-mi-320": mny("es", "emea/iberic/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/2025/320/maybelline-superstay-matte-ink-liquid-lipstick-320-individualist-eu-3600531631062-primary_760x1130.jpg"),
+  "mny-mi-325": mny("ca", "americas/ca/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/shot-caller/superstaymatteink-325-shot-caller-4-1500x1500.jpg"),
+  "mny-mi-330": mny("es", "emea/iberic/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/2025/330/maybelline-superstay-matte-ink-liquid-lipstick-330-innovator-eu-3600531631161-primary_760x1130.jpg"),
+  "mny-mi-335": mny("com", "americas/us/lips-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/update-may-2025/atf/hustler/superstaymatteink-335-hustler-4-1500x1500.jpg"),
+  "mny-mi-340": mny("com.br", "americas/br/products/lip-makeup/lip-color/super-stay-matte-ink-liquid-lipstick/maybelline-superstay-matte-ink-spiced-edition-340-exhilator-041554589528-primary.jpg"),
+  "mny-mi-500": mny("com.br", "americas/br/produtos/2026/maquiagem-para-labios/batom/batom-liquido-super-stay-matte-ink/insider/imagem-matte-ink-insider-01.jpg"),
+  "mny-mi-505": mny("com.br", "americas/br/produtos/2026/maquiagem-para-labios/batom/batom-liquido-super-stay-matte-ink/entertainer/imagem-matte-ink-entertainer-01.jpg"),
+  "mny-mi-510": mny("com.br", "americas/br/produtos/2026/maquiagem-para-labios/batom/batom-liquido-super-stay-matte-ink/charmer/imagem-matte-ink-charmer-01.jpg"),
+  "mny-mi-515": mny("com.br", "americas/br/produtos/2026/maquiagem-para-labios/batom/batom-liquido-super-stay-matte-ink/renegade/imagem-matte-ink-renegade-01.jpg"),
+  "mny-mi-520": mny("com.br", "americas/br/produtos/2026/maquiagem-para-labios/batom/batom-liquido-super-stay-matte-ink/champion/imagem-matte-ink-champion-01.jpg"),
 };

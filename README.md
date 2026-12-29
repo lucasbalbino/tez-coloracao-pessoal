@@ -30,6 +30,8 @@ npm run deploy
       com Coca-Cola, Bridgerton e Hello Kitty também dependem de quem licencia essas marcas.
 - [ ] Autorização da Natura para as fotos (`src/tez/photos.ts`), ou trocá-las. Confirmar se a linha com
       a PatBO também depende dela.
+- [ ] Autorização da Maybelline (L'Oréal) para as fotos (`src/tez/photos.ts`), ou trocá-las. Algumas vêm
+      dos sites da marca em outros países.
 - [ ] Autorização das quatro marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.

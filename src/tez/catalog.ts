@@ -44,6 +44,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
   "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
+  Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
 };
 
 export const LINES = {
@@ -1225,6 +1226,12 @@ export const LINES = {
     desc: "Balm com cor para lábios e bochechas, em pote com tampa colecionável.",
     bareNames: true,
     sheer: true,
+  },
+  "mny-mi": {
+    brand: "Maybelline",
+    name: "Super Stay Matte Ink",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta pigmentação e acabamento matte.",
   },
 } satisfies Record<string, Line>;
 
@@ -2761,6 +2768,56 @@ export const PRODUCTS: Product[] = [
     ["285649", "Donut Delícia Nude Rosado", "#cf7b8a", "malva rosa"],
     ["285648", "Amarena Amore Vinho", "#bc3c63", "rosa pink"],
     ["285650", "Cookie Creme Marrom", "#c7868c", "nude rosado"],
+  ]),
+  // Cores lidas em maybelline.com.br e, para os tons que saíram de lá, nos sites da marca nos EUA,
+  // Canadá, Espanha e Reino Unido, em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: a textura nova do site dos EUA é bem mais saturada que a amostra usada aqui em
+  // Loyalist, Dreamer, Poet, Lover, Founder, Ground-Breaker, Dancer e Self-Starter. Fighter vem só
+  // do site da Espanha.
+  ...shades("mny-mi", "estimada", [
+    ["05", "Loyalist", "#bf9488", "nude"],
+    ["10", "Dreamer", "#c1818b", "malva rosado"],
+    ["15", "Lover", "#a65c6b", "malva rosado"],
+    ["20", "Pioneer", "#9e2530", "vermelho escuro"],
+    ["25", "Heroine", "#df3c35", "vermelho alaranjado"],
+    ["30", "Romantic", "#de4374", "pink"],
+    ["35", "Creator", "#ab4f97", "roxo"],
+    ["40", "Believer", "#71324e", "ameixa escuro"],
+    ["50", "Voyager", "#823939", "marrom avermelhado"],
+    ["60", "Poet", "#bc837c", "nude rosado"],
+    ["65", "Seductress", "#af7369", "marrom rosado"],
+    ["70", "Amazonian", "#a45649", "nude terracota"],
+    ["75", "Fighter", "#a35b45", "nude terracota"],
+    ["80", "Ruler", "#a23646", "vermelho rosado"],
+    ["95", "Visionary", "#936b74", "malva escuro"],
+    ["112", "Composer", "#622622", "marrom avermelhado"],
+    ["115", "Founder", "#7a2739", "vinho"],
+    ["117", "Ground-Breaker", "#882e24", "vermelho queimado"],
+    ["118", "Dancer", "#ac3122", "vermelho alaranjado"],
+    ["120", "Artist", "#97264f", "ameixa"],
+    ["125", "Inspirer", "#bb5b76", "malva rosa"],
+    ["130", "Self-Starter", "#b96365", "rosa queimado"],
+    ["135", "Globetrotter", "#aa4734", "laranja queimado"],
+    ["150", "Pathfinder", "#a53961", "ameixa"],
+    ["155", "Savant", "#92435c", "malva escuro"],
+    ["160", "Mover", "#714244", "marrom rosado"],
+    ["175", "Ringleader", "#a05a63", "malva escuro"],
+    ["180", "Revolutionary", "#ac6f80", "malva rosado"],
+    ["260", "Hazelnut Hypnotizer", "#be695c", "nude terracota"],
+    ["265", "Caramel Collector", "#c6603e", "caramelo"],
+    ["270", "Cocoa Connoisseur", "#903c27", "marrom"],
+    ["275", "Mocha Inventor", "#5c1f1d", "marrom escuro"],
+    ["280", "Espresso Enthusiast", "#2c1000", "marrom escuro"],
+    ["320", "Individualist", "#d61106", "vermelho"],
+    ["325", "Shot Caller", "#ca072a", "vermelho cereja"],
+    ["330", "Innovator", "#c41e14", "vermelho alaranjado"],
+    ["335", "Hustler", "#a72f2e", "vermelho queimado"],
+    ["340", "Exhilarator", "#9f040e", "vermelho"],
+    ["500", "Insider", "#a74d32", "nude terracota"],
+    ["505", "Entertainer", "#9b3c24", "laranja queimado"],
+    ["510", "Charmer", "#8b2e27", "vermelho queimado"],
+    ["515", "Renegade", "#722716", "marrom avermelhado"],
+    ["520", "Champion", "#652d14", "marrom"],
   ]),
 ];
 
