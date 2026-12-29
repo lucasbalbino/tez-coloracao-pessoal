@@ -869,6 +869,14 @@ export const LINES = {
     desc: "Batom líquido de acabamento perolado, com partículas de brilho.",
     bareNames: true,
   },
+  "nat-ls": {
+    brand: "Natura",
+    name: "Una Gel Lip Stain",
+    category: "LIP TINT · EM GEL",
+    desc: "Batom em gel com aplicador, de cor construível.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2039,6 +2047,16 @@ export const PRODUCTS: Product[] = [
     ["95868", "Rouge", "#a23549", "vermelho rosado"],
     ["95870", "Cobre", "#b36c5c", "nude terracota"],
     ["22391", "Roxo", "#a43981", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Rosa tem duas intensidades. Esta é a mais clara; a mais densa é #f01a58.
+  ...shades("nat-ls", "estimada", [
+    ["119427", "Rosa", "#fe4c88", "pink"],
+    ["119423", "Rosé", "#af282b", "vermelho"],
+    ["119426", "Vermelho", "#fe1b1d", "vermelho alaranjado"],
+    ["119424", "Rouge", "#b41f23", "vermelho"],
+    ["119425", "Vinho", "#802745", "vinho"],
   ]),
 ];
 
