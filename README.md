@@ -34,7 +34,8 @@ npm run deploy
       dos sites da marca em outros países.
 - [ ] Autorização da Boca Rosa para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização da MAC (Estée Lauder) para as fotos (`src/tez/photos.ts`), ou trocá-las.
-- [ ] Autorização das sete marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
+- [ ] Autorização da Mascavo para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização das oito marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Revisão jurídica dos termos de uso e da política de privacidade.

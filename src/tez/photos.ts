@@ -1,8 +1,8 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa e da MAC: para avaliação, com acesso restrito. Divulgar o site com
-// elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
+// Maybelline, da Boca Rosa, da MAC e da Mascavo: para avaliação, com acesso restrito. Divulgar
+// o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -22,6 +22,7 @@ const br = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/
 const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/hidra_choco_01_8e76aea7-fec7-46d5-b4a8-2bf95b05c41c.png?v=1774526960&width=500&height=1500&crop=${side}`;
 /** `n` é a foto da ficha: quase sempre a primeira. */
 const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/mac_sku_${code}_1x1_${n}.png?width=${px}`;
+const msc = (id: number, file: string) => (px: number) => `https://mascavo.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1667,4 +1668,18 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mac-mh-sb6j70": mac("SB6J70"),
   "mac-ff-sb6k05": mac("SB6K05"),
   "mac-ff-sb6k04": mac("SB6K04"),
+  "msc-mb-17692": msc(162212, "Melted-Butter-French-Vanilla.jpg"),
+  "msc-mb-17690": msc(162226, "Melted-Butter-Candy-Sugar.jpg"),
+  "msc-mb-17693": msc(162205, "Melted-Butter-Brown-Sugar.jpg"),
+  "msc-mb-20299": msc(162184, "Melted-Butter-Smoothberry.jpg"),
+  "msc-mb-17694": msc(162191, "Melted-Butter-Truffle.jpg"),
+  "msc-mb-17691": msc(162219, "Melted-Butter-Raspeberry.jpg"),
+  "msc-mb-20312": msc(162198, "Melted-Butter-Grape.jpg"),
+  "msc-wl-17510": msc(162241, "Wonder-lips-Cocoa.jpg"),
+  "msc-wl-17508": msc(162233, "Wonder-lips-Pecan.jpg"),
+  "msc-wl-17509": msc(162265, "Wonder-lips-DustyRose.jpg"),
+  "msc-wl-17511": msc(162249, "Wonder-lips-Rosewood.jpg"),
+  "msc-wl-17507": msc(162257, "Wonder-lips-Mauve.jpg"),
+  "msc-wl-19088": msc(162281, "Wonder-lips-Fig.jpg"),
+  "msc-wl-19087": msc(162273, "Wonder-lips-Hot-Chocolate.jpg"),
 };

@@ -47,6 +47,7 @@ export const BRAND_INFO: Record<string, string> = {
   Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
   "Boca Rosa": "Marca brasileira de maquiagem criada por Bianca Andrade.",
   MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
+  Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
 };
 
 export const LINES = {
@@ -1564,6 +1565,21 @@ export const LINES = {
     desc: "Bálsamo em bastão com brilho e cor que reage aos lábios de cada pessoa, da edição de fim de ano.",
     bareNames: true,
     sheer: true,
+  },
+  "msc-mb": {
+    brand: "Mascavo",
+    name: "Melted Butter Lip Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bisnaga, de textura amanteigada, com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "msc-wl": {
+    brand: "Mascavo",
+    name: "Wonder Lips",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira labial retrátil em gel, de acabamento matte e com apontador.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -3844,6 +3860,30 @@ export const PRODUCTS: Product[] = [
     ["sb6j68", "Naughty Nude", "#e68f7c", "nude pêssego"],
     ["sb6j71", "Cafe Mocha Latte", "#c95f4e", "nude terracota"],
     ["sb6j70", "Berry Icon", "#6c1135", "vinho"],
+  ]),
+  // Cores lidas em mascavo.com em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: em Raspberry, Smooth Berry e Grape, a foto da textura não coincide com a amostra
+  // (#f9243a, #872e3a e #731d3a). Uma camada fina fica mais clara.
+  ...shades("msc-mb", "estimada", [
+    ["17692", "French Vanilla", "#9f5f55", "marrom rosado"],
+    ["17690", "Sugar Candy", "#f09592", "rosa nude"],
+    ["17693", "Brown Sugar", "#8f3b23", "marrom avermelhado"],
+    ["20299", "Smooth Berry", "#75101d", "vermelho escuro"],
+    ["17694", "Truffle", "#50322a", "marrom escuro"],
+    ["17691", "Raspberry", "#cb343b", "vermelho"],
+    ["20312", "Grape", "#5f1b3f", "roxo amora"],
+  ]),
+  // Cores lidas em mascavo.com em 28/12/2026: foto oficial da textura, no miolo dos traços.
+  // CONFERIR: a amostra chapada do site é mais clara e não corresponde ao produto fotografado. A
+  // diferença muda as notas, sobretudo de Pecan (#d17158), Mauve (#a3364d) e Fig (#961c35).
+  ...shades("msc-wl", "estimada", [
+    ["17510", "Cocoa", "#885043", "marrom"],
+    ["17508", "Pecan", "#8c4d43", "marrom"],
+    ["17509", "Dusty Rose", "#893b36", "marrom avermelhado"],
+    ["17511", "Rosewood", "#9d4331", "marrom avermelhado"],
+    ["17507", "Mauve", "#7c2025", "vinho"],
+    ["19088", "Fig", "#821624", "vermelho escuro"],
+    ["19087", "Hot Chocolate", "#321d12", "marrom escuro"],
   ]),
 ];
 
