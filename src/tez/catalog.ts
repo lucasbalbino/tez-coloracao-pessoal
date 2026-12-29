@@ -1390,6 +1390,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-gb": {
+    brand: "MAC",
+    name: "Lipglass Blow",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial transparente, de brilho vítreo.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

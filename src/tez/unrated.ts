@@ -292,6 +292,9 @@ export const UNRATED: Unrated[] = [
     ["s2ad01", "Zephyr"],
     ["s2ad09", "Frosting"],
   ]),
+  ...tones("mac-gb", "transparente", [
+    ["s2aq01", "Ginger Zinger"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
