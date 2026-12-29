@@ -1049,6 +1049,13 @@ export const LINES = {
     desc: "Lápis de tons neon para lábios e corpo.",
     bareNames: true,
   },
+  "nat-fmc": {
+    brand: "Natura",
+    name: "Faces Míni Chubby Matte",
+    category: "BATOM EM LÁPIS · MATTE",
+    desc: "Batom em formato de lápis, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2452,6 +2459,15 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: cor neon passa do que a tela mostra, e a loja não liga os nomes aos códigos.
   ...shades("nat-fln", "estimada", [
     ["178159", "Pink Neon", "#e84570", "pink"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: Nude saiu da loja, e o nome dele veio do BR Catálogos.
+  ...shades("nat-fmc", "estimada", [
+    ["151700", "Nude", "#ab4c57", "malva rosado"],
+    ["151702", "Rosa", "#e4125b", "pink"],
+    ["151705", "Vermelho", "#c01c40", "vermelho rosado"],
+    ["151704", "Marrom", "#835244", "marrom"],
   ]),
 ];
 
