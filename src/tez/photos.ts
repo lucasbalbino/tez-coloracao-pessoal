@@ -1245,4 +1245,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vic-gm-vb01glm01": vic(156569, "7898970442363_01.jpg"),
   "vic-gm-vb01glm02": vic(156703, "7898970442370_1.jpg"),
   "vic-gm-vb01glm03": vic(156594, "7898970442387_1.jpg"),
+  "vic-ls-vb01las01": vic(155713, "7898970442820_1.jpg"),
+  "vic-ls-vb01las02": vic(155703, "7898970442837_1.jpg"),
+  "vic-ls-vb01las03": vic(156303, "7898970442844_1.jpg"),
 };

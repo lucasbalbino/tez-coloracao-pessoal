@@ -1336,6 +1336,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vic-ls": {
+    brand: "Vic Beauté",
+    name: "Lapiseira Sublime",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira para lábios e olhos, de acabamento matte, com pincel para esfumar.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3071,6 +3078,13 @@ export const PRODUCTS: Product[] = [
     ["vb01glm01", "Suspiro", "#da987d", "nude pêssego"],
     ["vb01glm02", "Camafeu", "#b15d58", "rosa queimado"],
     ["vb01glm03", "Bombom", "#572d2d", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: os riscos fotografados são um pouco mais claros e rosados do que as amostras.
+  ...shades("vic-ls", "estimada", [
+    ["vb01las01", "Croqui", "#73473c", "marrom"],
+    ["vb01las02", "Tela", "#6b362e", "marrom avermelhado"],
+    ["vb01las03", "Linha", "#4d2820", "marrom escuro"],
   ]),
 ];
 
