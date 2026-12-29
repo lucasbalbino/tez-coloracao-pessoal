@@ -974,6 +974,14 @@ export const LINES = {
     desc: "Batom em bastão, de textura cremosa e com FPS 8.",
     bareNames: true,
   },
+  "nat-fct": {
+    brand: "Natura",
+    name: "Faces Color Tint FPS 8",
+    category: "BATOM · BRILHO SUAVE",
+    desc: "Batom em bastão de cor construível e brilho suave, com FPS 8.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2283,6 +2291,19 @@ export const PRODUCTS: Product[] = [
     ["6422", "Marrom 470", "#47221c", "marrom escuro"],
     ["6319", "Vinho 540", "#451731", "ameixa escuro"],
     ["4953", "Roxo 603", "#713992", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("nat-fct", "estimada", [
+    ["10162", "Rosa 210", "#9a595d", "marrom rosado"],
+    ["6587", "Rosa 225", "#c3323c", "vermelho rosado"],
+    ["6589", "Pink 320", "#de006f", "pink"],
+    ["6590", "Coral 808", "#e33137", "coral"],
+    ["6606", "Laranja 714", "#e6412d", "vermelho alaranjado"],
+    ["6588", "Vermelho 117", "#9b110b", "vermelho"],
+    ["6586", "Vinho 532", "#3b0d18", "vinho escuro"],
+    ["10161", "Roxo 612", "#511c62", "roxo"],
   ]),
 ];
 
