@@ -254,6 +254,20 @@ export const UNRATED: Unrated[] = [
   ...tones("mac-lu", "fantasia", [
     ["sb4828", "Lil Squirt"],
   ]),
+  ...tones("mac-sq", "transparente", [
+    ["sb7z03", "Lava Sparks"],
+    ["sb7z05", "Ruby Sparks"],
+    ["sb7z06", "Nova Sparks"],
+    ["sb7z04", "Violet Sparks"],
+    ["sb7z02", "Squirt Sparks"],
+    ["sb7z01", "Solar Sparks"],
+    ["strj02", "Clear"],
+  ]),
+  ...tones("mac-sq", "fantasia", [
+    ["strj09", "Nova"],
+    ["strj01", "Like Squirt"],
+    ["strj06", "Jet"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

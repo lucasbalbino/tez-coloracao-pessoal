@@ -1136,6 +1136,22 @@ export const EANS: Record<string, Ean[]> = {
   "mac-li-srh914": [{ code: "0773602646104", source: "marca" }], // Decadence
   "mac-li-srh909": [{ code: "0773602646050", source: "marca" }], // Vicious
   "mac-li-srh935": [{ code: "0773602673032", source: "marca" }], // Extra Chili
+  "mac-sq-sb7z03": [{ code: "0773602792702", source: "marca" }], // Lava Sparks
+  "mac-sq-sb7z05": [{ code: "0773602792726", source: "marca" }], // Ruby Sparks
+  "mac-sq-sb7z06": [{ code: "0773602792733", source: "marca" }], // Nova Sparks
+  "mac-sq-sb7z04": [{ code: "0773602792719", source: "marca" }], // Violet Sparks
+  "mac-sq-sb7z02": [{ code: "0773602792696", source: "marca" }], // Squirt Sparks
+  "mac-sq-sb7z01": [{ code: "0773602792689", source: "marca" }], // Solar Sparks
+  "mac-sq-strj10": [{ code: "0773602692248", source: "marca" }], // Simulation
+  "mac-sq-strj07": [{ code: "0773602692217", source: "marca" }], // Lower Cut
+  "mac-sq-strj04": [{ code: "0773602692187", source: "marca" }], // Heat Sensor
+  "mac-sq-strj02": [{ code: "0773602692163", source: "marca" }], // Clear
+  "mac-sq-strj05": [{ code: "0773602692194", source: "marca" }], // Amped
+  "mac-sq-strj03": [{ code: "0773602692170", source: "marca" }], // Hazard
+  "mac-sq-strj08": [{ code: "0773602692224", source: "marca" }], // Violet Beta
+  "mac-sq-strj09": [{ code: "0773602692231", source: "marca" }], // Nova
+  "mac-sq-strj01": [{ code: "0773602692156", source: "marca" }], // Like Squirt
+  "mac-sq-strj06": [{ code: "0773602692200", source: "marca" }], // Jet
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

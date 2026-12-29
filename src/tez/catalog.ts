@@ -1338,6 +1338,14 @@ export const LINES = {
     desc: "Batom líquido leve, de cor intensa e acabamento matte.",
     bareNames: true,
   },
+  "mac-sq": {
+    brand: "MAC",
+    name: "Squirt",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss em bastão, translúcido e de muito brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3199,6 +3207,19 @@ export const PRODUCTS: Product[] = [
     ["srh914", "Decadence", "#922a3d", "vinho"],
     ["srh909", "Vicious", "#b3251d", "vermelho"],
     ["srh935", "Extra Chili", "#a31901", "vermelho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-sq", "estimada", [
+    ["strj10", "Simulation", "#b26958", "nude terracota"],
+    ["strj07", "Lower Cut", "#7c3b29", "marrom avermelhado"],
+    ["strj04", "Heat Sensor", "#fe3837", "vermelho"],
+    ["strj05", "Amped", "#ff4297", "pink"],
+    ["strj03", "Hazard", "#f7751c", "laranja"],
+    ["strj08", "Violet Beta", "#b17ccd", "lilás"],
   ]),
 ];
 
