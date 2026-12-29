@@ -863,6 +863,10 @@ export const EANS: Record<string, Ean[]> = {
   "bt-pls-bps02b": [{ code: "7898741805625", source: "marca" }], // Mauve
   "bt-pls-bps03b": [{ code: "7898741805632", source: "marca" }], // Ruby
   "bt-pls-bps04b": [{ code: "7898741805649", source: "marca" }], // Vintage
+  "bt-hko-bhlo01b": [{ code: "7898741805472", source: "marca" }], // Love
+  "bt-hko-bhlo02b": [{ code: "7898741805489", source: "marca" }], // Gift
+  "bt-hko-bhlo03b": [{ code: "7898741805496", source: "marca" }], // Cute
+  "bt-hko-bhlo04b": [{ code: "7898741805502", source: "marca" }], // Birthday
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

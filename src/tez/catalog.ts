@@ -890,6 +890,14 @@ export const LINES = {
     desc: "Mousse cremosa para lábios e bochechas, de acabamento semimatte.",
     bareNames: true,
   },
+  "bt-hko": {
+    brand: "Bruna Tavares",
+    name: "BT Hello Kitty Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor e brilhos, da coleção Hello Kitty.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2023,6 +2031,13 @@ export const PRODUCTS: Product[] = [
     ["bps02b", "Mauve", "#ac5a70", "malva"],
     ["bps03b", "Ruby", "#f1283f", "vermelho"],
     ["bps04b", "Vintage", "#a74c4e", "marrom rosado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  // CONFERIR: o óleo é translúcido e tem brilhos, e a leitura é pouco segura.
+  ...shades("bt-hko", "estimada", [
+    ["bhlo01b", "Love", "#f2030a", "vermelho"],
+    ["bhlo02b", "Gift", "#de0b64", "pink magenta"],
+    ["bhlo03b", "Cute", "#d3503c", "laranja queimado"],
   ]),
 ];
 
