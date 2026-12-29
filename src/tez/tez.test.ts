@@ -336,11 +336,19 @@ test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparec
   for (const b of all) assert.deepEqual(brandPicks(b, 1), [b]);
 });
 
+test("um código com hífen não muda a linha do produto", () => {
+  const p = PRODUCT_BY_ID["br-hc-ao-leite"];
+  assert.deepEqual(lineTonesFor(p, "out-pro").map((x) => x.id), lineFit("br-hc", "out-pro").good.filter((x) => x.id !== p.id).map((x) => x.id));
+  assert.equal(scanSuggestion(p, "out-pur")?.product.id, "br-hc-caramelo");
+});
+
 test("todo tom com nota tem código de barras, menos os da Natura, válido e só dele", () => {
   // As lojas da Kiko não mostram o código da Stabilo: só esses cinco podem faltar.
   const stabilo = ["01", "02", "03", "04", "05"].map((n) => `kiko-stb-${n}`);
   // A loja da Natura também não mostra: só entram os que o varejo publica.
-  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), stabilo);
+  // O trio Hidra Choco, da Boca Rosa, só tem o código da caixa, que não diz qual é o tom.
+  const choco = ["caramelo", "ao-leite", "quente"].map((c) => `br-hc-${c}`);
+  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...choco]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
@@ -483,7 +491,8 @@ test("leitor: com nota baixa sugere a mesma linha, depois o catálogo, e nada qu
   const seen = { line: 0, catalog: 0, none: 0 };
   for (const s of SEASONS) for (const p of PRODUCTS) {
     const tip = scanSuggestion(p, s.key);
-    const best = lineFit(p.id.slice(0, p.id.lastIndexOf("-")), s.key).good[0];
+    const line = Object.entries(LINES).find(([, l]) => l.brand === p.brand && l.name === p.line)![0];
+    const best = lineFit(line, s.key).good[0];
     if (scoreOf(p, s.key) >= USABLE) { assert.equal(tip, null); seen.none++; continue; }
     if (best) { assert.deepEqual(tip, { product: best, sameLine: true }); seen.line++; continue; }
     const top = Math.max(...PRODUCTS.map((x) => scoreOf(x, s.key)));

@@ -16,6 +16,8 @@ const nat = (code: number) => (px: number) => `https://production.na01.natura.co
 /** Algumas fotos da Natura ficam fora da pasta "Produtos". */
 const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
 const br = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/${file}&width=${px}`;
+/** O trio Hidra Choco só tem foto junto: cada tom é um recorte dela, de largura fixa. */
+const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/hidra_choco_01_8e76aea7-fec7-46d5-b4a8-2bf95b05c41c.png?v=1774526960&width=500&height=1500&crop=${side}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1145,4 +1147,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "br-sc-1002br00019": br("Stick_cor_SALVAMOR_stick.png?v=1750168983"),
   "br-sc-1002br00020": br("7908847802302_aberto.jpg?v=1784141106"),
   "br-ls-01303171": br("lip_star_produto.png?v=1769535713"),
+  "br-hc-caramelo": choco("right"),
+  "br-hc-ao-leite": choco("center"),
+  "br-hc-quente": choco("left"),
 };

@@ -1265,6 +1265,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "br-hc": {
+    brand: "Boca Rosa",
+    name: "Hidra Choco",
+    category: "GLOSS · BRILHANTE",
+    desc: "Trio de glosses em tons de chocolate, cada um com sua fragrância.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2853,6 +2861,15 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: o brilho e as partículas alteram a leitura.
   ...shades("br-ls", "estimada", [
     ["01303171", "Tom único", "#e92c64", "pink"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial com os três tons, na parte de cor
+  // cheia.
+  // CONFERIR: o Chocolate Quente é quase preto na amostra, mas a marca o mostra marrom nos lábios. A
+  // loja não dá código a cada tom: estes são do Tez.
+  ...shades("br-hc", "estimada", [
+    ["caramelo", "Caramelo Salgado", "#b74a2e", "laranja queimado"],
+    ["ao-leite", "Chocolate ao Leite", "#622314", "marrom escuro"],
+    ["quente", "Chocolate Quente", "#290c09", "marrom escuro"],
   ]),
 ];
 
