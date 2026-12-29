@@ -821,6 +821,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-pl3": {
+    brand: "Bruna Tavares",
+    name: "BT Plush 3x1",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Mousse cremosa para lábios, bochechas e olhos, de acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1908,6 +1915,19 @@ export const PRODUCTS: Product[] = [
     ["bgg06b", "Isis", "#853e2f", "marrom avermelhado"],
     ["bgg07b", "Cherry", "#cc1469", "pink magenta"],
     ["bgg08b", "Scarlet", "#e21119", "vermelho"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-pl3", "estimada", [
+    ["bpn05b", "Latte", "#9a786f", "marrom taupe"],
+    ["bpn06b", "Cookie", "#ad7368", "marrom rosado"],
+    ["bpn07b", "Mocha", "#896057", "marrom taupe"],
+    ["bpn08b", "Wood", "#824530", "marrom"],
+    ["bpn09b", "Olive", "#7f5946", "marrom"],
+    ["bpn10b", "Cinnamon", "#782922", "marrom avermelhado"],
+    ["bpn11b", "Nuts", "#702f30", "marrom avermelhado"],
+    ["bpn12b", "Espresso", "#492424", "marrom escuro"],
+    ["bpn13b", "Cocoa", "#6a3b35", "marrom escuro"],
+    ["bpn14b", "Coffee", "#35211e", "marrom escuro"],
   ]),
 ];
 
