@@ -1257,6 +1257,14 @@ export const LINES = {
     desc: "Bastão cremoso para lábios, bochechas e olhos.",
     bareNames: true,
   },
+  "br-ls": {
+    brand: "Boca Rosa",
+    name: "Lip Star",
+    category: "GLOSS · COM BRILHO",
+    desc: "Gloss de textura leve, com partículas finas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2840,6 +2848,11 @@ export const PRODUCTS: Product[] = [
     ["1002br00018", "GYN", "#f38a91", "rosa claro"],
     ["1002br00019", "Salvamor", "#ea2b45", "vermelho rosado"],
     ["1002br00020", "Paulixta", "#b7032f", "vermelho cereja"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial do gloss, na parte de cor cheia.
+  // CONFERIR: o brilho e as partículas alteram a leitura.
+  ...shades("br-ls", "estimada", [
+    ["01303171", "Tom único", "#e92c64", "pink"],
   ]),
 ];
 

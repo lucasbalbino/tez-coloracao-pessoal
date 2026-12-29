@@ -931,6 +931,7 @@ export const EANS: Record<string, Ean[]> = {
   "br-sc-1002br00018": [{ code: "7908847801954", source: "marca" }], // GYN
   "br-sc-1002br00019": [{ code: "7908847802067", source: "marca" }], // Salvamor
   "br-sc-1002br00020": [{ code: "7908847802302", source: "marca" }], // Paulixta
+  "br-ls-01303171": [{ code: "7908847803316", source: "marca" }], // Tom único
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
