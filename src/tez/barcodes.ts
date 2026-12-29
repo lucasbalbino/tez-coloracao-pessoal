@@ -1398,6 +1398,8 @@ export const EANS: Record<string, Ean[]> = {
   "mac-mz-scbpr0": [{ code: "0773602810000", source: "marca" }], // Timeless Taupe
   "mac-mz-scbp38": [{ code: "0773602809998", source: "marca" }], // Ruby Woo
   "mac-mz-scbp70": [{ code: "0773602809981", source: "marca" }], // Mehr
+  "mac-lz-scbn36": [{ code: "0773602809967", source: "marca" }], // Boned With Teddy
+  "mac-lz-scbn07": [{ code: "0773602809950", source: "marca" }], // Bodacious
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

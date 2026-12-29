@@ -1496,6 +1496,13 @@ export const LINES = {
     desc: "Batom em bastão de cobertura total e acabamento matte, da coleção In Sepia.",
     bareNames: true,
   },
+  "mac-lz": {
+    brand: "MAC",
+    name: "Locked Kiss Ink In Sepia",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de cor intensa e acabamento matte, da coleção In Sepia.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3697,6 +3704,14 @@ export const PRODUCTS: Product[] = [
     ["scbpr0", "Timeless Taupe", "#a24942", "marrom avermelhado"],
     ["scbp38", "Ruby Woo", "#b50c28", "vermelho cereja"],
     ["scbp70", "Mehr", "#a85a5d", "marrom rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: Boned With Teddy: a amostra é bem mais escura do que a cor declarada pelo site
+  // (#af7e64). Vale a amostra.
+  ...shades("mac-lz", "estimada", [
+    ["scbn36", "Boned With Teddy", "#873d3e", "marrom avermelhado"],
+    ["scbn07", "Bodacious", "#ad453f", "marrom avermelhado"],
   ]),
 ];
 
