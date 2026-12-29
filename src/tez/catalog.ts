@@ -1281,6 +1281,13 @@ export const LINES = {
     desc: "Batom líquido de alta pigmentação e acabamento matte aveludado.",
     bareNames: true,
   },
+  "mac-rm": {
+    brand: "MAC",
+    name: "Retro Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cor intensa e acabamento muito matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2988,6 +2995,15 @@ export const PRODUCTS: Product[] = [
     ["my3n04", "Dance with Me", "#991b3b", "vinho"],
     ["my3n39", "Burnt Spice", "#b57166", "nude terracota"],
     ["my3n32", "Carnivorous", "#651a20", "vinho escuro"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-rm", "estimada", [
+    ["m0n914", "Runway Hit", "#cb5852", "rosa queimado"],
+    ["m0n919", "Flat Out Fabulous", "#b22771", "pink magenta"],
+    ["m0n944", "Dangerous", "#cb1911", "vermelho"],
+    ["m0n904", "Ruby Woo", "#a41523", "vermelho"],
+    ["m0n918", "All Fired Up", "#c90d44", "vermelho rosado"],
   ]),
 ];
 

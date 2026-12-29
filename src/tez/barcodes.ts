@@ -1023,6 +1023,11 @@ export const EANS: Record<string, Ean[]> = {
   "mac-rl-my3n04": [{ code: "0773602376124", source: "marca" }], // Dance with Me
   "mac-rl-my3n39": [{ code: "0773602445233", source: "marca" }], // Burnt Spice
   "mac-rl-my3n32": [{ code: "0773602445165", source: "marca" }], // Carnivorous
+  "mac-rm-m0n914": [{ code: "0773602314737", source: "marca" }], // Runway Hit
+  "mac-rm-m0n919": [{ code: "0773602314782", source: "marca" }], // Flat Out Fabulous
+  "mac-rm-m0n944": [{ code: "0773602388493", source: "marca" }], // Dangerous
+  "mac-rm-m0n904": [{ code: "0773602040605", source: "marca" }], // Ruby Woo
+  "mac-rm-m0n918": [{ code: "0773602314775", source: "marca" }], // All Fired Up
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
