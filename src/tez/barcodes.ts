@@ -1113,6 +1113,29 @@ export const EANS: Record<string, Ean[]> = {
   "mac-ps-nx6610": [{ code: "0773602672486", source: "marca" }], // Gingerella
   "mac-ps-nx6601": [{ code: "0773602672394", source: "marca" }], // Devoted to Danger
   "mac-ps-nx6608": [{ code: "0773602672462", source: "marca" }], // Brickthrough
+  "mac-li-srh923": [{ code: "0773602646197", source: "marca" }], // Gracious
+  "mac-li-srh913": [{ code: "0773602646098", source: "marca" }], // Hyperbole
+  "mac-li-srh905": [{ code: "0773602646012", source: "marca" }], // Teaser
+  "mac-li-srh918": [{ code: "0773602646142", source: "marca" }], // Ruby True
+  "mac-li-srh920": [{ code: "0773602646166", source: "marca" }], // Gutsy
+  "mac-li-srh911": [{ code: "0773602646074", source: "marca" }], // Gossip
+  "mac-li-srh904": [{ code: "0773602646005", source: "marca" }], // Meticulous
+  "mac-li-srh902": [{ code: "0773602645985", source: "marca" }], // Mischief
+  "mac-li-srh921": [{ code: "0773602646173", source: "marca" }], // Upgraded
+  "mac-li-srh912": [{ code: "0773602646081", source: "marca" }], // Most Curious
+  "mac-li-srh908": [{ code: "0773602646043", source: "marca" }], // Brazen
+  "mac-li-srh934": [{ code: "0773602673025", source: "marca" }], // Mull It Over & Over
+  "mac-li-srh907": [{ code: "0773602646036", source: "marca" }], // Bodacious
+  "mac-li-srh906": [{ code: "0773602646029", source: "marca" }], // Sophistry
+  "mac-li-srh919": [{ code: "0773602646159", source: "marca" }], // Poncy
+  "mac-li-srh903": [{ code: "0773602645992", source: "marca" }], // Posh
+  "mac-li-srh901": [{ code: "0773602640904", source: "marca" }], // Opulence
+  "mac-li-srh916": [{ code: "0773602646128", source: "marca" }], // Vixen
+  "mac-li-srh917": [{ code: "0773602646135", source: "marca" }], // Carnivore
+  "mac-li-srh910": [{ code: "0773602646067", source: "marca" }], // Emphatic
+  "mac-li-srh914": [{ code: "0773602646104", source: "marca" }], // Decadence
+  "mac-li-srh909": [{ code: "0773602646050", source: "marca" }], // Vicious
+  "mac-li-srh935": [{ code: "0773602673032", source: "marca" }], // Extra Chili
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

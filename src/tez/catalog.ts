@@ -1331,6 +1331,13 @@ export const LINES = {
     desc: "Batom em bastão fino, de acabamento matte aveludado.",
     bareNames: true,
   },
+  "mac-li": {
+    brand: "MAC",
+    name: "Locked Kiss Ink",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido leve, de cor intensa e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3165,6 +3172,33 @@ export const PRODUCTS: Product[] = [
     ["nx6610", "Gingerella", "#c04d49", "rosa queimado"],
     ["nx6601", "Devoted to Danger", "#cf1b1e", "vermelho"],
     ["nx6608", "Brickthrough", "#b65660", "malva rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-li", "estimada", [
+    ["srh923", "Gracious", "#ea3c51", "vermelho rosado"],
+    ["srh913", "Hyperbole", "#e53251", "vermelho rosado"],
+    ["srh905", "Teaser", "#cb6c54", "nude terracota"],
+    ["srh918", "Ruby True", "#d41d2f", "vermelho"],
+    ["srh920", "Gutsy", "#c90000", "vermelho"],
+    ["srh911", "Gossip", "#aa0222", "vermelho cereja"],
+    ["srh904", "Meticulous", "#c1544a", "vermelho queimado"],
+    ["srh902", "Mischief", "#bc5551", "rosa queimado"],
+    ["srh921", "Upgraded", "#b0454c", "rosa queimado"],
+    ["srh912", "Most Curious", "#bf2438", "vermelho cereja"],
+    ["srh908", "Brazen", "#b62401", "vermelho"],
+    ["srh934", "Mull It Over & Over", "#b33438", "vermelho queimado"],
+    ["srh907", "Bodacious", "#a64641", "marrom avermelhado"],
+    ["srh906", "Sophistry", "#9b2916", "vermelho escuro"],
+    ["srh919", "Poncy", "#83151f", "vermelho escuro"],
+    ["srh903", "Posh", "#91461e", "marrom"],
+    ["srh901", "Opulence", "#703148", "ameixa escuro"],
+    ["srh916", "Vixen", "#79182f", "vermelho escuro"],
+    ["srh917", "Carnivore", "#7e1220", "vermelho escuro"],
+    ["srh910", "Emphatic", "#902b22", "vermelho queimado"],
+    ["srh914", "Decadence", "#922a3d", "vinho"],
+    ["srh909", "Vicious", "#b3251d", "vermelho"],
+    ["srh935", "Extra Chili", "#a31901", "vermelho"],
   ]),
 ];
 
