@@ -561,6 +561,13 @@ export const LINES = {
     desc: "Batom em bastão de textura cremosa e hidratante.",
     bareNames: true,
   },
+  "qdb-vs": {
+    brand: "Quem Disse, Berenice?",
+    name: "Volumão Semimatte",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão de acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1413,6 +1420,21 @@ export const PRODUCTS: Product[] = [
     ["q75281", "Vinhis", "#6d1830", "vinho"],
     ["q75269", "Vindito", "#65113b", "ameixa escuro"],
     ["q88619", "Vinhete", "#6c2c46", "ameixa escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // Chocolê e Castanha vêm da foto da bala: a textura do Chocolê, na loja, é a de outro tom.
+  ...shades("qdb-vs", "estimada", [
+    ["q57828", "Amendolê", "#b4554b", "nude terracota"],
+    ["q57810", "Laranjalê", "#b94e4c", "coral alaranjado"],
+    ["q57821", "Rosadolê", "#b36966", "nude rosado"],
+    ["q57826", "Roselelê", "#aa656a", "malva rosado"],
+    ["q57820", "Roseirê", "#a2606c", "malva rosado"],
+    ["q57825", "Goiabalê", "#8e4046", "vinho"],
+    ["q57822", "Marsalê", "#7f404b", "vinho"],
+    ["q57811", "Vinholê", "#75343c", "vinho"],
+    ["q56721", "Chocolê", "#6f3f3b", "marrom avermelhado"],
+    ["q56720", "Rubile", "#b02a31", "vermelho"],
+    ["q85586", "Castanha", "#955561", "malva escuro"],
   ]),
 ];
 

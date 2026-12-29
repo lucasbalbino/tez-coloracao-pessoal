@@ -665,6 +665,17 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-hi-q75281": [{ code: "7891033752812", source: "marca" }], // Vinhis
   "qdb-hi-q75269": [{ code: "7891033752690", source: "marca" }], // Vindito
   "qdb-hi-q88619": [{ code: "7891033886197", source: "deduzido" }], // Vinhete
+  "qdb-vs-q57828": [{ code: "7891033578283", source: "deduzido" }], // Amendolê
+  "qdb-vs-q57810": [{ code: "7891033578108", source: "marca" }], // Laranjalê
+  "qdb-vs-q57821": [{ code: "7891033578214", source: "marca" }], // Rosadolê
+  "qdb-vs-q57826": [{ code: "7891033578269", source: "marca" }], // Roselelê
+  "qdb-vs-q57820": [{ code: "7891033578207", source: "deduzido" }], // Roseirê
+  "qdb-vs-q57825": [{ code: "7891033578252", source: "marca" }], // Goiabalê
+  "qdb-vs-q57822": [{ code: "7891033578221", source: "deduzido" }], // Marsalê
+  "qdb-vs-q57811": [{ code: "7891033578115", source: "marca" }], // Vinholê
+  "qdb-vs-q56721": [{ code: "7891033567218", source: "marca" }], // Chocolê
+  "qdb-vs-q56720": [{ code: "7891033567201", source: "marca" }], // Rubile
+  "qdb-vs-q85586": [{ code: "7891033855865", source: "marca" }], // Castanha
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
