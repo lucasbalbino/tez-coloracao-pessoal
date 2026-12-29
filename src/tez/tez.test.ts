@@ -341,7 +341,7 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   const stabilo = ["01", "02", "03", "04", "05"].map((n) => `kiko-stb-${n}`);
   // A loja da Natura também não mostra: só entram os que o varejo publica.
   // Na Maybelline, faltam os que os sites da marca trocam entre si ou não mostram.
-  const maybelline = ["mny-mi-510", "mny-vs-195", "mny-vs-200", "mny-vs-205", "mny-vs-210"];
+  const maybelline = ["mny-mi-510", "mny-vs-195", "mny-vs-200", "mny-vs-205", "mny-vs-210", "mny-mc-115"];
   assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);

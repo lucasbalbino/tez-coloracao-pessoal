@@ -1185,4 +1185,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mny-lg-007": mny("co.uk", "emea/uk/products/lip-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/amber/maybelline-lip-color-sensational-lifter-gloss-007-amber-041554583915-o.jpg"),
   "mny-lg-008": mny("com.br", "americas/br/produtos/2024/labios/gloss/gloss-labial-lifter-gloss-com-acido-hialuronico/stone/41554583922-01.jpg"),
   "mny-lg-009": mny("co.uk", "emea/uk/products/lip-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/topaz/maybelline-lip-color-sensational-lifter-gloss-009-topaz-041554583939-o.jpg"),
+  "mny-mc-70": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/amazonian/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-amazonian-01.jpg"),
+  "mny-mc-120": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/artist/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-artist-01.jpg"),
 };

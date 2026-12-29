@@ -966,6 +966,8 @@ export const EANS: Record<string, Ean[]> = {
   "mny-lg-007": [{ code: "0041554583915", source: "marca" }, { code: "3600531609757", source: "marca" }], // Amber
   "mny-lg-008": [{ code: "0041554583922", source: "marca" }, { code: "3600531609719", source: "marca" }], // Stone
   "mny-lg-009": [{ code: "0041554583939", source: "marca" }, { code: "3600531609696", source: "marca" }], // Topaz
+  "mny-mc-70": [{ code: "7509552919387", source: "marca" }], // Amazonian
+  "mny-mc-120": [{ code: "7509552919400", source: "marca" }], // Artist
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

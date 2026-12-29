@@ -1252,6 +1252,12 @@ export const LINES = {
     desc: "Gloss com ácido hialurônico, de brilho intenso e cor translúcida.",
     sheer: true,
   },
+  "mny-mc": {
+    brand: "Maybelline",
+    name: "Super Stay Matte Ink Music Collection",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte da Super Stay Matte Ink em embalagem especial.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2884,6 +2890,15 @@ export const PRODUCTS: Product[] = [
     ["007", "Amber", "#ee9685", "rosa pêssego"],
     ["008", "Stone", "#cb806c", "nude pêssego"],
     ["009", "Topaz", "#a84b3e", "nude terracota"],
+  ]),
+  // Cores lidas em maybelline.com.br em 28/12/2026: amostra chapada oficial do mesmo tom na Super
+  // Stay Matte Ink.
+  // CONFERIR: a página da coleção declara cores bem mais escuras, que não batem com as próprias
+  // fotos.
+  ...shades("mny-mc", "estimada", [
+    ["70", "Amazonian", "#a45649", "nude terracota"],
+    ["115", "Founder", "#7a2739", "vinho"],
+    ["120", "Artist", "#97264f", "ameixa"],
   ]),
 ];
 
