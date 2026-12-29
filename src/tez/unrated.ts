@@ -272,6 +272,9 @@ export const UNRATED: Unrated[] = [
   ...tones("mac-mm", "fantasia", [
     ["ny9n17", "Caviar"],
   ]),
+  ...tones("mac-ms", "fantasia", [
+    ["nw9m58", "Tilted Denim"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

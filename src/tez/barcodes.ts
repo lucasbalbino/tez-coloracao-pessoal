@@ -1225,6 +1225,43 @@ export const EANS: Record<string, Ean[]> = {
   "mac-mv-nycx41": [{ code: "0773602686209", source: "marca" }], // Viva Heart
   "mac-mv-nycx42": [{ code: "0773602686216", source: "marca" }], // Viva Empowered
   "mac-mv-scsrre": [{ code: "0773602815234", source: "marca" }], // UnNatural Red Head
+  "mac-ms-nw9m26": [{ code: "0773602663620", source: "marca" }], // Blankety
+  "mac-ms-nw9m33": [{ code: "0773602663699", source: "marca" }], // Crème Cup
+  "mac-ms-nw9m32": [{ code: "0773602663682", source: "marca" }], // Film Noir
+  "mac-ms-nw9m13": [{ code: "0773602663484", source: "marca" }], // Pink Peppermint
+  "mac-ms-nw9m39": [{ code: "0773602663750", source: "marca" }], // Brick-O-La
+  "mac-ms-nw9m59": [{ code: "0773602741939", source: "marca" }], // Stone
+  "mac-ms-nw9m61": [{ code: "0773602741953", source: "marca" }], // Fleshpot
+  "mac-ms-nw9m35": [{ code: "0773602663712", source: "marca" }], // Saint German
+  "mac-ms-nw9m45": [{ code: "0773602663811", source: "marca" }], // Rebel
+  "mac-ms-nw9m16": [{ code: "0773602663514", source: "marca" }], // Sweetheart
+  "mac-ms-nw9m62": [{ code: "0773602741960", source: "marca" }], // Hodge Podge
+  "mac-ms-nw9m15": [{ code: "0773602663507", source: "marca" }], // Violet Vaport
+  "mac-ms-nw9m20": [{ code: "0773602663569", source: "marca" }], // Brave Red
+  "mac-ms-nw9m01": [{ code: "0773602663361", source: "marca" }], // Centre Of Attention
+  "mac-ms-nw9m46": [{ code: "0773602663828", source: "marca" }], // Cyber
+  "mac-ms-nw9m25": [{ code: "0773602663613", source: "marca" }], // Myth
+  "mac-ms-nw9m02": [{ code: "0773602663378", source: "marca" }], // Maraschino, Much?
+  "mac-ms-nw9m10": [{ code: "0773602663453", source: "marca" }], // Grapefruit Pucker
+  "mac-ms-nw9m43": [{ code: "0773602663798", source: "marca" }], // Lovers Only
+  "mac-ms-nw9m48": [{ code: "0773602663842", source: "marca" }], // Morange
+  "mac-ms-nw9m11": [{ code: "0773602663460", source: "marca" }], // Popstar Pink
+  "mac-ms-nw9m60": [{ code: "0773602741946", source: "marca" }], // Peachstock
+  "mac-ms-nw9m05": [{ code: "0773602663408", source: "marca" }], // Call It Cozy
+  "mac-ms-nw9m58": [{ code: "0773602719266", source: "marca" }], // Tilted Denim
+  "mac-ms-nw9m07": [{ code: "0773602663422", source: "marca" }], // Truth Be Untold
+  "mac-ms-nw9m09": [{ code: "0773602663446", source: "marca" }], // Sitting Pretty
+  "mac-ms-nw9m57": [{ code: "0773602719259", source: "marca" }], // Paramount
+  "mac-ms-nw9m34": [{ code: "0773602663705", source: "marca" }], // Modesty
+  "mac-ms-nw9m03": [{ code: "0773602663385", source: "marca" }], // Left On Red
+  "mac-ms-nw9m04": [{ code: "0773602663392", source: "marca" }], // Guessing Game
+  "mac-ms-nw9m18": [{ code: "0773602663538", source: "marca" }], // Espresso Yourself
+  "mac-ms-nw9m21": [{ code: "0773602663576", source: "marca" }], // Dubonnet
+  "mac-ms-nw9m30": [{ code: "0773602663668", source: "marca" }], // Del Rio
+  "mac-ms-nw9m29": [{ code: "0773602663651", source: "marca" }], // Crème In Your Coffee
+  "mac-ms-nw9m24": [{ code: "0773602663606", source: "marca" }], // Crème D'Nude
+  "mac-ms-nw9m37": [{ code: "0773602663736", source: "marca" }], // Brave
+  "mac-ms-nw9m44": [{ code: "0773602663804", source: "marca" }], // Amorous
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
