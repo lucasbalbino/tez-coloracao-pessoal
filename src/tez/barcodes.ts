@@ -1383,6 +1383,18 @@ export const EANS: Record<string, Ean[]> = {
   "mac-lc-sb5h01": [{ code: "0773602791248", source: "marca" }], // Sugarrimmed
   "mac-lc-sb5h07": [{ code: "0773602791309", source: "marca" }], // Carbonated
   "mac-lv-scsp36": [{ code: "0773602815227", source: "marca" }], // Roan Of Arc
+  "mac-st-sb4708": [{ code: "0773602790012", source: "marca" }], // XOXO
+  "mac-st-sb4704": [{ code: "0773602789979", source: "marca" }], // Cake Topper
+  "mac-st-sb4709": [{ code: "0773602790029", source: "marca" }], // Zoomies
+  "mac-st-sb4710": [{ code: "0773602790036", source: "marca" }], // Sneaky Pink
+  "mac-st-sb4706": [{ code: "0773602789993", source: "marca" }], // Grapevinyl
+  "mac-st-sb4707": [{ code: "0773602790005", source: "marca" }], // See Sheer
+  "mac-st-sb4712": [{ code: "0773602790050", source: "marca" }], // Soda Poppy
+  "mac-st-sb4705": [{ code: "0773602789986", source: "marca" }], // Sizzled Peach
+  "mac-st-sb4703": [{ code: "0773602789962", source: "marca" }], // Traffic
+  "mac-st-sb4701": [{ code: "0773602789948", source: "marca" }], // Trinket
+  "mac-st-sb4711": [{ code: "0773602790043", source: "marca" }], // Business Casual
+  "mac-st-sb4702": [{ code: "0773602789955", source: "marca" }], // Posh Pit
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

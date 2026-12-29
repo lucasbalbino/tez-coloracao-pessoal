@@ -1481,6 +1481,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-st": {
+    brand: "MAC",
+    name: "Lustreglass Stainglass",
+    category: "LIP TINT · BRILHANTE",
+    desc: "Lip tint de efeito brilhante, que deixa um fundo de cor nos lábios.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3654,6 +3662,25 @@ export const PRODUCTS: Product[] = [
   // tester.
   ...shades("mac-lv", "estimada", [
     ["scsp36", "Roan Of Arc", "#84231e", "vermelho escuro"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-st", "estimada", [
+    ["sb4708", "XOXO", "#c72a32", "vermelho"],
+    ["sb4704", "Cake Topper", "#a2231d", "vermelho"],
+    ["sb4709", "Zoomies", "#b1112b", "vermelho cereja"],
+    ["sb4710", "Sneaky Pink", "#e44c6b", "rosa morango"],
+    ["sb4706", "Grapevinyl", "#75162e", "vinho"],
+    ["sb4707", "See Sheer", "#dd3137", "vermelho"],
+    ["sb4712", "Soda Poppy", "#970e1f", "vermelho escuro"],
+    ["sb4705", "Sizzled Peach", "#cd4d28", "laranja queimado"],
+    ["sb4703", "Traffic", "#ed312c", "vermelho"],
+    ["sb4701", "Trinket", "#cd6c3a", "caramelo"],
+    ["sb4711", "Business Casual", "#b0252b", "vermelho"],
+    ["sb4702", "Posh Pit", "#96332e", "vermelho queimado"],
   ]),
 ];
 
