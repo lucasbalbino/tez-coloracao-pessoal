@@ -884,6 +884,14 @@ export const LINES = {
     desc: "Bastão cremoso para lábios e bochechas.",
     bareNames: true,
   },
+  "nat-pbo": {
+    brand: "Natura",
+    name: "Una e PatBO Batom Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Batom balm em bastão, de cobertura média e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2069,6 +2077,13 @@ export const PRODUCTS: Product[] = [
   // original do site da marca.
   ...shades("nat-lbs", "estimada", [
     ["170503", "Coral", "#e74d45", "coral"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: foto frontal da bala do batom, recorte no centro;
+  // não há amostra.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("nat-pbo", "estimada", [
+    ["259426", "Rosé", "#8c4450", "malva escuro"],
+    ["259428", "Coral", "#a83949", "vermelho rosado"],
   ]),
 ];
 
