@@ -1195,4 +1195,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "msc-mb-17694": msc(162191, "Melted-Butter-Truffle.jpg"),
   "msc-mb-17691": msc(162219, "Melted-Butter-Raspeberry.jpg"),
   "msc-mb-20312": msc(162198, "Melted-Butter-Grape.jpg"),
+  "msc-wl-17510": msc(162241, "Wonder-lips-Cocoa.jpg"),
+  "msc-wl-17508": msc(162233, "Wonder-lips-Pecan.jpg"),
+  "msc-wl-17509": msc(162265, "Wonder-lips-DustyRose.jpg"),
+  "msc-wl-17511": msc(162249, "Wonder-lips-Rosewood.jpg"),
+  "msc-wl-17507": msc(162257, "Wonder-lips-Mauve.jpg"),
+  "msc-wl-19088": msc(162281, "Wonder-lips-Fig.jpg"),
+  "msc-wl-19087": msc(162273, "Wonder-lips-Hot-Chocolate.jpg"),
 };

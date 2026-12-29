@@ -1267,6 +1267,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "msc-wl": {
+    brand: "Mascavo",
+    name: "Wonder Lips",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira labial retrátil em gel, de acabamento matte e com apontador.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2920,6 +2927,18 @@ export const PRODUCTS: Product[] = [
     ["17694", "Truffle", "#50322a", "marrom escuro"],
     ["17691", "Raspberry", "#cb343b", "vermelho"],
     ["20312", "Grape", "#5f1b3f", "roxo amora"],
+  ]),
+  // Cores lidas em mascavo.com em 28/12/2026: foto oficial da textura, no miolo dos traços.
+  // CONFERIR: a amostra chapada do site é mais clara e não corresponde ao produto fotografado. A
+  // diferença muda as notas, sobretudo de Pecan (#d17158), Mauve (#a3364d) e Fig (#961c35).
+  ...shades("msc-wl", "estimada", [
+    ["17510", "Cocoa", "#885043", "marrom"],
+    ["17508", "Pecan", "#8c4d43", "marrom"],
+    ["17509", "Dusty Rose", "#893b36", "marrom avermelhado"],
+    ["17511", "Rosewood", "#9d4331", "marrom avermelhado"],
+    ["17507", "Mauve", "#7c2025", "vinho"],
+    ["19088", "Fig", "#821624", "vermelho escuro"],
+    ["19087", "Hot Chocolate", "#321d12", "marrom escuro"],
   ]),
 ];
 
