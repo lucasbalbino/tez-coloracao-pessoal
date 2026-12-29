@@ -698,6 +698,13 @@ export const LINES = {
     desc: "Lápis para lábios, olhos e rosto, da coleção com a Faber-Castell.",
     bareNames: true,
   },
+  "qdb-eg": {
+    brand: "Quem Disse, Berenice?",
+    name: "Egeo Ubessesion",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Cor cremosa para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1696,6 +1703,11 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
   ...shades("qdb-fc", "estimada", [
     ["q54750", "Rosa", "#a04078", "roxo"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-eg", "estimada", [
+    ["q95351", "Lilac Lavanda", "#c54f96", "pink magenta"],
+    ["q95352", "Berry Framboesa", "#801c48", "ameixa"],
   ]),
 ];
 

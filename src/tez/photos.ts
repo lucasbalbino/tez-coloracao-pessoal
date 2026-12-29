@@ -762,4 +762,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-tc-q56874": qdb("Q56874/19b88337-9816-4c29-92ea-134f9d113221-q56874-lapis-3-em-1-verm-cor-1-2g-angulada.jpg"),
   "qdb-tc-q56877": qdb("Q56877/41890eda-ed11-414c-b955-b04a355dee28-q56877-lapis-3-em-1-lar-ver-1-2g-frontal.jpg"),
   "qdb-fc-q54750": qdb("Q54750/3f5b2cd7-9ba4-4049-b8d6-a018e96128ab-q54750-lapis-batom-3-1-faber-castell-rosa-2g-branco.jpg"),
+  "qdb-eg-q95351": qdb("Q95351/f3e87295-27b2-4431-94d6-99c8cfb90105-qdb-12-26-egeo-lip-check-berry-25g-95352-frontal0001preview.jpg"),
+  "qdb-eg-q95352": qdb("Q95352/c5b3e4eb-300a-41b9-b4bb-cf2e40d99a63-qdb-12-26-egeo-lip-check-lilac-25g-95351-5.jpg"),
 };
