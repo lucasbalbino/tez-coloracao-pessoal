@@ -1,8 +1,8 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline e da Boca Rosa: para avaliação, com acesso restrito. Divulgar o site com elas
-// depende da autorização de cada marca (ver "Antes de divulgar" no README).
+// Maybelline, da Boca Rosa e da Vic Beauté: para avaliação, com acesso restrito. Divulgar o site
+// com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -20,6 +20,7 @@ const mny = (site: string, file: string) => () => `https://www.maybelline.${site
 const br = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/${file}&width=${px}`;
 /** O trio Hidra Choco só tem foto junto: cada tom é um recorte dela, de largura fixa. */
 const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/hidra_choco_01_8e76aea7-fec7-46d5-b4a8-2bf95b05c41c.png?v=1774526960&width=500&height=1500&crop=${side}`;
+const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1228,4 +1229,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "br-hc-caramelo": choco("right"),
   "br-hc-ao-leite": choco("center"),
   "br-hc-quente": choco("left"),
+  "vic-sm-vb01bas01": vic(156445, "7898970442004_1.webp"),
+  "vic-sm-vb01bas02": vic(156450, "7898970442394_1.jpg"),
+  "vic-sm-vb01bas03": vic(156459, "7898970442400_1.jpg"),
+  "vic-sm-vb01bas04": vic(156465, "7898970442417_1.jpg"),
+  "vic-sm-vb01bas05": vic(155645, "7898970442424_1.jpg"),
 };

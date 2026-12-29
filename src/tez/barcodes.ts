@@ -1003,6 +1003,11 @@ export const EANS: Record<string, Ean[]> = {
   "br-sc-1002br00019": [{ code: "7908847802067", source: "marca" }], // Salvamor
   "br-sc-1002br00020": [{ code: "7908847802302", source: "marca" }], // Paulixta
   "br-ls-01303171": [{ code: "7908847803316", source: "marca" }], // Tom único
+  "vic-sm-vb01bas01": [{ code: "7898970442004", source: "marca" }], // Nossa
+  "vic-sm-vb01bas02": [{ code: "7898970442394", source: "marca" }], // Fervo
+  "vic-sm-vb01bas03": [{ code: "7898970442400", source: "marca" }], // Gente
+  "vic-sm-vb01bas04": [{ code: "7898970442417", source: "marca" }], // Samba
+  "vic-sm-vb01bas05": [{ code: "7898970442424", source: "marca" }], // Bossa
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

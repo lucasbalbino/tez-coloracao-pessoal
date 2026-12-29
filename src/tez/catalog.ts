@@ -46,6 +46,7 @@ export const BRAND_INFO: Record<string, string> = {
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
   Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
   "Boca Rosa": "Marca brasileira de maquiagem criada por Bianca Andrade.",
+  "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
 };
 
 export const LINES = {
@@ -1304,6 +1305,13 @@ export const LINES = {
     desc: "Trio de glosses em tons de chocolate, cada um com sua fragrância.",
     bareNames: true,
     sheer: true,
+  },
+  "vic-sm": {
+    brand: "Vic Beauté",
+    name: "Sensa Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de textura macia e acabamento matte.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -3008,6 +3016,16 @@ export const PRODUCTS: Product[] = [
     ["caramelo", "Caramelo Salgado", "#b74a2e", "laranja queimado"],
     ["ao-leite", "Chocolate ao Leite", "#622314", "marrom escuro"],
     ["quente", "Chocolate Quente", "#290c09", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Fervo e Bossa. A loja os descreve como frios, mas a amostra e a textura são quentes; a
+  // textura do Bossa (#67332d) é mais avermelhada do que a amostra.
+  ...shades("vic-sm", "estimada", [
+    ["vb01bas01", "Nossa", "#8f2925", "vermelho escuro"],
+    ["vb01bas02", "Fervo", "#b28172", "nude"],
+    ["vb01bas03", "Gente", "#ab5c58", "marrom rosado"],
+    ["vb01bas04", "Samba", "#a65544", "nude terracota"],
+    ["vb01bas05", "Bossa", "#664035", "marrom escuro"],
   ]),
 ];
 
