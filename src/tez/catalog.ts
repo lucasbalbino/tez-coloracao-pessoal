@@ -721,6 +721,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-gl": {
+    brand: "Quem Disse, Berenice?",
+    name: "Gloss Labial",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss labial de brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1736,6 +1744,10 @@ export const PRODUCTS: Product[] = [
     ["q97823", "Marrom Deleite Chocolatudo", "#54311a", "marrom"],
     ["q97821", "Melancia", "#dc3a3d", "vermelho rosado"],
     ["q86114", "Cachos de Uva", "#6a2b4b", "roxo amora"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-gl", "estimada", [
+    ["q58289", "Doce de Leite", "#bc641c", "caramelo"],
   ]),
 ];
 

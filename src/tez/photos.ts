@@ -771,4 +771,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-cg-q97821": qdb("Q97821/8736ff82-6e94-4099-943f-67b10f6e99cb-qdb-14-26-gloss-melancia-97821-1.jpg"),
   "qdb-cg-q86114": qdb("Q86114/efce0568-ce49-4a19-aeb9-7aadcd8291dd-bot-86114-gloss-labial-cachos-de-uva-03.jpg"),
   "qdb-cg-q86115": qdb("Q86115/7b4243ad-79b7-44f5-bea3-b9364b9c3824-qdb-86115-doces-delirios-gloss-01.jpg"),
+  "qdb-gl-q58289": qdb("Q58289/3ed3e527-6b30-43e7-946e-6b054512bcfb-qdb-58289-gloss-stick-doce-de-leite-frontal-03.jpg"),
+  "qdb-gl-q50990": qdb("Q50990/68e8efce-de1a-4485-a441-3e08833b2d65-q50990-guarana-gloss-frontal.jpg"),
 };
