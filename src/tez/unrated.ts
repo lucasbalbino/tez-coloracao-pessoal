@@ -268,6 +268,10 @@ export const UNRATED: Unrated[] = [
     ["strj01", "Like Squirt"],
     ["strj06", "Jet"],
   ]),
+  // Caviar entra sem nota por ser preto.
+  ...tones("mac-mm", "fantasia", [
+    ["ny9n17", "Caviar"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

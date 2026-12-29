@@ -1353,6 +1353,13 @@ export const LINES = {
     desc: "Batom em bastão fino, de acabamento matte e longa duração.",
     bareNames: true,
   },
+  "mac-mm": {
+    brand: "MAC",
+    name: "MACximal Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cobertura total e acabamento matte sedoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3249,6 +3256,63 @@ export const PRODUCTS: Product[] = [
     ["nxpw06", "Teaser Light", "#ca7f61", "nude terracota"],
     ["nxpw29", "Taboo", "#e40254", "pink magenta"],
     ["nxpw27", "Renegade", "#eb3e21", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: Dare Me: o site não tem amostra recortada, e a cor foi lida na bala do batom.
+  // Overstatement: a amostra é mais escura e terrosa do que a cor declarada pelo site (#d13c34).
+  // Vale a amostra, que bate com a bala. Unbothered: o site não tem foto do batom, só da textura; é
+  // ela que aparece no card.
+  ...shades("mac-mm", "estimada", [
+    ["ny9n70", "Mehr", "#a85a5d", "marrom rosado"],
+    ["ny9n3w", "Whirl", "#984b44", "marrom avermelhado"],
+    ["ny9n28", "Twig Twist", "#a24a4d", "marrom rosado"],
+    ["ny9n56", "Cool Teddy", "#b26055", "nude terracota"],
+    ["ny9n03", "Warm Teddy", "#9b4f45", "marrom avermelhado"],
+    ["ny9np8", "Sweet Deal", "#b3524e", "rosa queimado"],
+    ["ny9n38", "Ruby Woo", "#b50c28", "vermelho cereja"],
+    ["ny9n35", "Honeylove", "#d27b6c", "nude rosado"],
+    ["ny9n26", "Go Retro", "#933738", "marrom avermelhado"],
+    ["ny9n37", "Velvet Teddy", "#a0514a", "marrom avermelhado"],
+    ["ny9nhw", "You Wouldn't Get It", "#c05e62", "malva rosado"],
+    ["ny9n06", "Russian Red", "#b6242e", "vermelho"],
+    ["ny9np6", "Get The Hint?", "#c85161", "rosa queimado"],
+    ["ny9n34", "Café Mocha", "#a94e45", "marrom avermelhado"],
+    ["ny9n36", "Kinda Sexy", "#bd6658", "nude terracota"],
+    ["ny9n71", "Yash", "#b26a55", "nude terracota"],
+    ["ny9nj0", "Soar", "#854646", "marrom avermelhado"],
+    ["ny9n33", "Verve Swerve", "#9a4242", "marrom avermelhado"],
+    ["ny9n94", "Sin", "#5a1e25", "vinho escuro"],
+    ["ny9n23", "Iconic Photo", "#8f4935", "marrom avermelhado"],
+    ["ny9n57", "Folio", "#af8067", "nude terracota"],
+    ["ny9n3r", "D For Danger", "#711928", "vermelho escuro"],
+    ["ny9n24", "Lipstick Snob", "#e56886", "rosa pink"],
+    ["ny9n27", "Captive Audience", "#89253d", "vinho"],
+    ["ny9n05", "Marrakesh", "#9c3428", "vermelho queimado"],
+    ["ny9n39", "Avant Garnet", "#983d3a", "marrom avermelhado"],
+    ["ny9n51", "Acting Natural", "#dc9e7d", "nude pêssego"],
+    ["ny9n21", "Mull It To The Max", "#b64f4c", "rosa queimado"],
+    ["ny9n3k", "Antique Velvet", "#512926", "marrom escuro"],
+    ["ny9n2m", "Red Rock", "#c51224", "vermelho"],
+    ["ny9nr3", "Unbothered", "#b94339", "vermelho queimado"],
+    ["ny9nr2", "Hot Girl Pink", "#e72758", "vermelho rosado"],
+    ["ny9n01", "Chili", "#a52a1c", "vermelho"],
+    ["ny9np9", "Keep Dreaming", "#882534", "vermelho escuro"],
+    ["ny9npt", "Forever Curious", "#bc3238", "vermelho"],
+    ["ny9n95", "Smoked Purple", "#501e27", "vinho escuro"],
+    ["ny9n93", "Everybody's Heroine", "#873174", "roxo"],
+    ["ny9n58", "Bare MACximal", "#462722", "marrom escuro"],
+    ["ny9n29", "Mixed Media", "#64242a", "vinho escuro"],
+    ["ny9n52", "Dare Me", "#eb605f", "coral"],
+    ["ny9n77", "Candy Yum Yum", "#ff458e", "pink"],
+    ["ny9n50", "Flamingo", "#ff796e", "coral"],
+    ["ny9n31", "Sugar Dada", "#9c3225", "vermelho queimado"],
+    ["ny9n12", "No CoralAtion", "#e02e2a", "vermelho"],
+    ["ny9n13", "Overstatement", "#b03830", "vermelho queimado"],
+    ["ny9np7", "Ring The Alarm", "#a93338", "vermelho queimado"],
+    ["ny9n15", "Lady Danger", "#df2a21", "vermelho"],
+    ["ny9n09", "Taupe", "#9b4a3c", "marrom avermelhado"],
+    ["ny9n02", "Diva", "#6b1b24", "vinho escuro"],
   ]),
 ];
 

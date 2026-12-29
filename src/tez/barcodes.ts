@@ -1170,6 +1170,56 @@ export const EANS: Record<string, Ean[]> = {
   "mac-lk-nxpw06": [{ code: "0773602679300", source: "marca" }], // Teaser Light
   "mac-lk-nxpw29": [{ code: "0773602679539", source: "marca" }], // Taboo
   "mac-lk-nxpw27": [{ code: "0773602679515", source: "marca" }], // Renegade
+  "mac-mm-ny9n70": [{ code: "0773602685448", source: "marca" }], // Mehr
+  "mac-mm-ny9n3w": [{ code: "0773602685592", source: "marca" }], // Whirl
+  "mac-mm-ny9n28": [{ code: "0773602685080", source: "marca" }], // Twig Twist
+  "mac-mm-ny9n56": [{ code: "0773602741038", source: "marca" }], // Cool Teddy
+  "mac-mm-ny9n03": [{ code: "0773602684830", source: "marca" }], // Warm Teddy
+  "mac-mm-ny9np8": [{ code: "0773602685530", source: "marca" }], // Sweet Deal
+  "mac-mm-ny9n38": [{ code: "0773602685189", source: "marca" }], // Ruby Woo
+  "mac-mm-ny9n35": [{ code: "0773602685158", source: "marca" }], // Honeylove
+  "mac-mm-ny9n26": [{ code: "0773602685066", source: "marca" }], // Go Retro
+  "mac-mm-ny9n37": [{ code: "0773602685172", source: "marca" }], // Velvet Teddy
+  "mac-mm-ny9nhw": [{ code: "0773602685608", source: "marca" }], // You Wouldn't Get It
+  "mac-mm-ny9n06": [{ code: "0773602684861", source: "marca" }], // Russian Red
+  "mac-mm-ny9np6": [{ code: "0773602685516", source: "marca" }], // Get The Hint?
+  "mac-mm-ny9n34": [{ code: "0773602685141", source: "marca" }], // Café Mocha
+  "mac-mm-ny9n36": [{ code: "0773602685165", source: "marca" }], // Kinda Sexy
+  "mac-mm-ny9n71": [{ code: "0773602685455", source: "marca" }], // Yash
+  "mac-mm-ny9nj0": [{ code: "0773602685622", source: "marca" }], // Soar
+  "mac-mm-ny9n33": [{ code: "0773602685134", source: "marca" }], // Verve Swerve
+  "mac-mm-ny9n94": [{ code: "0773602685486", source: "marca" }], // Sin
+  "mac-mm-ny9n23": [{ code: "0773602685035", source: "marca" }], // Iconic Photo
+  "mac-mm-ny9n57": [{ code: "0773602741045", source: "marca" }], // Folio
+  "mac-mm-ny9n3r": [{ code: "0773602685585", source: "marca" }], // D For Danger
+  "mac-mm-ny9n24": [{ code: "0773602685042", source: "marca" }], // Lipstick Snob
+  "mac-mm-ny9n27": [{ code: "0773602685073", source: "marca" }], // Captive Audience
+  "mac-mm-ny9n05": [{ code: "0773602684854", source: "marca" }], // Marrakesh
+  "mac-mm-ny9n39": [{ code: "0773602685196", source: "marca" }], // Avant Garnet
+  "mac-mm-ny9n51": [{ code: "0773602724772", source: "marca" }], // Acting Natural
+  "mac-mm-ny9n21": [{ code: "0773602685011", source: "marca" }], // Mull It To The Max
+  "mac-mm-ny9n3k": [{ code: "0773602685578", source: "marca" }], // Antique Velvet
+  "mac-mm-ny9n2m": [{ code: "0773602685561", source: "marca" }], // Red Rock
+  "mac-mm-ny9nr3": [{ code: "0773602768721", source: "marca" }], // Unbothered
+  "mac-mm-ny9nr2": [{ code: "0773602768714", source: "marca" }], // Hot Girl Pink
+  "mac-mm-ny9n01": [{ code: "0773602684304", source: "marca" }], // Chili
+  "mac-mm-ny9np9": [{ code: "0773602685547", source: "marca" }], // Keep Dreaming
+  "mac-mm-ny9n17": [{ code: "0773602684977", source: "marca" }], // Caviar
+  "mac-mm-ny9npt": [{ code: "0773602685554", source: "marca" }], // Forever Curious
+  "mac-mm-ny9n95": [{ code: "0773602685493", source: "marca" }], // Smoked Purple
+  "mac-mm-ny9n93": [{ code: "0773602685479", source: "marca" }], // Everybody's Heroine
+  "mac-mm-ny9n58": [{ code: "0773602741052", source: "marca" }], // Bare MACximal
+  "mac-mm-ny9n29": [{ code: "0773602685097", source: "marca" }], // Mixed Media
+  "mac-mm-ny9n52": [{ code: "0773602724789", source: "marca" }], // Dare Me
+  "mac-mm-ny9n77": [{ code: "0773602685462", source: "marca" }], // Candy Yum Yum
+  "mac-mm-ny9n50": [{ code: "0773602707928", source: "marca" }], // Flamingo
+  "mac-mm-ny9n31": [{ code: "0773602685110", source: "marca" }], // Sugar Dada
+  "mac-mm-ny9n12": [{ code: "0773602684922", source: "marca" }], // No CoralAtion
+  "mac-mm-ny9n13": [{ code: "0773602684939", source: "marca" }], // Overstatement
+  "mac-mm-ny9np7": [{ code: "0773602685523", source: "marca" }], // Ring The Alarm
+  "mac-mm-ny9n15": [{ code: "0773602684953", source: "marca" }], // Lady Danger
+  "mac-mm-ny9n09": [{ code: "0773602684892", source: "marca" }], // Taupe
+  "mac-mm-ny9n02": [{ code: "0773602684823", source: "marca" }], // Diva
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
