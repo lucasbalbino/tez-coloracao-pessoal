@@ -676,6 +676,8 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-vs-q56721": [{ code: "7891033567218", source: "marca" }], // Chocolê
   "qdb-vs-q56720": [{ code: "7891033567201", source: "marca" }], // Rubile
   "qdb-vs-q85586": [{ code: "7891033855865", source: "marca" }], // Castanha
+  "qdb-vt-q53285": [{ code: "7891033532858", source: "deduzido" }], // Goiabalê
+  "qdb-vt-q53280": [{ code: "7891033532803", source: "deduzido" }], // Rosadolê
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

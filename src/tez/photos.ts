@@ -685,4 +685,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-vs-q56721": qdb("Q56721/c0bd625e-f91a-4783-ab54-43c5a0ad0e81-qdb-56721-batom-stick-semi-mate-volumao-marrom-chocole-frontal-01.jpg"),
   "qdb-vs-q56720": qdb("Q56720/283aae91-545b-43db-9ecf-da99c60a687e-qdb-56720-batom-stick-semi-mate-volumao-vermelho-rubili-frontal-03.jpg"),
   "qdb-vs-q85586": qdb("Q85586/9f451b11-0a77-4d92-8a56-3a9878b2248d-qdb-85586-batom-stick-volumao-castanho-06.jpg"),
+  "qdb-vt-q53285": qdb("Q53285/f3b7ebb2-bd6e-4fc5-b7da-5b7dd26a93bf-q77800-batom-volumao-goiabale-q77800-branco.jpg"),
+  "qdb-vt-q53280": qdb("Q53280/7756bee9-30d0-4de6-9459-97b52a72810e-q53280-batom-volumao-rosadole-q77808-color.jpg"),
 };

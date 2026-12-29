@@ -568,6 +568,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento semimatte.",
     bareNames: true,
   },
+  "qdb-vt": {
+    brand: "Quem Disse, Berenice?",
+    name: "Volumão Lipstick",
+    category: "BATOM",
+    desc: "Batom em bastão na embalagem marrom da linha Volumão.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1435,6 +1442,11 @@ export const PRODUCTS: Product[] = [
     ["q56721", "Chocolê", "#6f3f3b", "marrom avermelhado"],
     ["q56720", "Rubile", "#b02a31", "vermelho"],
     ["q85586", "Castanha", "#955561", "malva escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-vt", "estimada", [
+    ["q53285", "Goiabalê", "#b75c67", "rosa queimado"],
+    ["q53280", "Rosadolê", "#dd8591", "rosa nude"],
   ]),
 ];
 
