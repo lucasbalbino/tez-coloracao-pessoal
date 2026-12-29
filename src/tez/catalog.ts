@@ -1295,6 +1295,13 @@ export const LINES = {
     desc: "Batom em bastão de cobertura média e acabamento perolado.",
     bareNames: true,
   },
+  "mac-rx": {
+    brand: "MAC",
+    name: "Retro Matte Metálico",
+    category: "BATOM LÍQUIDO · METÁLICO",
+    desc: "Batom líquido de efeito metálico.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3028,6 +3035,14 @@ export const PRODUCTS: Product[] = [
     ["sk5h72", "Bombshell", "#eb8193", "rosa nude"],
     ["sk5h01", "Angel", "#dd8086", "rosa nude"],
     ["sk5h2p", "O", "#843b3c", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-rx", "estimada", [
+    ["s9w215", "Metallic Rose", "#e46081", "rosa pink"],
+    ["s9w214", "Gemz & Roses", "#c36163", "malva rosado"],
   ]),
 ];
 

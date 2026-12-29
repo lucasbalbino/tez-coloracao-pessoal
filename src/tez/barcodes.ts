@@ -1038,6 +1038,8 @@ export const EANS: Record<string, Ean[]> = {
   "mac-fr-sk5h72": [{ code: "0773602577071", source: "marca" }], // Bombshell
   "mac-fr-sk5h01": [{ code: "0773602577057", source: "marca" }], // Angel
   "mac-fr-sk5h2p": [{ code: "0773602577064", source: "marca" }], // O
+  "mac-rx-s9w215": [{ code: "0773602494811", source: "marca" }], // Metallic Rose
+  "mac-rx-s9w214": [{ code: "0773602494804", source: "marca" }], // Gemz & Roses
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
