@@ -691,6 +691,13 @@ export const LINES = {
     desc: "Lápis para lábios, bochechas e olhos.",
     bareNames: true,
   },
+  "qdb-fc": {
+    brand: "Quem Disse, Berenice?",
+    name: "Lápis Jumbo 3 em 1",
+    category: "LÁPIS MULTIFUNCIONAL",
+    desc: "Lápis para lábios, olhos e rosto, da coleção com a Faber-Castell.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1685,6 +1692,10 @@ export const PRODUCTS: Product[] = [
     ["q56875", "Rosa Imaginação", "#cf1a49", "vermelho rosado"],
     ["q56874", "Vermelho Coração", "#b5111d", "vermelho"],
     ["q56877", "Laranja Verão", "#d32821", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-fc", "estimada", [
+    ["q54750", "Rosa", "#a04078", "roxo"],
   ]),
 ];
 

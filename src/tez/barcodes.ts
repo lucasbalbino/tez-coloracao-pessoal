@@ -758,6 +758,7 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-tc-q56875": [{ code: "7891033568758", source: "varejo" }], // Rosa Imaginação
   "qdb-tc-q56874": [{ code: "7891033568741", source: "deduzido" }], // Vermelho Coração
   "qdb-tc-q56877": [{ code: "7891033568772", source: "deduzido" }], // Laranja Verão
+  "qdb-fc-q54750": [{ code: "7891033547500", source: "deduzido" }], // Rosa
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
