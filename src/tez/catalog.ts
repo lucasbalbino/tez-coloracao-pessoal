@@ -1028,6 +1028,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-fll": {
+    brand: "Natura",
+    name: "Faces Lápis Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2407,6 +2414,14 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: o brilho altera a leitura da cor.
   ...shades("nat-fgc", "estimada", [
     ["211663", "Red Vibe", "#ef0723", "vermelho"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-fll", "estimada", [
+    ["209237", "Hey Honey", "#a6644e", "nude terracota"],
+    ["209244", "Cookie Nude", "#9e525f", "malva escuro"],
+    ["209250", "Red Love", "#b21834", "vermelho cereja"],
+    ["209257", "Chocolate Mousse", "#693f43", "marrom rosado"],
   ]),
 ];
 
