@@ -231,6 +231,9 @@ export const UNRATED: Unrated[] = [
     ["105", "105 Explorer"],
     ["110", "110 Originator"],
   ]),
+  ...tones("mny-lg", "transparente", [
+    ["001", "001 Pearl"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

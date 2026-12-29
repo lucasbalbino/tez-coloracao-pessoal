@@ -959,6 +959,13 @@ export const EANS: Record<string, Ean[]> = {
   "mny-vi-135": [{ code: "0041554080445", source: "marca" }, { code: "0000030147515", source: "marca" }], // Fearless
   "mny-vs-185": [{ code: "6902395972853", source: "marca" }], // Caramel
   "mny-vs-190": [{ code: "6902395972860", source: "marca" }], // Sweet n Sour
+  "mny-lg-001": [{ code: "0041554583854", source: "marca" }, { code: "3600531609689", source: "marca" }], // Pearl
+  "mny-lg-003": [{ code: "0041554583878", source: "marca" }, { code: "3600531609771", source: "marca" }], // Moon
+  "mny-lg-004": [{ code: "0041554583885", source: "marca" }, { code: "3600531609726", source: "marca" }], // Silk
+  "mny-lg-005": [{ code: "0041554583892", source: "marca" }, { code: "3600531609733", source: "marca" }], // Petal
+  "mny-lg-007": [{ code: "0041554583915", source: "marca" }, { code: "3600531609757", source: "marca" }], // Amber
+  "mny-lg-008": [{ code: "0041554583922", source: "marca" }, { code: "3600531609719", source: "marca" }], // Stone
+  "mny-lg-009": [{ code: "0041554583939", source: "marca" }, { code: "3600531609696", source: "marca" }], // Topaz
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

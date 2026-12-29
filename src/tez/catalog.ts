@@ -1245,6 +1245,13 @@ export const LINES = {
     category: "BATOM LÍQUIDO · VINÍLICO",
     desc: "Batom líquido de acabamento vinílico, em seis tons inspirados em molhos.",
   },
+  "mny-lg": {
+    brand: "Maybelline",
+    name: "Lifter Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com ácido hialurônico, de brilho intenso e cor translúcida.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2866,6 +2873,17 @@ export const PRODUCTS: Product[] = [
     ["200", "Salsa", "#a40008", "vermelho"],
     ["205", "Sriracha", "#b4220e", "vermelho alaranjado"],
     ["210", "Pomodoro", "#df0036", "vermelho rosado"],
+  ]),
+  // Cores lidas em maybelline.com.br (Amber e Topaz, em maybelline.co.uk) em 28/12/2026: amostra
+  // chapada oficial de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve. Moon e Topaz têm partículas de brilho.
+  ...shades("mny-lg", "estimada", [
+    ["003", "Moon", "#d17070", "rosa nude"],
+    ["004", "Silk", "#e98386", "rosa claro"],
+    ["005", "Petal", "#dd6f7f", "rosa pink"],
+    ["007", "Amber", "#ee9685", "rosa pêssego"],
+    ["008", "Stone", "#cb806c", "nude pêssego"],
+    ["009", "Topaz", "#a84b3e", "nude terracota"],
   ]),
 ];
 

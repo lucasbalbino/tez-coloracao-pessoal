@@ -1178,4 +1178,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mny-vs-200": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/salsa/ssvi-sauce-salsa-1.jpg"),
   "mny-vs-205": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/sriracha/ssvi-sauce-sriracha-1.jpg"),
   "mny-vs-210": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/pomodoro/ssvi-sauce-pomodoro-1.jpg"),
+  "mny-lg-001": mny("com", "americas/us/lips-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/update-mar-25/existing-shades/pearl/maybelline-lip-color-sensational-lifter-gloss-001-pearl-041554583854-av11.jpg"),
+  "mny-lg-003": mny("com.br", "americas/br/produtos/2024/labios/gloss/gloss-labial-lifter-gloss-com-acido-hialuronico/moon/41554583878-01.jpg"),
+  "mny-lg-004": mny("com.br", "americas/br/produtos/2024/labios/gloss/gloss-labial-lifter-gloss-com-acido-hialuronico/silk/41554583885-01.jpg"),
+  "mny-lg-005": mny("com.br", "americas/br/produtos/2024/labios/gloss/gloss-labial-lifter-gloss-com-acido-hialuronico/petal/41554583892-01.jpg"),
+  "mny-lg-007": mny("co.uk", "emea/uk/products/lip-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/amber/maybelline-lip-color-sensational-lifter-gloss-007-amber-041554583915-o.jpg"),
+  "mny-lg-008": mny("com.br", "americas/br/produtos/2024/labios/gloss/gloss-labial-lifter-gloss-com-acido-hialuronico/stone/41554583922-01.jpg"),
+  "mny-lg-009": mny("co.uk", "emea/uk/products/lip-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/topaz/maybelline-lip-color-sensational-lifter-gloss-009-topaz-041554583939-o.jpg"),
 };
