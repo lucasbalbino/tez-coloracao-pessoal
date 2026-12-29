@@ -968,6 +968,13 @@ export const EANS: Record<string, Ean[]> = {
   "mny-lg-009": [{ code: "0041554583939", source: "marca" }, { code: "3600531609696", source: "marca" }], // Topaz
   "mny-mc-70": [{ code: "7509552919387", source: "marca" }], // Amazonian
   "mny-mc-120": [{ code: "7509552919400", source: "marca" }], // Artist
+  "msc-mb-17692": [{ code: "7898671792996", source: "marca" }], // French Vanilla
+  "msc-mb-17690": [{ code: "7898671792972", source: "marca" }], // Sugar Candy
+  "msc-mb-17693": [{ code: "7898671793009", source: "marca" }], // Brown Sugar
+  "msc-mb-20299": [{ code: "7898671794532", source: "marca" }], // Smooth Berry
+  "msc-mb-17694": [{ code: "7898671793016", source: "marca" }], // Truffle
+  "msc-mb-17691": [{ code: "7898671792989", source: "marca" }], // Raspberry
+  "msc-mb-20312": [{ code: "7898671794587", source: "marca" }], // Grape
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

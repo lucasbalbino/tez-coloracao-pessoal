@@ -1,8 +1,8 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura e da
-// Maybelline: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização
-// de cada marca (ver "Antes de divulgar" no README).
+// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
+// Maybelline e da Mascavo: para avaliação, com acesso restrito. Divulgar o site com elas depende da
+// autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -17,6 +17,7 @@ const nat = (code: number) => (px: number) => `https://production.na01.natura.co
 const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
 /** Os tons que saíram do site do Brasil usam a foto de outro país. O tamanho é um só. */
 const mny = (site: string, file: string) => () => `https://www.maybelline.${site}/-/media/project/loreal/brand-sites/mny/${file}`;
+const msc = (id: number, file: string) => (px: number) => `https://mascavo.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1187,4 +1188,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mny-lg-009": mny("co.uk", "emea/uk/products/lip-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/topaz/maybelline-lip-color-sensational-lifter-gloss-009-topaz-041554583939-o.jpg"),
   "mny-mc-70": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/amazonian/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-amazonian-01.jpg"),
   "mny-mc-120": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/artist/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-artist-01.jpg"),
+  "msc-mb-17692": msc(162212, "Melted-Butter-French-Vanilla.jpg"),
+  "msc-mb-17690": msc(162226, "Melted-Butter-Candy-Sugar.jpg"),
+  "msc-mb-17693": msc(162205, "Melted-Butter-Brown-Sugar.jpg"),
+  "msc-mb-20299": msc(162184, "Melted-Butter-Smoothberry.jpg"),
+  "msc-mb-17694": msc(162191, "Melted-Butter-Truffle.jpg"),
+  "msc-mb-17691": msc(162219, "Melted-Butter-Raspeberry.jpg"),
+  "msc-mb-20312": msc(162198, "Melted-Butter-Grape.jpg"),
 };

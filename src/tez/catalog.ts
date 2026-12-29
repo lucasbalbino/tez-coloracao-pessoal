@@ -45,6 +45,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
   Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
+  Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
 };
 
 export const LINES = {
@@ -1257,6 +1258,14 @@ export const LINES = {
     name: "Super Stay Matte Ink Music Collection",
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido matte da Super Stay Matte Ink em embalagem especial.",
+  },
+  "msc-mb": {
+    brand: "Mascavo",
+    name: "Melted Butter Lip Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bisnaga, de textura amanteigada, com cor e brilho.",
+    bareNames: true,
+    sheer: true,
   },
 } satisfies Record<string, Line>;
 
@@ -2899,6 +2908,18 @@ export const PRODUCTS: Product[] = [
     ["70", "Amazonian", "#a45649", "nude terracota"],
     ["115", "Founder", "#7a2739", "vinho"],
     ["120", "Artist", "#97264f", "ameixa"],
+  ]),
+  // Cores lidas em mascavo.com em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: em Raspberry, Smooth Berry e Grape, a foto da textura não coincide com a amostra
+  // (#f9243a, #872e3a e #731d3a). Uma camada fina fica mais clara.
+  ...shades("msc-mb", "estimada", [
+    ["17692", "French Vanilla", "#9f5f55", "marrom rosado"],
+    ["17690", "Sugar Candy", "#f09592", "rosa nude"],
+    ["17693", "Brown Sugar", "#8f3b23", "marrom avermelhado"],
+    ["20299", "Smooth Berry", "#75101d", "vermelho escuro"],
+    ["17694", "Truffle", "#50322a", "marrom escuro"],
+    ["17691", "Raspberry", "#cb343b", "vermelho"],
+    ["20312", "Grape", "#5f1b3f", "roxo amora"],
   ]),
 ];
 
