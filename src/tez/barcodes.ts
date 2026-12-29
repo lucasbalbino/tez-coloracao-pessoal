@@ -604,6 +604,18 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-im-q56853": [{ code: "7891033568536", source: "deduzido" }], // Amorli
   "qdb-im-q56866": [{ code: "7891033568666", source: "marca" }], // Marsalili
   "qdb-im-q56942": [{ code: "7891033569427", source: "deduzido" }], // Cerejali
+  "qdb-cr-q58181": [{ code: "7891033581818", source: "marca" }], // Nude Marrom 120
+  "qdb-cr-q58186": [{ code: "7891033581863", source: "marca" }], // Rosa 223
+  "qdb-cr-q58180": [{ code: "7891033581801", source: "marca" }], // Rosa 227
+  "qdb-cr-q58187": [{ code: "7891033581870", source: "marca" }], // Rosa 250
+  "qdb-cr-q56870": [{ code: "7891033568703", source: "marca" }], // Rosa 260
+  "qdb-cr-q58182": [{ code: "7891033581825", source: "marca" }], // Rosa 270
+  "qdb-cr-q56868": [{ code: "7891033568680", source: "marca" }], // Rosa 280
+  "qdb-cr-q58179": [{ code: "7891033581795", source: "marca" }], // Vermelho 310
+  "qdb-cr-q58185": [{ code: "7891033581856", source: "marca" }], // Vermelho 340
+  "qdb-cr-q56867": [{ code: "7891033568673", source: "marca" }], // Vermelho 350
+  "qdb-cr-q56869": [{ code: "7891033568697", source: "marca" }], // Vinho 420
+  "qdb-cr-q58188": [{ code: "7891033581887", source: "marca" }], // Malva 540
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

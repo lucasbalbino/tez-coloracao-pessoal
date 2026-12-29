@@ -533,6 +533,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e textura fina.",
     bareNames: true,
   },
+  "qdb-cr": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cremoso 3,8 g",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1311,6 +1318,22 @@ export const PRODUCTS: Product[] = [
     ["q56853", "Amorli", "#a23b58", "vinho"],
     ["q56866", "Marsalili", "#9f4858", "vinho"],
     ["q56942", "Cerejali", "#791522", "vermelho escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // CONFERIR 340 e 350: a loja pode ter trocado as fotos.
+  ...shades("qdb-cr", "estimada", [
+    ["q58181", "Nude Marrom 120", "#7f4b4a", "marrom rosado"],
+    ["q58186", "Rosa 223", "#8c3b47", "rosa queimado"],
+    ["q58180", "Rosa 227", "#753235", "marrom avermelhado"],
+    ["q58187", "Rosa 250", "#8b5059", "malva escuro"],
+    ["q56870", "Rosa 260", "#6b2231", "vinho"],
+    ["q58182", "Rosa 270", "#7e203b", "ameixa"],
+    ["q56868", "Rosa 280", "#9b2e35", "vermelho queimado"],
+    ["q58179", "Vermelho 310", "#852324", "vermelho queimado"],
+    ["q58185", "Vermelho 340", "#732427", "vermelho escuro"],
+    ["q56867", "Vermelho 350", "#811e25", "vermelho escuro"],
+    ["q56869", "Vinho 420", "#5f2029", "vinho escuro"],
+    ["q58188", "Malva 540", "#4f1d2e", "roxo amora"],
   ]),
 ];
 
