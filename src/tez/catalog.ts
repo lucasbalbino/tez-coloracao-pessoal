@@ -547,6 +547,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte.",
     bareNames: true,
   },
+  "qdb-ap": {
+    brand: "Quem Disse, Berenice?",
+    name: "Alta Pigmentação",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e cor intensa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1350,6 +1357,30 @@ export const PRODUCTS: Product[] = [
     ["q58193", "Vermelho 360", "#831820", "vermelho escuro"],
     ["q58191", "Vinho 430", "#531e26", "vinho escuro"],
     ["q58194", "Malva 520", "#6f2a46", "ameixa escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da bala.
+  // CONFERIR Bordonito e Rosetom: a amostra da loja não bate com a bala; valeu a bala.
+  ...shades("qdb-ap", "estimada", [
+    ["q75302", "Nudita", "#bc817b", "nude rosado"],
+    ["q88589", "Nudetom", "#984c5f", "malva rosado"],
+    ["q75319", "Rosetom", "#b57378", "malva rosado"],
+    ["q75314", "Marrô", "#7d4443", "marrom rosado"],
+    ["q88588", "Marrom", "#703e2f", "marrom"],
+    ["q88597", "Castanhito", "#67393b", "marrom avermelhado"],
+    ["q56973", "Quentito", "#d55636", "coral alaranjado"],
+    ["q81556", "Vermelaranja", "#e44a4a", "coral"],
+    ["q56974", "Rosadíssimo", "#e24a79", "pink"],
+    ["q88590", "Malvenito", "#ae4354", "vermelho rosado"],
+    ["q88586", "Rosácia", "#8a4e68", "malva escuro"],
+    ["q75309", "Vinhosa", "#963a6d", "roxo"],
+    ["q81557", "Vermemor", "#9c2231", "vermelho cereja"],
+    ["q88591", "Vermelhou", "#7f252f", "vermelho escuro"],
+    ["q75312", "Vermelhíssimo", "#7a242c", "vermelho escuro"],
+    ["q75303", "Vermereja", "#802f3e", "vinho"],
+    ["q75313", "Vermelito", "#722b3f", "vinho"],
+    ["q88587", "Amorando", "#6e3441", "vinho"],
+    ["q75308", "Bordonito", "#572732", "vinho escuro"],
+    ["q81550", "Vinhobom", "#4e2336", "ameixa escuro"],
   ]),
 ];
 

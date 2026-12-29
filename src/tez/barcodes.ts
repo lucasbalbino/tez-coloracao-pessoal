@@ -622,6 +622,27 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-em-q58193": [{ code: "7891033581931", source: "varejo" }], // Vermelho 360
   "qdb-em-q58191": [{ code: "7891033581917", source: "varejo" }], // Vinho 430
   "qdb-em-q58194": [{ code: "7891033581948", source: "varejo" }], // Malva 520
+  "qdb-ap-q75302": [{ code: "7891033753024", source: "deduzido" }], // Nudita
+  "qdb-ap-q88589": [{ code: "7891033885893", source: "deduzido" }], // Nudetom
+  "qdb-ap-q75319": [{ code: "7891033753192", source: "deduzido" }], // Rosetom
+  "qdb-ap-q75314": [{ code: "7891033753147", source: "deduzido" }], // Marrô
+  "qdb-ap-q88588": [{ code: "7891033885886", source: "marca" }], // Marrom
+  "qdb-ap-q88597": [{ code: "7891033885978", source: "deduzido" }], // Castanhito
+  "qdb-ap-q56973": [{ code: "7891033569731", source: "deduzido" }], // Quentito
+  "qdb-ap-q81556": [{ code: "7891033815562", source: "deduzido" }], // Vermelaranja
+  "qdb-ap-q56974": [{ code: "7891033569748", source: "deduzido" }], // Rosadíssimo
+  "qdb-ap-q88590": [{ code: "7891033885909", source: "marca" }], // Malvenito
+  "qdb-ap-q88586": [{ code: "7891033885862", source: "marca" }], // Rosácia
+  "qdb-ap-q75309": [{ code: "7891033753093", source: "deduzido" }], // Vinhosa
+  "qdb-ap-q81557": [{ code: "7891033815579", source: "deduzido" }], // Vermemor
+  "qdb-ap-q88591": [{ code: "7891033885916", source: "deduzido" }], // Vermelhou
+  "qdb-ap-q75312": [{ code: "7891033753123", source: "deduzido" }], // Vermelhíssimo
+  "qdb-ap-q75303": [{ code: "7891033753031", source: "deduzido" }], // Vermereja
+  "qdb-ap-q75313": [{ code: "7891033753130", source: "deduzido" }], // Vermelito
+  "qdb-ap-q88587": [{ code: "7891033885879", source: "marca" }], // Amorando
+  "qdb-ap-q75308": [{ code: "7891033753086", source: "deduzido" }], // Bordonito
+  "qdb-ap-q81550": [{ code: "7891033815500", source: "deduzido" }], // Vinhobom
+  "qdb-ap-q81554": [{ code: "7891033815548", source: "deduzido" }], // Pretô
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

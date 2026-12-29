@@ -121,6 +121,7 @@ export const UNRATED: Unrated[] = [
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),
+  ...tones("qdb-ap", "fantasia", [["q81554", "Pretô"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
