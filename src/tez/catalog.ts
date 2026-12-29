@@ -883,6 +883,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-pls": {
+    brand: "Bruna Tavares",
+    name: "BT Plush",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Mousse cremosa para lábios e bochechas, de acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2008,6 +2015,14 @@ export const PRODUCTS: Product[] = [
   ...shades("bt-bgl", "estimada", [
     ["bbgl01b", "Love", "#f08f84", "rosa pêssego"],
     ["bbgl03b", "Drama", "#663134", "marrom avermelhado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  // CONFERIR: Mauve e Vintage são mais claros no traço do que na amostra usada aqui.
+  ...shades("bt-pls", "estimada", [
+    ["bps01b", "Bela", "#aa4a56", "rosa queimado"],
+    ["bps02b", "Mauve", "#ac5a70", "malva"],
+    ["bps03b", "Ruby", "#f1283f", "vermelho"],
+    ["bps04b", "Vintage", "#a74c4e", "marrom rosado"],
   ]),
 ];
 

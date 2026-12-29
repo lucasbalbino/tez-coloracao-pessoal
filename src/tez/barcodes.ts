@@ -859,6 +859,10 @@ export const EANS: Record<string, Ean[]> = {
   "bt-plu-btp01b": [{ code: "7898741805595", source: "marca" }], // Siren
   "bt-plu-btp02b": [{ code: "7898741805601", source: "marca" }], // Angel
   "bt-ban-bbg01b": [{ code: "7908985914103", source: "marca" }], // Tom único
+  "bt-pls-bps01b": [{ code: "7898741805618", source: "marca" }], // Bela
+  "bt-pls-bps02b": [{ code: "7898741805625", source: "marca" }], // Mauve
+  "bt-pls-bps03b": [{ code: "7898741805632", source: "marca" }], // Ruby
+  "bt-pls-bps04b": [{ code: "7898741805649", source: "marca" }], // Vintage
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
