@@ -1063,6 +1063,44 @@ export const EANS: Record<string, Ean[]> = {
   "mac-pl-sjc215": [{ code: "0773602567942", source: "marca" }], // Over The Taupe
   "mac-pl-sjc210": [{ code: "0773602567898", source: "marca" }], // Resort Season
   "mac-pl-sjc217": [{ code: "0773602567966", source: "marca" }], // Sorry Not Sorry
+  "mac-lu-sb4831": [{ code: "0773602790401", source: "marca" }], // Thanks, It's MAC
+  "mac-lu-sb4830": [{ code: "0773602790395", source: "marca" }, { code: "0773602610051", source: "marca" }], // Syrup
+  "mac-lu-sb4823": [{ code: "0773602790326", source: "marca" }], // Housewife
+  "mac-lu-sb4826": [{ code: "0773602790357", source: "marca" }, { code: "0773602742035", source: "marca" }], // Signature Move
+  "mac-lu-sb4818": [{ code: "0773602790272", source: "marca" }], // Not Humble, Just Bragging
+  "mac-lu-sb4832": [{ code: "0773602790418", source: "marca" }], // Party Trick
+  "mac-lu-sb4825": [{ code: "0773602790340", source: "marca" }, { code: "0773602609802", source: "marca" }], // $ellout
+  "mac-lu-sb4834": [{ code: "0773602790432", source: "marca" }, { code: "0773602692668", source: "marca" }], // Well, Well, Well
+  "mac-lu-sb4803": [{ code: "0773602790128", source: "marca" }], // Kissing Strangers
+  "mac-lu-sb4812": [{ code: "0773602790210", source: "marca" }, { code: "0773602609826", source: "marca" }], // I Deserve This
+  "mac-lu-sb4814": [{ code: "0773602790234", source: "marca" }], // Like I Was Saying
+  "mac-lu-sb4820": [{ code: "0773602790296", source: "marca" }], // PDA
+  "mac-lu-sb4804": [{ code: "0773602790135", source: "marca" }, { code: "0773602609918", source: "marca" }], // Beam There, Done That
+  "mac-lu-sb4819": [{ code: "0773602790289", source: "marca" }], // Oh, Goodie
+  "mac-lu-sb4807": [{ code: "0773602790166", source: "marca" }], // It's Yours
+  "mac-lu-sb4806": [{ code: "0773602790159", source: "marca" }, { code: "0773602609857", source: "marca" }], // Can't Dull My Shine
+  "mac-lu-sb4824": [{ code: "0773602790333", source: "marca" }, { code: "0773602610044", source: "marca" }], // See Sheer
+  "mac-lu-sb4821": [{ code: "0773602790302", source: "marca" }, { code: "0773602609901", source: "marca" }], // Pigment Of Your Imagination
+  "mac-lu-sb4805": [{ code: "0773602790142", source: "marca" }, { code: "0773602609833", source: "marca" }], // Business Casual
+  "mac-lu-sb4816": [{ code: "0773602790258", source: "marca" }], // Figgy
+  "mac-lu-sb4802": [{ code: "0773602790111", source: "marca" }], // Sunny Vanilla
+  "mac-lu-sb4828": [{ code: "0773602790371", source: "marca" }], // Lil Squirt
+  "mac-lu-sb4829": [{ code: "0773602790388", source: "marca" }], // Surprise
+  "mac-lu-sb4835": [{ code: "0773602790449", source: "marca" }, { code: "0773602692699", source: "marca" }], // Work Crush
+  "mac-lu-sb4808": [{ code: "0773602790173", source: "marca" }, { code: "0773602610013", source: "marca" }], // Cockney
+  "mac-lu-sb4809": [{ code: "0773602790180", source: "marca" }], // Frienda
+  "mac-lu-sb4817": [{ code: "0773602790265", source: "marca" }, { code: "0773602659333", source: "marca" }], // No Photos
+  "mac-lu-sb4813": [{ code: "0773602790227", source: "marca" }, { code: "0773602610020", source: "marca" }], // Lady Bug
+  "mac-lu-sb4815": [{ code: "0773602790241", source: "marca" }, { code: "0773602609970", source: "marca" }], // Local Celeb
+  "mac-lu-sb4810": [{ code: "0773602790197", source: "marca" }, { code: "0773602692613", source: "marca" }], // Gummy Bare
+  "mac-lu-sb4833": [{ code: "0773602790425", source: "marca" }, { code: "0773602742042", source: "marca" }], // Uncensored
+  "mac-lu-sb4801": [{ code: "0773602790104", source: "marca" }], // Alone Time
+  "mac-lu-sb4811": [{ code: "0773602790203", source: "marca" }, { code: "0773602610037", source: "marca" }], // Hug Me
+  "mac-lu-smxf60": [{ code: "0773602692606", source: "marca" }], // Kissmet
+  "mac-lu-smxf68": [{ code: "0773602692682", source: "marca" }], // Obviously
+  "mac-lu-smxf01": [{ code: "0773602609772", source: "marca" }], // Succumb to Plum
+  "mac-lu-smxf05": [{ code: "0773602609819", source: "marca" }], // Posh Pit
+  "mac-lu-smxf19": [{ code: "0773602609956", source: "marca" }], // TNTeaser
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

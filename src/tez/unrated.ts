@@ -247,6 +247,13 @@ export const UNRATED: Unrated[] = [
   ...tones("mac-pl", "amostra", [
     ["sjc207", "Mull It Over"],
   ]),
+  ...tones("mac-lu", "transparente", [
+    ["sb4802", "Sunny Vanilla"],
+    ["sb4829", "Surprise"],
+  ]),
+  ...tones("mac-lu", "fantasia", [
+    ["sb4828", "Lil Squirt"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

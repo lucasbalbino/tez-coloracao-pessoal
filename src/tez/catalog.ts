@@ -1316,6 +1316,14 @@ export const LINES = {
     desc: "Batom líquido em textura de mousse, de acabamento matte suave.",
     bareNames: true,
   },
+  "mac-lu": {
+    brand: "MAC",
+    name: "Lustreglass",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de cobertura leve, com brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3087,6 +3095,53 @@ export const PRODUCTS: Product[] = [
     ["sjc215", "Over The Taupe", "#ac5c55", "marrom rosado"],
     ["sjc210", "Resort Season", "#ff492d", "coral alaranjado"],
     ["sjc217", "Sorry Not Sorry", "#ba4533", "laranja queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester. O site vende a linha em duas fichas, a antiga e a nova. Os tons de mesmo nome viraram um
+  // só, com os dois códigos de barras e a cor da ficha nova. Cinco tons só existem na ficha antiga:
+  // Kissmet, Obviously, Succumb to Plum, Posh Pit e TNTeaser. A cor mudou de forma visível entre as
+  // duas fichas em: Work Crush (#b64742 na antiga, #a23422 na nova). It's Yours: a amostra (#750226)
+  // é bem mais escura do que a cor declarada pelo site (#cf8c90). Vale a amostra, que bate com a
+  // foto da bala.
+  ...shades("mac-lu", "estimada", [
+    ["sb4831", "Thanks, It's MAC", "#c76a64", "marrom rosado"],
+    ["sb4830", "Syrup", "#b0626e", "malva rosado"],
+    ["sb4823", "Housewife", "#78211b", "vermelho escuro"],
+    ["sb4826", "Signature Move", "#985448", "marrom rosado"],
+    ["sb4818", "Not Humble, Just Bragging", "#c97785", "malva rosado"],
+    ["sb4832", "Party Trick", "#eab591", "nude"],
+    ["sb4825", "$ellout", "#d07070", "rosa nude"],
+    ["sb4834", "Well, Well, Well", "#ca6a64", "nude terracota"],
+    ["sb4803", "Kissing Strangers", "#752a2f", "marrom avermelhado"],
+    ["sb4812", "I Deserve This", "#62311d", "marrom"],
+    ["sb4814", "Like I Was Saying", "#9a3c31", "vermelho queimado"],
+    ["sb4820", "PDA", "#972928", "vermelho escuro"],
+    ["sb4804", "Beam There, Done That", "#a22b45", "vinho"],
+    ["sb4819", "Oh, Goodie", "#fd6263", "coral"],
+    ["sb4807", "It's Yours", "#750226", "vermelho escuro"],
+    ["sb4806", "Can't Dull My Shine", "#7f3019", "marrom"],
+    ["sb4824", "See Sheer", "#cf494c", "rosa queimado"],
+    ["sb4821", "Pigment Of Your Imagination", "#c14355", "rosa queimado"],
+    ["sb4805", "Business Casual", "#aa3a33", "vermelho queimado"],
+    ["sb4816", "Figgy", "#7a044d", "ameixa escuro"],
+    ["sb4835", "Work Crush", "#a23422", "vermelho queimado"],
+    ["sb4808", "Cockney", "#c80c18", "vermelho"],
+    ["sb4809", "Frienda", "#e6445a", "vermelho rosado"],
+    ["sb4817", "No Photos", "#f1427b", "pink"],
+    ["sb4813", "Lady Bug", "#a91b20", "vermelho cereja"],
+    ["sb4815", "Local Celeb", "#a42c20", "vermelho"],
+    ["sb4810", "Gummy Bare", "#fa3248", "coral"],
+    ["sb4833", "Uncensored", "#5a3829", "marrom escuro"],
+    ["sb4801", "Alone Time", "#9b5850", "marrom rosado"],
+    ["sb4811", "Hug Me", "#a25148", "marrom avermelhado"],
+    ["smxf60", "Kissmet", "#ff554e", "coral"],
+    ["smxf68", "Obviously", "#b13625", "laranja queimado"],
+    ["smxf01", "Succumb to Plum", "#340f1d", "vinho escuro"],
+    ["smxf05", "Posh Pit", "#a64e42", "marrom avermelhado"],
+    ["smxf19", "TNTeaser", "#f72513", "vermelho"],
   ]),
 ];
 
