@@ -307,6 +307,9 @@ export const UNRATED: Unrated[] = [
     ["sas914", "Frolic"],
     ["sas913", "Smile"],
   ]),
+  ...tones("mac-lc", "transparente", [
+    ["sb5h01", "Sugarrimmed"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

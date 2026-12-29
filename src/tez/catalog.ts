@@ -1465,6 +1465,14 @@ export const LINES = {
     desc: "Lápis labial cremoso, da coleção Metamorphosis.",
     bareNames: true,
   },
+  "mac-lc": {
+    brand: "MAC",
+    name: "Lipglass Cushion",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor e brilho alto.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3618,6 +3626,19 @@ export const PRODUCTS: Product[] = [
     ["sas21t", "Spiced Tea", "#a36357", "nude terracota"],
     ["sayd06", "Chestnut", "#68453b", "marrom escuro"],
     ["sas295", "Nightingale", "#b91958", "ameixa"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-lc", "estimada", [
+    ["sb5h12", "Pulse", "#683234", "marrom avermelhado"],
+    ["sb5h05", "Mauvement", "#c2615c", "rosa queimado"],
+    ["sb5h11", "Grapesicle", "#751235", "vinho"],
+    ["sb5h03", "Yum Yum", "#ffafb9", "rosa claro"],
+    ["sb5h04", "Slippery", "#ff6567", "coral"],
+    ["sb5h07", "Carbonated", "#cf5833", "laranja queimado"],
   ]),
 ];
 

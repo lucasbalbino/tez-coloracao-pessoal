@@ -1375,6 +1375,13 @@ export const EANS: Record<string, Ean[]> = {
   "mac-lm-sas21t": [{ code: "0773602785469", source: "marca" }], // Spiced Tea
   "mac-lm-sayd06": [{ code: "0773602786855", source: "marca" }], // Chestnut
   "mac-lm-sas295": [{ code: "0773602786947", source: "marca" }], // Nightingale
+  "mac-lc-sb5h12": [{ code: "0773602795765", source: "marca" }], // Pulse
+  "mac-lc-sb5h05": [{ code: "0773602791286", source: "marca" }], // Mauvement
+  "mac-lc-sb5h11": [{ code: "0773602795758", source: "marca" }], // Grapesicle
+  "mac-lc-sb5h03": [{ code: "0773602791262", source: "marca" }], // Yum Yum
+  "mac-lc-sb5h04": [{ code: "0773602791279", source: "marca" }], // Slippery
+  "mac-lc-sb5h01": [{ code: "0773602791248", source: "marca" }], // Sugarrimmed
+  "mac-lc-sb5h07": [{ code: "0773602791309", source: "marca" }], // Carbonated
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
