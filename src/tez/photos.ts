@@ -732,4 +732,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-bm-q94169": qdb("Q94169/80cd18f2-3c80-41e8-b242-e7dacd7e3e61-qdb-14-26-stick-multif-2moods-verm-bere-94169-1.jpg"),
   "qdb-gm-q94167": qdb("Q94167/bdd17bfa-3061-4e03-9f01-b96965536c6d-gloss-labial-vermelho-bere-2-moods-12ml.jpg"),
   "qdb-gm-q96480": qdb("Q96480/2d5ba395-8bd5-4b36-a232-df8fdc0cbf88-gloss-labial-rosa-bere-2-moods-12ml.jpg"),
+  "qdb-mb-q89206": qdb("Q89206/e1bfb614-f815-4a8a-a738-96cdb83d0d89-qdb-89206-mochi-lips-rosa-lichia-05.jpg"),
+  "qdb-mb-q89203": qdb("Q89203/23a03848-4356-4b2d-87e3-dded17da93e6-qdb-07-26-mochi-lips-vermelho-goji-3-5-89203-4.jpg"),
+  "qdb-mb-q89205": qdb("Q89205/15d1b87e-aaf6-4bf2-89a5-90ed514a0f63-qdb-89205-mochi-lips-roxo-amora-04.jpg"),
+  "qdb-mb-q89204": qdb("Q89204/13bd4f84-a504-41d3-8862-4df08f9bccd2-qdb-07-26-mochi-lips-marrom-cacau-3-5-89204-3.jpg"),
 };

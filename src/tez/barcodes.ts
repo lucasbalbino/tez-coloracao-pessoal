@@ -723,6 +723,10 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-bm-q94169": [{ code: "7891033941698", source: "deduzido" }], // Vermelho Berê
   "qdb-gm-q94167": [{ code: "7891033941674", source: "deduzido" }], // Vermelho Berê
   "qdb-gm-q96480": [{ code: "7891033964802", source: "deduzido" }], // Rosa Berê
+  "qdb-mb-q89206": [{ code: "7891033892068", source: "deduzido" }], // Rosa Lichia Sakura
+  "qdb-mb-q89203": [{ code: "7891033892037", source: "deduzido" }], // Vermelho Goji Berry
+  "qdb-mb-q89205": [{ code: "7891033892051", source: "deduzido" }], // Roxo Amora Fuji
+  "qdb-mb-q89204": [{ code: "7891033892044", source: "deduzido" }], // Marrom Cacau Matcha
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

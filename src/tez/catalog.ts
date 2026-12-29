@@ -633,6 +633,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-mb": {
+    brand: "Quem Disse, Berenice?",
+    name: "Mochi Blur",
+    category: "MULTIFUNCIONAL · EFEITO BLUR",
+    desc: "Batom e blush multifuncional em potinho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1573,6 +1580,13 @@ export const PRODUCTS: Product[] = [
   ...shades("qdb-gm", "estimada", [
     ["q94167", "Vermelho Berê", "#b7423a", "vermelho queimado"],
     ["q96480", "Rosa Berê", "#db8a8e", "rosa nude"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-mb", "estimada", [
+    ["q89206", "Rosa Lichia Sakura", "#d85964", "rosa coral"],
+    ["q89203", "Vermelho Goji Berry", "#c0173e", "vermelho rosado"],
+    ["q89205", "Roxo Amora Fuji", "#a33757", "ameixa"],
+    ["q89204", "Marrom Cacau Matcha", "#88433e", "marrom avermelhado"],
   ]),
 ];
 
