@@ -1435,6 +1435,13 @@ export const LINES = {
     desc: "Batom em bastão de cor difusa e acabamento matte.",
     bareNames: true,
   },
+  "mac-pm": {
+    brand: "MAC",
+    name: "Powder Kiss Lip + Cheek Mousse",
+    category: "MOUSSE LABIAL · MATTE",
+    desc: "Mousse para lábios e bochechas, de acabamento matte difuso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3540,6 +3547,39 @@ export const PRODUCTS: Product[] = [
     ["s4sq01", "Taken", "#b76657", "nude terracota"],
     ["s4sq23", "Teddy 2.0", "#c5695f", "nude terracota"],
     ["s4sq24", "Turn To The Left", "#6a362f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O produto serve para lábios e bochechas. A nota vale só para o uso nos lábios.
+  ...shades("mac-pm", "estimada", [
+    ["sand08", "More The Mehr-ier", "#ac5162", "malva rosado"],
+    ["sand59", "Velvet Teddy", "#aa5050", "marrom rosado"],
+    ["sand51", "It's Personal", "#a66f6e", "nude rosado"],
+    ["sand44", "Taken", "#8e5448", "marrom avermelhado"],
+    ["sand40", "Ruby Boo", "#9e272c", "vermelho queimado"],
+    ["sand55", "Rekindled", "#3d2824", "marrom escuro"],
+    ["sand56", "Warm Hug", "#c36857", "nude terracota"],
+    ["sand54", "Chestnut", "#402920", "marrom escuro"],
+    ["sand14", "Date-Maker", "#bf6657", "nude terracota"],
+    ["sand07", "Mull It Over", "#cd645a", "nude terracota"],
+    ["sand53", "Habit", "#9a5b4f", "marrom rosado"],
+    ["sand27", "Fashion Emergency", "#822129", "vermelho escuro"],
+    ["sand05", "MACSmash", "#be0108", "vermelho"],
+    ["sand52", "Buffiest", "#5b3d32", "marrom escuro"],
+    ["sand04", "Make It Fashun!", "#ac1252", "ameixa"],
+    ["sand60", "Something Borrowed", "#98355f", "ameixa"],
+    ["sand41", "Rhythm 'N' Roses", "#b2382f", "vermelho queimado"],
+    ["sand10", "Resort Season", "#fe521c", "coral alaranjado"],
+    ["sand21", "Marrakesh-Mere", "#82241f", "vermelho escuro"],
+    ["sand09", "Devoted To Chili", "#690c09", "vermelho escuro"],
+    ["sand57", "Date Night", "#5b112b", "vinho escuro"],
+    ["sand58", "Creamsicle", "#c43b34", "vermelho"],
+    ["sand01", "Burning Love", "#73042f", "vinho"],
+    ["sand02", "Billion $ Smile", "#d71f4c", "vermelho rosado"],
+    ["sand06", "A Little Tamed", "#c63841", "vermelho rosado"],
+    ["sand43", "Pink Roses", "#a2404f", "malva escuro"],
+    ["sand20", "Pretty Pleats!", "#40120f", "vinho escuro"],
+    ["sand15", "Over The Taupe", "#8e4c47", "marrom avermelhado"],
   ]),
 ];
 

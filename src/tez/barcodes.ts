@@ -1341,6 +1341,34 @@ export const EANS: Record<string, Ean[]> = {
   "mac-pb-s4sq01": [{ code: "0773602746439", source: "marca" }], // Taken
   "mac-pb-s4sq23": [{ code: "0773602746651", source: "marca" }], // Teddy 2.0
   "mac-pb-s4sq24": [{ code: "0773602746668", source: "marca" }], // Turn To The Left
+  "mac-pm-sand08": [{ code: "0773602784172", source: "marca" }], // More The Mehr-ier
+  "mac-pm-sand59": [{ code: "0773602784417", source: "marca" }], // Velvet Teddy
+  "mac-pm-sand51": [{ code: "0773602784295", source: "marca" }], // It's Personal
+  "mac-pm-sand44": [{ code: "0773602784288", source: "marca" }], // Taken
+  "mac-pm-sand40": [{ code: "0773602784257", source: "marca" }], // Ruby Boo
+  "mac-pm-sand55": [{ code: "0773602784332", source: "marca" }], // Rekindled
+  "mac-pm-sand56": [{ code: "0773602784387", source: "marca" }], // Warm Hug
+  "mac-pm-sand54": [{ code: "0773602784325", source: "marca" }], // Chestnut
+  "mac-pm-sand14": [{ code: "0773602784202", source: "marca" }], // Date-Maker
+  "mac-pm-sand07": [{ code: "0773602784165", source: "marca" }], // Mull It Over
+  "mac-pm-sand53": [{ code: "0773602784318", source: "marca" }], // Habit
+  "mac-pm-sand27": [{ code: "0773602784240", source: "marca" }], // Fashion Emergency
+  "mac-pm-sand05": [{ code: "0773602784141", source: "marca" }], // MACSmash
+  "mac-pm-sand52": [{ code: "0773602784301", source: "marca" }], // Buffiest
+  "mac-pm-sand04": [{ code: "0773602784134", source: "marca" }], // Make It Fashun!
+  "mac-pm-sand60": [{ code: "0773602786404", source: "marca" }], // Something Borrowed
+  "mac-pm-sand41": [{ code: "0773602784264", source: "marca" }], // Rhythm 'N' Roses
+  "mac-pm-sand10": [{ code: "0773602784196", source: "marca" }], // Resort Season
+  "mac-pm-sand21": [{ code: "0773602784233", source: "marca" }], // Marrakesh-Mere
+  "mac-pm-sand09": [{ code: "0773602784189", source: "marca" }], // Devoted To Chili
+  "mac-pm-sand57": [{ code: "0773602784394", source: "marca" }], // Date Night
+  "mac-pm-sand58": [{ code: "0773602784400", source: "marca" }], // Creamsicle
+  "mac-pm-sand01": [{ code: "0773602784110", source: "marca" }], // Burning Love
+  "mac-pm-sand02": [{ code: "0773602784127", source: "marca" }], // Billion $ Smile
+  "mac-pm-sand06": [{ code: "0773602784158", source: "marca" }], // A Little Tamed
+  "mac-pm-sand43": [{ code: "0773602784271", source: "marca" }], // Pink Roses
+  "mac-pm-sand20": [{ code: "0773602784226", source: "marca" }], // Pretty Pleats!
+  "mac-pm-sand15": [{ code: "0773602784219", source: "marca" }], // Over The Taupe
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
