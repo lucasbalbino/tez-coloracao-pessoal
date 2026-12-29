@@ -1301,6 +1301,18 @@ export const EANS: Record<string, Ean[]> = {
   "mac-gz-s5ps03": [{ code: "0773602750856", source: "marca" }], // Ribbon
   "mac-gz-s5ps08": [{ code: "0773602750900", source: "marca" }], // Velvet Teddy
   "mac-gz-s5ps02": [{ code: "0773602750849", source: "marca" }], // Candy Yum Yum
+  "mac-dz-s9ds05": [{ code: "0773602773183", source: "marca" }], // Lightning Bug
+  "mac-dz-s9ds09": [{ code: "0773602773220", source: "marca" }], // Mauve Matter
+  "mac-dz-s9ds08": [{ code: "0773602773213", source: "marca" }], // Chandelier
+  "mac-dz-s9ds10": [{ code: "0773602773237", source: "marca" }], // Gem Stone
+  "mac-dz-s9ds06": [{ code: "0773602773190", source: "marca" }], // Moon Rocket
+  "mac-dz-s9ds01": [{ code: "0773602773145", source: "marca" }], // Spaced Out
+  "mac-dz-s9ds04": [{ code: "0773602773176", source: "marca" }], // Red Halo
+  "mac-dz-s9ds07": [{ code: "0773602773206", source: "marca" }], // Lunar Violet
+  "mac-dz-s9ds11": [{ code: "0773602773244", source: "marca" }], // Grapeful
+  "mac-dz-s9ds02": [{ code: "0773602773152", source: "marca" }], // Crown Jewel
+  "mac-dz-s9ds03": [{ code: "0773602773169", source: "marca" }], // Cosmic Plum
+  "mac-dz-s9ds12": [{ code: "0773602773251", source: "marca" }], // Candy Yum Yummy
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

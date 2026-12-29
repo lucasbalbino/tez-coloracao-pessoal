@@ -1413,6 +1413,13 @@ export const LINES = {
     desc: "Lápis labial automático, de brilho suave.",
     bareNames: true,
   },
+  "mac-dz": {
+    brand: "MAC",
+    name: "Dazzlelips Crayon",
+    category: "BATOM EM LÁPIS · COM BRILHO",
+    desc: "Batom cremoso em formato de lápis, com partículas de brilho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3464,6 +3471,24 @@ export const PRODUCTS: Product[] = [
     ["s5ps03", "Ribbon", "#dd3748", "vermelho rosado"],
     ["s5ps08", "Velvet Teddy", "#d86c68", "rosa pêssego"],
     ["s5ps02", "Candy Yum Yum", "#ff61b0", "pink fúcsia"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-dz", "estimada", [
+    ["s9ds05", "Lightning Bug", "#deb199", "nude"],
+    ["s9ds09", "Mauve Matter", "#9d4a46", "marrom avermelhado"],
+    ["s9ds08", "Chandelier", "#f1b19a", "nude pêssego"],
+    ["s9ds10", "Gem Stone", "#b47a6c", "nude terracota"],
+    ["s9ds06", "Moon Rocket", "#efc6ac", "nude pêssego"],
+    ["s9ds01", "Spaced Out", "#f9c6dc", "rosa claro"],
+    ["s9ds04", "Red Halo", "#b22747", "vermelho rosado"],
+    ["s9ds07", "Lunar Violet", "#c179b2", "lilás"],
+    ["s9ds11", "Grapeful", "#751732", "vinho"],
+    ["s9ds03", "Cosmic Plum", "#996168", "malva escuro"],
+    ["s9ds12", "Candy Yum Yummy", "#d22082", "pink magenta"],
   ]),
 ];
 
