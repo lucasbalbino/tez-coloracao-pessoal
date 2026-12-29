@@ -31,7 +31,7 @@ npm run deploy
 - [ ] Autorização da Natura para as fotos (`src/tez/photos.ts`), ou trocá-las. Confirmar se a linha com
       a PatBO também depende dela.
 - [ ] Autorização da Boca Rosa para as fotos (`src/tez/photos.ts`), ou trocá-las.
-- [ ] Autorização das quatro marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
+- [ ] Autorização das cinco marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Revisão jurídica dos termos de uso e da política de privacidade.
