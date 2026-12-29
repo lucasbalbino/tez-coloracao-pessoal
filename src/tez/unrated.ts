@@ -239,6 +239,9 @@ export const UNRATED: Unrated[] = [
     ["s3ht07", "Oyster Girl"],
     ["m71p01", "Clear"],
   ]),
+  ...tones("mac-lb", "fantasia", [
+    ["s35z1a", "Caviar"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

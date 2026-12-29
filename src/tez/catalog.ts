@@ -1267,6 +1267,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-lb": {
+    brand: "MAC",
+    name: "Lápis de Boca",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial cremoso, para contornar ou preencher os lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2930,6 +2937,38 @@ export const PRODUCTS: Product[] = [
     ["s3ht40", "Candy Box", "#ea918d", "rosa nude"],
     ["s3ht11", "Lust", "#d2776a", "nude rosado"],
     ["s3ht5m", "Love Nectar", "#f4a18f", "rosa pêssego"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-lb", "estimada", [
+    ["m38022", "Spice", "#ab7168", "nude terracota"],
+    ["m38006", "Chestnut", "#6f5251", "marrom"],
+    ["m38051", "Dervish", "#bf7075", "nude rosado"],
+    ["s4w933", "Burgundy", "#76464c", "marrom avermelhado"],
+    ["m38091", "Ruby Woo", "#e1444c", "vermelho"],
+    ["m38074", "Boldly Bare", "#bc746b", "marrom rosado"],
+    ["s35z1c", "Centre Of Attention", "#c6313c", "vermelho"],
+    ["m38023", "Stone", "#7d6256", "marrom"],
+    ["m38059", "Soar", "#a3545d", "malva escuro"],
+    ["s35z1p", "Cool Spice", "#a36857", "nude terracota"],
+    ["m38019", "Plum", "#7b4b52", "malva escuro"],
+    ["s4w908", "Cork", "#826053", "marrom"],
+    ["s35z1f", "Greige", "#8e6456", "marrom taupe"],
+    ["s4w934", "Stripdown", "#965e4e", "marrom"],
+    ["s35z1k", "Root For Me!", "#553339", "vinho escuro"],
+    ["m38052", "Subculture", "#b7796e", "nude rosado"],
+    ["s4w925", "Oak", "#b38371", "nude terracota"],
+    ["m38005", "Cherry", "#b63038", "vermelho queimado"],
+    ["m38058", "Nightmoth", "#4d383d", "marrom escuro"],
+    ["s4w907", "Chicory", "#934c50", "marrom avermelhado"],
+    ["s35z1j", "Beige-Turner", "#90534d", "marrom avermelhado"],
+    ["s35z0p", "Chili Rimmed", "#b32f2c", "vermelho"],
+    ["s35z1g", "Flamingo", "#f06b69", "rosa coral"],
+    ["s4w915", "Mahogany", "#714143", "marrom avermelhado"],
+    ["s35z1h", "Grape Expectations", "#53416e", "roxo escuro"],
+    ["s35z1l", "Sweet Talk", "#b35e63", "malva rosado"],
+    ["m38050", "Whirl", "#a6666d", "nude rosado"],
+    ["s35z0r", "Brick-O-La", "#a73a43", "vermelho queimado"],
   ]),
 ];
 

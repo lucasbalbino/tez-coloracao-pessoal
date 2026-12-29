@@ -986,6 +986,35 @@ export const EANS: Record<string, Ean[]> = {
   "mac-lg-s3ht11": [{ code: "0773602411511", source: "marca" }], // Lust
   "mac-lg-s3ht5m": [{ code: "0773602559268", source: "marca" }], // Love Nectar
   "mac-lg-m71p01": [{ code: "0773602003679", source: "marca" }], // Clear
+  "mac-lb-m38022": [{ code: "0773602002160", source: "marca" }], // Spice
+  "mac-lb-m38006": [{ code: "0773602002009", source: "marca" }], // Chestnut
+  "mac-lb-m38051": [{ code: "0773602066414", source: "marca" }], // Dervish
+  "mac-lb-s4w933": [{ code: "0773602430093", source: "marca" }], // Burgundy
+  "mac-lb-m38091": [{ code: "0773602344314", source: "marca" }], // Ruby Woo
+  "mac-lb-m38074": [{ code: "0773602229208", source: "marca" }], // Boldly Bare
+  "mac-lb-s35z1c": [{ code: "0773602736034", source: "marca" }], // Centre Of Attention
+  "mac-lb-m38023": [{ code: "0773602002177", source: "marca" }], // Stone
+  "mac-lb-m38059": [{ code: "0773602084937", source: "marca" }], // Soar
+  "mac-lb-s35z1p": [{ code: "0773602756339", source: "marca" }], // Cool Spice
+  "mac-lb-m38019": [{ code: "0773602002139", source: "marca" }], // Plum
+  "mac-lb-s4w908": [{ code: "0773602430048", source: "marca" }], // Cork
+  "mac-lb-s35z1f": [{ code: "0773602736058", source: "marca" }], // Greige
+  "mac-lb-s4w934": [{ code: "0773602430109", source: "marca" }], // Stripdown
+  "mac-lb-s35z1k": [{ code: "0773602736096", source: "marca" }], // Root For Me!
+  "mac-lb-m38052": [{ code: "0773602066421", source: "marca" }], // Subculture
+  "mac-lb-s4w925": [{ code: "0773602430086", source: "marca" }], // Oak
+  "mac-lb-m38005": [{ code: "0773602001996", source: "marca" }], // Cherry
+  "mac-lb-m38058": [{ code: "0773602084920", source: "marca" }], // Nightmoth
+  "mac-lb-s4w907": [{ code: "0773602430031", source: "marca" }], // Chicory
+  "mac-lb-s35z1j": [{ code: "0773602736089", source: "marca" }], // Beige-Turner
+  "mac-lb-s35z0p": [{ code: "0773602736003", source: "marca" }], // Chili Rimmed
+  "mac-lb-s35z1g": [{ code: "0773602736065", source: "marca" }], // Flamingo
+  "mac-lb-s4w915": [{ code: "0773602430062", source: "marca" }], // Mahogany
+  "mac-lb-s35z1h": [{ code: "0773602736072", source: "marca" }], // Grape Expectations
+  "mac-lb-s35z1l": [{ code: "0773602736102", source: "marca" }], // Sweet Talk
+  "mac-lb-m38050": [{ code: "0773602066407", source: "marca" }], // Whirl
+  "mac-lb-s35z1a": [{ code: "0773602736027", source: "marca" }], // Caviar
+  "mac-lb-s35z0r": [{ code: "0773602741021", source: "marca" }], // Brick-O-La
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
