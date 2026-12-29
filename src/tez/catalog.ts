@@ -953,6 +953,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento matte.",
     bareNames: true,
   },
+  "nat-fc": {
+    brand: "Natura",
+    name: "Faces Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2211,6 +2218,23 @@ export const PRODUCTS: Product[] = [
     ["118909", "Rosa Liberta", "#fd2684", "pink"],
     ["93029", "Red Square", "#cc1213", "vermelho"],
     ["93026", "Purple Rain", "#362337", "roxo escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-fc", "estimada", [
+    ["216433", "Bege Fresh", "#ba6f58", "nude terracota"],
+    ["216454", "Hey Honey", "#9f6056", "marrom rosado"],
+    ["216453", "Cobre Sunset", "#9e4752", "malva rosado"],
+    ["216427", "Rosa Kiss Me", "#b53b50", "vermelho rosado"],
+    ["236342", "Pink Paradise", "#992453", "ameixa"],
+    ["216434", "Coral Fun", "#cf5f54", "rosa coral"],
+    ["216432", "Laranja Acid", "#c04b42", "vermelho queimado"],
+    ["216439", "Cobre Mystic", "#ab3321", "laranja queimado"],
+    ["216446", "Vermelho Hot", "#921b1d", "vermelho escuro"],
+    ["216422", "Under Red", "#822120", "vermelho escuro"],
+    ["216440", "Broken Brown", "#6c2522", "marrom avermelhado"],
+    ["216426", "Brown Mystic", "#441508", "marrom escuro"],
+    ["216442", "Vinho Rocks", "#4c212b", "vinho escuro"],
   ]),
 ];
 

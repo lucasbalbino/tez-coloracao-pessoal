@@ -812,6 +812,11 @@ export const EANS: Record<string, Ean[]> = {
   "nat-fm-245315": [{ code: "7899846070390", source: "varejo" }], // Queen of Red
   "nat-fm-245313": [{ code: "7899846070413", source: "varejo" }], // Marsala
   "nat-fm-67645": [{ code: "7899846057179", source: "varejo" }], // Rosa Candy
+  "nat-fc-216454": [{ code: "7909883400361", source: "varejo" }], // Hey Honey
+  "nat-fc-216453": [{ code: "7909883400354", source: "varejo" }], // Cobre Sunset
+  "nat-fc-216439": [{ code: "7909883400194", source: "varejo" }], // Cobre Mystic
+  "nat-fc-216446": [{ code: "7909883400286", source: "varejo" }], // Vermelho Hot
+  "nat-fc-216422": [{ code: "7909883400019", source: "varejo" }], // Under Red
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
