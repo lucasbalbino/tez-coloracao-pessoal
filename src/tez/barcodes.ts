@@ -690,6 +690,17 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-vq-q85585": [{ code: "7891033855858", source: "deduzido" }], // Roseli
   "qdb-vq-q56020": [{ code: "7891033560202", source: "deduzido" }], // Amorali
   "qdb-vq-q56022": [{ code: "7891033560226", source: "deduzido" }], // Ameixali
+  "qdb-gs-q56913": [{ code: "7891033569137", source: "varejo" }], // Coraldex
+  "qdb-gs-q56912": [{ code: "7891033569120", source: "deduzido" }], // Vermedex
+  "qdb-gs-q56911": [{ code: "7891033569113", source: "deduzido" }], // Cerejex
+  "qdb-gs-q56907": [{ code: "7891033569076", source: "deduzido" }], // Rosadex
+  "qdb-gs-q56906": [{ code: "7891033569069", source: "varejo" }], // Malvalex
+  "qdb-gs-q56909": [{ code: "7891033569090", source: "deduzido" }], // Castanhex
+  "qdb-gs-q56910": [{ code: "7891033569106", source: "deduzido" }], // Roxolex
+  "qdb-gs-q56914": [{ code: "7891033569144", source: "deduzido" }], // Purpurex
+  "qdb-gs-q88819": [{ code: "7891033888191", source: "marca" }], // Marrom Avermelhado
+  "qdb-gs-q56905": [{ code: "7891033569052", source: "deduzido" }], // Douradex
+  "qdb-gs-q57595": [{ code: "7891033575954", source: "deduzido" }], // Vinildex
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

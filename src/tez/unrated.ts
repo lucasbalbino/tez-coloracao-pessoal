@@ -122,6 +122,10 @@ export const UNRATED: Unrated[] = [
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),
   ...tones("qdb-ap", "fantasia", [["q81554", "Pretô"]]),
+  ...tones("qdb-gs", "transparente", [
+    ["q56905", "Douradex"],
+    ["q57595", "Vinildex"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

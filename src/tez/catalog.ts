@@ -589,6 +589,14 @@ export const LINES = {
     desc: "Batom líquido na embalagem de 5,5 ml da linha Volumão.",
     bareNames: true,
   },
+  "qdb-gs": {
+    brand: "Quem Disse, Berenice?",
+    name: "Gloss dos Sonhos",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss labial com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1479,6 +1487,18 @@ export const PRODUCTS: Product[] = [
     ["q85585", "Roseli", "#ac5b60", "rosa queimado"],
     ["q56020", "Amorali", "#8d324a", "vinho"],
     ["q56022", "Ameixali", "#8d3666", "roxo"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-gs", "estimada", [
+    ["q56913", "Coraldex", "#eb5c32", "laranja"],
+    ["q56912", "Vermedex", "#e83838", "vermelho alaranjado"],
+    ["q56911", "Cerejex", "#d23045", "vermelho rosado"],
+    ["q56907", "Rosadex", "#d67298", "rosa pink"],
+    ["q56906", "Malvalex", "#b96a70", "malva rosado"],
+    ["q56909", "Castanhex", "#692d11", "marrom"],
+    ["q56910", "Roxolex", "#3f1016", "vinho escuro"],
+    ["q56914", "Purpurex", "#b69ab1", "lilás"],
+    ["q88819", "Marrom Avermelhado", "#bb4625", "laranja queimado"],
   ]),
 ];
 
