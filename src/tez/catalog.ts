@@ -1042,6 +1042,13 @@ export const LINES = {
     desc: "Lápis labial de madeira, para contornar e preencher.",
     bareNames: true,
   },
+  "nat-fln": {
+    brand: "Natura",
+    name: "Faces Lápis Labial e Corporal",
+    category: "LÁPIS LABIAL · NEON",
+    desc: "Lápis de tons neon para lábios e corpo.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2439,6 +2446,12 @@ export const PRODUCTS: Product[] = [
     ["9521", "Marrom", "#943938", "marrom avermelhado"],
     ["9586", "Vermelho", "#993945", "vermelho rosado"],
     ["9583", "Vinho", "#4d3035", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: cor neon passa do que a tela mostra, e a loja não liga os nomes aos códigos.
+  ...shades("nat-fln", "estimada", [
+    ["178159", "Pink Neon", "#e84570", "pink"],
   ]),
 ];
 
