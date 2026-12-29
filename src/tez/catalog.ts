@@ -892,6 +892,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-gh": {
+    brand: "Natura",
+    name: "Una Gloss Hidratação Ativa",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso e efeito molhado, com versões cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2084,6 +2092,23 @@ export const PRODUCTS: Product[] = [
   ...shades("nat-pbo", "estimada", [
     ["259426", "Rosé", "#8c4450", "malva escuro"],
     ["259428", "Coral", "#a83949", "vermelho rosado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho. Os nomes Marrom, Dourado 2, Pink 8 e Vinho 6
+  // vieram do BR Catálogos.
+  ...shades("nat-gh", "estimada", [
+    ["181129", "Pérola 1", "#c6a09f", "nude rosado"],
+    ["205337", "Dourado 2", "#efcea8", "dourado"],
+    ["164822", "Coral 2", "#f3b094", "nude pêssego"],
+    ["164827", "Laranja 1", "#c5593b", "laranja queimado"],
+    ["164826", "Rosé 1", "#a6606a", "malva rosado"],
+    ["164821", "Rosa 2", "#d7587d", "rosa pink"],
+    ["205338", "Pink 8", "#bf275a", "pink magenta"],
+    ["164820", "Vermelho 2", "#b7302a", "vermelho"],
+    ["164823", "Violeta 6", "#993b6a", "roxo"],
+    ["205329", "Vinho 6", "#5a0e1c", "vinho escuro"],
+    ["164825", "Marrom", "#824f49", "marrom"],
   ]),
 ];
 
