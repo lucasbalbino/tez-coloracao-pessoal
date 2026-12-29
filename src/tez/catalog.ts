@@ -745,6 +745,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-co": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cuide-se Bem Lip Oil",
+    category: "ÓLEO LABIAL · BRILHO",
+    desc: "Óleo labial de efeito espelhado e translúcido.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
