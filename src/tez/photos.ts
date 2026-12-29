@@ -1,8 +1,8 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura e da
-// Maybelline: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização
-// de cada marca (ver "Antes de divulgar" no README).
+// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
+// Maybelline e da MAC: para avaliação, com acesso restrito. Divulgar o site com elas depende da
+// autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -17,6 +17,8 @@ const nat = (code: number) => (px: number) => `https://production.na01.natura.co
 const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
 /** Os tons que saíram do site do Brasil usam a foto de outro país. O tamanho é um só. */
 const mny = (site: string, file: string) => () => `https://www.maybelline.${site}/-/media/project/loreal/brand-sites/mny/${file}`;
+/** `n` é a foto da ficha: quase sempre a primeira. */
+const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/mac_sku_${code}_1x1_${n}.png?width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1187,4 +1189,22 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mny-lg-009": mny("co.uk", "emea/uk/products/lip-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/topaz/maybelline-lip-color-sensational-lifter-gloss-009-topaz-041554583939-o.jpg"),
   "mny-mc-70": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/amazonian/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-amazonian-01.jpg"),
   "mny-mc-120": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/artist/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-artist-01.jpg"),
+  "mac-lg-s3ht09": mac("S3HT09"),
+  "mac-lg-s3ht32": mac("S3HT32"),
+  "mac-lg-s3ht15": mac("S3HT15"),
+  "mac-lg-s3ht12": mac("S3HT12"),
+  "mac-lg-s3ht0t": mac("S3HT0T"),
+  "mac-lg-s3ht07": mac("S3HT07"),
+  "mac-lg-s3ht03": mac("S3HT03"),
+  "mac-lg-s3ht05": mac("S3HT05"),
+  "mac-lg-s3ht14": mac("S3HT14"),
+  "mac-lg-s3ht22": mac("S3HT22"),
+  "mac-lg-s3ht24": mac("S3HT24"),
+  "mac-lg-s3ht42": mac("S3HT42"),
+  "mac-lg-s3ht17": mac("S3HT17"),
+  "mac-lg-s3ht1m": mac("S3HT1M"),
+  "mac-lg-s3ht40": mac("S3HT40"),
+  "mac-lg-s3ht11": mac("S3HT11"),
+  "mac-lg-s3ht5m": mac("S3HT5M"),
+  "mac-lg-m71p01": mac("M71P01"),
 };

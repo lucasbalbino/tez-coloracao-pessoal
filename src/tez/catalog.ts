@@ -45,6 +45,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
   Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
+  MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
 };
 
 export const LINES = {
@@ -1257,6 +1258,14 @@ export const LINES = {
     name: "Super Stay Matte Ink Music Collection",
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido matte da Super Stay Matte Ink em embalagem especial.",
+  },
+  "mac-lg": {
+    brand: "MAC",
+    name: "Lipglass",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho vítreo, com versões transparente, cremosas e peroladas.",
+    bareNames: true,
+    sheer: true,
   },
 } satisfies Record<string, Line>;
 
@@ -2899,6 +2908,28 @@ export const PRODUCTS: Product[] = [
     ["70", "Amazonian", "#a45649", "nude terracota"],
     ["115", "Founder", "#7a2739", "vinho"],
     ["120", "Artist", "#97264f", "ameixa"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-lg", "estimada", [
+    ["s3ht09", "Cultured", "#ffa0a2", "rosa nude"],
+    ["s3ht32", "Ruby Woo", "#ad101b", "vermelho cereja"],
+    ["s3ht15", "Prrr", "#e8a08e", "nude pêssego"],
+    ["s3ht12", "Please Me", "#eba193", "rosa nude"],
+    ["s3ht03", "Oh Baby", "#d08e70", "caramelo"],
+    ["s3ht05", "Nymphette", "#ed9ba0", "rosa nude"],
+    ["s3ht14", "Love Child", "#ce7d90", "rosa nude"],
+    ["s3ht22", "Spite", "#bf7561", "nude terracota"],
+    ["s3ht24", "Dreamy", "#db8f8d", "rosa nude"],
+    ["s3ht42", "Beaux", "#d98771", "nude pêssego"],
+    ["s3ht17", "Spice", "#cb6c5b", "nude terracota"],
+    ["s3ht1m", "All Things Magical", "#e5939b", "rosa nude"],
+    ["s3ht40", "Candy Box", "#ea918d", "rosa nude"],
+    ["s3ht11", "Lust", "#d2776a", "nude rosado"],
+    ["s3ht5m", "Love Nectar", "#f4a18f", "rosa pêssego"],
   ]),
 ];
 

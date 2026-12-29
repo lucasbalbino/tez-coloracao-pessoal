@@ -968,6 +968,24 @@ export const EANS: Record<string, Ean[]> = {
   "mny-lg-009": [{ code: "0041554583939", source: "marca" }, { code: "3600531609696", source: "marca" }], // Topaz
   "mny-mc-70": [{ code: "7509552919387", source: "marca" }], // Amazonian
   "mny-mc-120": [{ code: "7509552919400", source: "marca" }], // Artist
+  "mac-lg-s3ht09": [{ code: "0773602411498", source: "marca" }], // Cultured
+  "mac-lg-s3ht32": [{ code: "0773602411726", source: "marca" }], // Ruby Woo
+  "mac-lg-s3ht15": [{ code: "0773602411559", source: "marca" }], // Prrr
+  "mac-lg-s3ht12": [{ code: "0773602411528", source: "marca" }], // Please Me
+  "mac-lg-s3ht0t": [{ code: "0773602525706", source: "marca" }], // Very Go Lightly
+  "mac-lg-s3ht07": [{ code: "0773602411474", source: "marca" }], // Oyster Girl
+  "mac-lg-s3ht03": [{ code: "0773602411436", source: "marca" }], // Oh Baby
+  "mac-lg-s3ht05": [{ code: "0773602411450", source: "marca" }], // Nymphette
+  "mac-lg-s3ht14": [{ code: "0773602411542", source: "marca" }], // Love Child
+  "mac-lg-s3ht22": [{ code: "0773602411627", source: "marca" }], // Spite
+  "mac-lg-s3ht24": [{ code: "0773602411641", source: "marca" }], // Dreamy
+  "mac-lg-s3ht42": [{ code: "0773602414994", source: "marca" }], // Beaux
+  "mac-lg-s3ht17": [{ code: "0773602411573", source: "marca" }], // Spice
+  "mac-lg-s3ht1m": [{ code: "0773602525829", source: "marca" }], // All Things Magical
+  "mac-lg-s3ht40": [{ code: "0773602414970", source: "marca" }], // Candy Box
+  "mac-lg-s3ht11": [{ code: "0773602411511", source: "marca" }], // Lust
+  "mac-lg-s3ht5m": [{ code: "0773602559268", source: "marca" }], // Love Nectar
+  "mac-lg-m71p01": [{ code: "0773602003679", source: "marca" }], // Clear
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -32,6 +32,7 @@ npm run deploy
       a PatBO também depende dela.
 - [ ] Autorização da Maybelline (L'Oréal) para as fotos (`src/tez/photos.ts`), ou trocá-las. Algumas vêm
       dos sites da marca em outros países.
+- [ ] Autorização da MAC (Estée Lauder) para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização das cinco marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.

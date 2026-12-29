@@ -234,6 +234,11 @@ export const UNRATED: Unrated[] = [
   ...tones("mny-lg", "transparente", [
     ["001", "001 Pearl"],
   ]),
+  ...tones("mac-lg", "transparente", [
+    ["s3ht0t", "Very Go Lightly"],
+    ["s3ht07", "Oyster Girl"],
+    ["m71p01", "Clear"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
