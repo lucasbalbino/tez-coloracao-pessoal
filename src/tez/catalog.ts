@@ -859,6 +859,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-juo": {
+    brand: "Bruna Tavares",
+    name: "BT Juicy Oil",
+    category: "ÓLEO LABIAL · MUDA DE COR",
+    desc: "Óleo labial com corantes que reagem ao pH de cada pessoa.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

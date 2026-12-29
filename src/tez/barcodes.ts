@@ -853,6 +853,9 @@ export const EANS: Record<string, Ean[]> = {
   "bt-bgl-bbgl01b": [{ code: "7908985915124", source: "marca" }], // Love
   "bt-bgl-bbgl02b": [{ code: "7908985915131", source: "marca" }], // Diamond
   "bt-bgl-bbgl03b": [{ code: "7908985915148", source: "marca" }], // Drama
+  "bt-juo-bjo01b": [{ code: "7898741805564", source: "marca" }], // Guava
+  "bt-juo-bjo02b": [{ code: "7898741805571", source: "marca" }], // Pineapple
+  "bt-juo-bjo03b": [{ code: "7898741805588", source: "marca" }], // Pitaya
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

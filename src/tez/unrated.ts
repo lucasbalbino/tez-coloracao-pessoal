@@ -170,6 +170,11 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("bt-cgs", "fantasia", [["bclg02b", "Black Bubbles"]]),
   ...tones("bt-bgl", "transparente", [["bbgl02b", "Diamond"]]),
+  ...tones("bt-juo", "muda", [
+    ["bjo01b", "Guava"],
+    ["bjo02b", "Pineapple"],
+    ["bjo03b", "Pitaya"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
