@@ -171,6 +171,8 @@ export const UNRATED: Unrated[] = [
   ...tones("nat-gv", "transparente", [["164824", "Incolor"]]),
   // A bisnaga é opaca. CONFERIR: se for incolor, o motivo passa a ser "transparente".
   ...tones("nat-gm", "amostra", [["192148", "Único"]]),
+  // A amostra do site é rosa claro, e a bala é coral.
+  ...tones("nat-fm", "amostra", [["67645", "Rosa Candy"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

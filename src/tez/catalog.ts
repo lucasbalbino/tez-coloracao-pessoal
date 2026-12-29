@@ -946,6 +946,13 @@ export const LINES = {
     desc: "Lápis labial retrátil, de ponta fina.",
     bareNames: true,
   },
+  "nat-fm": {
+    brand: "Natura",
+    name: "Faces Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2189,6 +2196,21 @@ export const PRODUCTS: Product[] = [
     ["204434", "Nude 2-C Intenso", "#95413f", "marrom avermelhado"],
     ["204432", "Vermelho", "#b72d3d", "vermelho queimado"],
     ["204429", "Marrom", "#573432", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // Os seis tons vendidos em duas embalagens entram uma vez só, com o código e a cor da nova.
+  ...shades("nat-fm", "estimada", [
+    ["243260", "Nude", "#ad6566", "nude rosado"],
+    ["244462", "Naked Nude", "#945e52", "marrom rosado"],
+    ["245314", "Cookie Nude", "#a5525a", "malva rosado"],
+    ["245312", "Perfect Pink", "#ab184e", "pink magenta"],
+    ["245315", "Queen of Red", "#ae0a11", "vermelho"],
+    ["245313", "Marsala", "#5a0f16", "vinho escuro"],
+    ["245311", "Vinho In Love", "#511436", "vinho escuro"],
+    ["118909", "Rosa Liberta", "#fd2684", "pink"],
+    ["93029", "Red Square", "#cc1213", "vermelho"],
+    ["93026", "Purple Rain", "#362337", "roxo escuro"],
   ]),
 ];
 
