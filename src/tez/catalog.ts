@@ -1324,6 +1324,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-ps": {
+    brand: "MAC",
+    name: "Powder Kiss Slim Stick",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3142,6 +3149,22 @@ export const PRODUCTS: Product[] = [
     ["smxf01", "Succumb to Plum", "#340f1d", "vinho escuro"],
     ["smxf05", "Posh Pit", "#a64e42", "marrom avermelhado"],
     ["smxf19", "TNTeaser", "#f72513", "vermelho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-ps", "estimada", [
+    ["nx6609", "Wild Sumac", "#be2d55", "ameixa"],
+    ["nx6612", "Sorry Not Sorry", "#d95f40", "laranja queimado"],
+    ["nx6602", "Ruby New", "#c9122d", "vermelho"],
+    ["nx6605", "Sweet Cinnamon", "#b74339", "vermelho queimado"],
+    ["nx6606", "Stay Curious", "#bb4b52", "rosa queimado"],
+    ["nx6607", "Sheer Outrage", "#e75858", "coral"],
+    ["nx6604", "Over The Taupe", "#925858", "marrom rosado"],
+    ["nx6603", "Mull It Over", "#ba5f50", "nude terracota"],
+    ["nx6611", "Hot Paprika", "#ff4935", "vermelho alaranjado"],
+    ["nx6610", "Gingerella", "#c04d49", "rosa queimado"],
+    ["nx6601", "Devoted to Danger", "#cf1b1e", "vermelho"],
+    ["nx6608", "Brickthrough", "#b65660", "malva rosado"],
   ]),
 ];
 

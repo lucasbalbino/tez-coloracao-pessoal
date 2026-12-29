@@ -1101,6 +1101,18 @@ export const EANS: Record<string, Ean[]> = {
   "mac-lu-smxf01": [{ code: "0773602609772", source: "marca" }], // Succumb to Plum
   "mac-lu-smxf05": [{ code: "0773602609819", source: "marca" }], // Posh Pit
   "mac-lu-smxf19": [{ code: "0773602609956", source: "marca" }], // TNTeaser
+  "mac-ps-nx6609": [{ code: "0773602672479", source: "marca" }], // Wild Sumac
+  "mac-ps-nx6612": [{ code: "0773602672509", source: "marca" }], // Sorry Not Sorry
+  "mac-ps-nx6602": [{ code: "0773602672400", source: "marca" }], // Ruby New
+  "mac-ps-nx6605": [{ code: "0773602672431", source: "marca" }], // Sweet Cinnamon
+  "mac-ps-nx6606": [{ code: "0773602672448", source: "marca" }], // Stay Curious
+  "mac-ps-nx6607": [{ code: "0773602672455", source: "marca" }], // Sheer Outrage
+  "mac-ps-nx6604": [{ code: "0773602672424", source: "marca" }], // Over The Taupe
+  "mac-ps-nx6603": [{ code: "0773602672417", source: "marca" }], // Mull It Over
+  "mac-ps-nx6611": [{ code: "0773602672493", source: "marca" }], // Hot Paprika
+  "mac-ps-nx6610": [{ code: "0773602672486", source: "marca" }], // Gingerella
+  "mac-ps-nx6601": [{ code: "0773602672394", source: "marca" }], // Devoted to Danger
+  "mac-ps-nx6608": [{ code: "0773602672462", source: "marca" }], // Brickthrough
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
