@@ -777,6 +777,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-gt": {
+    brand: "Quem Disse, Berenice?",
+    name: "Glitter Líquido Multiuso",
+    category: "GLITTER · EFEITO",
+    desc: "Glitter líquido para lábios, olhos e rosto.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

@@ -796,4 +796,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-ms-q59838": qdb("Q59838/48189493-916c-4556-a594-a52095d214b9-bot-59838-meninas-superpoderosas-hidratante-labial-04.jpg"),
   "qdb-pd-q52814": qdb("Q52814/e1f98ac8-4255-4012-834d-72e5b2349723-qdb-poddelas-duo-labial-52814-batom-gloss-frontal-3.jpg"),
   "qdb-pd-q52811": qdb("Q52811/c7ff431d-59ca-4df2-a30c-17b978378a40-qdb-poddelas-balm-tint-52811-frontal-color-1.jpg"),
+  "qdb-gt-q76663": qdb("Q76663/093dc49a-0444-4abd-b7c9-6c92cfec3053-glitter-liquido-multiuso-rosatix-4ml.png"),
+  "qdb-gt-q76661": qdbs("Q76661/Q76661_a.png"),
 };

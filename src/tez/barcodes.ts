@@ -793,6 +793,8 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-ms-q59838": [{ code: "7891033598380", source: "marca" }], // Hidratante Uma Heroína o Tempo Todo
   "qdb-pd-q52814": [{ code: "7891033528141", source: "marca" }], // Vermelho Se Inscreve
   "qdb-pd-q52811": [{ code: "7891033528110", source: "marca" }], // Vermelho ao Vivo
+  "qdb-gt-q76663": [{ code: "7891033766635", source: "marca" }], // Rosatix
+  "qdb-gt-q76661": [{ code: "7891033766611", source: "marca" }], // Douratix
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
