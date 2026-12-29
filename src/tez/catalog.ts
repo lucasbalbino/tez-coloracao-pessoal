@@ -1242,6 +1242,14 @@ export const LINES = {
     desc: "Lápis labial retrátil de ponta chanfrada, cremoso e de cor intensa.",
     bareNames: true,
   },
+  "br-lt": {
+    brand: "Boca Rosa",
+    name: "Lip Tint",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido para lábios e bochechas, de cor construível.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2803,6 +2811,14 @@ export const PRODUCTS: Product[] = [
     ["3018br00008", "Amêndoa Intenso", "#c3544b", "nude terracota"],
     ["3018br00009", "Pétala Intenso", "#fa6582", "rosa morango"],
     ["3018br00010", "Púrpura Intenso", "#891b39", "vinho"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial do tint, do filme fino à gota
+  // grossa.
+  // CONFERIR: com duas camadas, a marca mostra os três tons mais escuros, sobretudo o Marrom.
+  ...shades("br-lt", "estimada", [
+    ["01303499", "Rosa", "#f83b77", "rosa pink"],
+    ["013034100", "Vermelho", "#ee314e", "vermelho rosado"],
+    ["013034101", "Marrom", "#c0685d", "nude terracota"],
   ]),
 ];
 

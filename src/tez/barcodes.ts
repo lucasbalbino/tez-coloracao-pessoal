@@ -917,6 +917,9 @@ export const EANS: Record<string, Ean[]> = {
   "br-cl-3018br00008": [{ code: "7908847802401", source: "marca" }], // Amêndoa Intenso
   "br-cl-3018br00009": [{ code: "7908847802418", source: "marca" }], // Pétala Intenso
   "br-cl-3018br00010": [{ code: "7908847802425", source: "marca" }], // Púrpura Intenso
+  "br-lt-01303499": [{ code: "7908847803606", source: "marca" }], // Rosa
+  "br-lt-013034100": [{ code: "7908847803613", source: "marca" }], // Vermelho
+  "br-lt-013034101": [{ code: "7908847803620", source: "marca" }], // Marrom
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

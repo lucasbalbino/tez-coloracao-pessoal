@@ -1130,4 +1130,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "br-cl-3018br00008": br("aberto_AMENDOA.png?v=1755607985"),
   "br-cl-3018br00009": br("Petala_Intenso.png?v=1756494099"),
   "br-cl-3018br00010": br("aberto_PURPURA.png?v=1755607985"),
+  "br-lt-01303499": br("7908847803606_cartucho.png?v=1780083134"),
+  "br-lt-013034100": br("7908847803613_cartucho.png?v=1780325366"),
+  "br-lt-013034101": br("7908847803620_cartucho.png?v=1780325819"),
 };
