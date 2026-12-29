@@ -855,6 +855,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento cremoso.",
     bareNames: true,
   },
+  "nat-bl": {
+    brand: "Natura",
+    name: "Una Blur",
+    category: "BATOM LÍQUIDO · BLUR",
+    desc: "Batom líquido de efeito blur e alta pigmentação.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2003,6 +2010,17 @@ export const PRODUCTS: Product[] = [
     ["148473", "Vinho 8-C", "#85171a", "vermelho escuro"],
     ["148474", "Marrom 10-C", "#401813", "marrom escuro"],
     ["148469", "Violeta 10-C", "#4f0e26", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Coral 3 é mais rosada que o frasco, e a do Malva 6, mais escura.
+  ...shades("nat-bl", "estimada", [
+    ["205321", "Una N2", "#a0165a", "pink magenta"],
+    ["205334", "Rosé 2", "#913b48", "malva rosado"],
+    ["205330", "Coral 3", "#b55e66", "malva rosado"],
+    ["205333", "Vermelho 3", "#a01916", "vermelho"],
+    ["205325", "Marrom 2", "#71282b", "marrom avermelhado"],
+    ["205331", "Malva 6", "#4b1219", "vinho escuro"],
   ]),
 ];
 
