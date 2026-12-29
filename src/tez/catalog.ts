@@ -648,6 +648,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-st": {
+    brand: "Quem Disse, Berenice?",
+    name: "Super Tint",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1604,6 +1611,12 @@ export const PRODUCTS: Product[] = [
     ["q88103", "Rosa Pêssego Suave", "#af4452", "rosa queimado"],
     ["q88101", "Vermelho Cereja Profundo", "#7c1710", "vermelho escuro"],
     ["q88098", "Marrom Intenso", "#311610", "marrom escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto do frasco.
+  ...shades("qdb-st", "estimada", [
+    ["q81728", "Mauvetint", "#751e39", "vinho"],
+    ["q81932", "Vevetint", "#b31d32", "vermelho cereja"],
+    ["q75890", "Marsalatint", "#5a2126", "vinho escuro"],
   ]),
 ];
 

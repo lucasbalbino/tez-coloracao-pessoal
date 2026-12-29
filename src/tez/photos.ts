@@ -742,4 +742,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-ct-q88103": qdb("Q88103/c97a03e9-e207-421e-9e73-2335542dde5c-qdb-88103-creamy-tint-pessego-01.jpg"),
   "qdb-ct-q88101": qdb("Q88101/b6308253-e615-43c7-8035-55e830cd3f1f-qdb-88101-creamy-tint-cereja-profundo-06.jpg"),
   "qdb-ct-q88098": qdb("Q88098/44f94864-481b-4835-80ca-313a5c192ab7-qdb-88098-creamy-tint-marrom-intenso-01.jpg"),
+  "qdb-st-q81728": qdb("Q81728/e397b959-2143-4faf-93d5-4cd799647b72-qdb-batom-super-tint-81728-fechado.jpg"),
+  "qdb-st-q81932": qdb("Q81932/4d379656-d384-4830-8f52-76e78a2dd441-qdb-batom-super-tint-81932-fechado.jpg"),
+  "qdb-st-q75890": qdb("Q75890/750c7252-af62-475c-96c2-cc94e416f5c3-qdb-batom-super-tint-75890-fechado.jpg"),
 };

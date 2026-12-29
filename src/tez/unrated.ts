@@ -126,6 +126,14 @@ export const UNRATED: Unrated[] = [
     ["q56905", "Douradex"],
     ["q57595", "Vinildex"],
   ]),
+  ...tones("qdb-st", "amostra", [
+    ["q75889", "Nudetint"],
+    ["q75888", "Rosadotint"],
+    ["q75891", "Vermetint"],
+    ["q75892", "Coraltint"],
+    ["q81726", "Uvatint"],
+    ["q81727", "Marromtint"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

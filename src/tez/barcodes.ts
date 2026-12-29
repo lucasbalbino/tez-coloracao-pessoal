@@ -733,6 +733,15 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-ct-q88103": [{ code: "7891033881031", source: "deduzido" }], // Rosa Pêssego Suave
   "qdb-ct-q88101": [{ code: "7891033881017", source: "deduzido" }], // Vermelho Cereja Profundo
   "qdb-ct-q88098": [{ code: "7891033880980", source: "deduzido" }], // Marrom Intenso
+  "qdb-st-q81728": [{ code: "7891033817283", source: "marca" }], // Mauvetint
+  "qdb-st-q81932": [{ code: "7891033819324", source: "deduzido" }], // Vevetint
+  "qdb-st-q75890": [{ code: "7891033758906", source: "deduzido" }], // Marsalatint
+  "qdb-st-q75889": [{ code: "7891033758890", source: "deduzido" }], // Nudetint
+  "qdb-st-q75888": [{ code: "7891033758883", source: "deduzido" }], // Rosadotint
+  "qdb-st-q75891": [{ code: "7891033758913", source: "deduzido" }], // Vermetint
+  "qdb-st-q75892": [{ code: "7891033758920", source: "deduzido" }], // Coraltint
+  "qdb-st-q81726": [{ code: "7891033817269", source: "deduzido" }], // Uvatint
+  "qdb-st-q81727": [{ code: "7891033817276", source: "deduzido" }], // Marromtint
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
