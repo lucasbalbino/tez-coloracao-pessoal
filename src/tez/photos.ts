@@ -710,4 +710,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-gs-q88819": qdb("Q88819/187d7165-aba6-48a3-b9d9-4d6f9869b117-qdb-88819-gloss-kit-presentinho-02.jpg"),
   "qdb-gs-q56905": qdb("Q56905/37dc441e-6d5c-4afd-a55a-8a4fea11551f-qdb-56905-gloss-dos-sonhos-dourado-frontal-02.jpg"),
   "qdb-gs-q57595": qdb("Q57595/b79d75d9-f672-4191-991d-d061d78f019c-qdb-57595-gloss-dos-sonhos-transparente-frontal-02.jpg"),
+  "qdb-bs-q56960": qdb("Q56960/1d752d56-2df2-4c86-b1d2-28a21aa6f59a-qdb-56960-batom-dos-sonhos-laranjite-frontal-02.jpg"),
+  "qdb-bs-q56956": qdb("Q56956/197b5ab8-7045-4311-a03c-c091f70ee72d-qdb-56956-batom-dos-sonhos-vermelite-frontal-02.jpg"),
+  "qdb-bs-q56958": qdb("Q56958/9083b063-e31b-48e2-ace3-53c122480a3f-qdb-56958-gloss-dos-sonhos-rosa-roxite-frontal-02.jpg"),
+  "qdb-bs-q87605": qdb("Q87605/a239e12a-27c3-4401-b5a4-66eae3afd295-qdb-10-24-batom-liquido-cremoso-dos-sonhos-rosite-4ml-56957-1.jpg"),
+  "qdb-bs-q87476": qdb("Q87476/f5d1c494-f927-49e7-948c-59f191af195e-qdb-56959-batom-dos-sonhos-marronzite-frontal-02.jpg"),
+  "qdb-bs-q56961": qdb("Q56961/4d0789b8-1474-4d5a-91cc-59e8c7f8c116-qdb-56961-batom-dos-sonhos-uvite-frontal-02.jpg"),
 };

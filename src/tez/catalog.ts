@@ -597,6 +597,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-bs": {
+    brand: "Quem Disse, Berenice?",
+    name: "Batom dos Sonhos",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1499,6 +1506,15 @@ export const PRODUCTS: Product[] = [
     ["q56910", "Roxolex", "#3f1016", "vinho escuro"],
     ["q56914", "Purpurex", "#b69ab1", "lilás"],
     ["q88819", "Marrom Avermelhado", "#bb4625", "laranja queimado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-bs", "estimada", [
+    ["q56960", "Laranjite", "#de5e3a", "laranja queimado"],
+    ["q56956", "Vermelite", "#a62d2f", "vermelho"],
+    ["q56958", "Roxite", "#c22c43", "vermelho rosado"],
+    ["q87605", "Rosite", "#da2e4c", "vermelho rosado"],
+    ["q87476", "Marronzite", "#892f2f", "vermelho queimado"],
+    ["q56961", "Uvite", "#502c30", "vinho escuro"],
   ]),
 ];
 

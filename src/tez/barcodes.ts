@@ -701,6 +701,12 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-gs-q88819": [{ code: "7891033888191", source: "marca" }], // Marrom Avermelhado
   "qdb-gs-q56905": [{ code: "7891033569052", source: "deduzido" }], // Douradex
   "qdb-gs-q57595": [{ code: "7891033575954", source: "deduzido" }], // Vinildex
+  "qdb-bs-q56960": [{ code: "7891033569601", source: "deduzido" }], // Laranjite
+  "qdb-bs-q56956": [{ code: "7891033569564", source: "deduzido" }], // Vermelite
+  "qdb-bs-q56958": [{ code: "7891033569588", source: "deduzido" }], // Roxite
+  "qdb-bs-q87605": [{ code: "7891033876051", source: "marca" }], // Rosite
+  "qdb-bs-q87476": [{ code: "7891033874767", source: "marca" }], // Marronzite
+  "qdb-bs-q56961": [{ code: "7891033569618", source: "deduzido" }], // Uvite
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
