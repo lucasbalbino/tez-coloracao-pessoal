@@ -1028,6 +1028,16 @@ export const EANS: Record<string, Ean[]> = {
   "mac-rm-m0n944": [{ code: "0773602388493", source: "marca" }], // Dangerous
   "mac-rm-m0n904": [{ code: "0773602040605", source: "marca" }], // Ruby Woo
   "mac-rm-m0n918": [{ code: "0773602314775", source: "marca" }], // All Fired Up
+  "mac-fr-sk5h2m": [{ code: "0773602577170", source: "marca" }], // New York Apple
+  "mac-fr-sk5h0a": [{ code: "0773602577088", source: "marca" }], // Bronze Shimmer
+  "mac-fr-sk5hcn": [{ code: "0773602577200", source: "marca" }], // Plum Dandy
+  "mac-fr-sk5h1p": [{ code: "0773602577149", source: "marca" }], // Gel
+  "mac-fr-sk5hcr": [{ code: "0773602577132", source: "marca" }], // Fresh Moroccan
+  "mac-fr-sk5hal": [{ code: "0773602577125", source: "marca" }], // Fabby
+  "mac-fr-sk5h0f": [{ code: "0773602577095", source: "marca" }], // CB96
+  "mac-fr-sk5h72": [{ code: "0773602577071", source: "marca" }], // Bombshell
+  "mac-fr-sk5h01": [{ code: "0773602577057", source: "marca" }], // Angel
+  "mac-fr-sk5h2p": [{ code: "0773602577064", source: "marca" }], // O
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

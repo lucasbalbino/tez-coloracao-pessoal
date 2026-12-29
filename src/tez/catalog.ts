@@ -1288,6 +1288,13 @@ export const LINES = {
     desc: "Batom em bastão de cor intensa e acabamento muito matte.",
     bareNames: true,
   },
+  "mac-fr": {
+    brand: "MAC",
+    name: "Frost",
+    category: "BATOM · PEROLADO",
+    desc: "Batom em bastão de cobertura média e acabamento perolado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3004,6 +3011,23 @@ export const PRODUCTS: Product[] = [
     ["m0n944", "Dangerous", "#cb1911", "vermelho"],
     ["m0n904", "Ruby Woo", "#a41523", "vermelho"],
     ["m0n918", "All Fired Up", "#c90d44", "vermelho rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester. Gel e O têm amostra bem diferente da cor declarada pelo site, por causa do efeito
+  // metálico: confira primeiro estes dois.
+  ...shades("mac-fr", "estimada", [
+    ["sk5h2m", "New York Apple", "#9a2f49", "vinho"],
+    ["sk5h0a", "Bronze Shimmer", "#a96342", "caramelo"],
+    ["sk5hcn", "Plum Dandy", "#ab5e71", "malva rosado"],
+    ["sk5h1p", "Gel", "#bc816e", "nude terracota"],
+    ["sk5hcr", "Fresh Moroccan", "#b03448", "vermelho queimado"],
+    ["sk5hal", "Fabby", "#cf7f84", "rosa nude"],
+    ["sk5h0f", "CB96", "#e27250", "coral alaranjado"],
+    ["sk5h72", "Bombshell", "#eb8193", "rosa nude"],
+    ["sk5h01", "Angel", "#dd8086", "rosa nude"],
+    ["sk5h2p", "O", "#843b3c", "marrom avermelhado"],
   ]),
 ];
 
