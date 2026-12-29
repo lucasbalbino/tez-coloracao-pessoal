@@ -184,6 +184,43 @@ export const UNRATED: Unrated[] = [
   ...tones("bt-cbr", "transparente", [["bcbc01b", "Tom único"]]),
   ...tones("bt-cbp", "amostra", [["bccb01b", "Tom único"]]),
   ...tones("bt-ice", "transparente", [["big01b", "Tom único"]]),
+  // Sem amostra, e com reflexos fortes na foto.
+  ...tones("nat-ec", "amostra", [["155879", "Nº2"]]),
+  // A amostra do site é marrom, e o frasco é laranja vivo.
+  ...tones("nat-mi", "amostra", [["107327", "Laranja 8-M"]]),
+  ...tones("nat-gv", "transparente", [["164824", "Incolor"]]),
+  // A bisnaga é opaca. CONFERIR: se for incolor, o motivo passa a ser "transparente".
+  ...tones("nat-gm", "amostra", [["192148", "Único"]]),
+  // A amostra do site é rosa claro, e a bala é coral.
+  ...tones("nat-fm", "amostra", [["67645", "Rosa Candy"]]),
+  ...tones("nat-fl", "fantasia", [["111399", "Ocean Hype"]]),
+  ...tones("nat-ft", "fantasia", [["118918", "Cintilante On"]]),
+  ...tones("nat-fgl", "transparente", [["175105", "Mystic Galaxy"]]),
+  // A amostra é um vermelho escuro com muito brilho, e o frasco é arroxeado.
+  ...tones("nat-fgc", "amostra", [["210503", "Malva Vibe"]]),
+  ...tones("nat-fln", "transparente", [["178158", "Neon Secret"]]),
+  ...tones("nat-fb", "transparente", [["209240", "Praline Incolor"]]),
+  // O bastão do Ameixa é lilás e a textura, roxo-escura. Os outros não mostram a cor em fundo
+  // neutro.
+  ...tones("nat-tb", "amostra", [
+    ["174918", "Ameixa"],
+    ["180470", "Acerola e Hibisco"],
+    ["180471", "Manga Rosa e Água de Coco"],
+    ["237773", "Morango e Baunilha Dourada"],
+  ]),
+  // As bisnagas são opacas. CONFERIR os "transparente": foram deduzidos da descrição e da foto.
+  ...tones("nat-tg", "transparente", [
+    ["155865", "Manga Rosa e Água de Coco"],
+    ["237759", "Néctar de Mel"],
+    ["237760", "Caramelo Salgado"],
+    ["237765", "Pistache em Creme"],
+  ]),
+  ...tones("nat-tg", "amostra", [
+    ["181014", "Maçã Caramelada e Baunilha"],
+    ["167179", "Maçã Verde e Água de Coco"],
+    ["167178", "Melancia e Água de Coco"],
+    ["193723", "Amora Vermelha e Jabuticaba"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

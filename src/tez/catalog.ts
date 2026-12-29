@@ -43,6 +43,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Kiko Milano": "Marca italiana de maquiagem, criada em Milão.",
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
   "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
+  Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
 };
 
 export const LINES = {
@@ -928,6 +929,302 @@ export const LINES = {
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido matte em embalagem especial.",
     bareNames: true,
+  },
+  "nat-cc": {
+    brand: "Natura",
+    name: "Una CC Hidratante FPS 25",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão, cremoso e de acabamento acetinado, com FPS 25.",
+    bareNames: true,
+  },
+  "nat-ccu": {
+    brand: "Natura",
+    name: "Una CC Hidratante Coleção Una Nude",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão da coleção Una Nude, cremoso e de acabamento acetinado, com FPS 25.",
+    bareNames: true,
+  },
+  "nat-ccc": {
+    brand: "Natura",
+    name: "Una CC Hidratante Celebrar",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão da coleção Celebrar, cremoso e com FPS 25.",
+    bareNames: true,
+  },
+  "nat-bhu": {
+    brand: "Natura",
+    name: "Una Batom Hidratante",
+    category: "BATOM · ACETINADO",
+    desc: "Batom hidratante em bastão, de textura cremosa.",
+    bareNames: true,
+  },
+  "nat-ec": {
+    brand: "Natura",
+    name: "Una Extremo Conforto FPS 25",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de brilho suave, com FPS 25.",
+    bareNames: true,
+  },
+  "nat-mp": {
+    brand: "Natura",
+    name: "Una Matte Powder",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte aveludado e alta pigmentação.",
+    bareNames: true,
+  },
+  "nat-mi": {
+    brand: "Natura",
+    name: "Una Matte Intransferível",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração, no frasco de 8 ml.",
+    bareNames: true,
+  },
+  "nat-lmi": {
+    brand: "Natura",
+    name: "Una Líquido Matte Intransferível",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração, no frasco de 7 ml.",
+    bareNames: true,
+  },
+  "nat-uc": {
+    brand: "Natura",
+    name: "Una Ultra Care 24h",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de acabamento cremoso.",
+    bareNames: true,
+  },
+  "nat-bl": {
+    brand: "Natura",
+    name: "Una Blur",
+    category: "BATOM LÍQUIDO · BLUR",
+    desc: "Batom líquido de efeito blur e alta pigmentação.",
+    bareNames: true,
+  },
+  "nat-cr": {
+    brand: "Natura",
+    name: "Una Cristal",
+    category: "BATOM LÍQUIDO · PEROLADO",
+    desc: "Batom líquido de acabamento perolado, com partículas de brilho.",
+    bareNames: true,
+  },
+  "nat-ls": {
+    brand: "Natura",
+    name: "Una Gel Lip Stain",
+    category: "LIP TINT · EM GEL",
+    desc: "Batom em gel com aplicador, de cor construível.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-lbs": {
+    brand: "Natura",
+    name: "Una Lip e Blush Stick",
+    category: "BATOM E BLUSH · EM BASTÃO",
+    desc: "Bastão cremoso para lábios e bochechas.",
+    bareNames: true,
+  },
+  "nat-pbo": {
+    brand: "Natura",
+    name: "Una e PatBO Batom Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Batom balm em bastão, de cobertura média e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-gh": {
+    brand: "Natura",
+    name: "Una Gloss Hidratação Ativa",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso e efeito molhado, com versões cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-gv": {
+    brand: "Natura",
+    name: "Una Gloss Volume Imediato",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss incolor de brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-gf": {
+    brand: "Natura",
+    name: "Una Gloss FPS 15",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-gm": {
+    brand: "Natura",
+    name: "Una Gloss Multifuncional Celebrar",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gel de brilho laqueado para olhos, rosto e lábios.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-sol": {
+    brand: "Natura",
+    name: "Una Solér Óleo Labial",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de efeito espelhado, com partículas de brilho e toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-lp": {
+    brand: "Natura",
+    name: "Una Lápis PRO Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira, com pincel na outra ponta.",
+    bareNames: true,
+  },
+  "nat-lr": {
+    brand: "Natura",
+    name: "Una Lápis Retrátil PRO",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial retrátil, de ponta fina.",
+    bareNames: true,
+  },
+  "nat-fm": {
+    brand: "Natura",
+    name: "Faces Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de acabamento matte.",
+    bareNames: true,
+  },
+  "nat-fc": {
+    brand: "Natura",
+    name: "Faces Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
+  "nat-fx": {
+    brand: "Natura",
+    name: "Faces Multimix Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
+  "nat-fch": {
+    brand: "Natura",
+    name: "Faces Color Hidra FPS 8",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de textura cremosa e com FPS 8.",
+    bareNames: true,
+  },
+  "nat-fct": {
+    brand: "Natura",
+    name: "Faces Color Tint FPS 8",
+    category: "BATOM · BRILHO SUAVE",
+    desc: "Batom em bastão de cor construível e brilho suave, com FPS 8.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-fl": {
+    brand: "Natura",
+    name: "Faces Matte Longa Duração",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração, no frasco de 5,5 ml.",
+    bareNames: true,
+  },
+  "nat-fq": {
+    brand: "Natura",
+    name: "Faces Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, no frasco de 4,5 ml.",
+    bareNames: true,
+  },
+  "nat-ft": {
+    brand: "Natura",
+    name: "Faces Lip Tint",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido, de cor construível.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-fgl": {
+    brand: "Natura",
+    name: "Faces Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso e cor construível, no frasco de 3,9 g.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-fg": {
+    brand: "Natura",
+    name: "Faces Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, no frasco de 4 ml.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-fgc": {
+    brand: "Natura",
+    name: "Faces Gloss Chaveiro",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss brilhante em frasco com chaveiro.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-fll": {
+    brand: "Natura",
+    name: "Faces Lápis Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira.",
+    bareNames: true,
+  },
+  "nat-fcc": {
+    brand: "Natura",
+    name: "Faces Lápis Color & Contour",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira, para contornar e preencher.",
+    bareNames: true,
+  },
+  "nat-fln": {
+    brand: "Natura",
+    name: "Faces Lápis Labial e Corporal",
+    category: "LÁPIS LABIAL · NEON",
+    desc: "Lápis de tons neon para lábios e corpo.",
+    bareNames: true,
+  },
+  "nat-fmc": {
+    brand: "Natura",
+    name: "Faces Míni Chubby Matte",
+    category: "BATOM EM LÁPIS · MATTE",
+    desc: "Batom em formato de lápis, de acabamento matte.",
+    bareNames: true,
+  },
+  "nat-fb": {
+    brand: "Natura",
+    name: "Faces Balm Labial",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bisnaga, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-tb": {
+    brand: "Natura",
+    name: "Tododia Balm Labial",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial de cobertura leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-tg": {
+    brand: "Natura",
+    name: "Tododia Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, em bisnaga.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nat-kb": {
+    brand: "Natura",
+    name: "Kriska Balm Multifuncional",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Balm com cor para lábios e bochechas, em pote com tampa colecionável.",
+    bareNames: true,
+    sheer: true,
   },
 } satisfies Record<string, Line>;
 
@@ -2074,6 +2371,396 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: é o Bruna em outra embalagem, mas a foto é mais viva que a do BT Lips.
   ...shades("bt-ble", "estimada", [
     ["76391bth", "Bruna", "#c60100", "vermelho"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-cc", "estimada", [
+    ["92536", "Nude 2-C", "#9c4e44", "marrom avermelhado"],
+    ["92526", "Nude 10-C", "#b03f45", "vermelho queimado"],
+    ["93506", "Rosé 2-C", "#b86657", "nude terracota"],
+    ["92520", "Rosé 4-C", "#b9454e", "vermelho rosado"],
+    ["76643", "Rouge", "#9a2128", "vermelho"],
+    ["93504", "Rouge 2-C", "#c8573f", "laranja queimado"],
+    ["92531", "Rouge 4-C", "#a52337", "vermelho queimado"],
+    ["92529", "Rouge 8-C", "#891716", "vermelho escuro"],
+    ["92525", "Terracota 8-C", "#95271e", "vermelho escuro"],
+    ["167296", "Vermelho 1", "#842c1e", "marrom avermelhado"],
+    ["8297", "Vermelho 4-C", "#750e09", "vermelho escuro"],
+    ["27247", "Marrom 2-C", "#8e4235", "marrom avermelhado"],
+    ["27251", "Marrom 8-C", "#470800", "marrom escuro"],
+    ["93505", "Violeta 6-C", "#754845", "marrom"],
+    ["8226", "Roxo 6-C", "#7e3465", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-ccu", "estimada", [
+    ["205340", "Nude 2-C", "#a24d4b", "marrom rosado"],
+    ["205323", "Nude 2-C Intenso", "#ac303a", "vermelho queimado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-ccc", "estimada", [
+    ["194212", "Rouge", "#af3842", "vermelho queimado"],
+    ["196319", "Rosa 4-C", "#ba5050", "rosa queimado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-bhu", "estimada", [
+    ["235280", "Nude 10-C", "#ac5750", "nude terracota"],
+    ["235283", "Vermelho 1", "#a83339", "vermelho queimado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: foto frontal da bala do batom, recorte estreito no
+  // centro.
+  // CONFERIR primeiro: a bala tem brilho e relevo, e as amostras do site contradizem as fotos.
+  ...shades("nat-ec", "estimada", [
+    ["17276", "Una N2", "#bc2747", "vermelho rosado"],
+    ["17352", "Rosa 2-C", "#c8636d", "rosa coral"],
+    ["97701", "Coral 3-C", "#bc4e35", "laranja queimado"],
+    ["17275", "Laranja 8-C", "#c8390c", "laranja queimado"],
+    ["97700", "Roxo 8-C", "#7b1844", "ameixa escuro"],
+    ["168347", "Laranja Nº1", "#c92913", "vermelho alaranjado"],
+    ["155876", "Vermelho", "#a51406", "vermelho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-mp", "estimada", [
+    ["95773", "Nude 4-M", "#b06e62", "nude terracota"],
+    ["95774", "Rosé 4-M", "#a8524b", "marrom rosado"],
+    ["95778", "Marrom 2-M", "#905746", "nude terracota"],
+    ["95776", "Marrom 4-M", "#6c2f2a", "marrom avermelhado"],
+    ["95777", "Rouge 2-M", "#d22910", "vermelho alaranjado"],
+    ["95775", "Rouge 6-M", "#6b1114", "vermelho escuro"],
+    ["95782", "Vinho 4-M", "#66222f", "vinho escuro"],
+    ["95780", "Violeta 6-M", "#742f4e", "ameixa escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: no site, a foto e a amostra do Nude 2-C e do Nude 2-C Intenso têm o número um do
+  // outro.
+  ...shades("nat-mi", "estimada", [
+    ["54403", "Nude 2-M", "#846054", "marrom taupe"],
+    ["167331", "Nude 2-C", "#a14856", "malva rosado"],
+    ["167329", "Nude 2-C Intenso", "#a45552", "marrom rosado"],
+    ["54406", "Nude 6-M", "#7a2930", "vermelho escuro"],
+    ["107323", "Rosé 1-M", "#a05c4f", "nude terracota"],
+    ["54382", "Rosé 2-M", "#9d3d4b", "vermelho rosado"],
+    ["54378", "Rouge 6-M", "#842e21", "marrom avermelhado"],
+    ["107324", "Vermelho 2-M", "#ac1f15", "vermelho"],
+    ["107325", "Fúcsia 4-M", "#951138", "vermelho cereja"],
+    ["107326", "Marrom 10-M", "#3c1e16", "marrom escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca; em Fúcsia 4-M, Vermelho 1 e Vinho 8-M, fundo chapado da foto oficial,
+  // que repetiu a cor da amostra nos oito tons em que comparei os dois.
+  // CONFERIR: os nomes de Fúcsia 4-M, Vermelho 1 e Vinho 8-M vieram do BR Catálogos, pelo código.
+  ...shades("nat-lmi", "estimada", [
+    ["140022", "Nude 2-C", "#a96069", "nude rosado"],
+    ["140019", "Nude 2-C Intenso", "#b54251", "vermelho rosado"],
+    ["140059", "Rosé 2-M", "#b14562", "rosa queimado"],
+    ["140020", "Fúcsia 4-M", "#961b52", "pink magenta"],
+    ["140030", "Vermelho 1", "#6d1c1b", "marrom avermelhado"],
+    ["140024", "Vermelho 6-M", "#811318", "vermelho escuro"],
+    ["140033", "Vinho 8-M", "#64171f", "vinho escuro"],
+    ["140053", "Violeta 6-M", "#491225", "vinho escuro"],
+    ["140023", "Marrom 10-M", "#3e231c", "marrom escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: Rosa 2-C saiu da loja, e o nome dele veio do BR Catálogos.
+  ...shades("nat-uc", "estimada", [
+    ["148471", "Nude 1-C", "#aa605d", "marrom rosado"],
+    ["148475", "Rosé 2-C", "#af4d5c", "malva rosado"],
+    ["148472", "Rosa 2-C", "#d45b7a", "rosa pink"],
+    ["148470", "Vermelho 2-C", "#ca2128", "vermelho"],
+    ["148476", "Vermelho 4-C", "#a81f24", "vermelho"],
+    ["148473", "Vinho 8-C", "#85171a", "vermelho escuro"],
+    ["148474", "Marrom 10-C", "#401813", "marrom escuro"],
+    ["148469", "Violeta 10-C", "#4f0e26", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Coral 3 é mais rosada que o frasco, e a do Malva 6, mais escura.
+  ...shades("nat-bl", "estimada", [
+    ["205321", "Una N2", "#a0165a", "pink magenta"],
+    ["205334", "Rosé 2", "#913b48", "malva rosado"],
+    ["205330", "Coral 3", "#b55e66", "malva rosado"],
+    ["205333", "Vermelho 3", "#a01916", "vermelho"],
+    ["205325", "Marrom 2", "#71282b", "marrom avermelhado"],
+    ["205331", "Malva 6", "#4b1219", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca, com a mediana da área toda, porque o brilho impede uma cor
+  // predominante.
+  // CONFERIR: a amostra tem partículas de brilho. Rouge e Cobre são os menos seguros.
+  ...shades("nat-cr", "estimada", [
+    ["167322", "Nude 2-C", "#b6686d", "nude rosado"],
+    ["22390", "Pink", "#b83667", "pink magenta"],
+    ["95868", "Rouge", "#a23549", "vermelho rosado"],
+    ["95870", "Cobre", "#b36c5c", "nude terracota"],
+    ["22391", "Roxo", "#a43981", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Rosa tem duas intensidades. Esta é a mais clara; a mais densa é #f01a58.
+  ...shades("nat-ls", "estimada", [
+    ["119427", "Rosa", "#fe4c88", "pink"],
+    ["119423", "Rosé", "#af282b", "vermelho"],
+    ["119426", "Vermelho", "#fe1b1d", "vermelho alaranjado"],
+    ["119424", "Rouge", "#b41f23", "vermelho"],
+    ["119425", "Vinho", "#802745", "vinho"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-lbs", "estimada", [
+    ["170503", "Coral", "#e74d45", "coral"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: foto frontal da bala do batom, recorte no centro;
+  // não há amostra.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("nat-pbo", "estimada", [
+    ["259426", "Rosé", "#8c4450", "malva escuro"],
+    ["259428", "Coral", "#a83949", "vermelho rosado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho. Os nomes Marrom, Dourado 2, Pink 8 e Vinho 6
+  // vieram do BR Catálogos.
+  ...shades("nat-gh", "estimada", [
+    ["181129", "Pérola 1", "#c6a09f", "nude rosado"],
+    ["205337", "Dourado 2", "#efcea8", "dourado"],
+    ["164822", "Coral 2", "#f3b094", "nude pêssego"],
+    ["164827", "Laranja 1", "#c5593b", "laranja queimado"],
+    ["164826", "Rosé 1", "#a6606a", "malva rosado"],
+    ["164821", "Rosa 2", "#d7587d", "rosa pink"],
+    ["205338", "Pink 8", "#bf275a", "pink magenta"],
+    ["164820", "Vermelho 2", "#b7302a", "vermelho"],
+    ["164823", "Violeta 6", "#993b6a", "roxo"],
+    ["205329", "Vinho 6", "#5a0e1c", "vinho escuro"],
+    ["164825", "Marrom", "#824f49", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: o brilho altera a leitura. Boca 100 parece nome de tom neutro, mas a amostra e o
+  // frasco são roxos.
+  ...shades("nat-gf", "estimada", [
+    ["167324", "Nude 2-C", "#9d4446", "marrom avermelhado"],
+    ["92566", "Rosa 100", "#ff5b64", "coral"],
+    ["92550", "Coral 100", "#ff6766", "coral"],
+    ["92604", "Vermelho 100", "#a72621", "vermelho"],
+    ["92603", "Boca 100", "#a54189", "roxo"],
+    ["95126", "Violeta 100", "#7a3a55", "malva escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho.
+  ...shades("nat-sol", "estimada", [
+    ["255784", "Bronze", "#a85b42", "nude terracota"],
+    ["255785", "Coral", "#f66d54", "coral"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-lp", "estimada", [
+    ["92551", "Nude", "#d57565", "nude rosado"],
+    ["92567", "Rosé", "#bb726b", "nude rosado"],
+    ["92573", "Rouge", "#731a1c", "vermelho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-lr", "estimada", [
+    ["204430", "Nude 2-C", "#a85f54", "nude terracota"],
+    ["204434", "Nude 2-C Intenso", "#95413f", "marrom avermelhado"],
+    ["204432", "Vermelho", "#b72d3d", "vermelho queimado"],
+    ["204429", "Marrom", "#573432", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // Os seis tons vendidos em duas embalagens entram uma vez só, com o código e a cor da nova.
+  ...shades("nat-fm", "estimada", [
+    ["243260", "Nude", "#ad6566", "nude rosado"],
+    ["244462", "Naked Nude", "#945e52", "marrom rosado"],
+    ["245314", "Cookie Nude", "#a5525a", "malva rosado"],
+    ["245312", "Perfect Pink", "#ab184e", "pink magenta"],
+    ["245315", "Queen of Red", "#ae0a11", "vermelho"],
+    ["245313", "Marsala", "#5a0f16", "vinho escuro"],
+    ["245311", "Vinho In Love", "#511436", "vinho escuro"],
+    ["118909", "Rosa Liberta", "#fd2684", "pink"],
+    ["93029", "Red Square", "#cc1213", "vermelho"],
+    ["93026", "Purple Rain", "#362337", "roxo escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-fc", "estimada", [
+    ["216433", "Bege Fresh", "#ba6f58", "nude terracota"],
+    ["216454", "Hey Honey", "#9f6056", "marrom rosado"],
+    ["216453", "Cobre Sunset", "#9e4752", "malva rosado"],
+    ["216427", "Rosa Kiss Me", "#b53b50", "vermelho rosado"],
+    ["236342", "Pink Paradise", "#992453", "ameixa"],
+    ["216434", "Coral Fun", "#cf5f54", "rosa coral"],
+    ["216432", "Laranja Acid", "#c04b42", "vermelho queimado"],
+    ["216439", "Cobre Mystic", "#ab3321", "laranja queimado"],
+    ["216446", "Vermelho Hot", "#921b1d", "vermelho escuro"],
+    ["216422", "Under Red", "#822120", "vermelho escuro"],
+    ["216440", "Broken Brown", "#6c2522", "marrom avermelhado"],
+    ["216426", "Brown Mystic", "#441508", "marrom escuro"],
+    ["216442", "Vinho Rocks", "#4c212b", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Rosa Kiss Me é mais arroxeada que a bala. Os nomes Hey Honey e Pink
+  // Paradise vieram do BR Catálogos.
+  ...shades("nat-fx", "estimada", [
+    ["116200", "Bege Fresh", "#a85c4f", "nude terracota"],
+    ["116201", "Hey Honey", "#84443a", "marrom avermelhado"],
+    ["116204", "Cobre Sunset", "#ba5a66", "malva rosado"],
+    ["116202", "Rosa Crush", "#e76a82", "rosa pink"],
+    ["116195", "Rosa Kiss Me", "#994465", "malva escuro"],
+    ["116203", "Pink Paradise", "#a41f4c", "pink magenta"],
+    ["116198", "Cereja Drama", "#ac1443", "vermelho cereja"],
+    ["114984", "Coral Fun", "#c54e48", "rosa coral"],
+    ["116186", "Rock N Red", "#c62e2d", "vermelho"],
+    ["116197", "Cobre Mystic", "#9d270d", "laranja queimado"],
+    ["116188", "Vermelho Hot", "#900e10", "vermelho escuro"],
+    ["116193", "Brown Mystic", "#510303", "marrom escuro"],
+    ["116199", "Vinho Rocks", "#421a22", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: Rosa 200 e Rosa 280 saíram da loja, e os nomes vieram do BR Catálogos.
+  ...shades("nat-fch", "estimada", [
+    ["6421", "Rosa 200", "#b45c58", "rosa queimado"],
+    ["107359", "Rosa 204", "#c86e7a", "malva rosado"],
+    ["4721", "Rosa 230", "#eb1f54", "rosa morango"],
+    ["107364", "Rosa 280", "#943e5b", "malva escuro"],
+    ["3379", "Coral 805", "#fe331a", "vermelho alaranjado"],
+    ["4960", "Vermelho 120", "#932019", "vermelho escuro"],
+    ["6423", "Vermelho 145", "#771011", "vermelho escuro"],
+    ["6422", "Marrom 470", "#47221c", "marrom escuro"],
+    ["6319", "Vinho 540", "#451731", "ameixa escuro"],
+    ["4953", "Roxo 603", "#713992", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("nat-fct", "estimada", [
+    ["10162", "Rosa 210", "#9a595d", "marrom rosado"],
+    ["6587", "Rosa 225", "#c3323c", "vermelho rosado"],
+    ["6589", "Pink 320", "#de006f", "pink"],
+    ["6590", "Coral 808", "#e33137", "coral"],
+    ["6606", "Laranja 714", "#e6412d", "vermelho alaranjado"],
+    ["6588", "Vermelho 117", "#9b110b", "vermelho"],
+    ["6586", "Vinho 532", "#3b0d18", "vinho escuro"],
+    ["10161", "Roxo 612", "#511c62", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // Marsala Night e Roxo Digital usam a amostra da versão permanente, não a da embalagem de
+  // Halloween.
+  ...shades("nat-fl", "estimada", [
+    ["111466", "Bege Beauty", "#ac3f40", "vermelho rosado"],
+    ["111424", "Chocolate Mousse", "#933130", "vermelho queimado"],
+    ["111397", "Pink Wow", "#fe005e", "pink"],
+    ["111398", "Cereja Likes", "#ee004c", "rosa morango"],
+    ["182091", "Laranja", "#e54125", "vermelho alaranjado"],
+    ["111425", "Red Love", "#cb0003", "vermelho"],
+    ["111426", "Marsala Night", "#940001", "vermelho escuro"],
+    ["111428", "Roxo Digital", "#9c007f", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Marsala Night tem relevo e sombra, e a cor predominante cobre só um terço
+  // dela.
+  ...shades("nat-fq", "estimada", [
+    ["236340", "Bege Beauty", "#90555b", "malva escuro"],
+    ["236326", "Chocolate Mousse", "#5e3c3b", "marrom"],
+    ["236327", "Brown Night", "#4f2d2b", "marrom escuro"],
+    ["236334", "Cereja Likes", "#a72851", "ameixa"],
+    ["236333", "Red Love", "#931614", "vermelho escuro"],
+    ["236339", "Marsala Night", "#5d0f0d", "vermelho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: apesar do nome, a amostra e o frasco do Vermelho Start são rosa-arroxeados.
+  ...shades("nat-ft", "estimada", [
+    ["118445", "Vermelho Start", "#8f2c57", "ameixa"],
+    ["123024", "Pink Play", "#a82970", "pink magenta"],
+    ["123025", "Roxo Go", "#612c63", "roxo amora"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho.
+  ...shades("nat-fgl", "estimada", [
+    ["175111", "Sparkle Glass", "#f0b0a4", "rosa claro"],
+    ["175112", "Pink Universe", "#a44769", "malva escuro"],
+    ["175103", "Brown Star", "#915338", "caramelo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho, que no Golden Galaxy cobrem metade dela.
+  ...shades("nat-fg", "estimada", [
+    ["215522", "Cosmic Nude", "#bb796d", "nude rosado"],
+    ["214694", "Golden Galaxy", "#b67260", "nude terracota"],
+    ["214692", "Pink Universal", "#8a1e37", "vinho"],
+    ["215523", "Brown Star", "#72381c", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("nat-fgc", "estimada", [
+    ["211663", "Red Vibe", "#ef0723", "vermelho"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-fll", "estimada", [
+    ["209237", "Hey Honey", "#a6644e", "nude terracota"],
+    ["209244", "Cookie Nude", "#9e525f", "malva escuro"],
+    ["209250", "Red Love", "#b21834", "vermelho cereja"],
+    ["209257", "Chocolate Mousse", "#693f43", "marrom rosado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a loja mostra no Vermelho a foto do Marrom. Aqui valem a amostra e a foto do próprio
+  // código.
+  ...shades("nat-fcc", "estimada", [
+    ["9619", "Rosa", "#a15c57", "marrom rosado"],
+    ["9521", "Marrom", "#943938", "marrom avermelhado"],
+    ["9586", "Vermelho", "#993945", "vermelho rosado"],
+    ["9583", "Vinho", "#4d3035", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: cor neon passa do que a tela mostra, e a loja não liga os nomes aos códigos.
+  ...shades("nat-fln", "estimada", [
+    ["178159", "Pink Neon", "#e84570", "pink"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: Nude saiu da loja, e o nome dele veio do BR Catálogos.
+  ...shades("nat-fmc", "estimada", [
+    ["151700", "Nude", "#ab4c57", "malva rosado"],
+    ["151702", "Rosa", "#e4125b", "pink"],
+    ["151705", "Vermelho", "#c01c40", "vermelho rosado"],
+    ["151704", "Marrom", "#835244", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: é a cor na bisnaga. Nos lábios, tende a ficar mais leve.
+  ...shades("nat-fb", "estimada", [
+    ["209238", "Cookie Nude", "#c24f76", "rosa pink"],
+    ["209249", "Cherry Licor", "#8a0a23", "vermelho escuro"],
+    ["209254", "Caramel Macchiato", "#935330", "caramelo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: textura do produto, na foto oficial; não há amostra.
+  // CONFERIR: é a parte mais densa da textura. Nos lábios, a cor deve ficar mais clara.
+  ...shades("nat-tb", "estimada", [
+    ["174922", "Cereja", "#5e0a19", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: textura do produto, na foto oficial; não há amostra.
+  // CONFERIR: a textura está em camada fina, mais clara que no pote. O Cookie Creme Marrom aparece
+  // rosado.
+  ...shades("nat-kb", "estimada", [
+    ["285649", "Donut Delícia Nude Rosado", "#cf7b8a", "malva rosa"],
+    ["285648", "Amarena Amore Vinho", "#bc3c63", "rosa pink"],
+    ["285650", "Cookie Creme Marrom", "#c7868c", "nude rosado"],
   ]),
 ];
 

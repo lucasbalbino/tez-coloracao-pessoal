@@ -871,6 +871,32 @@ export const EANS: Record<string, Ean[]> = {
   "bt-cbp-bccb01b": [{ code: "7908985910242", source: "marca" }], // Tom único
   "bt-ice-big01b": [{ code: "7908985910761", source: "marca" }], // Tom único
   "bt-ble-76391bth": [{ code: "7896032600447", source: "marca" }], // Bruna
+  "nat-cc-92536": [{ code: "7908132207331", source: "varejo" }], // Nude 2-C
+  "nat-ccu-205340": [{ code: "7909883364267", source: "varejo" }], // Nude 2-C
+  "nat-ec-155876": [{ code: "7909883168544", source: "varejo" }], // Vermelho
+  "nat-mp-95782": [{ code: "7908240826530", source: "varejo" }], // Vinho 4-M
+  "nat-lmi-140024": [{ code: "7909883093501", source: "varejo" }], // Vermelho 6-M
+  "nat-bl-205331": [{ code: "7909883364137", source: "varejo" }], // Malva 6
+  "nat-gh-181129": [{ code: "7909883270797", source: "varejo" }], // Pérola 1
+  "nat-gh-164826": [{ code: "7909883209049", source: "varejo" }], // Rosé 1
+  "nat-gh-164821": [{ code: "7909883209070", source: "varejo" }], // Rosa 2
+  "nat-gh-164825": [{ code: "7909883209025", source: "varejo" }], // Marrom
+  "nat-lr-204430": [{ code: "7909883358723", source: "varejo" }], // Nude 2-C
+  "nat-fm-245314": [{ code: "7899846070369", source: "varejo" }], // Cookie Nude
+  "nat-fm-245315": [{ code: "7899846070390", source: "varejo" }], // Queen of Red
+  "nat-fm-245313": [{ code: "7899846070413", source: "varejo" }], // Marsala
+  "nat-fm-67645": [{ code: "7899846057179", source: "varejo" }], // Rosa Candy
+  "nat-fc-216454": [{ code: "7909883400361", source: "varejo" }], // Hey Honey
+  "nat-fc-216453": [{ code: "7909883400354", source: "varejo" }], // Cobre Sunset
+  "nat-fc-216439": [{ code: "7909883400194", source: "varejo" }], // Cobre Mystic
+  "nat-fc-216446": [{ code: "7909883400286", source: "varejo" }], // Vermelho Hot
+  "nat-fc-216422": [{ code: "7909883400019", source: "varejo" }], // Under Red
+  "nat-fcc-9619": [{ code: "7908240867823", source: "varejo" }], // Rosa
+  "nat-fcc-9521": [{ code: "7908240867793", source: "varejo" }], // Marrom
+  "nat-fcc-9586": [{ code: "7908240867816", source: "varejo" }], // Vermelho
+  "nat-fb-209249": [{ code: "7909883374617", source: "varejo" }], // Cherry Licor
+  "nat-fb-209240": [{ code: "7909883374518", source: "varejo" }], // Praline Incolor
+  "nat-tg-237765": [{ code: "7909883446895", source: "varejo" }], // Pistache em Creme
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
