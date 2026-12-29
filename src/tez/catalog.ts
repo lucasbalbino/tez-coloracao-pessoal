@@ -834,6 +834,13 @@ export const LINES = {
     desc: "Batom em bastão fino, de acabamento matte aveludado e alta pigmentação.",
     bareNames: true,
   },
+  "nat-mi": {
+    brand: "Natura",
+    name: "Una Matte Intransferível",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração, no frasco de 8 ml.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1938,6 +1945,22 @@ export const PRODUCTS: Product[] = [
     ["95775", "Rouge 6-M", "#6b1114", "vermelho escuro"],
     ["95782", "Vinho 4-M", "#66222f", "vinho escuro"],
     ["95780", "Violeta 6-M", "#742f4e", "ameixa escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: no site, a foto e a amostra do Nude 2-C e do Nude 2-C Intenso têm o número um do
+  // outro.
+  ...shades("nat-mi", "estimada", [
+    ["54403", "Nude 2-M", "#846054", "marrom taupe"],
+    ["167331", "Nude 2-C", "#a14856", "malva rosado"],
+    ["167329", "Nude 2-C Intenso", "#a45552", "marrom rosado"],
+    ["54406", "Nude 6-M", "#7a2930", "vermelho escuro"],
+    ["107323", "Rosé 1-M", "#a05c4f", "nude terracota"],
+    ["54382", "Rosé 2-M", "#9d3d4b", "vermelho rosado"],
+    ["54378", "Rouge 6-M", "#842e21", "marrom avermelhado"],
+    ["107324", "Vermelho 2-M", "#ac1f15", "vermelho"],
+    ["107325", "Fúcsia 4-M", "#951138", "vermelho cereja"],
+    ["107326", "Marrom 10-M", "#3c1e16", "marrom escuro"],
   ]),
 ];
 

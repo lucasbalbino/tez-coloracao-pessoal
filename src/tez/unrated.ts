@@ -166,6 +166,8 @@ export const UNRATED: Unrated[] = [
   ]),
   // Sem amostra, e com reflexos fortes na foto.
   ...tones("nat-ec", "amostra", [["155879", "Nº2"]]),
+  // A amostra do site é marrom, e o frasco é laranja vivo.
+  ...tones("nat-mi", "amostra", [["107327", "Laranja 8-M"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
