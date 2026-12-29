@@ -737,6 +737,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-cf": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cuide-se Bem Feira",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo para lábios e bochechas que reage ao pH.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

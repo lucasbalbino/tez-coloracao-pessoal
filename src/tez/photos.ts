@@ -778,4 +778,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-cb-q59496": qdb("Q59496/98595b59-f920-4d32-8bb1-bf9c85b69f4b-bot-59496-marcas-amigas.jpg"),
   "qdb-cb-q86160": qdb("Q86160/4f585173-b3e2-4221-9b87-77150f82c8f7-qdb-86160-cuide-se-bem-amoruda-balm-04.jpg"),
   "qdb-cb-q90893": qdb("Q90893/f1968d18-67f3-4083-9e23-89d025efdf73-qdb-59499-cuide-se-bem-leite-e-mel-frontal-06.jpg"),
+  "qdb-cf-q85923": qdb("Q85923/49fce3b8-5ff8-479c-8581-f60f1fc1a576-qdb-85923-cuide-se-bem-framboesa-balm-05.jpg"),
+  "qdb-cf-q85924": qdb("Q85924/dfcd7717-e20c-408d-9695-7d1dd527ccdc-qdb-85924-cuide-se-bem-melancia-balm-05.jpg"),
+  "qdb-cf-q85922": qdb("Q85922/719f624e-ae90-4ec2-a3a5-d38b08848601-q85922-qdb-balm-lab-hid-banana-6-2g-frontal-aberto.jpg"),
 };
