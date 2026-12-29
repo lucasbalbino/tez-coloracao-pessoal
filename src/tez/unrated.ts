@@ -174,6 +174,7 @@ export const UNRATED: Unrated[] = [
   // A amostra do site é rosa claro, e a bala é coral.
   ...tones("nat-fm", "amostra", [["67645", "Rosa Candy"]]),
   ...tones("nat-fl", "fantasia", [["111399", "Ocean Hype"]]),
+  ...tones("nat-ft", "fantasia", [["118918", "Cintilante On"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

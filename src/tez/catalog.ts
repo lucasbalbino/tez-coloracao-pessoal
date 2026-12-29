@@ -996,6 +996,14 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte, no frasco de 4,5 ml.",
     bareNames: true,
   },
+  "nat-ft": {
+    brand: "Natura",
+    name: "Faces Lip Tint",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido, de cor construível.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2344,6 +2352,14 @@ export const PRODUCTS: Product[] = [
     ["236334", "Cereja Likes", "#a72851", "ameixa"],
     ["236333", "Red Love", "#931614", "vermelho escuro"],
     ["236339", "Marsala Night", "#5d0f0d", "vermelho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: apesar do nome, a amostra e o frasco do Vermelho Start são rosa-arroxeados.
+  ...shades("nat-ft", "estimada", [
+    ["118445", "Vermelho Start", "#8f2c57", "ameixa"],
+    ["123024", "Pink Play", "#a82970", "pink magenta"],
+    ["123025", "Roxo Go", "#612c63", "roxo amora"],
   ]),
 ];
 
