@@ -756,4 +756,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-pl-q90047": qdb("Q90047/4190152d-2535-4c56-ab8e-3420c40240fc-qdb-90047-nah-cardoso-peptide-lips-guava-10.jpg"),
   "qdb-pl-q90475": qdb("Q90475/308d318c-f06a-459a-a771-f612ffcdf0cf-qdb-90475-nah-cardoso-peptide-lips-berry-mousse-08.jpg"),
   "qdb-pl-q90048": qdb("Q90048/abd4bb4a-a189-4d87-bcd2-a5d2dc88a04e-qdb-90048-nah-cardoso-peptide-lips-cocoa-melt-08.jpg"),
+  "qdb-tc-q56872": qdb("Q56872/af53b403-d880-4736-a27a-60ecdddbb1ef-quem-disse-berenice-toda-colorida-bege-atracao-lapis-multifuncional-12g.png"),
+  "qdb-tc-q56873": qdb("Q56873/eb2c7c6f-dcde-4861-b7e9-bfb05122a85c-q56873-lapis-3-em-1-marr-ani-1-2g-frontal.jpg"),
+  "qdb-tc-q56875": qdb("Q56875/bc291867-d827-4990-817e-641445698873-q56875-lapis-3-em-1-ros-ima-1-2g-frontal.jpg"),
+  "qdb-tc-q56874": qdb("Q56874/19b88337-9816-4c29-92ea-134f9d113221-q56874-lapis-3-em-1-verm-cor-1-2g-angulada.jpg"),
+  "qdb-tc-q56877": qdb("Q56877/41890eda-ed11-414c-b955-b04a355dee28-q56877-lapis-3-em-1-lar-ver-1-2g-frontal.jpg"),
 };

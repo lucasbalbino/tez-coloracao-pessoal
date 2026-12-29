@@ -684,6 +684,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-tc": {
+    brand: "Quem Disse, Berenice?",
+    name: "Toda Colorida",
+    category: "LÁPIS MULTIFUNCIONAL",
+    desc: "Lápis para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1670,6 +1677,14 @@ export const PRODUCTS: Product[] = [
     ["q90047", "Rosa Guava Blaze", "#e9254c", "vermelho rosado"],
     ["q90475", "Roxo Berry Mousse", "#741f37", "vinho"],
     ["q90048", "Marrom Cocoa Melt", "#643f24", "marrom"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-tc", "estimada", [
+    ["q56872", "Bege Atração", "#ae656a", "nude rosado"],
+    ["q56873", "Marrom Animação", "#6f3333", "marrom avermelhado"],
+    ["q56875", "Rosa Imaginação", "#cf1a49", "vermelho rosado"],
+    ["q56874", "Vermelho Coração", "#b5111d", "vermelho"],
+    ["q56877", "Laranja Verão", "#d32821", "vermelho alaranjado"],
   ]),
 ];
 
