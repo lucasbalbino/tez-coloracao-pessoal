@@ -1455,6 +1455,40 @@ export const EANS: Record<string, Ean[]> = {
   "msc-wl-17507": [{ code: "7898671792453", source: "marca" }], // Mauve
   "msc-wl-19088": [{ code: "7898671793986", source: "marca" }], // Fig
   "msc-wl-19087": [{ code: "7898671793979", source: "marca" }], // Hot Chocolate
+  "vic-sm-vb01bas01": [{ code: "7898970442004", source: "marca" }], // Nossa
+  "vic-sm-vb01bas02": [{ code: "7898970442394", source: "marca" }], // Fervo
+  "vic-sm-vb01bas03": [{ code: "7898970442400", source: "marca" }], // Gente
+  "vic-sm-vb01bas04": [{ code: "7898970442417", source: "marca" }], // Samba
+  "vic-sm-vb01bas05": [{ code: "7898970442424", source: "marca" }], // Bossa
+  "vic-sc-vb01bsc01": [{ code: "7898970442660", source: "marca" }], // Prosa
+  "vic-sc-vb01bsc02": [{ code: "7898970442677", source: "marca" }], // Conto
+  "vic-sc-vb01bsc03": [{ code: "7898970442684", source: "marca" }], // Soneto
+  "vic-fa-vb01baf01": [{ code: "7898970442011", source: "marca" }], // Porto
+  "vic-fa-vb01baf02": [{ code: "7898970442028", source: "marca" }], // Água
+  "vic-fa-vb01baf03": [{ code: "7898970442035", source: "marca" }], // Negroni
+  "vic-fa-vb01baf04": [{ code: "7898970442042", source: "marca" }], // Bellini
+  "vic-fa-vb01baf05": [{ code: "7898970442615", source: "marca" }], // Rosé
+  "vic-gm-vb01glm01": [{ code: "7898970442363", source: "marca" }], // Suspiro
+  "vic-gm-vb01glm02": [{ code: "7898970442370", source: "marca" }], // Camafeu
+  "vic-gm-vb01glm03": [{ code: "7898970442387", source: "marca" }], // Bombom
+  "vic-ls-vb01las01": [{ code: "7898970442820", source: "marca" }], // Croqui
+  "vic-ls-vb01las02": [{ code: "7898970442837", source: "marca" }], // Tela
+  "vic-ls-vb01las03": [{ code: "7898970442844", source: "marca" }], // Linha
+  "vic-st-vb01stt01": [{ code: "7898970442059", source: "marca" }], // Quentinho
+  "vic-st-vb01stt02": [{ code: "7898970442066", source: "marca" }], // Amando
+  "vic-st-vb01stt03": [{ code: "7898970442073", source: "marca" }], // Mistério
+  "vic-st-vb01stt04": [{ code: "7898970442080", source: "marca" }], // Saúde
+  "vic-st-vb01stt05": [{ code: "7898970442097", source: "marca" }], // Corada
+  "vic-st-vb01stt06": [{ code: "7898970442318", source: "marca" }], // Chic
+  "vic-st-vb01stt07": [{ code: "7898970442301", source: "marca" }], // Divino
+  "vic-st-vb01stt08": [{ code: "7898970442639", source: "marca" }], // Sombra
+  "vic-st-vb01stt09": [{ code: "7898970442646", source: "marca" }], // Solar
+  "vic-st-vb01stt10": [{ code: "7898970442905", source: "marca" }], // Pop
+  "vic-st-vb01stt11": [{ code: "7898970442929", source: "marca" }], // Retrô
+  "vic-sb-vb01stb01": [{ code: "7898970442325", source: "marca" }], // Fada
+  "vic-sb-vb01stb02": [{ code: "7898970442332", source: "marca" }], // Deusa
+  "vic-sb-vb01stb03": [{ code: "7898970442349", source: "marca" }], // Musa
+  "vic-sb-vb01stb04": [{ code: "7898970442356", source: "marca" }], // Diva
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

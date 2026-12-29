@@ -1,8 +1,8 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC e da Mascavo: para avaliação, com acesso restrito. Divulgar
-// o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
+// Maybelline, da Boca Rosa, da MAC, da Mascavo e da Vic Beauté: para avaliação, com acesso
+// restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -23,6 +23,7 @@ const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.
 /** `n` é a foto da ficha: quase sempre a primeira. */
 const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/mac_sku_${code}_1x1_${n}.png?width=${px}`;
 const msc = (id: number, file: string) => (px: number) => `https://mascavo.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
+const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1682,4 +1683,38 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "msc-wl-17507": msc(162257, "Wonder-lips-Mauve.jpg"),
   "msc-wl-19088": msc(162281, "Wonder-lips-Fig.jpg"),
   "msc-wl-19087": msc(162273, "Wonder-lips-Hot-Chocolate.jpg"),
+  "vic-sm-vb01bas01": vic(156445, "7898970442004_1.webp"),
+  "vic-sm-vb01bas02": vic(156450, "7898970442394_1.jpg"),
+  "vic-sm-vb01bas03": vic(156459, "7898970442400_1.jpg"),
+  "vic-sm-vb01bas04": vic(156465, "7898970442417_1.jpg"),
+  "vic-sm-vb01bas05": vic(155645, "7898970442424_1.jpg"),
+  "vic-sc-vb01bsc01": vic(155637, "7898970442660_1.jpg"),
+  "vic-sc-vb01bsc02": vic(155396, "7898970442677_1.jpg"),
+  "vic-sc-vb01bsc03": vic(155629, "7898970442684_1.jpg"),
+  "vic-fa-vb01baf01": vic(156265, "7898970442011_1.jpg"),
+  "vic-fa-vb01baf02": vic(156262, "7898970442028_1.jpg"),
+  "vic-fa-vb01baf03": vic(156281, "7898970442035_1.jpg"),
+  "vic-fa-vb01baf04": vic(156277, "7898970442042_01.jpg"),
+  "vic-fa-vb01baf05": vic(156268, "7898970442615_1.jpg"),
+  "vic-gm-vb01glm01": vic(156569, "7898970442363_01.jpg"),
+  "vic-gm-vb01glm02": vic(156703, "7898970442370_1.jpg"),
+  "vic-gm-vb01glm03": vic(156594, "7898970442387_1.jpg"),
+  "vic-ls-vb01las01": vic(155713, "7898970442820_1.jpg"),
+  "vic-ls-vb01las02": vic(155703, "7898970442837_1.jpg"),
+  "vic-ls-vb01las03": vic(156303, "7898970442844_1.jpg"),
+  "vic-st-vb01stt01": vic(156602, "7898970442059_1.jpg"),
+  "vic-st-vb01stt02": vic(156612, "7898970442066_1.jpg"),
+  "vic-st-vb01stt03": vic(156622, "7898970442073_1.jpg"),
+  "vic-st-vb01stt04": vic(156721, "7898970442080_1.jpg"),
+  "vic-st-vb01stt05": vic(156711, "7898970442097_1.jpg"),
+  "vic-st-vb01stt06": vic(156652, "7898970442318_1.jpg"),
+  "vic-st-vb01stt07": vic(156660, "7898970442301_1.jpg"),
+  "vic-st-vb01stt08": vic(156669, "7898970442639-1.jpg"),
+  "vic-st-vb01stt09": vic(156677, "7898970442646_1.jpg"),
+  "vic-st-vb01stt10": vic(156685, "pop1.jpg"),
+  "vic-st-vb01stt11": vic(156694, "retro1.jpg"),
+  "vic-sb-vb01stb01": vic(155474, "7898970442325_1.jpg"),
+  "vic-sb-vb01stb02": vic(155469, "7898970442332_1.jpg"),
+  "vic-sb-vb01stb03": vic(155464, "7898970442349_1.jpg"),
+  "vic-sb-vb01stb04": vic(155459, "7898970442356_1.jpg"),
 };

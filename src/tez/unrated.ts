@@ -322,6 +322,11 @@ export const UNRATED: Unrated[] = [
     ["sb6k05", "Crystal Caviar"],
     ["sb6k04", "Fizzy Bubbles"],
   ]),
+  ...tones("vic-fa", "transparente", [["vb01baf02", "Água"]]),
+  // A amostra do site é um marrom médio, e a textura, o bastão e a pele mostram um quase preto.
+  ...tones("vic-st", "amostra", [["vb01stt03", "Mistério"]]),
+  ...tones("vic-sb", "transparente", [["vb01stb01", "Fada"]]),
+  ...tones("vic-sb", "fantasia", [["vb01stb04", "Diva"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

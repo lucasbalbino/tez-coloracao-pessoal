@@ -48,6 +48,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Boca Rosa": "Marca brasileira de maquiagem criada por Bianca Andrade.",
   MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
   Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
+  "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
 };
 
 export const LINES = {
@@ -1579,6 +1580,57 @@ export const LINES = {
     name: "Wonder Lips",
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lapiseira labial retrátil em gel, de acabamento matte e com apontador.",
+    bareNames: true,
+  },
+  "vic-sm": {
+    brand: "Vic Beauté",
+    name: "Sensa Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de textura macia e acabamento matte.",
+    bareNames: true,
+  },
+  "vic-sc": {
+    brand: "Vic Beauté",
+    name: "Sensa Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, com FPS 30.",
+    bareNames: true,
+  },
+  "vic-fa": {
+    brand: "Vic Beauté",
+    name: "Facinho",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Hidratante labial em bastão, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vic-gm": {
+    brand: "Vic Beauté",
+    name: "Gloss Mara",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso e cor translúcida, com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vic-ls": {
+    brand: "Vic Beauté",
+    name: "Lapiseira Sublime",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira para lábios e olhos, de acabamento matte, com pincel para esfumar.",
+    bareNames: true,
+  },
+  "vic-st": {
+    brand: "Vic Beauté",
+    name: "Stick Tudo",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
+  "vic-sb": {
+    brand: "Vic Beauté",
+    name: "Stick Brilhoso",
+    category: "MULTIFUNCIONAL · EFEITO",
+    desc: "Bastão com brilho para olhos, que também pode ir nos lábios.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -3884,6 +3936,68 @@ export const PRODUCTS: Product[] = [
     ["17507", "Mauve", "#7c2025", "vinho"],
     ["19088", "Fig", "#821624", "vermelho escuro"],
     ["19087", "Hot Chocolate", "#321d12", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Fervo e Bossa. A loja os descreve como frios, mas a amostra e a textura são quentes; a
+  // textura do Bossa (#67332d) é mais avermelhada do que a amostra.
+  ...shades("vic-sm", "estimada", [
+    ["vb01bas01", "Nossa", "#8f2925", "vermelho escuro"],
+    ["vb01bas02", "Fervo", "#b28172", "nude"],
+    ["vb01bas03", "Gente", "#ab5c58", "marrom rosado"],
+    ["vb01bas04", "Samba", "#a65544", "nude terracota"],
+    ["vb01bas05", "Bossa", "#664035", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Prosa fica entre as duas cartelas suaves. A textura (#a97374) dá outono suave.
+  ...shades("vic-sc", "estimada", [
+    ["vb01bsc01", "Prosa", "#b06f77", "malva rosado"],
+    ["vb01bsc02", "Conto", "#ce7b69", "nude terracota"],
+    ["vb01bsc03", "Soneto", "#895049", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Rosé. A textura é mais escura (#98343a) e dá outono profundo.
+  ...shades("vic-fa", "estimada", [
+    ["vb01baf01", "Porto", "#8a2a2b", "vermelho escuro"],
+    ["vb01baf03", "Negroni", "#b87062", "nude terracota"],
+    ["vb01baf04", "Bellini", "#d19d90", "nude"],
+    ["vb01baf05", "Rosé", "#b04e5b", "malva rosado"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Bombom. A textura (#351b16) é bem mais escura do que a amostra.
+  ...shades("vic-gm", "estimada", [
+    ["vb01glm01", "Suspiro", "#da987d", "nude pêssego"],
+    ["vb01glm02", "Camafeu", "#b15d58", "rosa queimado"],
+    ["vb01glm03", "Bombom", "#572d2d", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: os riscos fotografados são um pouco mais claros e rosados do que as amostras.
+  ...shades("vic-ls", "estimada", [
+    ["vb01las01", "Croqui", "#73473c", "marrom"],
+    ["vb01las02", "Tela", "#6b362e", "marrom avermelhado"],
+    ["vb01las03", "Linha", "#4d2820", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // A amostra mostra a cor aplicada, mais leve do que a textura.
+  // CONFERIR: Corada (textura #a01909), Chic (#b6281e), Divino (#df0617) e Pop (#cf7581). Solar e Pop
+  // são cintilantes.
+  ...shades("vic-st", "estimada", [
+    ["vb01stt01", "Quentinho", "#90462d", "marrom avermelhado"],
+    ["vb01stt02", "Amando", "#912a45", "vinho"],
+    ["vb01stt04", "Saúde", "#aa5d67", "malva rosado"],
+    ["vb01stt05", "Corada", "#d95950", "coral"],
+    ["vb01stt06", "Chic", "#a64a3f", "nude terracota"],
+    ["vb01stt07", "Divino", "#b6312c", "vermelho"],
+    ["vb01stt08", "Sombra", "#a07660", "marrom taupe"],
+    ["vb01stt09", "Solar", "#b88148", "caramelo"],
+    ["vb01stt10", "Pop", "#e1a6ac", "rosa claro"],
+    ["vb01stt11", "Retrô", "#d0889c", "malva"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: o brilho metálico altera a leitura. A loja vende a linha como sombra e também a indica para
+  // os lábios.
+  ...shades("vic-sb", "estimada", [
+    ["vb01stb02", "Deusa", "#764242", "marrom rosado"],
+    ["vb01stb03", "Musa", "#954e4c", "marrom avermelhado"],
   ]),
 ];
 
