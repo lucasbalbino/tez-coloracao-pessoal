@@ -42,6 +42,7 @@ export interface Product {
 export const BRAND_INFO: Record<string, string> = {
   "Kiko Milano": "Marca italiana de maquiagem, criada em Milão.",
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
+  "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
 };
 
@@ -790,6 +791,143 @@ export const LINES = {
     name: "Bastão Duo Multifuncional",
     category: "MULTIFUNCIONAL · EFEITO",
     desc: "Bastão de duas cores para boca, rosto, olhos e corpo.",
+    bareNames: true,
+  },
+  "bt-lip": {
+    brand: "Bruna Tavares",
+    name: "BT Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado.",
+    bareNames: true,
+  },
+  "bt-vin": {
+    brand: "Bruna Tavares",
+    name: "BT Vinyl",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido de acabamento vinílico, com brilho espelhado.",
+    bareNames: true,
+  },
+  "bt-lsh": {
+    brand: "Bruna Tavares",
+    name: "BT Lipshape",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira labial em gel, de acabamento aveludado.",
+    bareNames: true,
+  },
+  "bt-glz": {
+    brand: "Bruna Tavares",
+    name: "BT Gloss Glaze",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado e cor leve, com versões cremosas e com brilhos.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-pl3": {
+    brand: "Bruna Tavares",
+    name: "BT Plush 3x1",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Mousse cremosa para lábios, bochechas e olhos, de acabamento semimatte.",
+    bareNames: true,
+  },
+  "bt-cst": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Stick Blush",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para bochechas, lábios e olhos, criado com a Coca-Cola.",
+    bareNames: true,
+  },
+  "bt-cot": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Oil Tint",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor, em camadas, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-cgs": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Gloss Sérum",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura fina e cor translúcida, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-bgl": {
+    brand: "Bruna Tavares",
+    name: "BT Bridgerton Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido com reflexos, da coleção Bridgerton.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-juo": {
+    brand: "Bruna Tavares",
+    name: "BT Juicy Oil",
+    category: "ÓLEO LABIAL · MUDA DE COR",
+    desc: "Óleo labial com corantes que reagem ao pH de cada pessoa.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-plu": {
+    brand: "Bruna Tavares",
+    name: "BT Plump",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito volumoso, quase sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-ban": {
+    brand: "Bruna Tavares",
+    name: "BT Banana Gloss Jelly Oil",
+    category: "ÓLEO LABIAL · BRILHO",
+    desc: "Óleo labial em gel, sem cor aparente.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-pls": {
+    brand: "Bruna Tavares",
+    name: "BT Plush",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Mousse cremosa para lábios e bochechas, de acabamento semimatte.",
+    bareNames: true,
+  },
+  "bt-hko": {
+    brand: "Bruna Tavares",
+    name: "BT Hello Kitty Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor e brilhos, da coleção Hello Kitty.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-cbr": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Balm Refresh Your Lips",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Bálsamo cremoso com aplicador metálico, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-cbp": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Balm Pop Charm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo com cor em um estojo de chaveiro, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-ice": {
+    brand: "Bruna Tavares",
+    name: "BT Ice Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido de tom azulado, com aplicador metálico.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bt-ble": {
+    brand: "Bruna Tavares",
+    name: "BT Batom Líquido Edição Especial",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte em embalagem especial.",
     bareNames: true,
   },
   "nat-cc": {
@@ -2131,6 +2269,108 @@ export const PRODUCTS: Product[] = [
   ...shades("qdb-pd", "estimada", [
     ["q52814", "Vermelho Se Inscreve", "#941917", "vermelho escuro"],
     ["q52811", "Vermelho ao Vivo", "#c62e26", "vermelho"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-lip", "estimada", [
+    ["btl01b", "Bruna", "#ae040d", "vermelho"],
+    ["btl02b", "Flávia", "#ab636e", "malva rosado"],
+    ["btl03b", "Victoria", "#cc696b", "rosa nude"],
+    ["btl04b", "Roberta", "#8e1b1e", "vermelho escuro"],
+    ["btl05b", "Gabriela", "#a54f4d", "marrom rosado"],
+    ["btl06b", "Amanda", "#b56f7a", "malva rosado"],
+    ["btl07b", "Hermione", "#8d5562", "malva escuro"],
+    ["btl08b", "Brenda", "#bd6350", "nude terracota"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  // CONFERIR: na loja, a amostra de Diana e a de Morgana são mais claras que o traço usado aqui.
+  ...shades("bt-vin", "estimada", [
+    ["bbv01b", "Livia", "#bb6361", "marrom rosado"],
+    ["bbv02bb", "Juliana", "#c05c37", "caramelo"],
+    ["bbv03bb", "Laura", "#a05055", "marrom rosado"],
+    ["bbv04bb", "Sara", "#c9021b", "vermelho"],
+    ["bbv05bb", "Diana", "#80152f", "vinho"],
+    ["bbv06bb", "Morgana", "#58303d", "vinho escuro"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  ...shades("bt-lsh", "estimada", [
+    ["bts01b", "Beige Camel", "#b4766b", "nude"],
+    ["bts04b", "Mocha", "#a66966", "marrom rosado"],
+    ["bts05b", "Taupe Brown", "#9c6b65", "marrom rosado"],
+    ["bts06b", "Marsala", "#ac6569", "malva rosado"],
+    ["bts07b", "Terracota", "#9a5356", "marrom rosado"],
+    ["bts08b", "Warm Brown", "#855553", "marrom"],
+    ["bts09b", "Red Carpet", "#813737", "marrom avermelhado"],
+    ["bts10b", "Deep Brown", "#4f413b", "marrom escuro"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na foto da textura.
+  // CONFERIR: Alice, Luna, Sabrina e Isabela têm brilhos, e a leitura é menos segura.
+  ...shades("bt-glz", "estimada", [
+    ["bgg01b", "Alice", "#e6c0ba", "nude rosado"],
+    ["bgg02b", "Luna", "#d39a84", "nude"],
+    ["bgg03b", "Sabrina", "#d599a4", "rosa nude"],
+    ["bgg04b", "Isabela", "#bb7474", "marrom rosado"],
+    ["bgg05b", "Hermione", "#984c59", "malva escuro"],
+    ["bgg06b", "Isis", "#853e2f", "marrom avermelhado"],
+    ["bgg07b", "Cherry", "#cc1469", "pink magenta"],
+    ["bgg08b", "Scarlet", "#e21119", "vermelho"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-pl3", "estimada", [
+    ["bpn05b", "Latte", "#9a786f", "marrom taupe"],
+    ["bpn06b", "Cookie", "#ad7368", "marrom rosado"],
+    ["bpn07b", "Mocha", "#896057", "marrom taupe"],
+    ["bpn08b", "Wood", "#824530", "marrom"],
+    ["bpn09b", "Olive", "#7f5946", "marrom"],
+    ["bpn10b", "Cinnamon", "#782922", "marrom avermelhado"],
+    ["bpn11b", "Nuts", "#702f30", "marrom avermelhado"],
+    ["bpn12b", "Espresso", "#492424", "marrom escuro"],
+    ["bpn13b", "Cocoa", "#6a3b35", "marrom escuro"],
+    ["bpn14b", "Coffee", "#35211e", "marrom escuro"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-cst", "estimada", [
+    ["bcbs01b", "Drink Please", "#753c2b", "marrom"],
+    ["bcbs02b", "Flush Vibes", "#eb948a", "rosa pêssego"],
+    ["bcbs03b", "Intense Cherry", "#4e252d", "vinho escuro"],
+    ["bcbs04b", "Classic Brown", "#915344", "marrom"],
+    ["bcbs05b", "Crush Time", "#6e2d20", "marrom avermelhado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-cot", "estimada", [
+    ["bcot01b", "Spicy", "#844b3f", "marrom"],
+    ["bcot02b", "Harmony", "#4a362f", "marrom escuro"],
+    ["bcot03b", "Bold", "#c71837", "vermelho cereja"],
+    ["bcot04b", "Iconic", "#c82528", "vermelho"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-cgs", "estimada", [
+    ["bclg01b", "Brown Fizz", "#733e2c", "marrom"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na foto da textura.
+  // CONFERIR: Love e Drama têm muitos reflexos, e a leitura é pouco segura.
+  ...shades("bt-bgl", "estimada", [
+    ["bbgl01b", "Love", "#f08f84", "rosa pêssego"],
+    ["bbgl03b", "Drama", "#663134", "marrom avermelhado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  // CONFERIR: Mauve e Vintage são mais claros no traço do que na amostra usada aqui.
+  ...shades("bt-pls", "estimada", [
+    ["bps01b", "Bela", "#aa4a56", "rosa queimado"],
+    ["bps02b", "Mauve", "#ac5a70", "malva"],
+    ["bps03b", "Ruby", "#f1283f", "vermelho"],
+    ["bps04b", "Vintage", "#a74c4e", "marrom rosado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  // CONFERIR: o óleo é translúcido e tem brilhos, e a leitura é pouco segura.
+  ...shades("bt-hko", "estimada", [
+    ["bhlo01b", "Love", "#f2030a", "vermelho"],
+    ["bhlo02b", "Gift", "#de0b64", "pink magenta"],
+    ["bhlo03b", "Cute", "#d3503c", "laranja queimado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  // CONFERIR: é o Bruna em outra embalagem, mas a foto é mais viva que a do BT Lips.
+  ...shades("bt-ble", "estimada", [
+    ["76391bth", "Bruna", "#c60100", "vermelho"],
   ]),
   // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
   // original do site da marca.

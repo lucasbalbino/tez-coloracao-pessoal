@@ -1,7 +1,8 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano, da Quem Disse, Berenice? e da Natura: para avaliação, com acesso
-// restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
+// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares e da Natura:
+// para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização
+// de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -10,6 +11,7 @@ const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/s
 const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
 /** As fotos mais antigas da loja ficam em outra pasta. */
 const qdbs = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/products/${file}`;
+const bt = (id: number, file: string) => (px: number) => `https://brunatavares.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const nat = (code: number) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-${code}_1.jpg?sw=${px}&q=80`;
 /** Algumas fotos da Natura ficam fora da pasta "Produtos". */
 const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
@@ -803,6 +805,80 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-gt-q76661": qdbs("Q76661/Q76661_a.png"),
   "qdb-bd-q52860": qdb("Q52860/0c92a0f7-8a90-4333-a3c6-a3770d746d63-q52860-halloween-bastao-multifuncional-cor-02-fechado.jpg"),
   "qdb-bd-q52862": qdb("Q52862/277525be-1b77-444d-9966-e0fe853acc88-q52862-halloween-bastao-multifuncional-cor-01-frontal.jpg"),
+  "bt-lip-btl01b": bt(162232, "BRUNA.jpg"),
+  "bt-lip-btl02b": bt(162240, "FLAVIA.jpg"),
+  "bt-lip-btl03b": bt(162248, "VICTORIA.jpg"),
+  "bt-lip-btl04b": bt(162264, "ROBERTA.jpg"),
+  "bt-lip-btl05b": bt(162272, "GABRIELA.jpg"),
+  "bt-lip-btl06b": bt(162280, "AMANDA.jpg"),
+  "bt-lip-btl07b": bt(162288, "HERMIONE.jpg"),
+  "bt-lip-btl08b": bt(162256, "BRENDA.jpg"),
+  "bt-vin-bbv01b": bt(161554, "LIVIA-S-B.jpg"),
+  "bt-vin-bbv02bb": bt(160792, "JULIANA-S-B.jpg"),
+  "bt-vin-bbv03bb": bt(161596, "LAURA-S.jpg"),
+  "bt-vin-bbv04bb": bt(161572, "SARA-S.jpg"),
+  "bt-vin-bbv05bb": bt(161580, "DIANA-S-B.jpg"),
+  "bt-vin-bbv06bb": bt(161588, "MORGANA-S-B.jpg"),
+  "bt-lsh-bts01b": bt(162095, "still-beigecamel.png"),
+  "bt-lsh-bts02b": bt(162105, "still-rosebrown.png"),
+  "bt-lsh-bts03b": bt(162115, "still-beigerose.png"),
+  "bt-lsh-bts04b": bt(162125, "still-mocha.png"),
+  "bt-lsh-bts05b": bt(162135, "still-taupebrown.png"),
+  "bt-lsh-bts06b": bt(162145, "still-marsala.png"),
+  "bt-lsh-bts07b": bt(162155, "still-terracota.png"),
+  "bt-lsh-bts08b": bt(162165, "still-warmbrown.png"),
+  "bt-lsh-bts09b": bt(162175, "still-redcarpet.png"),
+  "bt-lsh-bts10b": bt(162194, "still-deepbrown.png"),
+  "bt-glz-bgg01b": bt(162669, "25-alice.jpg"),
+  "bt-glz-bgg02b": bt(162581, "28-luna.jpg"),
+  "bt-glz-bgg03b": bt(162713, "31-sabrina.jpg"),
+  "bt-glz-bgg04b": bt(162680, "29-isabela.jpg"),
+  "bt-glz-bgg05b": bt(162625, "30-hermione.jpg"),
+  "bt-glz-bgg06b": bt(162691, "27-isis.jpg"),
+  "bt-glz-bgg07b": bt(162647, "32-cherry.jpg"),
+  "bt-glz-bgg08b": bt(162702, "26-scarlet.jpg"),
+  "bt-pl3-bpn05b": bt(164133, "BT-PLUSH-LATTE.jpg"),
+  "bt-pl3-bpn06b": bt(164143, "BT-PLUSH-COOKIE.jpg"),
+  "bt-pl3-bpn07b": bt(164153, "BT-PLUSH-MOCHA.jpg"),
+  "bt-pl3-bpn08b": bt(164173, "BT-PLUSH-WOOD.jpg"),
+  "bt-pl3-bpn09b": bt(164291, "BT-PLUSH-OLIVE.jpg"),
+  "bt-pl3-bpn10b": bt(164214, "BT-PLUSH-CINNAMON.jpg"),
+  "bt-pl3-bpn11b": bt(164193, "BT-PLUSH-NUTS.jpg"),
+  "bt-pl3-bpn12b": bt(164252, "BT-PLUSH-ESPRESSO.jpg"),
+  "bt-pl3-bpn13b": bt(164183, "BT-PLUSH-COCOA.jpg"),
+  "bt-pl3-bpn14b": bt(164271, "BT-PLUSH-COFFEE.jpg"),
+  "bt-cst-bcbs01b": bt(161770, "stik-blush-drink-please.jpg"),
+  "bt-cst-bcbs02b": bt(161740, "stick-blush-flush-vibes.jpg"),
+  "bt-cst-bcbs03b": bt(161780, "stick-blush-intense-cherry.jpg"),
+  "bt-cst-bcbs04b": bt(161892, "stick-blush-classic-brown.jpg"),
+  "bt-cst-bcbs05b": bt(161760, "stick-blush-crush-time.jpg"),
+  "bt-cot-bcot01b": bt(161899, "oil-tint-spicy.jpg"),
+  "bt-cot-bcot02b": bt(161907, "oil-tint-harmony.jpg"),
+  "bt-cot-bcot03b": bt(161915, "oil-tint-bold.jpg"),
+  "bt-cot-bcot04b": bt(161923, "oil-tint-iconic.jpg"),
+  "bt-cgs-bclg01b": bt(161876, "gloss-serum-brown-fizz.jpg"),
+  "bt-cgs-bclg02b": bt(161884, "gloss-serum-black-bubbles.jpg"),
+  "bt-bgl-bbgl01b": bt(162808, "BT-Ecomm_Bridgerton_Gloss-Love.jpg"),
+  "bt-bgl-bbgl02b": bt(162824, "BT-Ecomm_Bridgerton_Gloss-Diamond.jpg"),
+  "bt-bgl-bbgl03b": bt(162839, "BT-Ecomm_Bridgerton_Gloss-Drama.jpg"),
+  "bt-juo-bjo01b": bt(160393, "001-GUAVA.jpg"),
+  "bt-juo-bjo02b": bt(160394, "001-PINEAPPLE.jpg"),
+  "bt-juo-bjo03b": bt(160395, "001-PITAYA.jpg"),
+  "bt-plu-btp01b": bt(160603, "001-BT-PLUMP-SIREN.jpg"),
+  "bt-plu-btp02b": bt(160595, "001-BT-PLUMP-ANGEL.jpg"),
+  "bt-ban-bbg01b": bt(162730, "Comerciall-3-D.jpg"),
+  "bt-pls-bps01b": bt(160611, "001-BELA.jpg.jpg"),
+  "bt-pls-bps02b": bt(160621, "001-MAUVE.jpg.jpg"),
+  "bt-pls-bps03b": bt(160631, "001-RUBY.jpg.jpg"),
+  "bt-pls-bps04b": bt(160641, "001-VINTAGE.jpg.jpg"),
+  "bt-hko-bhlo01b": bt(159691, "love.png"),
+  "bt-hko-bhlo02b": bt(159694, "gift.png"),
+  "bt-hko-bhlo03b": bt(159697, "cute.png"),
+  "bt-hko-bhlo04b": bt(159810, "birthday.png"),
+  "bt-cbr-bcbc01b": bt(161870, "balm-labial-refresh-your-lips.jpg"),
+  "bt-cbp-bccb01b": bt(161862, "_0037_38.jpg"),
+  "bt-ice-big01b": bt(161531, "ice-4.jpg"),
+  "bt-ble-76391bth": bt(159815, "still.png"),
   "nat-cc-92536": nat(92536),
   "nat-cc-92526": nat(92526),
   "nat-cc-93506": nat(93506),

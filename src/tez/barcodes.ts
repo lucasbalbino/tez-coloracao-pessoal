@@ -797,6 +797,80 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-gt-q76661": [{ code: "7891033766611", source: "marca" }], // Douratix
   "qdb-bd-q52860": [{ code: "7891033528608", source: "marca" }], // Laranja e Roxo
   "qdb-bd-q52862": [{ code: "7891033528622", source: "marca" }], // Preto e Branco
+  "bt-lip-btl01b": [{ code: "7898741805823", source: "marca" }], // Bruna
+  "bt-lip-btl02b": [{ code: "7898741805755", source: "marca" }], // Flávia
+  "bt-lip-btl03b": [{ code: "7898741805762", source: "marca" }], // Victoria
+  "bt-lip-btl04b": [{ code: "7898741805779", source: "marca" }], // Roberta
+  "bt-lip-btl05b": [{ code: "7898741805786", source: "marca" }], // Gabriela
+  "bt-lip-btl06b": [{ code: "7898741805793", source: "marca" }], // Amanda
+  "bt-lip-btl07b": [{ code: "7898741805809", source: "marca" }], // Hermione
+  "bt-lip-btl08b": [{ code: "7898741805816", source: "marca" }], // Brenda
+  "bt-vin-bbv01b": [{ code: "7898741807339", source: "marca" }], // Livia
+  "bt-vin-bbv02bb": [{ code: "7908985909383", source: "marca" }], // Juliana
+  "bt-vin-bbv03bb": [{ code: "7908985909390", source: "marca" }], // Laura
+  "bt-vin-bbv04bb": [{ code: "7908985909406", source: "marca" }], // Sara
+  "bt-vin-bbv05bb": [{ code: "7908985909413", source: "marca" }], // Diana
+  "bt-vin-bbv06bb": [{ code: "7908985909420", source: "marca" }], // Morgana
+  "bt-lsh-bts01b": [{ code: "7896032605381", source: "marca" }], // Beige Camel
+  "bt-lsh-bts02b": [{ code: "7896032605404", source: "marca" }], // Beige Rosé
+  "bt-lsh-bts03b": [{ code: "7896032605510", source: "marca" }], // Rose Brown
+  "bt-lsh-bts04b": [{ code: "7898741809302", source: "marca" }], // Mocha
+  "bt-lsh-bts05b": [{ code: "7896032605534", source: "marca" }], // Taupe Brown
+  "bt-lsh-bts06b": [{ code: "7896032605541", source: "marca" }], // Marsala
+  "bt-lsh-bts07b": [{ code: "7896032605565", source: "marca" }], // Terracota
+  "bt-lsh-bts08b": [{ code: "7896032605572", source: "marca" }], // Warm Brown
+  "bt-lsh-bts09b": [{ code: "7896032605664", source: "marca" }], // Red Carpet
+  "bt-lsh-bts10b": [{ code: "7898741809364", source: "marca" }], // Deep Brown
+  "bt-glz-bgg01b": [{ code: "7908985913991", source: "marca" }], // Alice
+  "bt-glz-bgg02b": [{ code: "7908985914004", source: "marca" }], // Luna
+  "bt-glz-bgg03b": [{ code: "7908985914011", source: "marca" }], // Sabrina
+  "bt-glz-bgg04b": [{ code: "7908985914028", source: "marca" }], // Isabela
+  "bt-glz-bgg05b": [{ code: "7908985914035", source: "marca" }], // Hermione
+  "bt-glz-bgg06b": [{ code: "7908985914042", source: "marca" }], // Isis
+  "bt-glz-bgg07b": [{ code: "7908985914059", source: "marca" }], // Cherry
+  "bt-glz-bgg08b": [{ code: "7908985914066", source: "marca" }], // Scarlet
+  "bt-pl3-bpn05b": [{ code: "7908985915735", source: "marca" }], // Latte
+  "bt-pl3-bpn06b": [{ code: "7908985915742", source: "marca" }], // Cookie
+  "bt-pl3-bpn07b": [{ code: "7908985915759", source: "marca" }], // Mocha
+  "bt-pl3-bpn08b": [{ code: "7908985915766", source: "marca" }], // Wood
+  "bt-pl3-bpn09b": [{ code: "7908985915773", source: "marca" }], // Olive
+  "bt-pl3-bpn10b": [{ code: "7908985915780", source: "marca" }], // Cinnamon
+  "bt-pl3-bpn11b": [{ code: "7908985915797", source: "marca" }], // Nuts
+  "bt-pl3-bpn12b": [{ code: "7908985915803", source: "marca" }], // Espresso
+  "bt-pl3-bpn13b": [{ code: "7908985915810", source: "marca" }], // Cocoa
+  "bt-pl3-bpn14b": [{ code: "7908985915827", source: "marca" }], // Coffee
+  "bt-cst-bcbs01b": [{ code: "7908985910488", source: "marca" }], // Drink Please
+  "bt-cst-bcbs02b": [{ code: "7908985910495", source: "marca" }], // Flush Vibes
+  "bt-cst-bcbs03b": [{ code: "7908985910501", source: "marca" }], // Intense Cherry
+  "bt-cst-bcbs04b": [{ code: "7908985910518", source: "marca" }], // Classic Brown
+  "bt-cst-bcbs05b": [{ code: "7908985910525", source: "marca" }], // Crush Time
+  "bt-cot-bcot01b": [{ code: "7908985910433", source: "marca" }], // Spicy
+  "bt-cot-bcot02b": [{ code: "7908985910440", source: "marca" }], // Harmony
+  "bt-cot-bcot03b": [{ code: "7908985910457", source: "marca" }], // Bold
+  "bt-cot-bcot04b": [{ code: "7908985910464", source: "marca" }], // Iconic
+  "bt-cgs-bclg01b": [{ code: "7908985910419", source: "marca" }], // Brown Fizz
+  "bt-cgs-bclg02b": [{ code: "7908985910426", source: "marca" }], // Black Bubbles
+  "bt-bgl-bbgl01b": [{ code: "7908985915124", source: "marca" }], // Love
+  "bt-bgl-bbgl02b": [{ code: "7908985915131", source: "marca" }], // Diamond
+  "bt-bgl-bbgl03b": [{ code: "7908985915148", source: "marca" }], // Drama
+  "bt-juo-bjo01b": [{ code: "7898741805564", source: "marca" }], // Guava
+  "bt-juo-bjo02b": [{ code: "7898741805571", source: "marca" }], // Pineapple
+  "bt-juo-bjo03b": [{ code: "7898741805588", source: "marca" }], // Pitaya
+  "bt-plu-btp01b": [{ code: "7898741805595", source: "marca" }], // Siren
+  "bt-plu-btp02b": [{ code: "7898741805601", source: "marca" }], // Angel
+  "bt-ban-bbg01b": [{ code: "7908985914103", source: "marca" }], // Tom único
+  "bt-pls-bps01b": [{ code: "7898741805618", source: "marca" }], // Bela
+  "bt-pls-bps02b": [{ code: "7898741805625", source: "marca" }], // Mauve
+  "bt-pls-bps03b": [{ code: "7898741805632", source: "marca" }], // Ruby
+  "bt-pls-bps04b": [{ code: "7898741805649", source: "marca" }], // Vintage
+  "bt-hko-bhlo01b": [{ code: "7898741805472", source: "marca" }], // Love
+  "bt-hko-bhlo02b": [{ code: "7898741805489", source: "marca" }], // Gift
+  "bt-hko-bhlo03b": [{ code: "7898741805496", source: "marca" }], // Cute
+  "bt-hko-bhlo04b": [{ code: "7898741805502", source: "marca" }], // Birthday
+  "bt-cbr-bcbc01b": [{ code: "7908985910471", source: "marca" }], // Tom único
+  "bt-cbp-bccb01b": [{ code: "7908985910242", source: "marca" }], // Tom único
+  "bt-ice-big01b": [{ code: "7908985910761", source: "marca" }], // Tom único
+  "bt-ble-76391bth": [{ code: "7896032600447", source: "marca" }], // Bruna
   "nat-cc-92536": [{ code: "7908132207331", source: "varejo" }], // Nude 2-C
   "nat-ccu-205340": [{ code: "7909883364267", source: "varejo" }], // Nude 2-C
   "nat-ec-155876": [{ code: "7909883168544", source: "varejo" }], // Vermelho
