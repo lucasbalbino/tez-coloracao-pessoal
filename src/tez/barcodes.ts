@@ -797,6 +797,14 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-gt-q76661": [{ code: "7891033766611", source: "marca" }], // Douratix
   "qdb-bd-q52860": [{ code: "7891033528608", source: "marca" }], // Laranja e Roxo
   "qdb-bd-q52862": [{ code: "7891033528622", source: "marca" }], // Preto e Branco
+  "bt-lip-btl01b": [{ code: "7898741805823", source: "marca" }], // Bruna
+  "bt-lip-btl02b": [{ code: "7898741805755", source: "marca" }], // Flávia
+  "bt-lip-btl03b": [{ code: "7898741805762", source: "marca" }], // Victoria
+  "bt-lip-btl04b": [{ code: "7898741805779", source: "marca" }], // Roberta
+  "bt-lip-btl05b": [{ code: "7898741805786", source: "marca" }], // Gabriela
+  "bt-lip-btl06b": [{ code: "7898741805793", source: "marca" }], // Amanda
+  "bt-lip-btl07b": [{ code: "7898741805809", source: "marca" }], // Hermione
+  "bt-lip-btl08b": [{ code: "7898741805816", source: "marca" }], // Brenda
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

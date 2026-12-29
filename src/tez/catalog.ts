@@ -42,6 +42,7 @@ export interface Product {
 export const BRAND_INFO: Record<string, string> = {
   "Kiko Milano": "Marca italiana de maquiagem, criada em Milão.",
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
+  "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
 };
 
 export const LINES = {
@@ -789,6 +790,13 @@ export const LINES = {
     name: "Bastão Duo Multifuncional",
     category: "MULTIFUNCIONAL · EFEITO",
     desc: "Bastão de duas cores para boca, rosto, olhos e corpo.",
+    bareNames: true,
+  },
+  "bt-lip": {
+    brand: "Bruna Tavares",
+    name: "BT Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -1834,6 +1842,17 @@ export const PRODUCTS: Product[] = [
   ...shades("qdb-pd", "estimada", [
     ["q52814", "Vermelho Se Inscreve", "#941917", "vermelho escuro"],
     ["q52811", "Vermelho ao Vivo", "#c62e26", "vermelho"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-lip", "estimada", [
+    ["btl01b", "Bruna", "#ae040d", "vermelho"],
+    ["btl02b", "Flávia", "#ab636e", "malva rosado"],
+    ["btl03b", "Victoria", "#cc696b", "rosa nude"],
+    ["btl04b", "Roberta", "#8e1b1e", "vermelho escuro"],
+    ["btl05b", "Gabriela", "#a54f4d", "marrom rosado"],
+    ["btl06b", "Amanda", "#b56f7a", "malva rosado"],
+    ["btl07b", "Hermione", "#8d5562", "malva escuro"],
+    ["btl08b", "Brenda", "#bd6350", "nude terracota"],
   ]),
 ];
 

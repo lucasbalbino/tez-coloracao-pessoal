@@ -1,7 +1,7 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano e da Quem Disse, Berenice?: para avaliação, com acesso
-// restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
+// As fotos são da Kiko Milano, da Quem Disse, Berenice? e da Bruna Tavares: para
+// avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -10,6 +10,7 @@ const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/s
 const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
 /** As fotos mais antigas da loja ficam em outra pasta. */
 const qdbs = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/products/${file}`;
+const bt = (id: number, file: string) => (px: number) => `https://brunatavares.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -800,4 +801,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-gt-q76661": qdbs("Q76661/Q76661_a.png"),
   "qdb-bd-q52860": qdb("Q52860/0c92a0f7-8a90-4333-a3c6-a3770d746d63-q52860-halloween-bastao-multifuncional-cor-02-fechado.jpg"),
   "qdb-bd-q52862": qdb("Q52862/277525be-1b77-444d-9966-e0fe853acc88-q52862-halloween-bastao-multifuncional-cor-01-frontal.jpg"),
+  "bt-lip-btl01b": bt(162232, "BRUNA.jpg"),
+  "bt-lip-btl02b": bt(162240, "FLAVIA.jpg"),
+  "bt-lip-btl03b": bt(162248, "VICTORIA.jpg"),
+  "bt-lip-btl04b": bt(162264, "ROBERTA.jpg"),
+  "bt-lip-btl05b": bt(162272, "GABRIELA.jpg"),
+  "bt-lip-btl06b": bt(162280, "AMANDA.jpg"),
+  "bt-lip-btl07b": bt(162288, "HERMIONE.jpg"),
+  "bt-lip-btl08b": bt(162256, "BRENDA.jpg"),
 };
