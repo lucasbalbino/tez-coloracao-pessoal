@@ -730,4 +730,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-bf-q90508": qdb("Q90508/74feee7a-a04c-4125-b3bb-42db6f38359d-qdb-09-26-friends-berestick-bordo-rachel-4g-90508-5.jpg"),
   "qdb-bm-q94168": qdb("Q94168/5ad2120a-ac12-480b-9052-c15cf1fc2c74-qdb-14-26-stick-multif-2moods-rosa-bere-94168-1.jpg"),
   "qdb-bm-q94169": qdb("Q94169/80cd18f2-3c80-41e8-b242-e7dacd7e3e61-qdb-14-26-stick-multif-2moods-verm-bere-94169-1.jpg"),
+  "qdb-gm-q94167": qdb("Q94167/bdd17bfa-3061-4e03-9f01-b96965536c6d-gloss-labial-vermelho-bere-2-moods-12ml.jpg"),
+  "qdb-gm-q96480": qdb("Q96480/2d5ba395-8bd5-4b36-a232-df8fdc0cbf88-gloss-labial-rosa-bere-2-moods-12ml.jpg"),
 };

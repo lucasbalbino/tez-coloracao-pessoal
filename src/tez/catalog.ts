@@ -625,6 +625,14 @@ export const LINES = {
     desc: "Bastão cremoso de duas cores para lábios, bochechas e olhos.",
     bareNames: true,
   },
+  "qdb-gm": {
+    brand: "Quem Disse, Berenice?",
+    name: "Gloss 2 Moods",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss labial com brilho cintilante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1560,6 +1568,11 @@ export const PRODUCTS: Product[] = [
   ...shades("qdb-bm", "estimada", [
     ["q94168", "Rosa Berê", "#b91635", "vermelho rosado", "#dfb092", "nude"],
     ["q94169", "Vermelho Berê", "#8d1a17", "vermelho escuro", "#d8893e", "dourado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-gm", "estimada", [
+    ["q94167", "Vermelho Berê", "#b7423a", "vermelho queimado"],
+    ["q96480", "Rosa Berê", "#db8a8e", "rosa nude"],
   ]),
 ];
 
