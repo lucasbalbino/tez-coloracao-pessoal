@@ -862,6 +862,13 @@ export const LINES = {
     desc: "Batom líquido de efeito blur e alta pigmentação.",
     bareNames: true,
   },
+  "nat-cr": {
+    brand: "Natura",
+    name: "Una Cristal",
+    category: "BATOM LÍQUIDO · PEROLADO",
+    desc: "Batom líquido de acabamento perolado, com partículas de brilho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2021,6 +2028,17 @@ export const PRODUCTS: Product[] = [
     ["205333", "Vermelho 3", "#a01916", "vermelho"],
     ["205325", "Marrom 2", "#71282b", "marrom avermelhado"],
     ["205331", "Malva 6", "#4b1219", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca, com a mediana da área toda, porque o brilho impede uma cor
+  // predominante.
+  // CONFERIR: a amostra tem partículas de brilho. Rouge e Cobre são os menos seguros.
+  ...shades("nat-cr", "estimada", [
+    ["167322", "Nude 2-C", "#b6686d", "nude rosado"],
+    ["22390", "Pink", "#b83667", "pink magenta"],
+    ["95868", "Rouge", "#a23549", "vermelho rosado"],
+    ["95870", "Cobre", "#b36c5c", "nude terracota"],
+    ["22391", "Roxo", "#a43981", "roxo"],
   ]),
 ];
 
