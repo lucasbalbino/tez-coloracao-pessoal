@@ -877,6 +877,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-lbs": {
+    brand: "Natura",
+    name: "Una Lip e Blush Stick",
+    category: "BATOM E BLUSH · EM BASTÃO",
+    desc: "Bastão cremoso para lábios e bochechas.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2057,6 +2064,11 @@ export const PRODUCTS: Product[] = [
     ["119426", "Vermelho", "#fe1b1d", "vermelho alaranjado"],
     ["119424", "Rouge", "#b41f23", "vermelho"],
     ["119425", "Vinho", "#802745", "vinho"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-lbs", "estimada", [
+    ["170503", "Coral", "#e74d45", "coral"],
   ]),
 ];
 
