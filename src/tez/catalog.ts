@@ -939,6 +939,13 @@ export const LINES = {
     desc: "Lápis labial de madeira, com pincel na outra ponta.",
     bareNames: true,
   },
+  "nat-lr": {
+    brand: "Natura",
+    name: "Una Lápis Retrátil PRO",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial retrátil, de ponta fina.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2174,6 +2181,14 @@ export const PRODUCTS: Product[] = [
     ["92551", "Nude", "#d57565", "nude rosado"],
     ["92567", "Rosé", "#bb726b", "nude rosado"],
     ["92573", "Rouge", "#731a1c", "vermelho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-lr", "estimada", [
+    ["204430", "Nude 2-C", "#a85f54", "nude terracota"],
+    ["204434", "Nude 2-C Intenso", "#95413f", "marrom avermelhado"],
+    ["204432", "Vermelho", "#b72d3d", "vermelho queimado"],
+    ["204429", "Marrom", "#573432", "marrom"],
   ]),
 ];
 

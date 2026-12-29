@@ -807,6 +807,7 @@ export const EANS: Record<string, Ean[]> = {
   "nat-gh-164826": [{ code: "7909883209049", source: "varejo" }], // Rosé 1
   "nat-gh-164821": [{ code: "7909883209070", source: "varejo" }], // Rosa 2
   "nat-gh-164825": [{ code: "7909883209025", source: "varejo" }], // Marrom
+  "nat-lr-204430": [{ code: "7909883358723", source: "varejo" }], // Nude 2-C
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
