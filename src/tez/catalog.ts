@@ -967,6 +967,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento cremoso.",
     bareNames: true,
   },
+  "nat-fch": {
+    brand: "Natura",
+    name: "Faces Color Hidra FPS 8",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de textura cremosa e com FPS 8.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2261,6 +2268,21 @@ export const PRODUCTS: Product[] = [
     ["116188", "Vermelho Hot", "#900e10", "vermelho escuro"],
     ["116193", "Brown Mystic", "#510303", "marrom escuro"],
     ["116199", "Vinho Rocks", "#421a22", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: Rosa 200 e Rosa 280 saíram da loja, e os nomes vieram do BR Catálogos.
+  ...shades("nat-fch", "estimada", [
+    ["6421", "Rosa 200", "#b45c58", "rosa queimado"],
+    ["107359", "Rosa 204", "#c86e7a", "malva rosado"],
+    ["4721", "Rosa 230", "#eb1f54", "rosa morango"],
+    ["107364", "Rosa 280", "#943e5b", "malva escuro"],
+    ["3379", "Coral 805", "#fe331a", "vermelho alaranjado"],
+    ["4960", "Vermelho 120", "#932019", "vermelho escuro"],
+    ["6423", "Vermelho 145", "#771011", "vermelho escuro"],
+    ["6422", "Marrom 470", "#47221c", "marrom escuro"],
+    ["6319", "Vinho 540", "#451731", "ameixa escuro"],
+    ["4953", "Roxo 603", "#713992", "roxo"],
   ]),
 ];
 
