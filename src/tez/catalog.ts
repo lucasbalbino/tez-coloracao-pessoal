@@ -1473,6 +1473,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-lv": {
+    brand: "MAC",
+    name: "Lustreglass Viva Glam",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de cobertura leve, com brilho, da linha beneficente Viva Glam.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3639,6 +3647,13 @@ export const PRODUCTS: Product[] = [
     ["sb5h03", "Yum Yum", "#ffafb9", "rosa claro"],
     ["sb5h04", "Slippery", "#ff6567", "coral"],
     ["sb5h07", "Carbonated", "#cf5833", "laranja queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-lv", "estimada", [
+    ["scsp36", "Roan Of Arc", "#84231e", "vermelho escuro"],
   ]),
 ];
 

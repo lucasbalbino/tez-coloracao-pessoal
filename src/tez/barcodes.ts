@@ -1382,6 +1382,7 @@ export const EANS: Record<string, Ean[]> = {
   "mac-lc-sb5h04": [{ code: "0773602791279", source: "marca" }], // Slippery
   "mac-lc-sb5h01": [{ code: "0773602791248", source: "marca" }], // Sugarrimmed
   "mac-lc-sb5h07": [{ code: "0773602791309", source: "marca" }], // Carbonated
+  "mac-lv-scsp36": [{ code: "0773602815227", source: "marca" }], // Roan Of Arc
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
