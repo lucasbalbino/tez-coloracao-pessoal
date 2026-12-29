@@ -669,6 +669,13 @@ export const LINES = {
     desc: "Lápis de contorno labial de acabamento matte.",
     bareNames: true,
   },
+  "qdb-sl": {
+    brand: "Quem Disse, Berenice?",
+    name: "Soft Liner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis de contorno labial de textura macia, da coleção com Nah Cardoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1642,6 +1649,12 @@ export const PRODUCTS: Product[] = [
     ["q94329", "Roseletis", "#a85369", "malva rosado"],
     ["q94330", "Marronis", "#5f3c3a", "marrom"],
     ["q94328", "Vermetis", "#b13537", "vermelho queimado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // CONFERIR: as duas cores parecem trocadas na loja.
+  ...shades("qdb-sl", "estimada", [
+    ["q90116", "Marrom Brave", "#9b5650", "marrom rosado"],
+    ["q90115", "Rosa Bold", "#9b614d", "nude terracota"],
   ]),
 ];
 

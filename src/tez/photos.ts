@@ -750,4 +750,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-lc-q94329": qdb("Q94329/c7af77c7-ba16-4d95-8fd7-abf941e415e6-b77898.jpg"),
   "qdb-lc-q94330": qdb("Q94330/8db92621-792f-4c81-820b-ac2ed787ec46-b77899.jpg"),
   "qdb-lc-q94328": qdb("Q94328/fcf14d57-ab3e-44b4-b9e8-36edbd58a601-q94328.jpg"),
+  "qdb-sl-q90116": qdb("Q90116/47fb47dc-7d4f-4784-89e3-b9e1ecbec1db-qdb-90116-nah-cardoso-lapis-labial-04.jpg"),
+  "qdb-sl-q90115": qdb("Q90115/4d51d046-7c05-463f-a53c-bfc830b2163e-qdb-90115-nah-cardoso-lapis-labial-04.jpg"),
 };
