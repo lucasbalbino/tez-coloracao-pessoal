@@ -1382,6 +1382,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-ga": {
+    brand: "MAC",
+    name: "Lipglass Air",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho alto, com versões transparentes, cremosas e peroladas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3386,6 +3394,23 @@ export const PRODUCTS: Product[] = [
     ["nw9m24", "Crème D'Nude", "#e28f70", "nude pêssego"],
     ["nw9m37", "Brave", "#a34654", "malva escuro"],
     ["nw9m44", "Amorous", "#8f3848", "vinho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-ga", "estimada", [
+    ["s2ad03", "Snobbish", "#fa9193", "rosa nude"],
+    ["s2ad08", "Aesthetic", "#783c33", "marrom avermelhado"],
+    ["s2ad04", "Casual", "#a0483e", "marrom avermelhado"],
+    ["s2ad02", "Behaved", "#fdaa94", "nude pêssego"],
+    ["s2ad26", "Accolade", "#d7a58a", "nude"],
+    ["s2ad05", "Talented", "#e12221", "vermelho"],
+    ["s2ad07", "Quality", "#6d3729", "marrom avermelhado"],
+    ["s2ad10", "Spritz", "#fc373e", "vermelho"],
+    ["s2ad06", "Instinct", "#a65a2f", "caramelo"],
+    ["s2ad25", "Sublime", "#bb4b95", "pink magenta"],
   ]),
 ];
 

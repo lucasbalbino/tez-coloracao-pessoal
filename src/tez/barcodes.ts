@@ -1272,6 +1272,19 @@ export const EANS: Record<string, Ean[]> = {
   "mac-gp-sx5w08": [{ code: "0773602713257", source: "marca" }], // Beyond
   "mac-gp-sx5w04": [{ code: "0773602713219", source: "marca" }], // Candid
   "mac-gp-sx5w07": [{ code: "0773602713240", source: "marca" }], // Trick
+  "mac-ga-s2ad03": [{ code: "0773602729623", source: "marca" }], // Snobbish
+  "mac-ga-s2ad24": [{ code: "0773602755868", source: "marca" }], // Frozen
+  "mac-ga-s2ad08": [{ code: "0773602729678", source: "marca" }], // Aesthetic
+  "mac-ga-s2ad04": [{ code: "0773602729630", source: "marca" }], // Casual
+  "mac-ga-s2ad02": [{ code: "0773602729616", source: "marca" }], // Behaved
+  "mac-ga-s2ad26": [{ code: "0773602755882", source: "marca" }], // Accolade
+  "mac-ga-s2ad05": [{ code: "0773602729647", source: "marca" }], // Talented
+  "mac-ga-s2ad07": [{ code: "0773602729661", source: "marca" }], // Quality
+  "mac-ga-s2ad01": [{ code: "0773602729555", source: "marca" }], // Zephyr
+  "mac-ga-s2ad10": [{ code: "0773602729692", source: "marca" }], // Spritz
+  "mac-ga-s2ad06": [{ code: "0773602729654", source: "marca" }], // Instinct
+  "mac-ga-s2ad09": [{ code: "0773602729685", source: "marca" }], // Frosting
+  "mac-ga-s2ad25": [{ code: "0773602755875", source: "marca" }], // Sublime
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -287,6 +287,11 @@ export const UNRATED: Unrated[] = [
     ["sx5w04", "Candid"],
     ["sx5w07", "Trick"],
   ]),
+  ...tones("mac-ga", "transparente", [
+    ["s2ad24", "Frozen"],
+    ["s2ad01", "Zephyr"],
+    ["s2ad09", "Frosting"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
