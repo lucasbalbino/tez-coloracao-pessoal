@@ -1,8 +1,8 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline e da MAC: para avaliação, com acesso restrito. Divulgar o site com elas depende da
-// autorização de cada marca (ver "Antes de divulgar" no README).
+// Maybelline, da Boca Rosa e da MAC: para avaliação, com acesso restrito. Divulgar o site com
+// elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -17,6 +17,9 @@ const nat = (code: number) => (px: number) => `https://production.na01.natura.co
 const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
 /** Os tons que saíram do site do Brasil usam a foto de outro país. O tamanho é um só. */
 const mny = (site: string, file: string) => () => `https://www.maybelline.${site}/-/media/project/loreal/brand-sites/mny/${file}`;
+const br = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/${file}&width=${px}`;
+/** O trio Hidra Choco só tem foto junto: cada tom é um recorte dela, de largura fixa. */
+const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/hidra_choco_01_8e76aea7-fec7-46d5-b4a8-2bf95b05c41c.png?v=1774526960&width=500&height=1500&crop=${side}`;
 /** `n` é a foto da ficha: quase sempre a primeira. */
 const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/mac_sku_${code}_1x1_${n}.png?width=${px}`;
 
@@ -1189,6 +1192,44 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mny-lg-009": mny("co.uk", "emea/uk/products/lip-makeup/lip-gloss/lifter-gloss-lip-gloss-makeup-with-hyaluronic-acid/topaz/maybelline-lip-color-sensational-lifter-gloss-009-topaz-041554583939-o.jpg"),
   "mny-mc-70": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/amazonian/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-amazonian-01.jpg"),
   "mny-mc-120": mny("com.br", "americas/br/produtos/2024/labios/batom/super-stay-matte-ink-music-colection/artist/batom-liquido-super-stay-maybelline-ny-matte-ink-music-collection-artist-01.jpg"),
+  "br-hl-3016br00001": br("natural_translucido.png?v=1742241176"),
+  "br-hl-3016br00002": br("bege_translucido.png?v=1742241146"),
+  "br-hl-3016br00003": br("rosa_translucido.png?v=1742241186"),
+  "br-hl-3016br00004": br("vermelho_translucido.png?v=1742241196"),
+  "br-hl-3016br00005": br("marrom_translucido.png?v=1742241159"),
+  "br-hl-3016br00006": br("hidra_aplicador_CORAL.png?v=1755630267"),
+  "br-hl-3016br00007": br("hidra_aplicador_PURPURA.png?v=1755630267"),
+  "br-hl-3016br00008": br("hidra_aplicador_PETALA_db288083-8eba-48cd-85ce-98a00de9ba43.png?v=1755630267"),
+  "br-hl-3016br00009": br("hidra_aplicador_CASTANHO.png?v=1755630267"),
+  "br-hl-3016br00010": br("hidra_aplicador_ROSE_68a324c4-f745-45a1-ac5c-e3290fe48fcc.png?v=1755630267"),
+  "br-cl-3018br00001": br("aberto_ROSE_dc3bf372-c8a1-48ee-9a33-81a89c7f53b1.png?v=1761229115"),
+  "br-cl-3018br00002": br("CONTORNO_cartucho_produto_ROSA_bdcbfbe3-289c-4104-97d3-909273e0d81d.png?v=1756491981"),
+  "br-cl-3018br00003": br("Vermelho_Intenso.png?v=1756409264"),
+  "br-cl-3018br00004": br("aberto_MARROM.png?v=1755607985"),
+  "br-cl-3018br00005": br("aberto_CHOCOLATE.png?v=1755607985"),
+  "br-cl-3018br00006": br("aberto_CASTANHO.png?v=1755607985"),
+  "br-cl-3018br00007": br("Cereja_Intenso.png?v=1756409304"),
+  "br-cl-3018br00008": br("aberto_AMENDOA.png?v=1755607985"),
+  "br-cl-3018br00009": br("Petala_Intenso.png?v=1756494099"),
+  "br-cl-3018br00010": br("aberto_PURPURA.png?v=1755607985"),
+  "br-lt-01303499": br("7908847803606_cartucho.png?v=1780083134"),
+  "br-lt-013034100": br("7908847803613_cartucho.png?v=1780325366"),
+  "br-lt-013034101": br("7908847803620_cartucho.png?v=1780325819"),
+  "br-sc-1002br00010": br("Stick_cor_JAMPA_stick.png?v=1750168983"),
+  "br-sc-1002br00011": br("Stick_cor_JERI_stick_1.png?v=1750168983"),
+  "br-sc-1002br00012": br("Stick_cor_BEAGA_stick.png?v=1750168983"),
+  "br-sc-1002br00013": br("7908847801909_aberto_42304553-6e42-4a87-ab34-731f3359dc7f.jpg?v=1784141106"),
+  "br-sc-1002br00014": br("7908847801916_aberto.jpg?v=1784141106"),
+  "br-sc-1002br00015": br("7908847801923_aberto.jpg?v=1784141106"),
+  "br-sc-1002br00016": br("Stick_cor_MANAUX_stick.png?v=1750168983"),
+  "br-sc-1002br00017": br("7908847801947_aberto.jpg?v=1784141106"),
+  "br-sc-1002br00018": br("Stick_cor_GYN_stick.png?v=1750168983"),
+  "br-sc-1002br00019": br("Stick_cor_SALVAMOR_stick.png?v=1750168983"),
+  "br-sc-1002br00020": br("7908847802302_aberto.jpg?v=1784141106"),
+  "br-ls-01303171": br("lip_star_produto.png?v=1769535713"),
+  "br-hc-caramelo": choco("right"),
+  "br-hc-ao-leite": choco("center"),
+  "br-hc-quente": choco("left"),
   "mac-lg-s3ht09": mac("S3HT09"),
   "mac-lg-s3ht32": mac("S3HT32"),
   "mac-lg-s3ht15": mac("S3HT15"),
