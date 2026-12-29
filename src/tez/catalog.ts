@@ -989,6 +989,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e longa duração, no frasco de 5,5 ml.",
     bareNames: true,
   },
+  "nat-fq": {
+    brand: "Natura",
+    name: "Faces Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, no frasco de 4,5 ml.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2325,6 +2332,18 @@ export const PRODUCTS: Product[] = [
     ["111425", "Red Love", "#cb0003", "vermelho"],
     ["111426", "Marsala Night", "#940001", "vermelho escuro"],
     ["111428", "Roxo Digital", "#9c007f", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Marsala Night tem relevo e sombra, e a cor predominante cobre só um terço
+  // dela.
+  ...shades("nat-fq", "estimada", [
+    ["236340", "Bege Beauty", "#90555b", "malva escuro"],
+    ["236326", "Chocolate Mousse", "#5e3c3b", "marrom"],
+    ["236327", "Brown Night", "#4f2d2b", "marrom escuro"],
+    ["236334", "Cereja Likes", "#a72851", "ameixa"],
+    ["236333", "Red Love", "#931614", "vermelho escuro"],
+    ["236339", "Marsala Night", "#5d0f0d", "vermelho escuro"],
   ]),
 ];
 
