@@ -1239,6 +1239,12 @@ export const LINES = {
     category: "BATOM LÍQUIDO · VINÍLICO",
     desc: "Batom líquido de alta pigmentação e acabamento vinílico, com brilho espelhado.",
   },
+  "mny-vs": {
+    brand: "Maybelline",
+    name: "Super Stay Vinyl Sauce",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido de acabamento vinílico, em seis tons inspirados em molhos.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2848,6 +2854,18 @@ export const PRODUCTS: Product[] = [
     ["125", "Keen", "#bc463c", "vermelho queimado"],
     ["130", "Extra", "#993c2d", "vermelho queimado"],
     ["135", "Fearless", "#4c282c", "vinho escuro"],
+  ]),
+  // Cores lidas em maybelline.com.br em 28/12/2026: foto oficial com a textura dos seis tons lado a
+  // lado.
+  // CONFERIR: o brilho pode alterar a leitura. A cor declarada de Salsa (#ba1f25) é mais clara que a
+  // textura.
+  ...shades("mny-vs", "estimada", [
+    ["185", "Caramel", "#b44f32", "caramelo"],
+    ["190", "Sweet n Sour", "#8c281f", "vermelho queimado"],
+    ["195", "Barbecue", "#91001f", "vermelho escuro"],
+    ["200", "Salsa", "#a40008", "vermelho"],
+    ["205", "Sriracha", "#b4220e", "vermelho alaranjado"],
+    ["210", "Pomodoro", "#df0036", "vermelho rosado"],
   ]),
 ];
 

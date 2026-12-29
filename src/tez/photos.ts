@@ -1172,4 +1172,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mny-vi-125": mny("es", "emea/iberic/products/lip-makeup/lip-color/super-stay-vinyl-ink-longwear-liquid-lipstick/nuevos-tonos/maybelline-superstay-vinyl-ink-longlasting-liquid-lipstick-keen-2.jpg"),
   "mny-vi-130": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-vinyl-nudes-impactantes/extra/imagem-superstay-vinyl-ink-nudes-01.jpg"),
   "mny-vi-135": mny("com.br", "americas/br/produtos/2024/labios/batom/superstay-vinyl-nudes-impactantes/fearless/imagem-superstay-vinyl-ink-nudes-01.jpg"),
+  "mny-vs-185": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/caramel/ssvi-sauce-caramel-1.jpg"),
+  "mny-vs-190": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/sweet-n-sour/ssvi-sauce-sweet-n-sour-1.jpg"),
+  "mny-vs-195": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/bbq/ssvi-sauce-bbq-1.jpg"),
+  "mny-vs-200": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/salsa/ssvi-sauce-salsa-1.jpg"),
+  "mny-vs-205": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/sriracha/ssvi-sauce-sriracha-1.jpg"),
+  "mny-vs-210": mny("com.br", "americas/br/produtos/2025/labios/batom/super-stay-vinyl-ink-sauce/pomodoro/ssvi-sauce-pomodoro-1.jpg"),
 };
