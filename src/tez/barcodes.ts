@@ -678,6 +678,14 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-vs-q85586": [{ code: "7891033855865", source: "marca" }], // Castanha
   "qdb-vt-q53285": [{ code: "7891033532858", source: "deduzido" }], // Goiabalê
   "qdb-vt-q53280": [{ code: "7891033532803", source: "deduzido" }], // Rosadolê
+  "qdb-vl-q56727": [{ code: "7891033567270", source: "deduzido" }], // Damascoli
+  "qdb-vl-q56729": [{ code: "7891033567294", source: "deduzido" }], // Camurçali
+  "qdb-vl-q56726": [{ code: "7891033567263", source: "deduzido" }], // Tamarali
+  "qdb-vl-q56722": [{ code: "7891033567225", source: "deduzido" }], // Roseli
+  "qdb-vl-q56725": [{ code: "7891033567256", source: "deduzido" }], // Amorali
+  "qdb-vl-q56723": [{ code: "7891033567232", source: "deduzido" }], // Ameixali
+  "qdb-vl-q56728": [{ code: "7891033567287", source: "deduzido" }], // Pinkli
+  "qdb-vl-q56724": [{ code: "7891033567249", source: "deduzido" }], // Morangoli
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

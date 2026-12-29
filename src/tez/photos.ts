@@ -687,4 +687,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-vs-q85586": qdb("Q85586/9f451b11-0a77-4d92-8a56-3a9878b2248d-qdb-85586-batom-stick-volumao-castanho-06.jpg"),
   "qdb-vt-q53285": qdb("Q53285/f3b7ebb2-bd6e-4fc5-b7da-5b7dd26a93bf-q77800-batom-volumao-goiabale-q77800-branco.jpg"),
   "qdb-vt-q53280": qdb("Q53280/7756bee9-30d0-4de6-9459-97b52a72810e-q53280-batom-volumao-rosadole-q77808-color.jpg"),
+  "qdb-vl-q56727": qdb("Q56727/41ddb813-899e-4c00-bc8a-f424816fedbb-qdb-56727-batom-liquido-mate-volumao-damascoli-frontal-03.jpg"),
+  "qdb-vl-q56729": qdb("Q56729/fce696a0-d5bd-4493-9e7c-7690b3fda80c-qdb-56729-batom-liquido-mate-volumao-camurcali-frontal-03.jpg"),
+  "qdb-vl-q56726": qdb("Q56726/85f9caa9-8132-4e32-8431-aa0cd2ee273f-qdb-56726-batom-liquido-mate-volumao-tamarali-frontal-03.jpg"),
+  "qdb-vl-q56722": qdb("Q56722/c5b32551-a960-428e-8145-f0489d5632b8-fd381dc2-496f-41ba-a772-b56a5e173ba4-quem-disse-berenice-batom-rosa-roseli-volumao-3-4g.jpg"),
+  "qdb-vl-q56725": qdb("Q56725/0cdebc5b-9472-4aff-9499-1fc78efb4a9d-qdb-56725-batom-liquido-mate-volumao-rosa-amorali-frontal-03.jpg"),
+  "qdb-vl-q56723": qdb("Q56723/2c9b5125-f467-498f-86e2-42bf42f9f3b6-qdb-56723-batom-liquido-mate-volumao-roxo-ameixali-frontal-03.jpg"),
+  "qdb-vl-q56728": qdb("Q56728/1e3bccba-a6c6-41ea-aaee-b8934e20db5b-qdb-56728-batom-liquido-mate-volumao-pinkli-frontal-03.jpg"),
+  "qdb-vl-q56724": qdb("Q56724/74a6982d-ba73-4beb-a115-dc99305cf597-qdb-56724-batom-liquido-mate-volumao-vermelho-morangoli-frontal-03.jpg"),
 };
