@@ -554,6 +554,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte e cor intensa.",
     bareNames: true,
   },
+  "qdb-hi": {
+    brand: "Quem Disse, Berenice?",
+    name: "Hidratante 3,8 g",
+    category: "BATOM · HIDRATANTE",
+    desc: "Batom em bastão de textura cremosa e hidratante.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1381,6 +1388,31 @@ export const PRODUCTS: Product[] = [
     ["q88587", "Amorando", "#6e3441", "vinho"],
     ["q75308", "Bordonito", "#572732", "vinho escuro"],
     ["q81550", "Vinhobom", "#4e2336", "ameixa escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da bala.
+  ...shades("qdb-hi", "estimada", [
+    ["q88614", "Nudíssimo", "#b7777d", "nude rosado"],
+    ["q75285", "Nudelina", "#ac6c58", "nude terracota"],
+    ["q88618", "Nudete", "#a26861", "nude terracota"],
+    ["q75270", "Caramelindo", "#9d664a", "nude terracota"],
+    ["q88602", "Cobrete", "#734a44", "marrom rosado"],
+    ["q88620", "Douralexo", "#87574e", "marrom rosado"],
+    ["q88617", "Marronzíssimo", "#713b43", "marrom avermelhado"],
+    ["q88598", "Marronito", "#59332e", "marrom"],
+    ["q88599", "Rosalila", "#914148", "rosa queimado"],
+    ["q75298", "Malvelita", "#8a4b56", "malva escuro"],
+    ["q88600", "Malvalexo", "#92616a", "malva escuro"],
+    ["q88610", "Rosax", "#883e53", "malva escuro"],
+    ["q75277", "Roselê", "#b7497f", "pink magenta"],
+    ["q56977", "Magentex", "#b32b6f", "pink magenta"],
+    ["q75325", "Armarosa", "#c31740", "vermelho rosado"],
+    ["q56979", "Coralzito", "#d82626", "vermelho alaranjado"],
+    ["q56978", "Framboesita", "#ce1221", "vermelho"],
+    ["q75288", "Vermelecho", "#7b162e", "vermelho escuro"],
+    ["q75286", "Vermelhado", "#671620", "vinho escuro"],
+    ["q75281", "Vinhis", "#6d1830", "vinho"],
+    ["q75269", "Vindito", "#65113b", "ameixa escuro"],
+    ["q88619", "Vinhete", "#6c2c46", "ameixa escuro"],
   ]),
 ];
 

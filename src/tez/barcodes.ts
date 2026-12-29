@@ -643,6 +643,28 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-ap-q75308": [{ code: "7891033753086", source: "deduzido" }], // Bordonito
   "qdb-ap-q81550": [{ code: "7891033815500", source: "deduzido" }], // Vinhobom
   "qdb-ap-q81554": [{ code: "7891033815548", source: "deduzido" }], // Pretô
+  "qdb-hi-q88614": [{ code: "7891033886142", source: "deduzido" }], // Nudíssimo
+  "qdb-hi-q75285": [{ code: "7891033752850", source: "marca" }], // Nudelina
+  "qdb-hi-q88618": [{ code: "7891033886180", source: "deduzido" }], // Nudete
+  "qdb-hi-q75270": [{ code: "7891033752706", source: "marca" }], // Caramelindo
+  "qdb-hi-q88602": [{ code: "7891033886029", source: "deduzido" }], // Cobrete
+  "qdb-hi-q88620": [{ code: "7891033886203", source: "marca" }], // Douralexo
+  "qdb-hi-q88617": [{ code: "7891033886173", source: "deduzido" }], // Marronzíssimo
+  "qdb-hi-q88598": [{ code: "7891033885985", source: "marca" }], // Marronito
+  "qdb-hi-q88599": [{ code: "7891033885992", source: "deduzido" }], // Rosalila
+  "qdb-hi-q75298": [{ code: "7891033752980", source: "marca" }], // Malvelita
+  "qdb-hi-q88600": [{ code: "7891033886005", source: "marca" }], // Malvalexo
+  "qdb-hi-q88610": [{ code: "7891033886104", source: "marca" }], // Rosax
+  "qdb-hi-q75277": [{ code: "7891033752775", source: "marca" }], // Roselê
+  "qdb-hi-q56977": [{ code: "7891033569779", source: "marca" }], // Magentex
+  "qdb-hi-q75325": [{ code: "7891033753253", source: "marca" }], // Armarosa
+  "qdb-hi-q56979": [{ code: "7891033569793", source: "marca" }], // Coralzito
+  "qdb-hi-q56978": [{ code: "7891033569786", source: "marca" }], // Framboesita
+  "qdb-hi-q75288": [{ code: "7891033752881", source: "marca" }], // Vermelecho
+  "qdb-hi-q75286": [{ code: "7891033752867", source: "marca" }], // Vermelhado
+  "qdb-hi-q75281": [{ code: "7891033752812", source: "marca" }], // Vinhis
+  "qdb-hi-q75269": [{ code: "7891033752690", source: "marca" }], // Vindito
+  "qdb-hi-q88619": [{ code: "7891033886197", source: "deduzido" }], // Vinhete
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
