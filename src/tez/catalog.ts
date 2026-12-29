@@ -867,6 +867,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-plu": {
+    brand: "Bruna Tavares",
+    name: "BT Plump",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito volumoso, quase sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
