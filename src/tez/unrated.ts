@@ -180,6 +180,14 @@ export const UNRATED: Unrated[] = [
   ...tones("nat-fgc", "amostra", [["210503", "Malva Vibe"]]),
   ...tones("nat-fln", "transparente", [["178158", "Neon Secret"]]),
   ...tones("nat-fb", "transparente", [["209240", "Praline Incolor"]]),
+  // O bastão do Ameixa é lilás e a textura, roxo-escura. Os outros não mostram a cor em fundo
+  // neutro.
+  ...tones("nat-tb", "amostra", [
+    ["174918", "Ameixa"],
+    ["180470", "Acerola e Hibisco"],
+    ["180471", "Manga Rosa e Água de Coco"],
+    ["237773", "Morango e Baunilha Dourada"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

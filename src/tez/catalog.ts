@@ -1064,6 +1064,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-tb": {
+    brand: "Natura",
+    name: "Tododia Balm Labial",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial de cobertura leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2484,6 +2492,11 @@ export const PRODUCTS: Product[] = [
     ["209238", "Cookie Nude", "#c24f76", "rosa pink"],
     ["209249", "Cherry Licor", "#8a0a23", "vermelho escuro"],
     ["209254", "Caramel Macchiato", "#935330", "caramelo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: textura do produto, na foto oficial; não há amostra.
+  // CONFERIR: é a parte mais densa da textura. Nos lábios, a cor deve ficar mais clara.
+  ...shades("nat-tb", "estimada", [
+    ["174922", "Cereja", "#5e0a19", "vinho escuro"],
   ]),
 ];
 
