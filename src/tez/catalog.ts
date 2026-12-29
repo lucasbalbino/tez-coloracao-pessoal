@@ -533,6 +533,264 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e textura fina.",
     bareNames: true,
   },
+  "qdb-cr": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cremoso 3,8 g",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de textura cremosa.",
+    bareNames: true,
+  },
+  "qdb-em": {
+    brand: "Quem Disse, Berenice?",
+    name: "Efeito Mate",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+    bareNames: true,
+  },
+  "qdb-ap": {
+    brand: "Quem Disse, Berenice?",
+    name: "Alta Pigmentação",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e cor intensa.",
+    bareNames: true,
+  },
+  "qdb-hi": {
+    brand: "Quem Disse, Berenice?",
+    name: "Hidratante 3,8 g",
+    category: "BATOM · HIDRATANTE",
+    desc: "Batom em bastão de textura cremosa e hidratante.",
+    bareNames: true,
+  },
+  "qdb-vs": {
+    brand: "Quem Disse, Berenice?",
+    name: "Volumão Semimatte",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão de acabamento semimatte.",
+    bareNames: true,
+  },
+  "qdb-vt": {
+    brand: "Quem Disse, Berenice?",
+    name: "Volumão Lipstick",
+    category: "BATOM",
+    desc: "Batom em bastão na embalagem marrom da linha Volumão.",
+    bareNames: true,
+  },
+  "qdb-vl": {
+    brand: "Quem Disse, Berenice?",
+    name: "Volumão Líquido 4 ml",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "qdb-vq": {
+    brand: "Quem Disse, Berenice?",
+    name: "Volumão Líquido 5,5 ml",
+    category: "BATOM LÍQUIDO",
+    desc: "Batom líquido na embalagem de 5,5 ml da linha Volumão.",
+    bareNames: true,
+  },
+  "qdb-gs": {
+    brand: "Quem Disse, Berenice?",
+    name: "Gloss dos Sonhos",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss labial com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-bs": {
+    brand: "Quem Disse, Berenice?",
+    name: "Batom dos Sonhos",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de textura cremosa.",
+    bareNames: true,
+  },
+  "qdb-pp": {
+    brand: "Quem Disse, Berenice?",
+    name: "Pop 3,6 g",
+    category: "BATOM · CREMOSO E SEMIMATTE",
+    desc: "Batom em bastão, com tons cremosos e tons semimatte.",
+    bareNames: true,
+  },
+  "qdb-bf": {
+    brand: "Quem Disse, Berenice?",
+    name: "Berêstick Friends",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
+  "qdb-bm": {
+    brand: "Quem Disse, Berenice?",
+    name: "Berêstick 2 Moods",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso de duas cores para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
+  "qdb-gm": {
+    brand: "Quem Disse, Berenice?",
+    name: "Gloss 2 Moods",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss labial com brilho cintilante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-mb": {
+    brand: "Quem Disse, Berenice?",
+    name: "Mochi Blur",
+    category: "MULTIFUNCIONAL · EFEITO BLUR",
+    desc: "Batom e blush multifuncional em potinho.",
+    bareNames: true,
+  },
+  "qdb-ct": {
+    brand: "Quem Disse, Berenice?",
+    name: "Creamy Tint",
+    category: "LIP TINT · CREMOSO",
+    desc: "Lip tint de textura cremosa.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-st": {
+    brand: "Quem Disse, Berenice?",
+    name: "Super Tint",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "qdb-sm": {
+    brand: "Quem Disse, Berenice?",
+    name: "Supermate",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "qdb-lc": {
+    brand: "Quem Disse, Berenice?",
+    name: "Lápis de Contorno Labial",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis de contorno labial de acabamento matte.",
+    bareNames: true,
+  },
+  "qdb-sl": {
+    brand: "Quem Disse, Berenice?",
+    name: "Soft Liner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis de contorno labial de textura macia, da coleção com Nah Cardoso.",
+    bareNames: true,
+  },
+  "qdb-pl": {
+    brand: "Quem Disse, Berenice?",
+    name: "Peptide Lips",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss com textura de bálsamo, da coleção com Nah Cardoso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-tc": {
+    brand: "Quem Disse, Berenice?",
+    name: "Toda Colorida",
+    category: "LÁPIS MULTIFUNCIONAL",
+    desc: "Lápis para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
+  "qdb-fc": {
+    brand: "Quem Disse, Berenice?",
+    name: "Lápis Jumbo 3 em 1",
+    category: "LÁPIS MULTIFUNCIONAL",
+    desc: "Lápis para lábios, olhos e rosto, da coleção com a Faber-Castell.",
+    bareNames: true,
+  },
+  "qdb-eg": {
+    brand: "Quem Disse, Berenice?",
+    name: "Egeo Ubessesion",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Cor cremosa para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
+  "qdb-bb": {
+    brand: "Quem Disse, Berenice?",
+    name: "Bake & Balm",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss em potinho no formato de donut.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-cg": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cuide-se Bem Gloss",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss labial com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-gl": {
+    brand: "Quem Disse, Berenice?",
+    name: "Gloss Labial",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss labial de brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-cb": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cuide-se Bem Hidratante Labial",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Hidratante labial, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-cf": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cuide-se Bem Feira",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo para lábios e bochechas que reage ao pH.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-co": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cuide-se Bem Lip Oil",
+    category: "ÓLEO LABIAL · BRILHO",
+    desc: "Óleo labial de efeito espelhado e translúcido.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-hp": {
+    brand: "Quem Disse, Berenice?",
+    name: "Harry Potter",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Bálsamo labial em bastão, de textura cremosa e leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-ms": {
+    brand: "Quem Disse, Berenice?",
+    name: "As Meninas Superpoderosas",
+    category: "LÁBIOS · COR SUAVE",
+    desc: "Óleos e bálsamos labiais da coleção As Meninas Superpoderosas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-pd": {
+    brand: "Quem Disse, Berenice?",
+    name: "PodDelas",
+    category: "LÁBIOS · COR E BRILHO",
+    desc: "Batom líquido com gloss e tint em gel da coleção PodDelas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "qdb-gt": {
+    brand: "Quem Disse, Berenice?",
+    name: "Glitter Líquido Multiuso",
+    category: "GLITTER · EFEITO",
+    desc: "Glitter líquido para lábios, olhos e rosto.",
+    bareNames: true,
+  },
+  "qdb-bd": {
+    brand: "Quem Disse, Berenice?",
+    name: "Bastão Duo Multifuncional",
+    category: "MULTIFUNCIONAL · EFEITO",
+    desc: "Bastão de duas cores para boca, rosto, olhos e corpo.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1311,6 +1569,271 @@ export const PRODUCTS: Product[] = [
     ["q56853", "Amorli", "#a23b58", "vinho"],
     ["q56866", "Marsalili", "#9f4858", "vinho"],
     ["q56942", "Cerejali", "#791522", "vermelho escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // CONFERIR 340 e 350: a loja pode ter trocado as fotos.
+  ...shades("qdb-cr", "estimada", [
+    ["q58181", "Nude Marrom 120", "#7f4b4a", "marrom rosado"],
+    ["q58186", "Rosa 223", "#8c3b47", "rosa queimado"],
+    ["q58180", "Rosa 227", "#753235", "marrom avermelhado"],
+    ["q58187", "Rosa 250", "#8b5059", "malva escuro"],
+    ["q56870", "Rosa 260", "#6b2231", "vinho"],
+    ["q58182", "Rosa 270", "#7e203b", "ameixa"],
+    ["q56868", "Rosa 280", "#9b2e35", "vermelho queimado"],
+    ["q58179", "Vermelho 310", "#852324", "vermelho queimado"],
+    ["q58185", "Vermelho 340", "#732427", "vermelho escuro"],
+    ["q56867", "Vermelho 350", "#811e25", "vermelho escuro"],
+    ["q56869", "Vinho 420", "#5f2029", "vinho escuro"],
+    ["q58188", "Malva 540", "#4f1d2e", "roxo amora"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-em", "estimada", [
+    ["q58190", "Nude Marrom 130", "#965746", "nude terracota"],
+    ["q58192", "Rosa 235", "#ad5a6c", "malva rosado"],
+    ["q58189", "Vermelho 330", "#a11919", "vermelho"],
+    ["q58193", "Vermelho 360", "#831820", "vermelho escuro"],
+    ["q58191", "Vinho 430", "#531e26", "vinho escuro"],
+    ["q58194", "Malva 520", "#6f2a46", "ameixa escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da bala.
+  // CONFERIR Bordonito e Rosetom: a amostra da loja não bate com a bala; valeu a bala.
+  ...shades("qdb-ap", "estimada", [
+    ["q75302", "Nudita", "#bc817b", "nude rosado"],
+    ["q88589", "Nudetom", "#984c5f", "malva rosado"],
+    ["q75319", "Rosetom", "#b57378", "malva rosado"],
+    ["q75314", "Marrô", "#7d4443", "marrom rosado"],
+    ["q88588", "Marrom", "#703e2f", "marrom"],
+    ["q88597", "Castanhito", "#67393b", "marrom avermelhado"],
+    ["q56973", "Quentito", "#d55636", "coral alaranjado"],
+    ["q81556", "Vermelaranja", "#e44a4a", "coral"],
+    ["q56974", "Rosadíssimo", "#e24a79", "pink"],
+    ["q88590", "Malvenito", "#ae4354", "vermelho rosado"],
+    ["q88586", "Rosácia", "#8a4e68", "malva escuro"],
+    ["q75309", "Vinhosa", "#963a6d", "roxo"],
+    ["q81557", "Vermemor", "#9c2231", "vermelho cereja"],
+    ["q88591", "Vermelhou", "#7f252f", "vermelho escuro"],
+    ["q75312", "Vermelhíssimo", "#7a242c", "vermelho escuro"],
+    ["q75303", "Vermereja", "#802f3e", "vinho"],
+    ["q75313", "Vermelito", "#722b3f", "vinho"],
+    ["q88587", "Amorando", "#6e3441", "vinho"],
+    ["q75308", "Bordonito", "#572732", "vinho escuro"],
+    ["q81550", "Vinhobom", "#4e2336", "ameixa escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da bala.
+  ...shades("qdb-hi", "estimada", [
+    ["q88614", "Nudíssimo", "#b7777d", "nude rosado"],
+    ["q75285", "Nudelina", "#ac6c58", "nude terracota"],
+    ["q88618", "Nudete", "#a26861", "nude terracota"],
+    ["q75270", "Caramelindo", "#9d664a", "nude terracota"],
+    ["q88602", "Cobrete", "#734a44", "marrom rosado"],
+    ["q88620", "Douralexo", "#87574e", "marrom rosado"],
+    ["q88617", "Marronzíssimo", "#713b43", "marrom avermelhado"],
+    ["q88598", "Marronito", "#59332e", "marrom"],
+    ["q88599", "Rosalila", "#914148", "rosa queimado"],
+    ["q75298", "Malvelita", "#8a4b56", "malva escuro"],
+    ["q88600", "Malvalexo", "#92616a", "malva escuro"],
+    ["q88610", "Rosax", "#883e53", "malva escuro"],
+    ["q75277", "Roselê", "#b7497f", "pink magenta"],
+    ["q56977", "Magentex", "#b32b6f", "pink magenta"],
+    ["q75325", "Armarosa", "#c31740", "vermelho rosado"],
+    ["q56979", "Coralzito", "#d82626", "vermelho alaranjado"],
+    ["q56978", "Framboesita", "#ce1221", "vermelho"],
+    ["q75288", "Vermelecho", "#7b162e", "vermelho escuro"],
+    ["q75286", "Vermelhado", "#671620", "vinho escuro"],
+    ["q75281", "Vinhis", "#6d1830", "vinho"],
+    ["q75269", "Vindito", "#65113b", "ameixa escuro"],
+    ["q88619", "Vinhete", "#6c2c46", "ameixa escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // Chocolê e Castanha vêm da foto da bala: a textura do Chocolê, na loja, é a de outro tom.
+  ...shades("qdb-vs", "estimada", [
+    ["q57828", "Amendolê", "#b4554b", "nude terracota"],
+    ["q57810", "Laranjalê", "#b94e4c", "coral alaranjado"],
+    ["q57821", "Rosadolê", "#b36966", "nude rosado"],
+    ["q57826", "Roselelê", "#aa656a", "malva rosado"],
+    ["q57820", "Roseirê", "#a2606c", "malva rosado"],
+    ["q57825", "Goiabalê", "#8e4046", "vinho"],
+    ["q57822", "Marsalê", "#7f404b", "vinho"],
+    ["q57811", "Vinholê", "#75343c", "vinho"],
+    ["q56721", "Chocolê", "#6f3f3b", "marrom avermelhado"],
+    ["q56720", "Rubile", "#b02a31", "vermelho"],
+    ["q85586", "Castanha", "#955561", "malva escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-vt", "estimada", [
+    ["q53285", "Goiabalê", "#b75c67", "rosa queimado"],
+    ["q53280", "Rosadolê", "#dd8591", "rosa nude"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-vl", "estimada", [
+    ["q56727", "Damascoli", "#c95c45", "coral alaranjado"],
+    ["q56729", "Camurçali", "#b35846", "nude terracota"],
+    ["q56726", "Tamarali", "#ab4f40", "nude terracota"],
+    ["q56722", "Roseli", "#ba5859", "rosa queimado"],
+    ["q56725", "Amorali", "#b65b5a", "rosa queimado"],
+    ["q56723", "Ameixali", "#a55169", "malva escuro"],
+    ["q56728", "Pinkli", "#ce2449", "vermelho rosado"],
+    ["q56724", "Morangoli", "#bc2e22", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto do frasco.
+  ...shades("qdb-vq", "estimada", [
+    ["q55991", "Tamarali", "#934c42", "marrom avermelhado"],
+    ["q85585", "Roseli", "#ac5b60", "rosa queimado"],
+    ["q56020", "Amorali", "#8d324a", "vinho"],
+    ["q56022", "Ameixali", "#8d3666", "roxo"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-gs", "estimada", [
+    ["q56913", "Coraldex", "#eb5c32", "laranja"],
+    ["q56912", "Vermedex", "#e83838", "vermelho alaranjado"],
+    ["q56911", "Cerejex", "#d23045", "vermelho rosado"],
+    ["q56907", "Rosadex", "#d67298", "rosa pink"],
+    ["q56906", "Malvalex", "#b96a70", "malva rosado"],
+    ["q56909", "Castanhex", "#692d11", "marrom"],
+    ["q56910", "Roxolex", "#3f1016", "vinho escuro"],
+    ["q56914", "Purpurex", "#b69ab1", "lilás"],
+    ["q88819", "Marrom Avermelhado", "#bb4625", "laranja queimado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-bs", "estimada", [
+    ["q56960", "Laranjite", "#de5e3a", "laranja queimado"],
+    ["q56956", "Vermelite", "#a62d2f", "vermelho"],
+    ["q56958", "Roxite", "#c22c43", "vermelho rosado"],
+    ["q87605", "Rosite", "#da2e4c", "vermelho rosado"],
+    ["q87476", "Marronzite", "#892f2f", "vermelho queimado"],
+    ["q56961", "Uvite", "#502c30", "vinho escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // Avelã, Malva e Radiante são cremosos; Supremo, Icônico e Glacê, semimatte.
+  ...shades("qdb-pp", "estimada", [
+    ["q86134", "Marrom Nude Avelã", "#89312f", "marrom avermelhado"],
+    ["q86132", "Rosa Malva", "#942c31", "vermelho queimado"],
+    ["q86133", "Rosa Radiante", "#bb404a", "vermelho rosado"],
+    ["q86136", "Rosa Supremo", "#b35a63", "malva rosado"],
+    ["q86137", "Vermelho Icônico", "#be262f", "vermelho"],
+    ["q86135", "Marrom Glacê", "#6c3a2c", "marrom"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-bf", "estimada", [
+    ["q90517", "Avelã Chandler", "#bc8b7c", "nude"],
+    ["q90509", "Pêssego Phoebe", "#ba6d59", "nude pêssego"],
+    ["q90516", "Rosa Ross", "#9c4349", "rosa queimado"],
+    ["q90510", "Vermelho Mônica", "#741614", "vermelho escuro"],
+    ["q90519", "Canela Joey", "#662627", "marrom avermelhado"],
+    ["q90508", "Bordô Rachel", "#401e15", "marrom escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca, uma metade para cada cor.
+  ...shades("qdb-bm", "estimada", [
+    ["q94168", "Rosa Berê", "#b91635", "vermelho rosado", "#dfb092", "nude"],
+    ["q94169", "Vermelho Berê", "#8d1a17", "vermelho escuro", "#d8893e", "dourado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-gm", "estimada", [
+    ["q94167", "Vermelho Berê", "#b7423a", "vermelho queimado"],
+    ["q96480", "Rosa Berê", "#db8a8e", "rosa nude"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-mb", "estimada", [
+    ["q89206", "Rosa Lichia Sakura", "#d85964", "rosa coral"],
+    ["q89203", "Vermelho Goji Berry", "#c0173e", "vermelho rosado"],
+    ["q89205", "Roxo Amora Fuji", "#a33757", "ameixa"],
+    ["q89204", "Marrom Cacau Matcha", "#88433e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-ct", "estimada", [
+    ["q88099", "Bege Nude Neutro", "#b18883", "nude"],
+    ["q88100", "Avelã Rosado", "#af7575", "nude rosado"],
+    ["q88102", "Rosa Malva", "#a53a51", "vermelho rosado"],
+    ["q88103", "Rosa Pêssego Suave", "#af4452", "rosa queimado"],
+    ["q88101", "Vermelho Cereja Profundo", "#7c1710", "vermelho escuro"],
+    ["q88098", "Marrom Intenso", "#311610", "marrom escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto do frasco.
+  ...shades("qdb-st", "estimada", [
+    ["q81728", "Mauvetint", "#751e39", "vinho"],
+    ["q81932", "Vevetint", "#b31d32", "vermelho cereja"],
+    ["q75890", "Marsalatint", "#5a2126", "vinho escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto do frasco.
+  ...shades("qdb-sm", "estimada", [
+    ["q84485", "Vermelho Beijo que Fica", "#8a282a", "vermelho queimado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na faixa da base do lápis.
+  ...shades("qdb-lc", "estimada", [
+    ["q96328", "Marrom Nude", "#a46166", "nude rosado"],
+    ["q94329", "Roseletis", "#a85369", "malva rosado"],
+    ["q94330", "Marronis", "#5f3c3a", "marrom"],
+    ["q94328", "Vermetis", "#b13537", "vermelho queimado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // CONFERIR: as duas cores parecem trocadas na loja.
+  ...shades("qdb-sl", "estimada", [
+    ["q90116", "Marrom Brave", "#9b5650", "marrom rosado"],
+    ["q90115", "Rosa Bold", "#9b614d", "nude terracota"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-pl", "estimada", [
+    ["q90046", "Rosa Cotton Candy", "#d07569", "nude pêssego"],
+    ["q90047", "Rosa Guava Blaze", "#e9254c", "vermelho rosado"],
+    ["q90475", "Roxo Berry Mousse", "#741f37", "vinho"],
+    ["q90048", "Marrom Cocoa Melt", "#643f24", "marrom"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-tc", "estimada", [
+    ["q56872", "Bege Atração", "#ae656a", "nude rosado"],
+    ["q56873", "Marrom Animação", "#6f3333", "marrom avermelhado"],
+    ["q56875", "Rosa Imaginação", "#cf1a49", "vermelho rosado"],
+    ["q56874", "Vermelho Coração", "#b5111d", "vermelho"],
+    ["q56877", "Laranja Verão", "#d32821", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-fc", "estimada", [
+    ["q54750", "Rosa", "#a04078", "roxo"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-eg", "estimada", [
+    ["q95351", "Lilac Lavanda", "#c54f96", "pink magenta"],
+    ["q95352", "Berry Framboesa", "#801c48", "ameixa"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-bb", "estimada", [
+    ["q95126", "Chocolate Rush", "#88351c", "marrom"],
+    ["q95127", "Strawberry Dreams", "#ad5761", "malva rosado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-cg", "estimada", [
+    ["q97822", "Rosa Deleite Chocolatudo", "#cf5e65", "rosa coral"],
+    ["q97823", "Marrom Deleite Chocolatudo", "#54311a", "marrom"],
+    ["q97821", "Melancia", "#dc3a3d", "vermelho rosado"],
+    ["q86114", "Cachos de Uva", "#6a2b4b", "roxo amora"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-gl", "estimada", [
+    ["q58289", "Doce de Leite", "#bc641c", "caramelo"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-cb", "estimada", [
+    ["q59498", "Deleite", "#bd6c6f", "nude rosado"],
+    ["q59500", "Pessegura", "#ec7b57", "pêssego"],
+    ["q59496", "Cereja Livre", "#a22429", "vermelho"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-hp", "estimada", [
+    ["q88739", "Penas Açucaradas", "#ea588a", "rosa pink"],
+    ["q88738", "Lesmas de Geleia", "#e22e4d", "vermelho rosado"],
+    ["q56322", "Bolo de Caldeirão", "#7c1e25", "vinho"],
+    ["q56323", "Sapo de Chocolate", "#52241e", "marrom escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-ms", "estimada", [
+    ["q88723", "Balm Toda Docinho", "#7b1d1d", "vermelho escuro"],
+    ["q88721", "Balm Toda Lindinha", "#d2475b", "vermelho rosado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // O gloss do Vermelho Se Inscreve é transparente: a nota vale só para o batom.
+  ...shades("qdb-pd", "estimada", [
+    ["q52814", "Vermelho Se Inscreve", "#941917", "vermelho escuro"],
+    ["q52811", "Vermelho ao Vivo", "#c62e26", "vermelho"],
   ]),
 ];
 

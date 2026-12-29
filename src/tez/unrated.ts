@@ -121,6 +121,49 @@ export const UNRATED: Unrated[] = [
   // Código Q lido em quemdisseberenice.com.br em 26/12/2026. A página dele mostra as
   // fotos do Lilali, então falta a cor.
   ...tones("qdb-im", "amostra", [["q56946", "Rosadoli"]]),
+  ...tones("qdb-ap", "fantasia", [["q81554", "Pretô"]]),
+  ...tones("qdb-gs", "transparente", [
+    ["q56905", "Douradex"],
+    ["q57595", "Vinildex"],
+  ]),
+  ...tones("qdb-st", "amostra", [
+    ["q75889", "Nudetint"],
+    ["q75888", "Rosadotint"],
+    ["q75891", "Vermetint"],
+    ["q75892", "Coraltint"],
+    ["q81726", "Uvatint"],
+    ["q81727", "Marromtint"],
+  ]),
+  ...tones("qdb-cg", "amostra", [["q86115", "Algodão Doce"]]),
+  ...tones("qdb-gl", "transparente", [["q50990", "Guaraná Antarctica"]]),
+  ...tones("qdb-cb", "amostra", [["q86160", "Amoruda"]]),
+  ...tones("qdb-cb", "transparente", [["q90893", "Leite e Mel"]]),
+  ...tones("qdb-cf", "muda", [
+    ["q85923", "Framboesa"],
+    ["q85924", "Melancia"],
+    ["q85922", "Banana"],
+  ]),
+  ...tones("qdb-co", "transparente", [
+    ["q89368", "Morango"],
+    ["q89369", "Pessegura"],
+    ["q89370", "Tangerina"],
+  ]),
+  ...tones("qdb-ms", "amostra", [
+    ["q86974", "Lip Oil Me Sigam Meninas"],
+    ["q86975", "Lip Oil Podemos Ser Duronas"],
+  ]),
+  ...tones("qdb-ms", "transparente", [
+    ["q86977", "Lip Oil É o Meu Jeito"],
+    ["q59838", "Hidratante Uma Heroína o Tempo Todo"],
+  ]),
+  ...tones("qdb-gt", "fantasia", [
+    ["q76663", "Rosatix"],
+    ["q76661", "Douratix"],
+  ]),
+  ...tones("qdb-bd", "fantasia", [
+    ["q52860", "Laranja e Roxo"],
+    ["q52862", "Preto e Branco"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

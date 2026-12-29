@@ -403,7 +403,7 @@ test("a busca acha os sem nota, sempre depois dos que têm", () => {
   assert.ok(!isRated(green));
   assert.equal(didYouMean("saphire gren")[0], "Sapphire Green");
   assert.deepEqual(searchProducts("325").map((p) => p.id), ["kiko-vp-325"]);
-  assert.deepEqual(didYouMean("pretto"), ["preto"]);
+  assert.deepEqual(didYouMean("pretto"), ["Pretô", "Preto e Branco"]);
   for (const season of [null, ...SEASONS.map((s) => s.key)])
     for (const q of ["kiko", "velvet passion", "instamatte"]) {
       const list = byScore(searchProducts(q), season).map(isRated);

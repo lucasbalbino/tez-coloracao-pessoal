@@ -604,6 +604,199 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-im-q56853": [{ code: "7891033568536", source: "deduzido" }], // Amorli
   "qdb-im-q56866": [{ code: "7891033568666", source: "marca" }], // Marsalili
   "qdb-im-q56942": [{ code: "7891033569427", source: "deduzido" }], // Cerejali
+  "qdb-cr-q58181": [{ code: "7891033581818", source: "marca" }], // Nude Marrom 120
+  "qdb-cr-q58186": [{ code: "7891033581863", source: "marca" }], // Rosa 223
+  "qdb-cr-q58180": [{ code: "7891033581801", source: "marca" }], // Rosa 227
+  "qdb-cr-q58187": [{ code: "7891033581870", source: "marca" }], // Rosa 250
+  "qdb-cr-q56870": [{ code: "7891033568703", source: "marca" }], // Rosa 260
+  "qdb-cr-q58182": [{ code: "7891033581825", source: "marca" }], // Rosa 270
+  "qdb-cr-q56868": [{ code: "7891033568680", source: "marca" }], // Rosa 280
+  "qdb-cr-q58179": [{ code: "7891033581795", source: "marca" }], // Vermelho 310
+  "qdb-cr-q58185": [{ code: "7891033581856", source: "marca" }], // Vermelho 340
+  "qdb-cr-q56867": [{ code: "7891033568673", source: "marca" }], // Vermelho 350
+  "qdb-cr-q56869": [{ code: "7891033568697", source: "marca" }], // Vinho 420
+  "qdb-cr-q58188": [{ code: "7891033581887", source: "marca" }], // Malva 540
+  "qdb-em-q58190": [{ code: "7891033581900", source: "deduzido" }], // Nude Marrom 130
+  "qdb-em-q58192": [{ code: "7891033581924", source: "varejo" }], // Rosa 235
+  "qdb-em-q58189": [{ code: "7891033581894", source: "varejo" }], // Vermelho 330
+  "qdb-em-q58193": [{ code: "7891033581931", source: "varejo" }], // Vermelho 360
+  "qdb-em-q58191": [{ code: "7891033581917", source: "varejo" }], // Vinho 430
+  "qdb-em-q58194": [{ code: "7891033581948", source: "varejo" }], // Malva 520
+  "qdb-ap-q75302": [{ code: "7891033753024", source: "deduzido" }], // Nudita
+  "qdb-ap-q88589": [{ code: "7891033885893", source: "deduzido" }], // Nudetom
+  "qdb-ap-q75319": [{ code: "7891033753192", source: "deduzido" }], // Rosetom
+  "qdb-ap-q75314": [{ code: "7891033753147", source: "deduzido" }], // Marrô
+  "qdb-ap-q88588": [{ code: "7891033885886", source: "marca" }], // Marrom
+  "qdb-ap-q88597": [{ code: "7891033885978", source: "deduzido" }], // Castanhito
+  "qdb-ap-q56973": [{ code: "7891033569731", source: "deduzido" }], // Quentito
+  "qdb-ap-q81556": [{ code: "7891033815562", source: "deduzido" }], // Vermelaranja
+  "qdb-ap-q56974": [{ code: "7891033569748", source: "deduzido" }], // Rosadíssimo
+  "qdb-ap-q88590": [{ code: "7891033885909", source: "marca" }], // Malvenito
+  "qdb-ap-q88586": [{ code: "7891033885862", source: "marca" }], // Rosácia
+  "qdb-ap-q75309": [{ code: "7891033753093", source: "deduzido" }], // Vinhosa
+  "qdb-ap-q81557": [{ code: "7891033815579", source: "deduzido" }], // Vermemor
+  "qdb-ap-q88591": [{ code: "7891033885916", source: "deduzido" }], // Vermelhou
+  "qdb-ap-q75312": [{ code: "7891033753123", source: "deduzido" }], // Vermelhíssimo
+  "qdb-ap-q75303": [{ code: "7891033753031", source: "deduzido" }], // Vermereja
+  "qdb-ap-q75313": [{ code: "7891033753130", source: "deduzido" }], // Vermelito
+  "qdb-ap-q88587": [{ code: "7891033885879", source: "marca" }], // Amorando
+  "qdb-ap-q75308": [{ code: "7891033753086", source: "deduzido" }], // Bordonito
+  "qdb-ap-q81550": [{ code: "7891033815500", source: "deduzido" }], // Vinhobom
+  "qdb-ap-q81554": [{ code: "7891033815548", source: "deduzido" }], // Pretô
+  "qdb-hi-q88614": [{ code: "7891033886142", source: "deduzido" }], // Nudíssimo
+  "qdb-hi-q75285": [{ code: "7891033752850", source: "marca" }], // Nudelina
+  "qdb-hi-q88618": [{ code: "7891033886180", source: "deduzido" }], // Nudete
+  "qdb-hi-q75270": [{ code: "7891033752706", source: "marca" }], // Caramelindo
+  "qdb-hi-q88602": [{ code: "7891033886029", source: "deduzido" }], // Cobrete
+  "qdb-hi-q88620": [{ code: "7891033886203", source: "marca" }], // Douralexo
+  "qdb-hi-q88617": [{ code: "7891033886173", source: "deduzido" }], // Marronzíssimo
+  "qdb-hi-q88598": [{ code: "7891033885985", source: "marca" }], // Marronito
+  "qdb-hi-q88599": [{ code: "7891033885992", source: "deduzido" }], // Rosalila
+  "qdb-hi-q75298": [{ code: "7891033752980", source: "marca" }], // Malvelita
+  "qdb-hi-q88600": [{ code: "7891033886005", source: "marca" }], // Malvalexo
+  "qdb-hi-q88610": [{ code: "7891033886104", source: "marca" }], // Rosax
+  "qdb-hi-q75277": [{ code: "7891033752775", source: "marca" }], // Roselê
+  "qdb-hi-q56977": [{ code: "7891033569779", source: "marca" }], // Magentex
+  "qdb-hi-q75325": [{ code: "7891033753253", source: "marca" }], // Armarosa
+  "qdb-hi-q56979": [{ code: "7891033569793", source: "marca" }], // Coralzito
+  "qdb-hi-q56978": [{ code: "7891033569786", source: "marca" }], // Framboesita
+  "qdb-hi-q75288": [{ code: "7891033752881", source: "marca" }], // Vermelecho
+  "qdb-hi-q75286": [{ code: "7891033752867", source: "marca" }], // Vermelhado
+  "qdb-hi-q75281": [{ code: "7891033752812", source: "marca" }], // Vinhis
+  "qdb-hi-q75269": [{ code: "7891033752690", source: "marca" }], // Vindito
+  "qdb-hi-q88619": [{ code: "7891033886197", source: "deduzido" }], // Vinhete
+  "qdb-vs-q57828": [{ code: "7891033578283", source: "deduzido" }], // Amendolê
+  "qdb-vs-q57810": [{ code: "7891033578108", source: "marca" }], // Laranjalê
+  "qdb-vs-q57821": [{ code: "7891033578214", source: "marca" }], // Rosadolê
+  "qdb-vs-q57826": [{ code: "7891033578269", source: "marca" }], // Roselelê
+  "qdb-vs-q57820": [{ code: "7891033578207", source: "deduzido" }], // Roseirê
+  "qdb-vs-q57825": [{ code: "7891033578252", source: "marca" }], // Goiabalê
+  "qdb-vs-q57822": [{ code: "7891033578221", source: "deduzido" }], // Marsalê
+  "qdb-vs-q57811": [{ code: "7891033578115", source: "marca" }], // Vinholê
+  "qdb-vs-q56721": [{ code: "7891033567218", source: "marca" }], // Chocolê
+  "qdb-vs-q56720": [{ code: "7891033567201", source: "marca" }], // Rubile
+  "qdb-vs-q85586": [{ code: "7891033855865", source: "marca" }], // Castanha
+  "qdb-vt-q53285": [{ code: "7891033532858", source: "deduzido" }], // Goiabalê
+  "qdb-vt-q53280": [{ code: "7891033532803", source: "deduzido" }], // Rosadolê
+  "qdb-vl-q56727": [{ code: "7891033567270", source: "deduzido" }], // Damascoli
+  "qdb-vl-q56729": [{ code: "7891033567294", source: "deduzido" }], // Camurçali
+  "qdb-vl-q56726": [{ code: "7891033567263", source: "deduzido" }], // Tamarali
+  "qdb-vl-q56722": [{ code: "7891033567225", source: "deduzido" }], // Roseli
+  "qdb-vl-q56725": [{ code: "7891033567256", source: "deduzido" }], // Amorali
+  "qdb-vl-q56723": [{ code: "7891033567232", source: "deduzido" }], // Ameixali
+  "qdb-vl-q56728": [{ code: "7891033567287", source: "deduzido" }], // Pinkli
+  "qdb-vl-q56724": [{ code: "7891033567249", source: "deduzido" }], // Morangoli
+  "qdb-vq-q55991": [{ code: "7891033559916", source: "marca" }], // Tamarali
+  "qdb-vq-q85585": [{ code: "7891033855858", source: "deduzido" }], // Roseli
+  "qdb-vq-q56020": [{ code: "7891033560202", source: "deduzido" }], // Amorali
+  "qdb-vq-q56022": [{ code: "7891033560226", source: "deduzido" }], // Ameixali
+  "qdb-gs-q56913": [{ code: "7891033569137", source: "varejo" }], // Coraldex
+  "qdb-gs-q56912": [{ code: "7891033569120", source: "deduzido" }], // Vermedex
+  "qdb-gs-q56911": [{ code: "7891033569113", source: "deduzido" }], // Cerejex
+  "qdb-gs-q56907": [{ code: "7891033569076", source: "deduzido" }], // Rosadex
+  "qdb-gs-q56906": [{ code: "7891033569069", source: "varejo" }], // Malvalex
+  "qdb-gs-q56909": [{ code: "7891033569090", source: "deduzido" }], // Castanhex
+  "qdb-gs-q56910": [{ code: "7891033569106", source: "deduzido" }], // Roxolex
+  "qdb-gs-q56914": [{ code: "7891033569144", source: "deduzido" }], // Purpurex
+  "qdb-gs-q88819": [{ code: "7891033888191", source: "marca" }], // Marrom Avermelhado
+  "qdb-gs-q56905": [{ code: "7891033569052", source: "deduzido" }], // Douradex
+  "qdb-gs-q57595": [{ code: "7891033575954", source: "deduzido" }], // Vinildex
+  "qdb-bs-q56960": [{ code: "7891033569601", source: "deduzido" }], // Laranjite
+  "qdb-bs-q56956": [{ code: "7891033569564", source: "deduzido" }], // Vermelite
+  "qdb-bs-q56958": [{ code: "7891033569588", source: "deduzido" }], // Roxite
+  "qdb-bs-q87605": [{ code: "7891033876051", source: "marca" }], // Rosite
+  "qdb-bs-q87476": [{ code: "7891033874767", source: "marca" }], // Marronzite
+  "qdb-bs-q56961": [{ code: "7891033569618", source: "deduzido" }], // Uvite
+  "qdb-pp-q86134": [{ code: "7891033861347", source: "marca" }], // Marrom Nude Avelã
+  "qdb-pp-q86132": [{ code: "7891033861323", source: "marca" }], // Rosa Malva
+  "qdb-pp-q86133": [{ code: "7891033861330", source: "marca" }], // Rosa Radiante
+  "qdb-pp-q86136": [{ code: "7891033861361", source: "varejo" }], // Rosa Supremo
+  "qdb-pp-q86137": [{ code: "7891033861378", source: "deduzido" }], // Vermelho Icônico
+  "qdb-pp-q86135": [{ code: "7891033861354", source: "deduzido" }], // Marrom Glacê
+  "qdb-bf-q90517": [{ code: "7891033905171", source: "deduzido" }], // Avelã Chandler
+  "qdb-bf-q90509": [{ code: "7891033905096", source: "deduzido" }], // Pêssego Phoebe
+  "qdb-bf-q90516": [{ code: "7891033905164", source: "deduzido" }], // Rosa Ross
+  "qdb-bf-q90510": [{ code: "7891033905102", source: "deduzido" }], // Vermelho Mônica
+  "qdb-bf-q90519": [{ code: "7891033905195", source: "deduzido" }], // Canela Joey
+  "qdb-bf-q90508": [{ code: "7891033905089", source: "deduzido" }], // Bordô Rachel
+  "qdb-bm-q94168": [{ code: "7891033941681", source: "deduzido" }], // Rosa Berê
+  "qdb-bm-q94169": [{ code: "7891033941698", source: "deduzido" }], // Vermelho Berê
+  "qdb-gm-q94167": [{ code: "7891033941674", source: "deduzido" }], // Vermelho Berê
+  "qdb-gm-q96480": [{ code: "7891033964802", source: "deduzido" }], // Rosa Berê
+  "qdb-mb-q89206": [{ code: "7891033892068", source: "deduzido" }], // Rosa Lichia Sakura
+  "qdb-mb-q89203": [{ code: "7891033892037", source: "deduzido" }], // Vermelho Goji Berry
+  "qdb-mb-q89205": [{ code: "7891033892051", source: "deduzido" }], // Roxo Amora Fuji
+  "qdb-mb-q89204": [{ code: "7891033892044", source: "deduzido" }], // Marrom Cacau Matcha
+  "qdb-ct-q88099": [{ code: "7891033880997", source: "deduzido" }], // Bege Nude Neutro
+  "qdb-ct-q88100": [{ code: "7891033881000", source: "deduzido" }], // Avelã Rosado
+  "qdb-ct-q88102": [{ code: "7891033881024", source: "deduzido" }], // Rosa Malva
+  "qdb-ct-q88103": [{ code: "7891033881031", source: "deduzido" }], // Rosa Pêssego Suave
+  "qdb-ct-q88101": [{ code: "7891033881017", source: "deduzido" }], // Vermelho Cereja Profundo
+  "qdb-ct-q88098": [{ code: "7891033880980", source: "deduzido" }], // Marrom Intenso
+  "qdb-st-q81728": [{ code: "7891033817283", source: "marca" }], // Mauvetint
+  "qdb-st-q81932": [{ code: "7891033819324", source: "deduzido" }], // Vevetint
+  "qdb-st-q75890": [{ code: "7891033758906", source: "deduzido" }], // Marsalatint
+  "qdb-st-q75889": [{ code: "7891033758890", source: "deduzido" }], // Nudetint
+  "qdb-st-q75888": [{ code: "7891033758883", source: "deduzido" }], // Rosadotint
+  "qdb-st-q75891": [{ code: "7891033758913", source: "deduzido" }], // Vermetint
+  "qdb-st-q75892": [{ code: "7891033758920", source: "deduzido" }], // Coraltint
+  "qdb-st-q81726": [{ code: "7891033817269", source: "deduzido" }], // Uvatint
+  "qdb-st-q81727": [{ code: "7891033817276", source: "deduzido" }], // Marromtint
+  "qdb-sm-q84485": [{ code: "7891033844852", source: "marca" }], // Vermelho Beijo que Fica
+  "qdb-lc-q96328": [{ code: "7891033963287", source: "marca" }], // Marrom Nude
+  "qdb-lc-q94329": [{ code: "7891033943296", source: "marca" }], // Roseletis
+  "qdb-lc-q94330": [{ code: "7891033943302", source: "marca" }], // Marronis
+  "qdb-lc-q94328": [{ code: "7891033943289", source: "marca" }], // Vermetis
+  "qdb-sl-q90116": [{ code: "7891033901166", source: "deduzido" }], // Marrom Brave
+  "qdb-sl-q90115": [{ code: "7891033901159", source: "deduzido" }], // Rosa Bold
+  "qdb-pl-q90046": [{ code: "7891033900466", source: "deduzido" }], // Rosa Cotton Candy
+  "qdb-pl-q90047": [{ code: "7891033900473", source: "deduzido" }], // Rosa Guava Blaze
+  "qdb-pl-q90475": [{ code: "7891033904754", source: "deduzido" }], // Roxo Berry Mousse
+  "qdb-pl-q90048": [{ code: "7891033900480", source: "deduzido" }], // Marrom Cocoa Melt
+  "qdb-tc-q56872": [{ code: "7891033568727", source: "deduzido" }], // Bege Atração
+  "qdb-tc-q56873": [{ code: "7891033568734", source: "deduzido" }], // Marrom Animação
+  "qdb-tc-q56875": [{ code: "7891033568758", source: "varejo" }], // Rosa Imaginação
+  "qdb-tc-q56874": [{ code: "7891033568741", source: "deduzido" }], // Vermelho Coração
+  "qdb-tc-q56877": [{ code: "7891033568772", source: "deduzido" }], // Laranja Verão
+  "qdb-fc-q54750": [{ code: "7891033547500", source: "deduzido" }], // Rosa
+  "qdb-eg-q95351": [{ code: "7891033953516", source: "deduzido" }], // Lilac Lavanda
+  "qdb-eg-q95352": [{ code: "7891033953523", source: "deduzido" }], // Berry Framboesa
+  "qdb-bb-q95126": [{ code: "7891033951260", source: "deduzido" }], // Chocolate Rush
+  "qdb-bb-q95127": [{ code: "7891033951277", source: "deduzido" }], // Strawberry Dreams
+  "qdb-cg-q97822": [{ code: "7891033978229", source: "deduzido" }], // Rosa Deleite Chocolatudo
+  "qdb-cg-q97823": [{ code: "7891033978236", source: "deduzido" }], // Marrom Deleite Chocolatudo
+  "qdb-cg-q97821": [{ code: "7891033978212", source: "deduzido" }], // Melancia
+  "qdb-cg-q86114": [{ code: "7891033861149", source: "marca" }], // Cachos de Uva
+  "qdb-cg-q86115": [{ code: "7891033861156", source: "deduzido" }], // Algodão Doce
+  "qdb-gl-q58289": [{ code: "7891033582891", source: "marca" }], // Doce de Leite
+  "qdb-gl-q50990": [{ code: "7891033509904", source: "marca" }], // Guaraná Antarctica
+  "qdb-cb-q59498": [{ code: "7891033594986", source: "marca" }], // Deleite
+  "qdb-cb-q59500": [{ code: "7891033595006", source: "marca" }], // Pessegura
+  "qdb-cb-q59496": [{ code: "7891033594962", source: "deduzido" }], // Cereja Livre
+  "qdb-cb-q86160": [{ code: "7891033861606", source: "marca" }], // Amoruda
+  "qdb-cb-q90893": [{ code: "7891033908936", source: "marca" }], // Leite e Mel
+  "qdb-cf-q85923": [{ code: "7891033859238", source: "marca" }], // Framboesa
+  "qdb-cf-q85924": [{ code: "7891033859245", source: "marca" }], // Melancia
+  "qdb-cf-q85922": [{ code: "7891033859221", source: "marca" }], // Banana
+  "qdb-co-q89368": [{ code: "7891033893683", source: "deduzido" }], // Morango
+  "qdb-co-q89369": [{ code: "7891033893690", source: "deduzido" }], // Pessegura
+  "qdb-co-q89370": [{ code: "7891033893706", source: "deduzido" }], // Tangerina
+  "qdb-hp-q88739": [{ code: "7891033887392", source: "marca" }], // Penas Açucaradas
+  "qdb-hp-q88738": [{ code: "7891033887385", source: "marca" }], // Lesmas de Geleia
+  "qdb-hp-q56322": [{ code: "7891033563227", source: "deduzido" }], // Bolo de Caldeirão
+  "qdb-hp-q56323": [{ code: "7891033563234", source: "deduzido" }], // Sapo de Chocolate
+  "qdb-ms-q88723": [{ code: "7891033887231", source: "deduzido" }], // Balm Toda Docinho
+  "qdb-ms-q88721": [{ code: "7891033887217", source: "deduzido" }], // Balm Toda Lindinha
+  "qdb-ms-q86974": [{ code: "7891033869749", source: "marca" }], // Lip Oil Me Sigam Meninas
+  "qdb-ms-q86975": [{ code: "7891033869756", source: "marca" }], // Lip Oil Podemos Ser Duronas
+  "qdb-ms-q86977": [{ code: "7891033869770", source: "marca" }], // Lip Oil É o Meu Jeito
+  "qdb-ms-q59838": [{ code: "7891033598380", source: "marca" }], // Hidratante Uma Heroína o Tempo Todo
+  "qdb-pd-q52814": [{ code: "7891033528141", source: "marca" }], // Vermelho Se Inscreve
+  "qdb-pd-q52811": [{ code: "7891033528110", source: "marca" }], // Vermelho ao Vivo
+  "qdb-gt-q76663": [{ code: "7891033766635", source: "marca" }], // Rosatix
+  "qdb-gt-q76661": [{ code: "7891033766611", source: "marca" }], // Douratix
+  "qdb-bd-q52860": [{ code: "7891033528608", source: "marca" }], // Laranja e Roxo
+  "qdb-bd-q52862": [{ code: "7891033528622", source: "marca" }], // Preto e Branco
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
