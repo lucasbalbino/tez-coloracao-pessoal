@@ -832,4 +832,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "nat-ec-168347": nat(168347),
   "nat-ec-155876": nat(155876),
   "nat-ec-155879": nat(155879),
+  "nat-mp-95773": nat(95773),
+  "nat-mp-95774": nat(95774),
+  "nat-mp-95778": nat(95778),
+  "nat-mp-95776": nat(95776),
+  "nat-mp-95777": nat(95777),
+  "nat-mp-95775": nat(95775),
+  "nat-mp-95782": nat(95782),
+  "nat-mp-95780": nat(95780),
 };

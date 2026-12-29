@@ -827,6 +827,13 @@ export const LINES = {
     desc: "Batom em bastão, cremoso e de brilho suave, com FPS 25.",
     bareNames: true,
   },
+  "nat-mp": {
+    brand: "Natura",
+    name: "Una Matte Powder",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte aveludado e alta pigmentação.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1919,6 +1926,18 @@ export const PRODUCTS: Product[] = [
     ["97700", "Roxo 8-C", "#7b1844", "ameixa escuro"],
     ["168347", "Laranja Nº1", "#c92913", "vermelho alaranjado"],
     ["155876", "Vermelho", "#a51406", "vermelho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-mp", "estimada", [
+    ["95773", "Nude 4-M", "#b06e62", "nude terracota"],
+    ["95774", "Rosé 4-M", "#a8524b", "marrom rosado"],
+    ["95778", "Marrom 2-M", "#905746", "nude terracota"],
+    ["95776", "Marrom 4-M", "#6c2f2a", "marrom avermelhado"],
+    ["95777", "Rouge 2-M", "#d22910", "vermelho alaranjado"],
+    ["95775", "Rouge 6-M", "#6b1114", "vermelho escuro"],
+    ["95782", "Vinho 4-M", "#66222f", "vinho escuro"],
+    ["95780", "Violeta 6-M", "#742f4e", "ameixa escuro"],
   ]),
 ];
 

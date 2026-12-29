@@ -800,6 +800,7 @@ export const EANS: Record<string, Ean[]> = {
   "nat-cc-92536": [{ code: "7908132207331", source: "varejo" }], // Nude 2-C
   "nat-ccu-205340": [{ code: "7909883364267", source: "varejo" }], // Nude 2-C
   "nat-ec-155876": [{ code: "7909883168544", source: "varejo" }], // Vermelho
+  "nat-mp-95782": [{ code: "7908240826530", source: "varejo" }], // Vinho 4-M
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
