@@ -1317,6 +1317,30 @@ export const EANS: Record<string, Ean[]> = {
   "mac-gh-sb6h30": [{ code: "0773602791866", source: "marca" }], // Snowbiz
   "mac-gh-sb6h28": [{ code: "0773602791842", source: "marca" }], // Snowkissed
   "mac-gh-sb6h29": [{ code: "0773602791859", source: "marca" }], // Ruby Whoa
+  "mac-pb-s4sq22": [{ code: "0773602746644", source: "marca" }], // Sultriness
+  "mac-pb-s4sq21": [{ code: "0773602746637", source: "marca" }], // Stay Curious
+  "mac-pb-s4sq07": [{ code: "0773602746491", source: "marca" }], // Good For You
+  "mac-pb-s4sq19": [{ code: "0773602746613", source: "marca" }], // Twenty-Fun
+  "mac-pb-s4sq08": [{ code: "0773602746507", source: "marca" }], // Dubonnet Buzz
+  "mac-pb-s4sq06": [{ code: "0773602746484", source: "marca" }], // Devoted To Chili
+  "mac-pb-s4sq17": [{ code: "0773602746590", source: "marca" }], // Ready To Mingle
+  "mac-pb-s4sq12": [{ code: "0773602746545", source: "marca" }], // On My Mind
+  "mac-pb-s4sq09": [{ code: "0773602746514", source: "marca" }], // My Best Life
+  "mac-pb-s4sq16": [{ code: "0773602746583", source: "marca" }], // Mull It Over
+  "mac-pb-s4sq18": [{ code: "0773602746606", source: "marca" }], // Moving On Up
+  "mac-pb-s4sq14": [{ code: "0773602746569", source: "marca" }], // Marrakesh-Mere
+  "mac-pb-s4sq13": [{ code: "0773602746552", source: "marca" }], // Mandarin-O
+  "mac-pb-s4sq10": [{ code: "0773602746521", source: "marca" }], // Off The Market
+  "mac-pb-s4sq04": [{ code: "0773602746460", source: "marca" }], // Chestnut
+  "mac-pb-s4sq03": [{ code: "0773602746453", source: "marca" }], // Brick Through
+  "mac-pb-s4sq05": [{ code: "0773602746477", source: "marca" }], // Big Promotion
+  "mac-pb-s4sq02": [{ code: "0773602746446", source: "marca" }], // A Little Tamed
+  "mac-pb-s4sq11": [{ code: "0773602746538", source: "marca" }], // Be My Bridesmaid
+  "mac-pb-s4sq15": [{ code: "0773602746576", source: "marca" }], // Girls Weekend
+  "mac-pb-s4sq20": [{ code: "0773602746620", source: "marca" }], // Ruby New
+  "mac-pb-s4sq01": [{ code: "0773602746439", source: "marca" }], // Taken
+  "mac-pb-s4sq23": [{ code: "0773602746651", source: "marca" }], // Teddy 2.0
+  "mac-pb-s4sq24": [{ code: "0773602746668", source: "marca" }], // Turn To The Left
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -1428,6 +1428,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-pb": {
+    brand: "MAC",
+    name: "Powder Kiss Blur",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cor difusa e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3505,6 +3512,34 @@ export const PRODUCTS: Product[] = [
   // tester.
   ...shades("mac-gh", "estimada", [
     ["sb6h29", "Ruby Whoa", "#dc0635", "vermelho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-pb", "estimada", [
+    ["s4sq22", "Sultriness", "#e25e6b", "rosa coral"],
+    ["s4sq21", "Stay Curious", "#c65658", "rosa queimado"],
+    ["s4sq07", "Good For You", "#623a36", "marrom escuro"],
+    ["s4sq19", "Twenty-Fun", "#b7123e", "vermelho rosado"],
+    ["s4sq08", "Dubonnet Buzz", "#a52d37", "vermelho queimado"],
+    ["s4sq06", "Devoted To Chili", "#b52e2b", "vermelho"],
+    ["s4sq17", "Ready To Mingle", "#d17354", "nude rosado"],
+    ["s4sq12", "On My Mind", "#81225b", "roxo amora"],
+    ["s4sq09", "My Best Life", "#ec3e2c", "vermelho alaranjado"],
+    ["s4sq16", "Mull It Over", "#cb5e54", "rosa coral"],
+    ["s4sq18", "Moving On Up", "#c65844", "laranja queimado"],
+    ["s4sq14", "Marrakesh-Mere", "#9b3324", "vermelho queimado"],
+    ["s4sq13", "Mandarin-O", "#f03c45", "coral"],
+    ["s4sq10", "Off The Market", "#bf7258", "nude terracota"],
+    ["s4sq04", "Chestnut", "#653e36", "marrom escuro"],
+    ["s4sq03", "Brick Through", "#bd353b", "vermelho queimado"],
+    ["s4sq05", "Big Promotion", "#ab6a55", "nude terracota"],
+    ["s4sq02", "A Little Tamed", "#d25257", "rosa queimado"],
+    ["s4sq11", "Be My Bridesmaid", "#d87f7c", "nude rosado"],
+    ["s4sq15", "Girls Weekend", "#c77382", "malva rosado"],
+    ["s4sq20", "Ruby New", "#c3172f", "vermelho"],
+    ["s4sq01", "Taken", "#b76657", "nude terracota"],
+    ["s4sq23", "Teddy 2.0", "#c5695f", "nude terracota"],
+    ["s4sq24", "Turn To The Left", "#6a362f", "marrom avermelhado"],
   ]),
 ];
 
