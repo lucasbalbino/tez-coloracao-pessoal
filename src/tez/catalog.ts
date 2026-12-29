@@ -1442,6 +1442,14 @@ export const LINES = {
     desc: "Mousse para lábios e bochechas, de acabamento matte difuso.",
     bareNames: true,
   },
+  "mac-bm": {
+    brand: "MAC",
+    name: "Lipglass Blow Metamorphosis",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial dourado, de brilho vítreo, da coleção Metamorphosis.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3580,6 +3588,14 @@ export const PRODUCTS: Product[] = [
     ["sand43", "Pink Roses", "#a2404f", "malva escuro"],
     ["sand20", "Pretty Pleats!", "#40120f", "vinho escuro"],
     ["sand15", "Over The Taupe", "#8e4c47", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-bm", "estimada", [
+    ["sasa02", "Snapdragon", "#d58f5b", "caramelo"],
   ]),
 ];
 
