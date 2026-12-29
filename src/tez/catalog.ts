@@ -982,6 +982,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-fl": {
+    brand: "Natura",
+    name: "Faces Matte Longa Duração",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração, no frasco de 5,5 ml.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2304,6 +2311,20 @@ export const PRODUCTS: Product[] = [
     ["6588", "Vermelho 117", "#9b110b", "vermelho"],
     ["6586", "Vinho 532", "#3b0d18", "vinho escuro"],
     ["10161", "Roxo 612", "#511c62", "roxo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // Marsala Night e Roxo Digital usam a amostra da versão permanente, não a da embalagem de
+  // Halloween.
+  ...shades("nat-fl", "estimada", [
+    ["111466", "Bege Beauty", "#ac3f40", "vermelho rosado"],
+    ["111424", "Chocolate Mousse", "#933130", "vermelho queimado"],
+    ["111397", "Pink Wow", "#fe005e", "pink"],
+    ["111398", "Cereja Likes", "#ee004c", "rosa morango"],
+    ["182091", "Laranja", "#e54125", "vermelho alaranjado"],
+    ["111425", "Red Love", "#cb0003", "vermelho"],
+    ["111426", "Marsala Night", "#940001", "vermelho escuro"],
+    ["111428", "Roxo Digital", "#9c007f", "roxo"],
   ]),
 ];
 
