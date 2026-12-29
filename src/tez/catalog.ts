@@ -806,6 +806,13 @@ export const LINES = {
     desc: "Batom em bastão da coleção Una Nude, cremoso e de acabamento acetinado, com FPS 25.",
     bareNames: true,
   },
+  "nat-ccc": {
+    brand: "Natura",
+    name: "Una CC Hidratante Celebrar",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão da coleção Celebrar, cremoso e com FPS 25.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1874,6 +1881,12 @@ export const PRODUCTS: Product[] = [
   ...shades("nat-ccu", "estimada", [
     ["205340", "Nude 2-C", "#a24d4b", "marrom rosado"],
     ["205323", "Nude 2-C Intenso", "#ac303a", "vermelho queimado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-ccc", "estimada", [
+    ["194212", "Rouge", "#af3842", "vermelho queimado"],
+    ["196319", "Rosa 4-C", "#ba5050", "rosa queimado"],
   ]),
 ];
 
