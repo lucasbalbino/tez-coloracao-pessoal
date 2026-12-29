@@ -1450,6 +1450,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-gm": {
+    brand: "MAC",
+    name: "Glow Play Tendertalk Metamorphosis",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo em bastão com cor que reage aos lábios de cada pessoa, da coleção Metamorphosis.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

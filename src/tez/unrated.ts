@@ -303,6 +303,10 @@ export const UNRATED: Unrated[] = [
     ["sb6h30", "Snowbiz"],
     ["sb6h28", "Snowkissed"],
   ]),
+  ...tones("mac-gm", "muda", [
+    ["sas914", "Frolic"],
+    ["sas913", "Smile"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
