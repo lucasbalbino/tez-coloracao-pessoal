@@ -1020,6 +1020,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-fgc": {
+    brand: "Natura",
+    name: "Faces Gloss Chaveiro",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss brilhante em frasco com chaveiro.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2393,6 +2401,12 @@ export const PRODUCTS: Product[] = [
     ["214694", "Golden Galaxy", "#b67260", "nude terracota"],
     ["214692", "Pink Universal", "#8a1e37", "vinho"],
     ["215523", "Brown Star", "#72381c", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("nat-fgc", "estimada", [
+    ["211663", "Red Vibe", "#ef0723", "vermelho"],
   ]),
 ];
 

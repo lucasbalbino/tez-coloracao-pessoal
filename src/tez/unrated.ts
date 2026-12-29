@@ -176,6 +176,8 @@ export const UNRATED: Unrated[] = [
   ...tones("nat-fl", "fantasia", [["111399", "Ocean Hype"]]),
   ...tones("nat-ft", "fantasia", [["118918", "Cintilante On"]]),
   ...tones("nat-fgl", "transparente", [["175105", "Mystic Galaxy"]]),
+  // A amostra é um vermelho escuro com muito brilho, e o frasco é arroxeado.
+  ...tones("nat-fgc", "amostra", [["210503", "Malva Vibe"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
