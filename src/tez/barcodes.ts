@@ -907,6 +907,16 @@ export const EANS: Record<string, Ean[]> = {
   "br-hl-3016br00008": [{ code: "7908847802128", source: "marca" }], // Pétala Translúcido
   "br-hl-3016br00009": [{ code: "7908847802135", source: "marca" }], // Castanho Translúcido
   "br-hl-3016br00010": [{ code: "7908847802142", source: "marca" }], // Rosê Translúcido
+  "br-cl-3018br00001": [{ code: "7908847802333", source: "marca" }], // Rosê Intenso
+  "br-cl-3018br00002": [{ code: "7908847802340", source: "marca" }], // Rosa Intenso
+  "br-cl-3018br00003": [{ code: "7908847802357", source: "marca" }], // Vermelho Intenso
+  "br-cl-3018br00004": [{ code: "7908847802364", source: "marca" }], // Marrom Intenso
+  "br-cl-3018br00005": [{ code: "7908847802371", source: "marca" }], // Chocolate Intenso
+  "br-cl-3018br00006": [{ code: "7908847802388", source: "marca" }], // Castanho Intenso
+  "br-cl-3018br00007": [{ code: "7908847802395", source: "marca" }], // Cereja Intenso
+  "br-cl-3018br00008": [{ code: "7908847802401", source: "marca" }], // Amêndoa Intenso
+  "br-cl-3018br00009": [{ code: "7908847802418", source: "marca" }], // Pétala Intenso
+  "br-cl-3018br00010": [{ code: "7908847802425", source: "marca" }], // Púrpura Intenso
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

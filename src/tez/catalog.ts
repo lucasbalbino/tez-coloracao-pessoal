@@ -1235,6 +1235,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "br-cl": {
+    brand: "Boca Rosa",
+    name: "Contorno Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial retrátil de ponta chanfrada, cremoso e de cor intensa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2781,6 +2788,21 @@ export const PRODUCTS: Product[] = [
     ["3016br00005", "Marrom Translúcido", "#8a696b", "marrom taupe"],
     ["3016br00009", "Castanho Translúcido", "#612415", "marrom escuro"],
     ["3016br00010", "Rosê Translúcido", "#f38d6b", "coral alaranjado"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: traço do lápis, na textura oficial.
+  // CONFERIR: o traço é granulado e o hex é o pigmento cheio. O traço da Cereja é bem mais vivo do que
+  // a ponta do lápis: é a primeira a confirmar.
+  ...shades("br-cl", "estimada", [
+    ["3018br00001", "Rosê Intenso", "#d3685e", "nude terracota"],
+    ["3018br00002", "Rosa Intenso", "#b20c3a", "vermelho cereja"],
+    ["3018br00003", "Vermelho Intenso", "#d30127", "vermelho"],
+    ["3018br00004", "Marrom Intenso", "#532d2b", "marrom escuro"],
+    ["3018br00005", "Chocolate Intenso", "#7e2217", "marrom avermelhado"],
+    ["3018br00006", "Castanho Intenso", "#88372d", "marrom avermelhado"],
+    ["3018br00007", "Cereja Intenso", "#ca0433", "vermelho rosado"],
+    ["3018br00008", "Amêndoa Intenso", "#c3544b", "nude terracota"],
+    ["3018br00009", "Pétala Intenso", "#fa6582", "rosa morango"],
+    ["3018br00010", "Púrpura Intenso", "#891b39", "vinho"],
   ]),
 ];
 
