@@ -1035,6 +1035,13 @@ export const LINES = {
     desc: "Lápis labial de madeira.",
     bareNames: true,
   },
+  "nat-fcc": {
+    brand: "Natura",
+    name: "Faces Lápis Color & Contour",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira, para contornar e preencher.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2422,6 +2429,16 @@ export const PRODUCTS: Product[] = [
     ["209244", "Cookie Nude", "#9e525f", "malva escuro"],
     ["209250", "Red Love", "#b21834", "vermelho cereja"],
     ["209257", "Chocolate Mousse", "#693f43", "marrom rosado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a loja mostra no Vermelho a foto do Marrom. Aqui valem a amostra e a foto do próprio
+  // código.
+  ...shades("nat-fcc", "estimada", [
+    ["9619", "Rosa", "#a15c57", "marrom rosado"],
+    ["9521", "Marrom", "#943938", "marrom avermelhado"],
+    ["9586", "Vermelho", "#993945", "vermelho rosado"],
+    ["9583", "Vinho", "#4d3035", "vinho escuro"],
   ]),
 ];
 
