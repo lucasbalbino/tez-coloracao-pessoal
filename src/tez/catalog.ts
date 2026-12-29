@@ -1004,6 +1004,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-fgl": {
+    brand: "Natura",
+    name: "Faces Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso e cor construível, no frasco de 3,9 g.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2360,6 +2368,14 @@ export const PRODUCTS: Product[] = [
     ["118445", "Vermelho Start", "#8f2c57", "ameixa"],
     ["123024", "Pink Play", "#a82970", "pink magenta"],
     ["123025", "Roxo Go", "#612c63", "roxo amora"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho.
+  ...shades("nat-fgl", "estimada", [
+    ["175111", "Sparkle Glass", "#f0b0a4", "rosa claro"],
+    ["175112", "Pink Universe", "#a44769", "malva escuro"],
+    ["175103", "Brown Star", "#915338", "caramelo"],
   ]),
 ];
 

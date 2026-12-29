@@ -175,6 +175,7 @@ export const UNRATED: Unrated[] = [
   ...tones("nat-fm", "amostra", [["67645", "Rosa Candy"]]),
   ...tones("nat-fl", "fantasia", [["111399", "Ocean Hype"]]),
   ...tones("nat-ft", "fantasia", [["118918", "Cintilante On"]]),
+  ...tones("nat-fgl", "transparente", [["175105", "Mystic Galaxy"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
