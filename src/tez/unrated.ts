@@ -234,6 +234,94 @@ export const UNRATED: Unrated[] = [
   ...tones("mny-lg", "transparente", [
     ["001", "001 Pearl"],
   ]),
+  ...tones("br-hl", "transparente", [
+    ["3016br00001", "Natural Translúcido"],
+  ]),
+  ...tones("br-hl", "amostra", [
+    ["3016br00006", "Coral Translúcido"],
+    ["3016br00007", "Púrpura Translúcido"],
+    ["3016br00008", "Pétala Translúcido"],
+  ]),
+  ...tones("mac-lg", "transparente", [
+    ["s3ht0t", "Very Go Lightly"],
+    ["s3ht07", "Oyster Girl"],
+    ["m71p01", "Clear"],
+  ]),
+  ...tones("mac-lb", "fantasia", [
+    ["s35z1a", "Caviar"],
+  ]),
+  // Mull It Over (SJC207) aparece no site da MAC sem nenhuma foto. A cor declarada (#d3605b) não foi
+  // conferida, por isso o tom entra como "cor em estudo".
+  ...tones("mac-pl", "amostra", [
+    ["sjc207", "Mull It Over"],
+  ]),
+  ...tones("mac-lu", "transparente", [
+    ["sb4802", "Sunny Vanilla"],
+    ["sb4829", "Surprise"],
+  ]),
+  ...tones("mac-lu", "fantasia", [
+    ["sb4828", "Lil Squirt"],
+  ]),
+  ...tones("mac-sq", "transparente", [
+    ["sb7z03", "Lava Sparks"],
+    ["sb7z05", "Ruby Sparks"],
+    ["sb7z06", "Nova Sparks"],
+    ["sb7z04", "Violet Sparks"],
+    ["sb7z02", "Squirt Sparks"],
+    ["sb7z01", "Solar Sparks"],
+    ["strj02", "Clear"],
+  ]),
+  ...tones("mac-sq", "fantasia", [
+    ["strj09", "Nova"],
+    ["strj01", "Like Squirt"],
+    ["strj06", "Jet"],
+  ]),
+  // Caviar entra sem nota por ser preto.
+  ...tones("mac-mm", "fantasia", [
+    ["ny9n17", "Caviar"],
+  ]),
+  ...tones("mac-ms", "fantasia", [
+    ["nw9m58", "Tilted Denim"],
+  ]),
+  ...tones("mac-gp", "muda", [
+    ["sx5w11", "Baby Doll"],
+    ["sx5w13", "Smile"],
+    ["sx5w03", "Introvert"],
+    ["sx5w01", "Favourite"],
+    ["sx5w10", "Photogenic"],
+    ["sx5w02", "Banter"],
+    ["sx5w05", "Serve"],
+    ["sx5w08", "Beyond"],
+    ["sx5w04", "Candid"],
+    ["sx5w07", "Trick"],
+  ]),
+  ...tones("mac-ga", "transparente", [
+    ["s2ad24", "Frozen"],
+    ["s2ad01", "Zephyr"],
+    ["s2ad09", "Frosting"],
+  ]),
+  ...tones("mac-gb", "transparente", [
+    ["s2aq01", "Ginger Zinger"],
+  ]),
+  ...tones("mac-dz", "transparente", [
+    ["s9ds02", "Crown Jewel"],
+  ]),
+  ...tones("mac-gh", "transparente", [
+    ["s5zb14", "Hint Of Mint"],
+    ["sb6h30", "Snowbiz"],
+    ["sb6h28", "Snowkissed"],
+  ]),
+  ...tones("mac-gm", "muda", [
+    ["sas914", "Frolic"],
+    ["sas913", "Smile"],
+  ]),
+  ...tones("mac-lc", "transparente", [
+    ["sb5h01", "Sugarrimmed"],
+  ]),
+  ...tones("mac-ff", "muda", [
+    ["sb6k05", "Crystal Caviar"],
+    ["sb6k04", "Fizzy Bubbles"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

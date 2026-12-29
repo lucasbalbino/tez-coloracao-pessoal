@@ -1,6 +1,6 @@
 // Tez - busca no catálogo e produtos próximos.
 import { findByEan, toEan13 } from "./barcodes";
-import { BRAND_INFO, PRODUCTS, type Product } from "./catalog";
+import { BRAND_INFO, LINES, PRODUCTS, type Product } from "./catalog";
 import { distance, labOf } from "./color";
 import { endsOf, GREAT, scoreOf, USABLE } from "./logic";
 import { isRated, UNRATED, type Item, type Unrated } from "./unrated";
@@ -120,7 +120,7 @@ export const missingDraft = (query: string) => (/\p{L}/u.test(query) ? clip(quer
 export const COLOR_GROUPS = {
   nudes: ["nude", "nude rosado", "rosa nude", "nude terracota", "nude pêssego", "dourado"],
   rosados: ["lilás", "malva", "malva rosa", "malva rosado", "malva escuro", "rosa morango", "rosa claro", "rosa pink", "rosa queimado", "pink", "pink magenta", "pink fúcsia"],
-  corais: ["coral", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego", "laranja"],
+  corais: ["coral", "coral claro", "coral alaranjado", "rosa coral", "rosa pêssego", "pêssego", "laranja"],
   marrons: ["marrom", "marrom rosado", "marrom avermelhado", "marrom taupe", "marrom escuro", "caramelo"],
   vermelhos: ["vermelho", "vermelho rosado", "vermelho queimado", "vermelho alaranjado", "vermelho cereja", "vermelho escuro", "laranja queimado"],
   vinhos: ["vinho", "vinho escuro", "ameixa", "ameixa escuro", "roxo", "roxo amora", "roxo escuro"],
@@ -203,6 +203,8 @@ export function varietyFor(season: string, n = 4): Product[] {
 
 /** Os tons de uma linha, na ordem do catálogo. */
 export const ofLine = (line: string) => PRODUCTS.filter((p) => p.id.startsWith(`${line}-`));
+/** A chave da linha de um produto; o código também pode ter hífen ("br-hc-ao-leite"). */
+const lineIdOf = (p: Product) => Object.keys(LINES).find((l) => p.id.startsWith(`${l}-`))!;
 
 /** Os tons da linha separados pelo quanto servem à cartela, do melhor ao pior. */
 export function lineFit(line: string, season: string) {
@@ -217,8 +219,7 @@ export function lineFit(line: string, season: string) {
  */
 export function lineTonesFor(p: Product, season: string | null, n = 4): Product[] {
   if (!season || scoreOf(p, season) < USABLE) return [];
-  const line = p.id.slice(0, p.id.lastIndexOf("-"));
-  return lineFit(line, season).good.filter((x) => x.id !== p.id).slice(0, n);
+  return lineFit(lineIdOf(p), season).good.filter((x) => x.id !== p.id).slice(0, n);
 }
 
 /**
@@ -238,7 +239,7 @@ export function picksFor(p: Unrated, season: string): { list: Product[]; other: 
  */
 export function scanSuggestion(p: Product, season: string | null): { product: Product; sameLine: boolean } | null {
   if (!season || scoreOf(p, season) >= USABLE) return null;
-  const mine = lineFit(p.id.slice(0, p.id.lastIndexOf("-")), season).good[0];
+  const mine = lineFit(lineIdOf(p), season).good[0];
   if (mine) return { product: mine, sameLine: true };
   const best = byScore(PRODUCTS, season)[0];
   return scoreOf(best, season) >= GREAT ? { product: best, sameLine: false } : null;
