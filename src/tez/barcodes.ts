@@ -821,6 +821,14 @@ export const EANS: Record<string, Ean[]> = {
   "bt-lsh-bts08b": [{ code: "7896032605572", source: "marca" }], // Warm Brown
   "bt-lsh-bts09b": [{ code: "7896032605664", source: "marca" }], // Red Carpet
   "bt-lsh-bts10b": [{ code: "7898741809364", source: "marca" }], // Deep Brown
+  "bt-glz-bgg01b": [{ code: "7908985913991", source: "marca" }], // Alice
+  "bt-glz-bgg02b": [{ code: "7908985914004", source: "marca" }], // Luna
+  "bt-glz-bgg03b": [{ code: "7908985914011", source: "marca" }], // Sabrina
+  "bt-glz-bgg04b": [{ code: "7908985914028", source: "marca" }], // Isabela
+  "bt-glz-bgg05b": [{ code: "7908985914035", source: "marca" }], // Hermione
+  "bt-glz-bgg06b": [{ code: "7908985914042", source: "marca" }], // Isis
+  "bt-glz-bgg07b": [{ code: "7908985914059", source: "marca" }], // Cherry
+  "bt-glz-bgg08b": [{ code: "7908985914066", source: "marca" }], // Scarlet
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

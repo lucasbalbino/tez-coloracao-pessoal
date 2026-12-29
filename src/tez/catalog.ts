@@ -813,6 +813,14 @@ export const LINES = {
     desc: "Lapiseira labial em gel, de acabamento aveludado.",
     bareNames: true,
   },
+  "bt-glz": {
+    brand: "Bruna Tavares",
+    name: "BT Gloss Glaze",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado e cor leve, com versões cremosas e com brilhos.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1888,6 +1896,18 @@ export const PRODUCTS: Product[] = [
     ["bts08b", "Warm Brown", "#855553", "marrom"],
     ["bts09b", "Red Carpet", "#813737", "marrom avermelhado"],
     ["bts10b", "Deep Brown", "#4f413b", "marrom escuro"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na foto da textura.
+  // CONFERIR: Alice, Luna, Sabrina e Isabela têm brilhos, e a leitura é menos segura.
+  ...shades("bt-glz", "estimada", [
+    ["bgg01b", "Alice", "#e6c0ba", "nude rosado"],
+    ["bgg02b", "Luna", "#d39a84", "nude"],
+    ["bgg03b", "Sabrina", "#d599a4", "rosa nude"],
+    ["bgg04b", "Isabela", "#bb7474", "marrom rosado"],
+    ["bgg05b", "Hermione", "#984c59", "malva escuro"],
+    ["bgg06b", "Isis", "#853e2f", "marrom avermelhado"],
+    ["bgg07b", "Cherry", "#cc1469", "pink magenta"],
+    ["bgg08b", "Scarlet", "#e21119", "vermelho"],
   ]),
 ];
 

@@ -825,4 +825,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bt-lsh-bts08b": bt(162165, "still-warmbrown.png"),
   "bt-lsh-bts09b": bt(162175, "still-redcarpet.png"),
   "bt-lsh-bts10b": bt(162194, "still-deepbrown.png"),
+  "bt-glz-bgg01b": bt(162669, "25-alice.jpg"),
+  "bt-glz-bgg02b": bt(162581, "28-luna.jpg"),
+  "bt-glz-bgg03b": bt(162713, "31-sabrina.jpg"),
+  "bt-glz-bgg04b": bt(162680, "29-isabela.jpg"),
+  "bt-glz-bgg05b": bt(162625, "30-hermione.jpg"),
+  "bt-glz-bgg06b": bt(162691, "27-isis.jpg"),
+  "bt-glz-bgg07b": bt(162647, "32-cherry.jpg"),
+  "bt-glz-bgg08b": bt(162702, "26-scarlet.jpg"),
 };
