@@ -1406,6 +1406,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-gz": {
+    brand: "MAC",
+    name: "Lip Glazer",
+    category: "LÁPIS LABIAL · BRILHO SUAVE",
+    desc: "Lápis labial automático, de brilho suave.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3436,6 +3443,27 @@ export const PRODUCTS: Product[] = [
   ...shades("mac-gv", "estimada", [
     ["s6dx17", "Viva KIMmittment", "#e41e4a", "vermelho rosado"],
     ["scsq31", "Damnsel", "#a94641", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester. A cor foi lida em riscos finos e com brilho. Nightmoth é descrito pela marca como quase
+  // preto, mas o risco é roxo: confira primeiro este tom.
+  ...shades("mac-gz", "estimada", [
+    ["s5ps11", "Syrup", "#c4697a", "malva rosado"],
+    ["s5ps09", "Cool Spice", "#a3614f", "nude terracota"],
+    ["s5ps10", "MACchiato", "#9a523f", "marrom"],
+    ["s5ps12", "Acai", "#863f3b", "marrom avermelhado"],
+    ["s5ps13", "Chestnut", "#714938", "marrom"],
+    ["s5ps05", "Lady Danger", "#ff3f33", "coral alaranjado"],
+    ["s5ps04", "Whirlin'", "#af564e", "marrom rosado"],
+    ["s5ps06", "Marrakesh", "#a12725", "vermelho"],
+    ["s5ps07", "Nightmoth", "#a14282", "roxo"],
+    ["s5ps01", "Root For Me!", "#61362d", "marrom escuro"],
+    ["s5ps03", "Ribbon", "#dd3748", "vermelho rosado"],
+    ["s5ps08", "Velvet Teddy", "#d86c68", "rosa pêssego"],
+    ["s5ps02", "Candy Yum Yum", "#ff61b0", "pink fúcsia"],
   ]),
 ];
 

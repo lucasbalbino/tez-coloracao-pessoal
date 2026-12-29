@@ -1288,6 +1288,19 @@ export const EANS: Record<string, Ean[]> = {
   "mac-gb-s2aq01": [{ code: "0773602729562", source: "marca" }], // Ginger Zinger
   "mac-gv-s6dx17": [{ code: "0773602755813", source: "marca" }], // Viva KIMmittment
   "mac-gv-scsq31": [{ code: "0773602813568", source: "marca" }], // Damnsel
+  "mac-gz-s5ps11": [{ code: "0773602799428", source: "marca" }], // Syrup
+  "mac-gz-s5ps09": [{ code: "0773602799404", source: "marca" }], // Cool Spice
+  "mac-gz-s5ps10": [{ code: "0773602799411", source: "marca" }], // MACchiato
+  "mac-gz-s5ps12": [{ code: "0773602799435", source: "marca" }], // Acai
+  "mac-gz-s5ps13": [{ code: "0773602806355", source: "marca" }], // Chestnut
+  "mac-gz-s5ps05": [{ code: "0773602750870", source: "marca" }], // Lady Danger
+  "mac-gz-s5ps04": [{ code: "0773602750863", source: "marca" }], // Whirlin'
+  "mac-gz-s5ps06": [{ code: "0773602750887", source: "marca" }], // Marrakesh
+  "mac-gz-s5ps07": [{ code: "0773602750894", source: "marca" }], // Nightmoth
+  "mac-gz-s5ps01": [{ code: "0773602750832", source: "marca" }], // Root For Me!
+  "mac-gz-s5ps03": [{ code: "0773602750856", source: "marca" }], // Ribbon
+  "mac-gz-s5ps08": [{ code: "0773602750900", source: "marca" }], // Velvet Teddy
+  "mac-gz-s5ps02": [{ code: "0773602750849", source: "marca" }], // Candy Yum Yum
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
