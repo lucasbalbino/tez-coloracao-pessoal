@@ -47,6 +47,7 @@ const SECTIONS: LegalSection[] = [
       ["Google", "Faz o login, fornece as fontes de texto do site e entrega a sua foto de perfil. Por causa das fontes, recebe o seu endereço IP já na tela de entrada, antes do login."],
       ["Kiko Milano", "As fotos dos batons são carregadas do site da marca, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Quem Disse, Berenice? (Grupo Boticário)", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
+      ["Bruna Tavares", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
     ],
     after: "Essas empresas atuam em vários países, por isso parte dos dados pode ser tratada fora do Brasil. Também podemos entregar dados quando a lei ou uma ordem judicial exigir.",
   },

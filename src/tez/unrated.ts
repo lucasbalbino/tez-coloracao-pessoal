@@ -164,6 +164,26 @@ export const UNRATED: Unrated[] = [
     ["q52860", "Laranja e Roxo"],
     ["q52862", "Preto e Branco"],
   ]),
+  ...tones("bt-lsh", "amostra", [
+    ["bts02b", "Beige Rosé"],
+    ["bts03b", "Rose Brown"],
+  ]),
+  ...tones("bt-cgs", "fantasia", [["bclg02b", "Black Bubbles"]]),
+  ...tones("bt-bgl", "transparente", [["bbgl02b", "Diamond"]]),
+  ...tones("bt-juo", "muda", [
+    ["bjo01b", "Guava"],
+    ["bjo02b", "Pineapple"],
+    ["bjo03b", "Pitaya"],
+  ]),
+  ...tones("bt-plu", "transparente", [
+    ["btp01b", "Siren"],
+    ["btp02b", "Angel"],
+  ]),
+  ...tones("bt-ban", "transparente", [["bbg01b", "Tom único"]]),
+  ...tones("bt-hko", "amostra", [["bhlo04b", "Birthday"]]),
+  ...tones("bt-cbr", "transparente", [["bcbc01b", "Tom único"]]),
+  ...tones("bt-cbp", "amostra", [["bccb01b", "Tom único"]]),
+  ...tones("bt-ice", "transparente", [["big01b", "Tom único"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

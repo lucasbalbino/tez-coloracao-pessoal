@@ -64,9 +64,8 @@ test("você quis dizer: acha marca, linha e tom com erro de digitação, e só q
   ]) assert.equal(didYouMean(typed)[0], expected, typed);
   for (const typed of ["", "ki", "kiko", "Velvet Passion", "ruby woo mac", "maybelline", "xyz"]) assert.deepEqual(didYouMean(typed), [], typed);
   // Toda sugestão precisa levar a algum resultado.
-  for (const p of PRODUCTS)
-    for (const w of [p.brand, p.line, p.name, p.color])
-      for (const s of didYouMean(w.slice(0, -2) + "x")) assert.ok(searchProducts(s).length, s);
+  for (const w of new Set(PRODUCTS.flatMap((p) => [p.brand, p.line, p.name, p.color])))
+    for (const s of didYouMean(w.slice(0, -2) + "x")) assert.ok(searchProducts(s).length, s);
 });
 
 test("ao informar um produto, a busca já vem escrita, menos quando é um código", () => {
