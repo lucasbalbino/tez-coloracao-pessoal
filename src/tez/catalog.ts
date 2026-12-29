@@ -1350,6 +1350,13 @@ export const LINES = {
     desc: "Bastão cremoso para lábios, bochechas e olhos.",
     bareNames: true,
   },
+  "vic-sb": {
+    brand: "Vic Beauté",
+    name: "Stick Brilhoso",
+    category: "MULTIFUNCIONAL · EFEITO",
+    desc: "Bastão com brilho para olhos, que também pode ir nos lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3108,6 +3115,13 @@ export const PRODUCTS: Product[] = [
     ["vb01stt09", "Solar", "#b88148", "caramelo"],
     ["vb01stt10", "Pop", "#e1a6ac", "rosa claro"],
     ["vb01stt11", "Retrô", "#d0889c", "malva"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: o brilho metálico altera a leitura. A loja vende a linha como sombra e também a indica para
+  // os lábios.
+  ...shades("vic-sb", "estimada", [
+    ["vb01stb02", "Deusa", "#764242", "marrom rosado"],
+    ["vb01stb03", "Musa", "#954e4c", "marrom avermelhado"],
   ]),
 ];
 
