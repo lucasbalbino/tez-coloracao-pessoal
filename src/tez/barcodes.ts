@@ -1015,6 +1015,14 @@ export const EANS: Record<string, Ean[]> = {
   "mac-lb-m38050": [{ code: "0773602066407", source: "marca" }], // Whirl
   "mac-lb-s35z1a": [{ code: "0773602736027", source: "marca" }], // Caviar
   "mac-lb-s35z0r": [{ code: "0773602741021", source: "marca" }], // Brick-O-La
+  "mac-rl-my3n03": [{ code: "0773602376117", source: "marca" }], // High Drama
+  "mac-rl-my3n41": [{ code: "0773602445257", source: "marca" }], // Topped With Brandy
+  "mac-rl-my3n05": [{ code: "0773602376131", source: "marca" }], // LadyBeGood
+  "mac-rl-my3n02": [{ code: "0773602376100", source: "marca" }], // Feels So Grand
+  "mac-rl-my3n01": [{ code: "0773602376094", source: "marca" }], // Fashion Legacy
+  "mac-rl-my3n04": [{ code: "0773602376124", source: "marca" }], // Dance with Me
+  "mac-rl-my3n39": [{ code: "0773602445233", source: "marca" }], // Burnt Spice
+  "mac-rl-my3n32": [{ code: "0773602445165", source: "marca" }], // Carnivorous
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

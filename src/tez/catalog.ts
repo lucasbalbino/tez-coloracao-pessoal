@@ -1274,6 +1274,13 @@ export const LINES = {
     desc: "Lápis labial cremoso, para contornar ou preencher os lábios.",
     bareNames: true,
   },
+  "mac-rl": {
+    brand: "MAC",
+    name: "Retro Matte Líquido",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta pigmentação e acabamento matte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2969,6 +2976,18 @@ export const PRODUCTS: Product[] = [
     ["s35z1l", "Sweet Talk", "#b35e63", "malva rosado"],
     ["m38050", "Whirl", "#a6666d", "nude rosado"],
     ["s35z0r", "Brick-O-La", "#a73a43", "vermelho queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-rl", "estimada", [
+    ["my3n03", "High Drama", "#601e30", "vinho escuro"],
+    ["my3n41", "Topped With Brandy", "#a84e4e", "marrom rosado"],
+    ["my3n05", "LadyBeGood", "#dd8273", "nude rosado"],
+    ["my3n02", "Feels So Grand", "#bf0a24", "vermelho"],
+    ["my3n01", "Fashion Legacy", "#dc0a24", "vermelho"],
+    ["my3n04", "Dance with Me", "#991b3b", "vinho"],
+    ["my3n39", "Burnt Spice", "#b57166", "nude terracota"],
+    ["my3n32", "Carnivorous", "#651a20", "vinho escuro"],
   ]),
 ];
 

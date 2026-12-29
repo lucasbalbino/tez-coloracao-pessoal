@@ -1236,4 +1236,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mac-lb-m38050": mac("M38050"),
   "mac-lb-s35z1a": mac("S35Z1A"),
   "mac-lb-s35z0r": mac("S35Z0R"),
+  "mac-rl-my3n03": mac("MY3N03"),
+  "mac-rl-my3n41": mac("MY3N41"),
+  "mac-rl-my3n05": mac("MY3N05"),
+  "mac-rl-my3n02": mac("MY3N02"),
+  "mac-rl-my3n01": mac("MY3N01"),
+  "mac-rl-my3n04": mac("MY3N04"),
+  "mac-rl-my3n39": mac("MY3N39"),
+  "mac-rl-my3n32": mac("MY3N32"),
 };
