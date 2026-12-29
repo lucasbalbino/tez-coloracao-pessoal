@@ -773,4 +773,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-cg-q86115": qdb("Q86115/7b4243ad-79b7-44f5-bea3-b9364b9c3824-qdb-86115-doces-delirios-gloss-01.jpg"),
   "qdb-gl-q58289": qdb("Q58289/3ed3e527-6b30-43e7-946e-6b054512bcfb-qdb-58289-gloss-stick-doce-de-leite-frontal-03.jpg"),
   "qdb-gl-q50990": qdb("Q50990/68e8efce-de1a-4485-a441-3e08833b2d65-q50990-guarana-gloss-frontal.jpg"),
+  "qdb-cb-q59498": qdb("Q59498/ddaf5e28-9d2e-4562-8413-fd4fc8fa9a0b-qdb-59498-cuide-se-bem-de-leite-balm-frontal-09.jpg"),
+  "qdb-cb-q59500": qdb("Q59500/971461d9-390a-4a62-ba4d-f35b71a1938d-qdb-59500-cuide-se-bem-pessegura-balm-frontal-01.jpg"),
+  "qdb-cb-q59496": qdb("Q59496/98595b59-f920-4d32-8bb1-bf9c85b69f4b-bot-59496-marcas-amigas.jpg"),
+  "qdb-cb-q86160": qdb("Q86160/4f585173-b3e2-4221-9b87-77150f82c8f7-qdb-86160-cuide-se-bem-amoruda-balm-04.jpg"),
+  "qdb-cb-q90893": qdb("Q90893/f1968d18-67f3-4083-9e23-89d025efdf73-qdb-59499-cuide-se-bem-leite-e-mel-frontal-06.jpg"),
 };

@@ -729,6 +729,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-cb": {
+    brand: "Quem Disse, Berenice?",
+    name: "Cuide-se Bem Hidratante Labial",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Hidratante labial, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1748,6 +1756,12 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
   ...shades("qdb-gl", "estimada", [
     ["q58289", "Doce de Leite", "#bc641c", "caramelo"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-cb", "estimada", [
+    ["q59498", "Deleite", "#bd6c6f", "nude rosado"],
+    ["q59500", "Pessegura", "#ec7b57", "pêssego"],
+    ["q59496", "Cereja Livre", "#a22429", "vermelho"],
   ]),
 ];
 

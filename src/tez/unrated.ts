@@ -136,6 +136,8 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("qdb-cg", "amostra", [["q86115", "Algodão Doce"]]),
   ...tones("qdb-gl", "transparente", [["q50990", "Guaraná Antarctica"]]),
+  ...tones("qdb-cb", "amostra", [["q86160", "Amoruda"]]),
+  ...tones("qdb-cb", "transparente", [["q90893", "Leite e Mel"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

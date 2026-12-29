@@ -770,6 +770,11 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-cg-q86115": [{ code: "7891033861156", source: "deduzido" }], // Algodão Doce
   "qdb-gl-q58289": [{ code: "7891033582891", source: "marca" }], // Doce de Leite
   "qdb-gl-q50990": [{ code: "7891033509904", source: "marca" }], // Guaraná Antarctica
+  "qdb-cb-q59498": [{ code: "7891033594986", source: "marca" }], // Deleite
+  "qdb-cb-q59500": [{ code: "7891033595006", source: "marca" }], // Pessegura
+  "qdb-cb-q59496": [{ code: "7891033594962", source: "deduzido" }], // Cereja Livre
+  "qdb-cb-q86160": [{ code: "7891033861606", source: "marca" }], // Amoruda
+  "qdb-cb-q90893": [{ code: "7891033908936", source: "marca" }], // Leite e Mel
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
