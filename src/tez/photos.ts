@@ -798,4 +798,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-pd-q52811": qdb("Q52811/c7ff431d-59ca-4df2-a30c-17b978378a40-qdb-poddelas-balm-tint-52811-frontal-color-1.jpg"),
   "qdb-gt-q76663": qdb("Q76663/093dc49a-0444-4abd-b7c9-6c92cfec3053-glitter-liquido-multiuso-rosatix-4ml.png"),
   "qdb-gt-q76661": qdbs("Q76661/Q76661_a.png"),
+  "qdb-bd-q52860": qdb("Q52860/0c92a0f7-8a90-4333-a3c6-a3770d746d63-q52860-halloween-bastao-multifuncional-cor-02-fechado.jpg"),
+  "qdb-bd-q52862": qdb("Q52862/277525be-1b77-444d-9966-e0fe853acc88-q52862-halloween-bastao-multifuncional-cor-01-frontal.jpg"),
 };

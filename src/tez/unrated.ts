@@ -160,6 +160,10 @@ export const UNRATED: Unrated[] = [
     ["q76663", "Rosatix"],
     ["q76661", "Douratix"],
   ]),
+  ...tones("qdb-bd", "fantasia", [
+    ["q52860", "Laranja e Roxo"],
+    ["q52862", "Preto e Branco"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

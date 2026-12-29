@@ -784,6 +784,13 @@ export const LINES = {
     desc: "Glitter líquido para lábios, olhos e rosto.",
     bareNames: true,
   },
+  "qdb-bd": {
+    brand: "Quem Disse, Berenice?",
+    name: "Bastão Duo Multifuncional",
+    category: "MULTIFUNCIONAL · EFEITO",
+    desc: "Bastão de duas cores para boca, rosto, olhos e corpo.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
