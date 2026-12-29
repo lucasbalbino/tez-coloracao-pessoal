@@ -908,6 +908,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-gf": {
+    brand: "Natura",
+    name: "Una Gloss FPS 15",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2117,6 +2125,18 @@ export const PRODUCTS: Product[] = [
     ["164823", "Violeta 6", "#993b6a", "roxo"],
     ["205329", "Vinho 6", "#5a0e1c", "vinho escuro"],
     ["164825", "Marrom", "#824f49", "marrom"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: o brilho altera a leitura. Boca 100 parece nome de tom neutro, mas a amostra e o
+  // frasco são roxos.
+  ...shades("nat-gf", "estimada", [
+    ["167324", "Nude 2-C", "#9d4446", "marrom avermelhado"],
+    ["92566", "Rosa 100", "#ff5b64", "coral"],
+    ["92550", "Coral 100", "#ff6766", "coral"],
+    ["92604", "Vermelho 100", "#a72621", "vermelho"],
+    ["92603", "Boca 100", "#a54189", "roxo"],
+    ["95126", "Violeta 100", "#7a3a55", "malva escuro"],
   ]),
 ];
 
