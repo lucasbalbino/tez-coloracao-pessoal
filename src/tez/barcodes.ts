@@ -1262,6 +1262,16 @@ export const EANS: Record<string, Ean[]> = {
   "mac-ms-nw9m24": [{ code: "0773602663606", source: "marca" }], // Crème D'Nude
   "mac-ms-nw9m37": [{ code: "0773602663736", source: "marca" }], // Brave
   "mac-ms-nw9m44": [{ code: "0773602663804", source: "marca" }], // Amorous
+  "mac-gp-sx5w11": [{ code: "0773602764211", source: "marca" }], // Baby Doll
+  "mac-gp-sx5w13": [{ code: "0773602785339", source: "marca" }], // Smile
+  "mac-gp-sx5w03": [{ code: "0773602713202", source: "marca" }], // Introvert
+  "mac-gp-sx5w01": [{ code: "0773602713189", source: "marca" }], // Favourite
+  "mac-gp-sx5w10": [{ code: "0773602713271", source: "marca" }], // Photogenic
+  "mac-gp-sx5w02": [{ code: "0773602713196", source: "marca" }], // Banter
+  "mac-gp-sx5w05": [{ code: "0773602713226", source: "marca" }], // Serve
+  "mac-gp-sx5w08": [{ code: "0773602713257", source: "marca" }], // Beyond
+  "mac-gp-sx5w04": [{ code: "0773602713219", source: "marca" }], // Candid
+  "mac-gp-sx5w07": [{ code: "0773602713240", source: "marca" }], // Trick
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

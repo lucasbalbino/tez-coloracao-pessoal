@@ -275,6 +275,18 @@ export const UNRATED: Unrated[] = [
   ...tones("mac-ms", "fantasia", [
     ["nw9m58", "Tilted Denim"],
   ]),
+  ...tones("mac-gp", "muda", [
+    ["sx5w11", "Baby Doll"],
+    ["sx5w13", "Smile"],
+    ["sx5w03", "Introvert"],
+    ["sx5w01", "Favourite"],
+    ["sx5w10", "Photogenic"],
+    ["sx5w02", "Banter"],
+    ["sx5w05", "Serve"],
+    ["sx5w08", "Beyond"],
+    ["sx5w04", "Candid"],
+    ["sx5w07", "Trick"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

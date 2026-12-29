@@ -1374,6 +1374,14 @@ export const LINES = {
     desc: "Batom em bastão de cobertura total e acabamento acetinado.",
     bareNames: true,
   },
+  "mac-gp": {
+    brand: "MAC",
+    name: "Glow Play Tendertalk",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo em bastão com cor que reage aos lábios de cada pessoa.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
