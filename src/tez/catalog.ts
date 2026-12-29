@@ -799,6 +799,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte aveludado.",
     bareNames: true,
   },
+  "bt-vin": {
+    brand: "Bruna Tavares",
+    name: "BT Vinyl",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido de acabamento vinílico, com brilho espelhado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1853,6 +1860,16 @@ export const PRODUCTS: Product[] = [
     ["btl06b", "Amanda", "#b56f7a", "malva rosado"],
     ["btl07b", "Hermione", "#8d5562", "malva escuro"],
     ["btl08b", "Brenda", "#bd6350", "nude terracota"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  // CONFERIR: na loja, a amostra de Diana e a de Morgana são mais claras que o traço usado aqui.
+  ...shades("bt-vin", "estimada", [
+    ["bbv01b", "Livia", "#bb6361", "marrom rosado"],
+    ["bbv02bb", "Juliana", "#c05c37", "caramelo"],
+    ["bbv03bb", "Laura", "#a05055", "marrom rosado"],
+    ["bbv04bb", "Sara", "#c9021b", "vermelho"],
+    ["bbv05bb", "Diana", "#80152f", "vinho"],
+    ["bbv06bb", "Morgana", "#58303d", "vinho escuro"],
   ]),
 ];
 

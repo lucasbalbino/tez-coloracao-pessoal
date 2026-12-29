@@ -805,6 +805,12 @@ export const EANS: Record<string, Ean[]> = {
   "bt-lip-btl06b": [{ code: "7898741805793", source: "marca" }], // Amanda
   "bt-lip-btl07b": [{ code: "7898741805809", source: "marca" }], // Hermione
   "bt-lip-btl08b": [{ code: "7898741805816", source: "marca" }], // Brenda
+  "bt-vin-bbv01b": [{ code: "7898741807339", source: "marca" }], // Livia
+  "bt-vin-bbv02bb": [{ code: "7908985909383", source: "marca" }], // Juliana
+  "bt-vin-bbv03bb": [{ code: "7908985909390", source: "marca" }], // Laura
+  "bt-vin-bbv04bb": [{ code: "7908985909406", source: "marca" }], // Sara
+  "bt-vin-bbv05bb": [{ code: "7908985909413", source: "marca" }], // Diana
+  "bt-vin-bbv06bb": [{ code: "7908985909420", source: "marca" }], // Morgana
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

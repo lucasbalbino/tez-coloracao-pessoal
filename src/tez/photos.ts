@@ -809,4 +809,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bt-lip-btl06b": bt(162280, "AMANDA.jpg"),
   "bt-lip-btl07b": bt(162288, "HERMIONE.jpg"),
   "bt-lip-btl08b": bt(162256, "BRENDA.jpg"),
+  "bt-vin-bbv01b": bt(161554, "LIVIA-S-B.jpg"),
+  "bt-vin-bbv02bb": bt(160792, "JULIANA-S-B.jpg"),
+  "bt-vin-bbv03bb": bt(161596, "LAURA-S.jpg"),
+  "bt-vin-bbv04bb": bt(161572, "SARA-S.jpg"),
+  "bt-vin-bbv05bb": bt(161580, "DIANA-S-B.jpg"),
+  "bt-vin-bbv06bb": bt(161588, "MORGANA-S-B.jpg"),
 };
