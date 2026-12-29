@@ -746,4 +746,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-st-q81932": qdb("Q81932/4d379656-d384-4830-8f52-76e78a2dd441-qdb-batom-super-tint-81932-fechado.jpg"),
   "qdb-st-q75890": qdb("Q75890/750c7252-af62-475c-96c2-cc94e416f5c3-qdb-batom-super-tint-75890-fechado.jpg"),
   "qdb-sm-q84485": qdbs("Q84485/Q84485-Batom-Liquido-superMate-Vermelho-Beijo-que-Fica_aberto.jpg"),
+  "qdb-lc-q96328": qdb("Q96328/de93adf7-03d9-474a-b57a-367c5358a787-q77900-qdb-lap-contor-lab-nudetis-1-1g-rpck.jpg"),
+  "qdb-lc-q94329": qdb("Q94329/c7af77c7-ba16-4d95-8fd7-abf941e415e6-b77898.jpg"),
+  "qdb-lc-q94330": qdb("Q94330/8db92621-792f-4c81-820b-ac2ed787ec46-b77899.jpg"),
+  "qdb-lc-q94328": qdb("Q94328/fcf14d57-ab3e-44b4-b9e8-36edbd58a601-q94328.jpg"),
 };

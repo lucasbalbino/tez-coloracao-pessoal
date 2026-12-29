@@ -743,6 +743,10 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-st-q81726": [{ code: "7891033817269", source: "deduzido" }], // Uvatint
   "qdb-st-q81727": [{ code: "7891033817276", source: "deduzido" }], // Marromtint
   "qdb-sm-q84485": [{ code: "7891033844852", source: "marca" }], // Vermelho Beijo que Fica
+  "qdb-lc-q96328": [{ code: "7891033963287", source: "marca" }], // Marrom Nude
+  "qdb-lc-q94329": [{ code: "7891033943296", source: "marca" }], // Roseletis
+  "qdb-lc-q94330": [{ code: "7891033943302", source: "marca" }], // Marronis
+  "qdb-lc-q94328": [{ code: "7891033943289", source: "marca" }], // Vermetis
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -662,6 +662,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "qdb-lc": {
+    brand: "Quem Disse, Berenice?",
+    name: "Lápis de Contorno Labial",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis de contorno labial de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1628,6 +1635,13 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto do frasco.
   ...shades("qdb-sm", "estimada", [
     ["q84485", "Vermelho Beijo que Fica", "#8a282a", "vermelho queimado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na faixa da base do lápis.
+  ...shades("qdb-lc", "estimada", [
+    ["q96328", "Marrom Nude", "#a46166", "nude rosado"],
+    ["q94329", "Roseletis", "#a85369", "malva rosado"],
+    ["q94330", "Marronis", "#5f3c3a", "marrom"],
+    ["q94328", "Vermetis", "#b13537", "vermelho queimado"],
   ]),
 ];
 
