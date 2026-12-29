@@ -898,6 +898,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-cbr": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Balm Refresh Your Lips",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Bálsamo cremoso com aplicador metálico, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
