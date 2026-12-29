@@ -875,6 +875,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-ban": {
+    brand: "Bruna Tavares",
+    name: "BT Banana Gloss Jelly Oil",
+    category: "ÓLEO LABIAL · BRILHO",
+    desc: "Óleo labial em gel, sem cor aparente.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

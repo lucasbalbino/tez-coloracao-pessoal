@@ -179,6 +179,7 @@ export const UNRATED: Unrated[] = [
     ["btp01b", "Siren"],
     ["btp02b", "Angel"],
   ]),
+  ...tones("bt-ban", "transparente", [["bbg01b", "Tom único"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
