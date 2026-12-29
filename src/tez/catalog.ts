@@ -1510,6 +1510,14 @@ export const LINES = {
     desc: "Batom em bastão de acabamento acetinado, da edição de fim de ano.",
     bareNames: true,
   },
+  "mac-ff": {
+    brand: "MAC",
+    name: "Fizzy Feels Holiday",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo em bastão com brilho e cor que reage aos lábios de cada pessoa, da edição de fim de ano.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

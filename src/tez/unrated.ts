@@ -310,6 +310,10 @@ export const UNRATED: Unrated[] = [
   ...tones("mac-lc", "transparente", [
     ["sb5h01", "Sugarrimmed"],
   ]),
+  ...tones("mac-ff", "muda", [
+    ["sb6k05", "Crystal Caviar"],
+    ["sb6k04", "Fizzy Bubbles"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
