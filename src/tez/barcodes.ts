@@ -742,6 +742,7 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-st-q75892": [{ code: "7891033758920", source: "deduzido" }], // Coraltint
   "qdb-st-q81726": [{ code: "7891033817269", source: "deduzido" }], // Uvatint
   "qdb-st-q81727": [{ code: "7891033817276", source: "deduzido" }], // Marromtint
+  "qdb-sm-q84485": [{ code: "7891033844852", source: "marca" }], // Vermelho Beijo que Fica
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

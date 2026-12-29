@@ -655,6 +655,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "qdb-sm": {
+    brand: "Quem Disse, Berenice?",
+    name: "Supermate",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1617,6 +1624,10 @@ export const PRODUCTS: Product[] = [
     ["q81728", "Mauvetint", "#751e39", "vinho"],
     ["q81932", "Vevetint", "#b31d32", "vermelho cereja"],
     ["q75890", "Marsalatint", "#5a2126", "vinho escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto do frasco.
+  ...shades("qdb-sm", "estimada", [
+    ["q84485", "Vermelho Beijo que Fica", "#8a282a", "vermelho queimado"],
   ]),
 ];
 
