@@ -897,6 +897,16 @@ export const EANS: Record<string, Ean[]> = {
   "nat-fb-209249": [{ code: "7909883374617", source: "varejo" }], // Cherry Licor
   "nat-fb-209240": [{ code: "7909883374518", source: "varejo" }], // Praline Incolor
   "nat-tg-237765": [{ code: "7909883446895", source: "varejo" }], // Pistache em Creme
+  "br-hl-3016br00001": [{ code: "7908847801633", source: "marca" }], // Natural Translúcido
+  "br-hl-3016br00002": [{ code: "7908847801640", source: "marca" }], // Bege Translúcido
+  "br-hl-3016br00003": [{ code: "7908847801657", source: "marca" }], // Rosa Translúcido
+  "br-hl-3016br00004": [{ code: "7908847801664", source: "marca" }], // Vermelho Translúcido
+  "br-hl-3016br00005": [{ code: "7908847801671", source: "marca" }], // Marrom Translúcido
+  "br-hl-3016br00006": [{ code: "7908847802104", source: "marca" }], // Coral Translúcido
+  "br-hl-3016br00007": [{ code: "7908847802111", source: "marca" }], // Púrpura Translúcido
+  "br-hl-3016br00008": [{ code: "7908847802128", source: "marca" }], // Pétala Translúcido
+  "br-hl-3016br00009": [{ code: "7908847802135", source: "marca" }], // Castanho Translúcido
+  "br-hl-3016br00010": [{ code: "7908847802142", source: "marca" }], // Rosê Translúcido
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -1,8 +1,8 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares e da Natura:
-// para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização
-// de cada marca (ver "Antes de divulgar" no README).
+// As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura e
+// da Boca Rosa: para avaliação, com acesso restrito. Divulgar o site com elas depende da
+// autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -15,6 +15,7 @@ const bt = (id: number, file: string) => (px: number) => `https://brunatavares.v
 const nat = (code: number) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-${code}_1.jpg?sw=${px}&q=80`;
 /** Algumas fotos da Natura ficam fora da pasta "Produtos". */
 const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
+const br = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0857/8066/0514/files/${file}&width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1109,4 +1110,14 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "nat-kb-285649": nat(285649),
   "nat-kb-285648": nat(285648),
   "nat-kb-285650": nat(285650),
+  "br-hl-3016br00001": br("natural_translucido.png?v=1742241176"),
+  "br-hl-3016br00002": br("bege_translucido.png?v=1742241146"),
+  "br-hl-3016br00003": br("rosa_translucido.png?v=1742241186"),
+  "br-hl-3016br00004": br("vermelho_translucido.png?v=1742241196"),
+  "br-hl-3016br00005": br("marrom_translucido.png?v=1742241159"),
+  "br-hl-3016br00006": br("hidra_aplicador_CORAL.png?v=1755630267"),
+  "br-hl-3016br00007": br("hidra_aplicador_PURPURA.png?v=1755630267"),
+  "br-hl-3016br00008": br("hidra_aplicador_PETALA_db288083-8eba-48cd-85ce-98a00de9ba43.png?v=1755630267"),
+  "br-hl-3016br00009": br("hidra_aplicador_CASTANHO.png?v=1755630267"),
+  "br-hl-3016br00010": br("hidra_aplicador_ROSE_68a324c4-f745-45a1-ac5c-e3290fe48fcc.png?v=1755630267"),
 };

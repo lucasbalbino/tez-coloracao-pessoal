@@ -44,6 +44,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
   "Bruna Tavares": "Marca brasileira de maquiagem criada por Bruna Tavares.",
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
+  "Boca Rosa": "Marca brasileira de maquiagem criada por Bianca Andrade.",
 };
 
 export const LINES = {
@@ -1223,6 +1224,14 @@ export const LINES = {
     name: "Kriska Balm Multifuncional",
     category: "BÁLSAMO LABIAL · COM COR",
     desc: "Balm com cor para lábios e bochechas, em pote com tampa colecionável.",
+    bareNames: true,
+    sheer: true,
+  },
+  "br-hl": {
+    brand: "Boca Rosa",
+    name: "Hidra Lábios",
+    category: "GLOSS · TRANSLÚCIDO",
+    desc: "Gloss de textura leve, com brilho e um toque de cor.",
     bareNames: true,
     sheer: true,
   },
@@ -2761,6 +2770,17 @@ export const PRODUCTS: Product[] = [
     ["285649", "Donut Delícia Nude Rosado", "#cf7b8a", "malva rosa"],
     ["285648", "Amarena Amore Vinho", "#bc3c63", "rosa pink"],
     ["285650", "Cookie Creme Marrom", "#c7868c", "nude rosado"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: amostra oficial do gloss, na parte de cor cheia.
+  // CONFERIR: as amostras do Castanho e do Rosê vêm de kits e são mais grossas. Confirme primeiro o
+  // Castanho, que nos lábios pode ficar bem mais claro.
+  ...shades("br-hl", "estimada", [
+    ["3016br00002", "Bege Translúcido", "#c9705d", "nude terracota"],
+    ["3016br00003", "Rosa Translúcido", "#fe6893", "rosa pink"],
+    ["3016br00004", "Vermelho Translúcido", "#e15769", "vermelho rosado"],
+    ["3016br00005", "Marrom Translúcido", "#8a696b", "marrom taupe"],
+    ["3016br00009", "Castanho Translúcido", "#612415", "marrom escuro"],
+    ["3016br00010", "Rosê Translúcido", "#f38d6b", "coral alaranjado"],
   ]),
 ];
 

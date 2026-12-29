@@ -221,6 +221,14 @@ export const UNRATED: Unrated[] = [
     ["167178", "Melancia e Água de Coco"],
     ["193723", "Amora Vermelha e Jabuticaba"],
   ]),
+  ...tones("br-hl", "transparente", [
+    ["3016br00001", "Natural Translúcido"],
+  ]),
+  ...tones("br-hl", "amostra", [
+    ["3016br00006", "Coral Translúcido"],
+    ["3016br00007", "Púrpura Translúcido"],
+    ["3016br00008", "Pétala Translúcido"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
