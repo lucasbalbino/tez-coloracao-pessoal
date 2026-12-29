@@ -1343,6 +1343,13 @@ export const LINES = {
     desc: "Lapiseira para lábios e olhos, de acabamento matte, com pincel para esfumar.",
     bareNames: true,
   },
+  "vic-st": {
+    brand: "Vic Beauté",
+    name: "Stick Tudo",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3085,6 +3092,22 @@ export const PRODUCTS: Product[] = [
     ["vb01las01", "Croqui", "#73473c", "marrom"],
     ["vb01las02", "Tela", "#6b362e", "marrom avermelhado"],
     ["vb01las03", "Linha", "#4d2820", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // A amostra mostra a cor aplicada, mais leve do que a textura.
+  // CONFERIR: Corada (textura #a01909), Chic (#b6281e), Divino (#df0617) e Pop (#cf7581). Solar e Pop
+  // são cintilantes.
+  ...shades("vic-st", "estimada", [
+    ["vb01stt01", "Quentinho", "#90462d", "marrom avermelhado"],
+    ["vb01stt02", "Amando", "#912a45", "vinho"],
+    ["vb01stt04", "Saúde", "#aa5d67", "malva rosado"],
+    ["vb01stt05", "Corada", "#d95950", "coral"],
+    ["vb01stt06", "Chic", "#a64a3f", "nude terracota"],
+    ["vb01stt07", "Divino", "#b6312c", "vermelho"],
+    ["vb01stt08", "Sombra", "#a07660", "marrom taupe"],
+    ["vb01stt09", "Solar", "#b88148", "caramelo"],
+    ["vb01stt10", "Pop", "#e1a6ac", "rosa claro"],
+    ["vb01stt11", "Retrô", "#d0889c", "malva"],
   ]),
 ];
 

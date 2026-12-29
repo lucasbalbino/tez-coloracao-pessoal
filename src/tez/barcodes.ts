@@ -1022,6 +1022,17 @@ export const EANS: Record<string, Ean[]> = {
   "vic-ls-vb01las01": [{ code: "7898970442820", source: "marca" }], // Croqui
   "vic-ls-vb01las02": [{ code: "7898970442837", source: "marca" }], // Tela
   "vic-ls-vb01las03": [{ code: "7898970442844", source: "marca" }], // Linha
+  "vic-st-vb01stt01": [{ code: "7898970442059", source: "marca" }], // Quentinho
+  "vic-st-vb01stt02": [{ code: "7898970442066", source: "marca" }], // Amando
+  "vic-st-vb01stt03": [{ code: "7898970442073", source: "marca" }], // Mistério
+  "vic-st-vb01stt04": [{ code: "7898970442080", source: "marca" }], // Saúde
+  "vic-st-vb01stt05": [{ code: "7898970442097", source: "marca" }], // Corada
+  "vic-st-vb01stt06": [{ code: "7898970442318", source: "marca" }], // Chic
+  "vic-st-vb01stt07": [{ code: "7898970442301", source: "marca" }], // Divino
+  "vic-st-vb01stt08": [{ code: "7898970442639", source: "marca" }], // Sombra
+  "vic-st-vb01stt09": [{ code: "7898970442646", source: "marca" }], // Solar
+  "vic-st-vb01stt10": [{ code: "7898970442905", source: "marca" }], // Pop
+  "vic-st-vb01stt11": [{ code: "7898970442929", source: "marca" }], // Retrô
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
