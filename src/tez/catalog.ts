@@ -813,6 +813,13 @@ export const LINES = {
     desc: "Batom em bastão da coleção Celebrar, cremoso e com FPS 25.",
     bareNames: true,
   },
+  "nat-bhu": {
+    brand: "Natura",
+    name: "Una Batom Hidratante",
+    category: "BATOM · ACETINADO",
+    desc: "Batom hidratante em bastão, de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1887,6 +1894,12 @@ export const PRODUCTS: Product[] = [
   ...shades("nat-ccc", "estimada", [
     ["194212", "Rouge", "#af3842", "vermelho queimado"],
     ["196319", "Rosa 4-C", "#ba5050", "rosa queimado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-bhu", "estimada", [
+    ["235280", "Nude 10-C", "#ac5750", "nude terracota"],
+    ["235283", "Vermelho 1", "#a83339", "vermelho queimado"],
   ]),
 ];
 
