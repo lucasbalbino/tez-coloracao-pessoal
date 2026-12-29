@@ -1072,6 +1072,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-tg": {
+    brand: "Natura",
+    name: "Tododia Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, em bisnaga.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

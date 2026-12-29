@@ -188,6 +188,19 @@ export const UNRATED: Unrated[] = [
     ["180471", "Manga Rosa e Água de Coco"],
     ["237773", "Morango e Baunilha Dourada"],
   ]),
+  // As bisnagas são opacas. CONFERIR os "transparente": foram deduzidos da descrição e da foto.
+  ...tones("nat-tg", "transparente", [
+    ["155865", "Manga Rosa e Água de Coco"],
+    ["237759", "Néctar de Mel"],
+    ["237760", "Caramelo Salgado"],
+    ["237765", "Pistache em Creme"],
+  ]),
+  ...tones("nat-tg", "amostra", [
+    ["181014", "Maçã Caramelada e Baunilha"],
+    ["167179", "Maçã Verde e Água de Coco"],
+    ["167178", "Melancia e Água de Coco"],
+    ["193723", "Amora Vermelha e Jabuticaba"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
