@@ -1080,6 +1080,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-kb": {
+    brand: "Natura",
+    name: "Kriska Balm Multifuncional",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Balm com cor para lábios e bochechas, em pote com tampa colecionável.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2505,6 +2513,14 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: é a parte mais densa da textura. Nos lábios, a cor deve ficar mais clara.
   ...shades("nat-tb", "estimada", [
     ["174922", "Cereja", "#5e0a19", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: textura do produto, na foto oficial; não há amostra.
+  // CONFERIR: a textura está em camada fina, mais clara que no pote. O Cookie Creme Marrom aparece
+  // rosado.
+  ...shades("nat-kb", "estimada", [
+    ["285649", "Donut Delícia Nude Rosado", "#cf7b8a", "malva rosa"],
+    ["285648", "Amarena Amore Vinho", "#bc3c63", "rosa pink"],
+    ["285650", "Cookie Creme Marrom", "#c7868c", "nude rosado"],
   ]),
 ];
 
