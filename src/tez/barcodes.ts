@@ -839,6 +839,11 @@ export const EANS: Record<string, Ean[]> = {
   "bt-pl3-bpn12b": [{ code: "7908985915803", source: "marca" }], // Espresso
   "bt-pl3-bpn13b": [{ code: "7908985915810", source: "marca" }], // Cocoa
   "bt-pl3-bpn14b": [{ code: "7908985915827", source: "marca" }], // Coffee
+  "bt-cst-bcbs01b": [{ code: "7908985910488", source: "marca" }], // Drink Please
+  "bt-cst-bcbs02b": [{ code: "7908985910495", source: "marca" }], // Flush Vibes
+  "bt-cst-bcbs03b": [{ code: "7908985910501", source: "marca" }], // Intense Cherry
+  "bt-cst-bcbs04b": [{ code: "7908985910518", source: "marca" }], // Classic Brown
+  "bt-cst-bcbs05b": [{ code: "7908985910525", source: "marca" }], // Crush Time
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

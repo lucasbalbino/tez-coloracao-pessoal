@@ -828,6 +828,13 @@ export const LINES = {
     desc: "Mousse cremosa para lábios, bochechas e olhos, de acabamento semimatte.",
     bareNames: true,
   },
+  "bt-cst": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Stick Blush",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para bochechas, lábios e olhos, criado com a Coca-Cola.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1928,6 +1935,14 @@ export const PRODUCTS: Product[] = [
     ["bpn12b", "Espresso", "#492424", "marrom escuro"],
     ["bpn13b", "Cocoa", "#6a3b35", "marrom escuro"],
     ["bpn14b", "Coffee", "#35211e", "marrom escuro"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-cst", "estimada", [
+    ["bcbs01b", "Drink Please", "#753c2b", "marrom"],
+    ["bcbs02b", "Flush Vibes", "#eb948a", "rosa pêssego"],
+    ["bcbs03b", "Intense Cherry", "#4e252d", "vinho escuro"],
+    ["bcbs04b", "Classic Brown", "#915344", "marrom"],
+    ["bcbs05b", "Crush Time", "#6e2d20", "marrom avermelhado"],
   ]),
 ];
 
