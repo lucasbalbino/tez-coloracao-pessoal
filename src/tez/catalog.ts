@@ -848,6 +848,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e longa duração, no frasco de 7 ml.",
     bareNames: true,
   },
+  "nat-uc": {
+    brand: "Natura",
+    name: "Una Ultra Care 24h",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de acabamento cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1983,6 +1990,19 @@ export const PRODUCTS: Product[] = [
     ["140033", "Vinho 8-M", "#64171f", "vinho escuro"],
     ["140053", "Violeta 6-M", "#491225", "vinho escuro"],
     ["140023", "Marrom 10-M", "#3e231c", "marrom escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: Rosa 2-C saiu da loja, e o nome dele veio do BR Catálogos.
+  ...shades("nat-uc", "estimada", [
+    ["148471", "Nude 1-C", "#aa605d", "marrom rosado"],
+    ["148475", "Rosé 2-C", "#af4d5c", "malva rosado"],
+    ["148472", "Rosa 2-C", "#d45b7a", "rosa pink"],
+    ["148470", "Vermelho 2-C", "#ca2128", "vermelho"],
+    ["148476", "Vermelho 4-C", "#a81f24", "vermelho"],
+    ["148473", "Vinho 8-C", "#85171a", "vermelho escuro"],
+    ["148474", "Marrom 10-C", "#401813", "marrom escuro"],
+    ["148469", "Violeta 10-C", "#4f0e26", "vinho escuro"],
   ]),
 ];
 
