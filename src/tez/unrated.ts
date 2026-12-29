@@ -148,6 +148,14 @@ export const UNRATED: Unrated[] = [
     ["q89369", "Pessegura"],
     ["q89370", "Tangerina"],
   ]),
+  ...tones("qdb-ms", "amostra", [
+    ["q86974", "Lip Oil Me Sigam Meninas"],
+    ["q86975", "Lip Oil Podemos Ser Duronas"],
+  ]),
+  ...tones("qdb-ms", "transparente", [
+    ["q86977", "Lip Oil É o Meu Jeito"],
+    ["q59838", "Hidratante Uma Heroína o Tempo Todo"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -788,4 +788,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-hp-q88738": qdb("Q88738/7cfe7b92-58f2-44db-95ba-209e987f1316-qdb-88738-balm-02.jpg"),
   "qdb-hp-q56322": qdb("Q56322/3ef859e5-32fc-404e-8401-f27a066f2987-qdb-56322-balm-frontal-02.jpg"),
   "qdb-hp-q56323": qdb("Q56323/e11b415c-946c-46d4-9c4c-b52a1cd33088-qdb-56323-balm-frontal-01.jpg"),
+  "qdb-ms-q88723": qdb("Q88723/ac4833ea-6218-4d4a-a394-4880e29578b8-qdb-88723-balm-labial-docinho-08.jpg"),
+  "qdb-ms-q88721": qdb("Q88721/6229fc7d-ec2c-48ab-8023-3eadd60ab0e5-qdb-88721-balm-labial-lindinha-07.jpg"),
+  "qdb-ms-q86974": qdb("Q86974/60da302e-e05a-41e8-ade6-8bd8b00b2670-bot-86974-meninas-superpoderosas-lip-oil-florzinha-06.jpg"),
+  "qdb-ms-q86975": qdb("Q86975/9494c05d-9145-43c5-ad40-647d2b80ccac-bot-86975-meninas-superpoderosas-lip-oil-lindinha-06.jpg"),
+  "qdb-ms-q86977": qdb("Q86977/768fc175-74dd-4806-8034-3717160af2f1-bot-86977-meninas-superpoderosas-lip-oil-docinho-06.jpg"),
+  "qdb-ms-q59838": qdb("Q59838/48189493-916c-4556-a594-a52095d214b9-bot-59838-meninas-superpoderosas-hidratante-labial-04.jpg"),
 };

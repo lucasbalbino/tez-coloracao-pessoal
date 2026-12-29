@@ -761,6 +761,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-ms": {
+    brand: "Quem Disse, Berenice?",
+    name: "As Meninas Superpoderosas",
+    category: "LÁBIOS · COR SUAVE",
+    desc: "Óleos e bálsamos labiais da coleção As Meninas Superpoderosas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1793,6 +1801,11 @@ export const PRODUCTS: Product[] = [
     ["q88738", "Lesmas de Geleia", "#e22e4d", "vermelho rosado"],
     ["q56322", "Bolo de Caldeirão", "#7c1e25", "vinho"],
     ["q56323", "Sapo de Chocolate", "#52241e", "marrom escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-ms", "estimada", [
+    ["q88723", "Balm Toda Docinho", "#7b1d1d", "vermelho escuro"],
+    ["q88721", "Balm Toda Lindinha", "#d2475b", "vermelho rosado"],
   ]),
 ];
 

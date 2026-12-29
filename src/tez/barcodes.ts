@@ -785,6 +785,12 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-hp-q88738": [{ code: "7891033887385", source: "marca" }], // Lesmas de Geleia
   "qdb-hp-q56322": [{ code: "7891033563227", source: "deduzido" }], // Bolo de Caldeirão
   "qdb-hp-q56323": [{ code: "7891033563234", source: "deduzido" }], // Sapo de Chocolate
+  "qdb-ms-q88723": [{ code: "7891033887231", source: "deduzido" }], // Balm Toda Docinho
+  "qdb-ms-q88721": [{ code: "7891033887217", source: "deduzido" }], // Balm Toda Lindinha
+  "qdb-ms-q86974": [{ code: "7891033869749", source: "marca" }], // Lip Oil Me Sigam Meninas
+  "qdb-ms-q86975": [{ code: "7891033869756", source: "marca" }], // Lip Oil Podemos Ser Duronas
+  "qdb-ms-q86977": [{ code: "7891033869770", source: "marca" }], // Lip Oil É o Meu Jeito
+  "qdb-ms-q59838": [{ code: "7891033598380", source: "marca" }], // Hidratante Uma Heroína o Tempo Todo
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
