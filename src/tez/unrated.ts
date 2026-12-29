@@ -134,6 +134,7 @@ export const UNRATED: Unrated[] = [
     ["q81726", "Uvatint"],
     ["q81727", "Marromtint"],
   ]),
+  ...tones("qdb-cg", "amostra", [["q86115", "Algodão Doce"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
