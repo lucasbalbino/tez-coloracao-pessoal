@@ -1328,6 +1328,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vic-gm": {
+    brand: "Vic Beauté",
+    name: "Gloss Mara",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso e cor translúcida, com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3056,6 +3064,13 @@ export const PRODUCTS: Product[] = [
     ["vb01baf03", "Negroni", "#b87062", "nude terracota"],
     ["vb01baf04", "Bellini", "#d19d90", "nude"],
     ["vb01baf05", "Rosé", "#b04e5b", "malva rosado"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Bombom. A textura (#351b16) é bem mais escura do que a amostra.
+  ...shades("vic-gm", "estimada", [
+    ["vb01glm01", "Suspiro", "#da987d", "nude pêssego"],
+    ["vb01glm02", "Camafeu", "#b15d58", "rosa queimado"],
+    ["vb01glm03", "Bombom", "#572d2d", "marrom escuro"],
   ]),
 ];
 

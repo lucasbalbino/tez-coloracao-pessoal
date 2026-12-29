@@ -1016,6 +1016,9 @@ export const EANS: Record<string, Ean[]> = {
   "vic-fa-vb01baf03": [{ code: "7898970442035", source: "marca" }], // Negroni
   "vic-fa-vb01baf04": [{ code: "7898970442042", source: "marca" }], // Bellini
   "vic-fa-vb01baf05": [{ code: "7898970442615", source: "marca" }], // Rosé
+  "vic-gm-vb01glm01": [{ code: "7898970442363", source: "marca" }], // Suspiro
+  "vic-gm-vb01glm02": [{ code: "7898970442370", source: "marca" }], // Camafeu
+  "vic-gm-vb01glm03": [{ code: "7898970442387", source: "marca" }], // Bombom
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
