@@ -914,6 +914,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-ice": {
+    brand: "Bruna Tavares",
+    name: "BT Ice Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido de tom azulado, com aplicador metálico.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

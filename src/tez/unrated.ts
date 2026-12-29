@@ -183,6 +183,7 @@ export const UNRATED: Unrated[] = [
   ...tones("bt-hko", "amostra", [["bhlo04b", "Birthday"]]),
   ...tones("bt-cbr", "transparente", [["bcbc01b", "Tom único"]]),
   ...tones("bt-cbp", "amostra", [["bccb01b", "Tom único"]]),
+  ...tones("bt-ice", "transparente", [["big01b", "Tom único"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
