@@ -922,6 +922,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-ble": {
+    brand: "Bruna Tavares",
+    name: "BT Batom Líquido Edição Especial",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte em embalagem especial.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2062,6 +2069,11 @@ export const PRODUCTS: Product[] = [
     ["bhlo01b", "Love", "#f2030a", "vermelho"],
     ["bhlo02b", "Gift", "#de0b64", "pink magenta"],
     ["bhlo03b", "Cute", "#d3503c", "laranja queimado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  // CONFERIR: é o Bruna em outra embalagem, mas a foto é mais viva que a do BT Lips.
+  ...shades("bt-ble", "estimada", [
+    ["76391bth", "Bruna", "#c60100", "vermelho"],
   ]),
 ];
 

@@ -874,4 +874,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bt-cbr-bcbc01b": bt(161870, "balm-labial-refresh-your-lips.jpg"),
   "bt-cbp-bccb01b": bt(161862, "_0037_38.jpg"),
   "bt-ice-big01b": bt(161531, "ice-4.jpg"),
+  "bt-ble-76391bth": bt(159815, "still.png"),
 };

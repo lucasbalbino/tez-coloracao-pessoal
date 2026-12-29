@@ -870,6 +870,7 @@ export const EANS: Record<string, Ean[]> = {
   "bt-cbr-bcbc01b": [{ code: "7908985910471", source: "marca" }], // Tom único
   "bt-cbp-bccb01b": [{ code: "7908985910242", source: "marca" }], // Tom único
   "bt-ice-big01b": [{ code: "7908985910761", source: "marca" }], // Tom único
+  "bt-ble-76391bth": [{ code: "7896032600447", source: "marca" }], // Bruna
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
