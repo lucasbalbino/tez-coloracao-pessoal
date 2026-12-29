@@ -797,6 +797,7 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-gt-q76661": [{ code: "7891033766611", source: "marca" }], // Douratix
   "qdb-bd-q52860": [{ code: "7891033528608", source: "marca" }], // Laranja e Roxo
   "qdb-bd-q52862": [{ code: "7891033528622", source: "marca" }], // Preto e Branco
+  "nat-cc-92536": [{ code: "7908132207331", source: "varejo" }], // Nude 2-C
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

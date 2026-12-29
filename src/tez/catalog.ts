@@ -42,6 +42,7 @@ export interface Product {
 export const BRAND_INFO: Record<string, string> = {
   "Kiko Milano": "Marca italiana de maquiagem, criada em Milão.",
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
+  "Natura": "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
 };
 
 export const LINES = {
@@ -789,6 +790,13 @@ export const LINES = {
     name: "Bastão Duo Multifuncional",
     category: "MULTIFUNCIONAL · EFEITO",
     desc: "Bastão de duas cores para boca, rosto, olhos e corpo.",
+    bareNames: true,
+  },
+  "nat-cc": {
+    brand: "Natura",
+    name: "Una CC Hidratante FPS 25",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão, cremoso e de acabamento acetinado, com FPS 25.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -1834,6 +1842,25 @@ export const PRODUCTS: Product[] = [
   ...shades("qdb-pd", "estimada", [
     ["q52814", "Vermelho Se Inscreve", "#941917", "vermelho escuro"],
     ["q52811", "Vermelho ao Vivo", "#c62e26", "vermelho"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-cc", "estimada", [
+    ["92536", "Nude 2-C", "#9c4e44", "marrom avermelhado"],
+    ["92526", "Nude 10-C", "#b03f45", "vermelho queimado"],
+    ["93506", "Rosé 2-C", "#b86657", "nude terracota"],
+    ["92520", "Rosé 4-C", "#b9454e", "vermelho rosado"],
+    ["76643", "Rouge", "#9a2128", "vermelho"],
+    ["93504", "Rouge 2-C", "#c8573f", "laranja queimado"],
+    ["92531", "Rouge 4-C", "#a52337", "vermelho queimado"],
+    ["92529", "Rouge 8-C", "#891716", "vermelho escuro"],
+    ["92525", "Terracota 8-C", "#95271e", "vermelho escuro"],
+    ["167296", "Vermelho 1", "#842c1e", "marrom avermelhado"],
+    ["8297", "Vermelho 4-C", "#750e09", "vermelho escuro"],
+    ["27247", "Marrom 2-C", "#8e4235", "marrom avermelhado"],
+    ["27251", "Marrom 8-C", "#470800", "marrom escuro"],
+    ["93505", "Violeta 6-C", "#754845", "marrom"],
+    ["8226", "Roxo 6-C", "#7e3465", "roxo"],
   ]),
 ];
 

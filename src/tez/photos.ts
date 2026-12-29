@@ -1,6 +1,6 @@
 // Tez - fotos dos produtos.
 //
-// As fotos são da Kiko Milano e da Quem Disse, Berenice?: para avaliação, com acesso
+// As fotos são da Kiko Milano, da Quem Disse, Berenice? e da Natura: para avaliação, com acesso
 // restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
@@ -10,6 +10,9 @@ const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/s
 const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
 /** As fotos mais antigas da loja ficam em outra pasta. */
 const qdbs = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/products/${file}`;
+const nat = (code: number) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-${code}_1.jpg?sw=${px}&q=80`;
+/** Algumas fotos da Natura ficam fora da pasta "Produtos". */
+const nats = (code: number) => (px: number) => nat(code)(px).replace("/Produtos/", "/");
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -800,4 +803,19 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-gt-q76661": qdbs("Q76661/Q76661_a.png"),
   "qdb-bd-q52860": qdb("Q52860/0c92a0f7-8a90-4333-a3c6-a3770d746d63-q52860-halloween-bastao-multifuncional-cor-02-fechado.jpg"),
   "qdb-bd-q52862": qdb("Q52862/277525be-1b77-444d-9966-e0fe853acc88-q52862-halloween-bastao-multifuncional-cor-01-frontal.jpg"),
+  "nat-cc-92536": nat(92536),
+  "nat-cc-92526": nat(92526),
+  "nat-cc-93506": nat(93506),
+  "nat-cc-92520": nat(92520),
+  "nat-cc-76643": nat(76643),
+  "nat-cc-93504": nat(93504),
+  "nat-cc-92531": nat(92531),
+  "nat-cc-92529": nat(92529),
+  "nat-cc-92525": nat(92525),
+  "nat-cc-167296": nat(167296),
+  "nat-cc-8297": nat(8297),
+  "nat-cc-27247": nat(27247),
+  "nat-cc-27251": nat(27251),
+  "nat-cc-93505": nat(93505),
+  "nat-cc-8226": nat(8226),
 };
