@@ -841,6 +841,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e longa duração, no frasco de 8 ml.",
     bareNames: true,
   },
+  "nat-lmi": {
+    brand: "Natura",
+    name: "Una Líquido Matte Intransferível",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração, no frasco de 7 ml.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1961,6 +1968,21 @@ export const PRODUCTS: Product[] = [
     ["107324", "Vermelho 2-M", "#ac1f15", "vermelho"],
     ["107325", "Fúcsia 4-M", "#951138", "vermelho cereja"],
     ["107326", "Marrom 10-M", "#3c1e16", "marrom escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca; em Fúcsia 4-M, Vermelho 1 e Vinho 8-M, fundo chapado da foto oficial,
+  // que repetiu a cor da amostra nos oito tons em que comparei os dois.
+  // CONFERIR: os nomes de Fúcsia 4-M, Vermelho 1 e Vinho 8-M vieram do BR Catálogos, pelo código.
+  ...shades("nat-lmi", "estimada", [
+    ["140022", "Nude 2-C", "#a96069", "nude rosado"],
+    ["140019", "Nude 2-C Intenso", "#b54251", "vermelho rosado"],
+    ["140059", "Rosé 2-M", "#b14562", "rosa queimado"],
+    ["140020", "Fúcsia 4-M", "#961b52", "pink magenta"],
+    ["140030", "Vermelho 1", "#6d1c1b", "marrom avermelhado"],
+    ["140024", "Vermelho 6-M", "#811318", "vermelho escuro"],
+    ["140033", "Vinho 8-M", "#64171f", "vinho escuro"],
+    ["140053", "Violeta 6-M", "#491225", "vinho escuro"],
+    ["140023", "Marrom 10-M", "#3e231c", "marrom escuro"],
   ]),
 ];
 
