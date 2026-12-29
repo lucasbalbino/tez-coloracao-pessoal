@@ -676,6 +676,14 @@ export const LINES = {
     desc: "Lápis de contorno labial de textura macia, da coleção com Nah Cardoso.",
     bareNames: true,
   },
+  "qdb-pl": {
+    brand: "Quem Disse, Berenice?",
+    name: "Peptide Lips",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss com textura de bálsamo, da coleção com Nah Cardoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1655,6 +1663,13 @@ export const PRODUCTS: Product[] = [
   ...shades("qdb-sl", "estimada", [
     ["q90116", "Marrom Brave", "#9b5650", "marrom rosado"],
     ["q90115", "Rosa Bold", "#9b614d", "nude terracota"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-pl", "estimada", [
+    ["q90046", "Rosa Cotton Candy", "#d07569", "nude pêssego"],
+    ["q90047", "Rosa Guava Blaze", "#e9254c", "vermelho rosado"],
+    ["q90475", "Roxo Berry Mousse", "#741f37", "vinho"],
+    ["q90048", "Marrom Cocoa Melt", "#643f24", "marrom"],
   ]),
 ];
 

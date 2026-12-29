@@ -752,4 +752,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-lc-q94328": qdb("Q94328/fcf14d57-ab3e-44b4-b9e8-36edbd58a601-q94328.jpg"),
   "qdb-sl-q90116": qdb("Q90116/47fb47dc-7d4f-4784-89e3-b9e1ecbec1db-qdb-90116-nah-cardoso-lapis-labial-04.jpg"),
   "qdb-sl-q90115": qdb("Q90115/4d51d046-7c05-463f-a53c-bfc830b2163e-qdb-90115-nah-cardoso-lapis-labial-04.jpg"),
+  "qdb-pl-q90046": qdb("Q90046/726d307c-b79f-44d2-9431-a19368c3873d-qdb-90046-nah-cardoso-peptide-lips-cotton-candy-10.jpg"),
+  "qdb-pl-q90047": qdb("Q90047/4190152d-2535-4c56-ab8e-3420c40240fc-qdb-90047-nah-cardoso-peptide-lips-guava-10.jpg"),
+  "qdb-pl-q90475": qdb("Q90475/308d318c-f06a-459a-a771-f612ffcdf0cf-qdb-90475-nah-cardoso-peptide-lips-berry-mousse-08.jpg"),
+  "qdb-pl-q90048": qdb("Q90048/abd4bb4a-a189-4d87-bcd2-a5d2dc88a04e-qdb-90048-nah-cardoso-peptide-lips-cocoa-melt-08.jpg"),
 };
