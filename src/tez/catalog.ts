@@ -1503,6 +1503,13 @@ export const LINES = {
     desc: "Batom líquido de cor intensa e acabamento matte, da coleção In Sepia.",
     bareNames: true,
   },
+  "mac-mh": {
+    brand: "MAC",
+    name: "MACximal Satin Holiday",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão de acabamento acetinado, da edição de fim de ano.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3712,6 +3719,14 @@ export const PRODUCTS: Product[] = [
   ...shades("mac-lz", "estimada", [
     ["scbn36", "Boned With Teddy", "#873d3e", "marrom avermelhado"],
     ["scbn07", "Bodacious", "#ad453f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-mh", "estimada", [
+    ["sb6j69", "Ruby Woo-La-La", "#c70115", "vermelho"],
+    ["sb6j68", "Naughty Nude", "#e68f7c", "nude pêssego"],
+    ["sb6j71", "Cafe Mocha Latte", "#c95f4e", "nude terracota"],
+    ["sb6j70", "Berry Icon", "#6c1135", "vinho"],
   ]),
 ];
 

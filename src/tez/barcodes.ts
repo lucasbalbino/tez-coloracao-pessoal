@@ -1400,6 +1400,10 @@ export const EANS: Record<string, Ean[]> = {
   "mac-mz-scbp70": [{ code: "0773602809981", source: "marca" }], // Mehr
   "mac-lz-scbn36": [{ code: "0773602809967", source: "marca" }], // Boned With Teddy
   "mac-lz-scbn07": [{ code: "0773602809950", source: "marca" }], // Bodacious
+  "mac-mh-sb6j69": [{ code: "0773602791927", source: "marca" }], // Ruby Woo-La-La
+  "mac-mh-sb6j68": [{ code: "0773602791910", source: "marca" }], // Naughty Nude
+  "mac-mh-sb6j71": [{ code: "0773602794331", source: "marca" }], // Cafe Mocha Latte
+  "mac-mh-sb6j70": [{ code: "0773602791934", source: "marca" }], // Berry Icon
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
