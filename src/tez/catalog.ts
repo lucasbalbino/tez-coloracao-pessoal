@@ -932,6 +932,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-lp": {
+    brand: "Natura",
+    name: "Una Lápis PRO Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira, com pincel na outra ponta.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2160,6 +2167,13 @@ export const PRODUCTS: Product[] = [
   ...shades("nat-sol", "estimada", [
     ["255784", "Bronze", "#a85b42", "nude terracota"],
     ["255785", "Coral", "#f66d54", "coral"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  ...shades("nat-lp", "estimada", [
+    ["92551", "Nude", "#d57565", "nude rosado"],
+    ["92567", "Rosé", "#bb726b", "nude rosado"],
+    ["92573", "Rouge", "#731a1c", "vermelho escuro"],
   ]),
 ];
 
