@@ -900,6 +900,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-gv": {
+    brand: "Natura",
+    name: "Una Gloss Volume Imediato",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss incolor de brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
