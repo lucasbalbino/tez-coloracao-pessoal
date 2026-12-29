@@ -716,4 +716,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-bs-q87605": qdb("Q87605/a239e12a-27c3-4401-b5a4-66eae3afd295-qdb-10-24-batom-liquido-cremoso-dos-sonhos-rosite-4ml-56957-1.jpg"),
   "qdb-bs-q87476": qdb("Q87476/f5d1c494-f927-49e7-948c-59f191af195e-qdb-56959-batom-dos-sonhos-marronzite-frontal-02.jpg"),
   "qdb-bs-q56961": qdb("Q56961/4d0789b8-1474-4d5a-91cc-59e8c7f8c116-qdb-56961-batom-dos-sonhos-uvite-frontal-02.jpg"),
+  "qdb-pp-q86134": qdb("Q86134/39427e2c-0c6c-42a2-a1e0-5eaae6b6ad4a-qdb-86134-pop-batom-nude-avela-07.jpg"),
+  "qdb-pp-q86132": qdb("Q86132/379d1096-d114-46c0-a86e-ba3ffe1d17a8-qdb-86132-pop-batom-malva-08.jpg"),
+  "qdb-pp-q86133": qdb("Q86133/d35dee21-9d74-457a-8764-ea18ddef1b64-qdb-86133-pop-batom-rosa-01.jpg"),
+  "qdb-pp-q86136": qdb("Q86136/9bae2b4a-5ad0-4dff-b141-03d34a23b450-qdb-86136-pop-batom-semi-mate-rosa-01.jpg"),
+  "qdb-pp-q86137": qdb("Q86137/78a61123-fe28-46ab-ac6e-dcf0249dc8c3-qdb-86137-pop-batom-semi-mate-vermelho-iconico-01.jpg"),
+  "qdb-pp-q86135": qdb("Q86135/8cc8d9ac-6b11-4135-aed7-e09c62b6bb44-qdb-86135-pop-batom-semi-mate-marrom-08.jpg"),
 };

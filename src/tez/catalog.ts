@@ -604,6 +604,13 @@ export const LINES = {
     desc: "Batom líquido de textura cremosa.",
     bareNames: true,
   },
+  "qdb-pp": {
+    brand: "Quem Disse, Berenice?",
+    name: "Pop 3,6 g",
+    category: "BATOM · CREMOSO E SEMIMATTE",
+    desc: "Batom em bastão, com tons cremosos e tons semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1515,6 +1522,16 @@ export const PRODUCTS: Product[] = [
     ["q87605", "Rosite", "#da2e4c", "vermelho rosado"],
     ["q87476", "Marronzite", "#892f2f", "vermelho queimado"],
     ["q56961", "Uvite", "#502c30", "vinho escuro"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  // Avelã, Malva e Radiante são cremosos; Supremo, Icônico e Glacê, semimatte.
+  ...shades("qdb-pp", "estimada", [
+    ["q86134", "Marrom Nude Avelã", "#89312f", "marrom avermelhado"],
+    ["q86132", "Rosa Malva", "#942c31", "vermelho queimado"],
+    ["q86133", "Rosa Radiante", "#bb404a", "vermelho rosado"],
+    ["q86136", "Rosa Supremo", "#b35a63", "malva rosado"],
+    ["q86137", "Vermelho Icônico", "#be262f", "vermelho"],
+    ["q86135", "Marrom Glacê", "#6c3a2c", "marrom"],
   ]),
 ];
 
