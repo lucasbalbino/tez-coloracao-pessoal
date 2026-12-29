@@ -640,6 +640,14 @@ export const LINES = {
     desc: "Batom e blush multifuncional em potinho.",
     bareNames: true,
   },
+  "qdb-ct": {
+    brand: "Quem Disse, Berenice?",
+    name: "Creamy Tint",
+    category: "LIP TINT · CREMOSO",
+    desc: "Lip tint de textura cremosa.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1587,6 +1595,15 @@ export const PRODUCTS: Product[] = [
     ["q89203", "Vermelho Goji Berry", "#c0173e", "vermelho rosado"],
     ["q89205", "Roxo Amora Fuji", "#a33757", "ameixa"],
     ["q89204", "Marrom Cacau Matcha", "#88433e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-ct", "estimada", [
+    ["q88099", "Bege Nude Neutro", "#b18883", "nude"],
+    ["q88100", "Avelã Rosado", "#af7575", "nude rosado"],
+    ["q88102", "Rosa Malva", "#a53a51", "vermelho rosado"],
+    ["q88103", "Rosa Pêssego Suave", "#af4452", "rosa queimado"],
+    ["q88101", "Vermelho Cereja Profundo", "#7c1710", "vermelho escuro"],
+    ["q88098", "Marrom Intenso", "#311610", "marrom escuro"],
   ]),
 ];
 

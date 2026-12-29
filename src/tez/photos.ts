@@ -736,4 +736,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-mb-q89203": qdb("Q89203/23a03848-4356-4b2d-87e3-dded17da93e6-qdb-07-26-mochi-lips-vermelho-goji-3-5-89203-4.jpg"),
   "qdb-mb-q89205": qdb("Q89205/15d1b87e-aaf6-4bf2-89a5-90ed514a0f63-qdb-89205-mochi-lips-roxo-amora-04.jpg"),
   "qdb-mb-q89204": qdb("Q89204/13bd4f84-a504-41d3-8862-4df08f9bccd2-qdb-07-26-mochi-lips-marrom-cacau-3-5-89204-3.jpg"),
+  "qdb-ct-q88099": qdb("Q88099/e07c30bc-6996-4de0-bc61-fd136b400fd7-qdb-88099-creamy-tint-nude-neutro-01.jpg"),
+  "qdb-ct-q88100": qdb("Q88100/5ae047a3-5f1e-4dac-8339-806162ee4f48-qdb-88100-creamy-tint-avela-rosado-01.jpg"),
+  "qdb-ct-q88102": qdb("Q88102/1537d2cc-97bc-44e1-bdcd-7faa1c39eb04-qdb-88102-creamy-tint-creamy-malva-01.jpg"),
+  "qdb-ct-q88103": qdb("Q88103/c97a03e9-e207-421e-9e73-2335542dde5c-qdb-88103-creamy-tint-pessego-01.jpg"),
+  "qdb-ct-q88101": qdb("Q88101/b6308253-e615-43c7-8035-55e830cd3f1f-qdb-88101-creamy-tint-cereja-profundo-06.jpg"),
+  "qdb-ct-q88098": qdb("Q88098/44f94864-481b-4835-80ca-313a5c192ab7-qdb-88098-creamy-tint-marrom-intenso-01.jpg"),
 };
