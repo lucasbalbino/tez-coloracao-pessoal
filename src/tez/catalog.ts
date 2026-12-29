@@ -835,6 +835,14 @@ export const LINES = {
     desc: "Bastão cremoso para bochechas, lábios e olhos, criado com a Coca-Cola.",
     bareNames: true,
   },
+  "bt-cot": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Oil Tint",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor, em camadas, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1943,6 +1951,13 @@ export const PRODUCTS: Product[] = [
     ["bcbs03b", "Intense Cherry", "#4e252d", "vinho escuro"],
     ["bcbs04b", "Classic Brown", "#915344", "marrom"],
     ["bcbs05b", "Crush Time", "#6e2d20", "marrom avermelhado"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
+  ...shades("bt-cot", "estimada", [
+    ["bcot01b", "Spicy", "#844b3f", "marrom"],
+    ["bcot02b", "Harmony", "#4a362f", "marrom escuro"],
+    ["bcot03b", "Bold", "#c71837", "vermelho cereja"],
+    ["bcot04b", "Iconic", "#c82528", "vermelho"],
   ]),
 ];
 
