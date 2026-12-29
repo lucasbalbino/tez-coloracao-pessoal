@@ -851,6 +851,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-bgl": {
+    brand: "Bruna Tavares",
+    name: "BT Bridgerton Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido com reflexos, da coleção Bridgerton.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1970,6 +1978,12 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em linhabrunatavares.com em 28/12/2026, na amostra de cor da marca.
   ...shades("bt-cgs", "estimada", [
     ["bclg01b", "Brown Fizz", "#733e2c", "marrom"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, na foto da textura.
+  // CONFERIR: Love e Drama têm muitos reflexos, e a leitura é pouco segura.
+  ...shades("bt-bgl", "estimada", [
+    ["bbgl01b", "Love", "#f08f84", "rosa pêssego"],
+    ["bbgl03b", "Drama", "#663134", "marrom avermelhado"],
   ]),
 ];
 

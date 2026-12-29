@@ -169,6 +169,7 @@ export const UNRATED: Unrated[] = [
     ["bts03b", "Rose Brown"],
   ]),
   ...tones("bt-cgs", "fantasia", [["bclg02b", "Black Bubbles"]]),
+  ...tones("bt-bgl", "transparente", [["bbgl02b", "Diamond"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
