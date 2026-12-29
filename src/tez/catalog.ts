@@ -924,6 +924,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-sol": {
+    brand: "Natura",
+    name: "Una Solér Óleo Labial",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de efeito espelhado, com partículas de brilho e toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2145,6 +2153,13 @@ export const PRODUCTS: Product[] = [
     ["92604", "Vermelho 100", "#a72621", "vermelho"],
     ["92603", "Boca 100", "#a54189", "roxo"],
     ["95126", "Violeta 100", "#7a3a55", "malva escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho.
+  ...shades("nat-sol", "estimada", [
+    ["255784", "Bronze", "#a85b42", "nude terracota"],
+    ["255785", "Coral", "#f66d54", "coral"],
   ]),
 ];
 
