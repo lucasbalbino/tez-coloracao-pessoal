@@ -1040,6 +1040,10 @@ export const EANS: Record<string, Ean[]> = {
   "mac-fr-sk5h2p": [{ code: "0773602577064", source: "marca" }], // O
   "mac-rx-s9w215": [{ code: "0773602494811", source: "marca" }], // Metallic Rose
   "mac-rx-s9w214": [{ code: "0773602494804", source: "marca" }], // Gemz & Roses
+  "mac-pk-s4k022": [{ code: "0773602434367", source: "marca" }], // Fall In Love
+  "mac-pk-s4k031": [{ code: "0773602522071", source: "marca" }], // Devoted To Chili
+  "mac-pk-s4k013": [{ code: "0773602426881", source: "marca" }], // Sultriness
+  "mac-pk-s4k046": [{ code: "0773602588800", source: "marca" }], // Teddy 2.0
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -1302,6 +1302,13 @@ export const LINES = {
     desc: "Batom líquido de efeito metálico.",
     bareNames: true,
   },
+  "mac-pk": {
+    brand: "MAC",
+    name: "Powder Kiss",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão leve, de cor suave e acabamento matte difuso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3043,6 +3050,14 @@ export const PRODUCTS: Product[] = [
   ...shades("mac-rx", "estimada", [
     ["s9w215", "Metallic Rose", "#e46081", "rosa pink"],
     ["s9w214", "Gemz & Roses", "#c36163", "malva rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-pk", "estimada", [
+    ["s4k022", "Fall In Love", "#ff5083", "pink"],
+    ["s4k031", "Devoted To Chili", "#b54b41", "vermelho queimado"],
+    ["s4k013", "Sultriness", "#de8994", "rosa nude"],
+    ["s4k046", "Teddy 2.0", "#d0716a", "nude rosado"],
   ]),
 ];
 
