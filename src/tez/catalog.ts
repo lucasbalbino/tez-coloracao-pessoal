@@ -1489,6 +1489,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-mz": {
+    brand: "MAC",
+    name: "MACximal Matte In Sepia",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cobertura total e acabamento matte, da coleção In Sepia.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3681,6 +3688,15 @@ export const PRODUCTS: Product[] = [
     ["sb4701", "Trinket", "#cd6c3a", "caramelo"],
     ["sb4711", "Business Casual", "#b0252b", "vermelho"],
     ["sb4702", "Posh Pit", "#96332e", "vermelho queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: Ruby Woo e Mehr têm a mesma cor da linha MACximal Matte, em outra embalagem e com
+  // outro código de barras.
+  ...shades("mac-mz", "estimada", [
+    ["scbpr0", "Timeless Taupe", "#a24942", "marrom avermelhado"],
+    ["scbp38", "Ruby Woo", "#b50c28", "vermelho cereja"],
+    ["scbp70", "Mehr", "#a85a5d", "marrom rosado"],
   ]),
 ];
 

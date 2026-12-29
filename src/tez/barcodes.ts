@@ -1395,6 +1395,9 @@ export const EANS: Record<string, Ean[]> = {
   "mac-st-sb4701": [{ code: "0773602789948", source: "marca" }], // Trinket
   "mac-st-sb4711": [{ code: "0773602790043", source: "marca" }], // Business Casual
   "mac-st-sb4702": [{ code: "0773602789955", source: "marca" }], // Posh Pit
+  "mac-mz-scbpr0": [{ code: "0773602810000", source: "marca" }], // Timeless Taupe
+  "mac-mz-scbp38": [{ code: "0773602809998", source: "marca" }], // Ruby Woo
+  "mac-mz-scbp70": [{ code: "0773602809981", source: "marca" }], // Mehr
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
