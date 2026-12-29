@@ -42,7 +42,7 @@ export interface Product {
 export const BRAND_INFO: Record<string, string> = {
   "Kiko Milano": "Marca italiana de maquiagem, criada em Milão.",
   "Quem Disse, Berenice?": "Marca brasileira de maquiagem do Grupo Boticário.",
-  "Natura": "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
+  Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
 };
 
 export const LINES = {
