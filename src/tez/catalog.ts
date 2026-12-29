@@ -1012,6 +1012,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-fg": {
+    brand: "Natura",
+    name: "Faces Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, no frasco de 4 ml.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2376,6 +2384,15 @@ export const PRODUCTS: Product[] = [
     ["175111", "Sparkle Glass", "#f0b0a4", "rosa claro"],
     ["175112", "Pink Universe", "#a44769", "malva escuro"],
     ["175103", "Brown Star", "#915338", "caramelo"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra tem partículas de brilho, que no Golden Galaxy cobrem metade dela.
+  ...shades("nat-fg", "estimada", [
+    ["215522", "Cosmic Nude", "#bb796d", "nude rosado"],
+    ["214694", "Golden Galaxy", "#b67260", "nude terracota"],
+    ["214692", "Pink Universal", "#8a1e37", "vinho"],
+    ["215523", "Brown Star", "#72381c", "marrom"],
   ]),
 ];
 
