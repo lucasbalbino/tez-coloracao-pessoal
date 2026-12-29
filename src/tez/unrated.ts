@@ -164,6 +164,8 @@ export const UNRATED: Unrated[] = [
     ["q52860", "Laranja e Roxo"],
     ["q52862", "Preto e Branco"],
   ]),
+  // Sem amostra, e com reflexos fortes na foto.
+  ...tones("nat-ec", "amostra", [["155879", "Nº2"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

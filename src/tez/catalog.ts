@@ -820,6 +820,13 @@ export const LINES = {
     desc: "Batom hidratante em bastão, de textura cremosa.",
     bareNames: true,
   },
+  "nat-ec": {
+    brand: "Natura",
+    name: "Una Extremo Conforto FPS 25",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de brilho suave, com FPS 25.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1900,6 +1907,18 @@ export const PRODUCTS: Product[] = [
   ...shades("nat-bhu", "estimada", [
     ["235280", "Nude 10-C", "#ac5750", "nude terracota"],
     ["235283", "Vermelho 1", "#a83339", "vermelho queimado"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: foto frontal da bala do batom, recorte estreito no
+  // centro.
+  // CONFERIR primeiro: a bala tem brilho e relevo, e as amostras do site contradizem as fotos.
+  ...shades("nat-ec", "estimada", [
+    ["17276", "Una N2", "#bc2747", "vermelho rosado"],
+    ["17352", "Rosa 2-C", "#c8636d", "rosa coral"],
+    ["97701", "Coral 3-C", "#bc4e35", "laranja queimado"],
+    ["17275", "Laranja 8-C", "#c8390c", "laranja queimado"],
+    ["97700", "Roxo 8-C", "#7b1844", "ameixa escuro"],
+    ["168347", "Laranja Nº1", "#c92913", "vermelho alaranjado"],
+    ["155876", "Vermelho", "#a51406", "vermelho escuro"],
   ]),
 ];
 
