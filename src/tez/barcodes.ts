@@ -1008,6 +1008,9 @@ export const EANS: Record<string, Ean[]> = {
   "vic-sm-vb01bas03": [{ code: "7898970442400", source: "marca" }], // Gente
   "vic-sm-vb01bas04": [{ code: "7898970442417", source: "marca" }], // Samba
   "vic-sm-vb01bas05": [{ code: "7898970442424", source: "marca" }], // Bossa
+  "vic-sc-vb01bsc01": [{ code: "7898970442660", source: "marca" }], // Prosa
+  "vic-sc-vb01bsc02": [{ code: "7898970442677", source: "marca" }], // Conto
+  "vic-sc-vb01bsc03": [{ code: "7898970442684", source: "marca" }], // Soneto
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

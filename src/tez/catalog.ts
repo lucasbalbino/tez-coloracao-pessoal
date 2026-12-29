@@ -1313,6 +1313,13 @@ export const LINES = {
     desc: "Batom em bastão, de textura macia e acabamento matte.",
     bareNames: true,
   },
+  "vic-sc": {
+    brand: "Vic Beauté",
+    name: "Sensa Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, com FPS 30.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3026,6 +3033,13 @@ export const PRODUCTS: Product[] = [
     ["vb01bas03", "Gente", "#ab5c58", "marrom rosado"],
     ["vb01bas04", "Samba", "#a65544", "nude terracota"],
     ["vb01bas05", "Bossa", "#664035", "marrom escuro"],
+  ]),
+  // Cores lidas em vicbeaute.com.br em 28/12/2026: amostra chapada oficial de cada tom.
+  // CONFERIR: Prosa fica entre as duas cartelas suaves. A textura (#a97374) dá outono suave.
+  ...shades("vic-sc", "estimada", [
+    ["vb01bsc01", "Prosa", "#b06f77", "malva rosado"],
+    ["vb01bsc02", "Conto", "#ce7b69", "nude terracota"],
+    ["vb01bsc03", "Soneto", "#895049", "marrom avermelhado"],
   ]),
 ];
 
