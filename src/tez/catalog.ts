@@ -806,6 +806,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento vinílico, com brilho espelhado.",
     bareNames: true,
   },
+  "bt-lsh": {
+    brand: "Bruna Tavares",
+    name: "BT Lipshape",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira labial em gel, de acabamento aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1870,6 +1877,17 @@ export const PRODUCTS: Product[] = [
     ["bbv04bb", "Sara", "#c9021b", "vermelho"],
     ["bbv05bb", "Diana", "#80152f", "vinho"],
     ["bbv06bb", "Morgana", "#58303d", "vinho escuro"],
+  ]),
+  // Cores lidas em linhabrunatavares.com em 28/12/2026, no traço da foto do produto.
+  ...shades("bt-lsh", "estimada", [
+    ["bts01b", "Beige Camel", "#b4766b", "nude"],
+    ["bts04b", "Mocha", "#a66966", "marrom rosado"],
+    ["bts05b", "Taupe Brown", "#9c6b65", "marrom rosado"],
+    ["bts06b", "Marsala", "#ac6569", "malva rosado"],
+    ["bts07b", "Terracota", "#9a5356", "marrom rosado"],
+    ["bts08b", "Warm Brown", "#855553", "marrom"],
+    ["bts09b", "Red Carpet", "#813737", "marrom avermelhado"],
+    ["bts10b", "Deep Brown", "#4f413b", "marrom escuro"],
   ]),
 ];
 

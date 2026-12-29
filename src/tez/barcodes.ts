@@ -811,6 +811,16 @@ export const EANS: Record<string, Ean[]> = {
   "bt-vin-bbv04bb": [{ code: "7908985909406", source: "marca" }], // Sara
   "bt-vin-bbv05bb": [{ code: "7908985909413", source: "marca" }], // Diana
   "bt-vin-bbv06bb": [{ code: "7908985909420", source: "marca" }], // Morgana
+  "bt-lsh-bts01b": [{ code: "7896032605381", source: "marca" }], // Beige Camel
+  "bt-lsh-bts02b": [{ code: "7896032605404", source: "marca" }], // Beige Rosé
+  "bt-lsh-bts03b": [{ code: "7896032605510", source: "marca" }], // Rose Brown
+  "bt-lsh-bts04b": [{ code: "7898741809302", source: "marca" }], // Mocha
+  "bt-lsh-bts05b": [{ code: "7896032605534", source: "marca" }], // Taupe Brown
+  "bt-lsh-bts06b": [{ code: "7896032605541", source: "marca" }], // Marsala
+  "bt-lsh-bts07b": [{ code: "7896032605565", source: "marca" }], // Terracota
+  "bt-lsh-bts08b": [{ code: "7896032605572", source: "marca" }], // Warm Brown
+  "bt-lsh-bts09b": [{ code: "7896032605664", source: "marca" }], // Red Carpet
+  "bt-lsh-bts10b": [{ code: "7898741809364", source: "marca" }], // Deep Brown
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

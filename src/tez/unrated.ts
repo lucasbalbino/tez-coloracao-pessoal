@@ -164,6 +164,10 @@ export const UNRATED: Unrated[] = [
     ["q52860", "Laranja e Roxo"],
     ["q52862", "Preto e Branco"],
   ]),
+  ...tones("bt-lsh", "amostra", [
+    ["bts02b", "Beige Rosé"],
+    ["bts03b", "Rose Brown"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
