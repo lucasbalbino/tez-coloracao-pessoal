@@ -169,6 +169,8 @@ export const UNRATED: Unrated[] = [
   // A amostra do site é marrom, e o frasco é laranja vivo.
   ...tones("nat-mi", "amostra", [["107327", "Laranja 8-M"]]),
   ...tones("nat-gv", "transparente", [["164824", "Incolor"]]),
+  // A bisnaga é opaca. CONFERIR: se for incolor, o motivo passa a ser "transparente".
+  ...tones("nat-gm", "amostra", [["192148", "Único"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

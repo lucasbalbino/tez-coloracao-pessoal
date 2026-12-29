@@ -916,6 +916,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nat-gm": {
+    brand: "Natura",
+    name: "Una Gloss Multifuncional Celebrar",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gel de brilho laqueado para olhos, rosto e lábios.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
