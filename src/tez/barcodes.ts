@@ -1152,6 +1152,24 @@ export const EANS: Record<string, Ean[]> = {
   "mac-sq-strj09": [{ code: "0773602692231", source: "marca" }], // Nova
   "mac-sq-strj01": [{ code: "0773602692156", source: "marca" }], // Like Squirt
   "mac-sq-strj06": [{ code: "0773602692200", source: "marca" }], // Jet
+  "mac-lk-nxpw23": [{ code: "0773602679478", source: "marca" }], // Gutsy
+  "mac-lk-nxpw22": [{ code: "0773602679461", source: "marca" }], // Poncy
+  "mac-lk-nxpw16": [{ code: "0773602679409", source: "marca" }], // Connoisseur
+  "mac-lk-nxpw17": [{ code: "0773602679416", source: "marca" }], // Mull It Over & Over
+  "mac-lk-nxpw15": [{ code: "0773602679393", source: "marca" }], // Mischief
+  "mac-lk-nxpw05": [{ code: "0773602679294", source: "marca" }], // Meticulous
+  "mac-lk-nxpw01": [{ code: "0773602679256", source: "marca" }], // Opulence
+  "mac-lk-nxpw35": [{ code: "0773602679591", source: "marca" }], // Extra Chili
+  "mac-lk-nxpw21": [{ code: "0773602679454", source: "marca" }], // Ruby True
+  "mac-lk-nxpw07": [{ code: "0773602679317", source: "marca" }], // Sophistry
+  "mac-lk-nxpw11": [{ code: "0773602679355", source: "marca" }], // Rein
+  "mac-lk-nxpw09": [{ code: "0773602679331", source: "marca" }], // Vicious
+  "mac-lk-nxpw19": [{ code: "0773602679430", source: "marca" }], // Vixen
+  "mac-lk-nxpw04": [{ code: "0773602679287", source: "marca" }], // Posh
+  "mac-lk-nxpw33": [{ code: "0773602679577", source: "marca" }], // Coy
+  "mac-lk-nxpw06": [{ code: "0773602679300", source: "marca" }], // Teaser Light
+  "mac-lk-nxpw29": [{ code: "0773602679539", source: "marca" }], // Taboo
+  "mac-lk-nxpw27": [{ code: "0773602679515", source: "marca" }], // Renegade
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -1346,6 +1346,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-lk": {
+    brand: "MAC",
+    name: "Locked Kiss",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte e longa duração.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3220,6 +3227,28 @@ export const PRODUCTS: Product[] = [
     ["strj05", "Amped", "#ff4297", "pink"],
     ["strj03", "Hazard", "#f7751c", "laranja"],
     ["strj08", "Violet Beta", "#b17ccd", "lilás"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-lk", "estimada", [
+    ["nxpw23", "Gutsy", "#ca1f27", "vermelho"],
+    ["nxpw22", "Poncy", "#651c1c", "vermelho escuro"],
+    ["nxpw16", "Connoisseur", "#dc5972", "rosa pink"],
+    ["nxpw17", "Mull It Over & Over", "#ca5e4d", "nude terracota"],
+    ["nxpw15", "Mischief", "#ba635b", "marrom rosado"],
+    ["nxpw05", "Meticulous", "#b75f4b", "nude terracota"],
+    ["nxpw01", "Opulence", "#a24751", "marrom rosado"],
+    ["nxpw35", "Extra Chili", "#b32f2c", "vermelho"],
+    ["nxpw21", "Ruby True", "#a11e22", "vermelho"],
+    ["nxpw07", "Sophistry", "#7e261b", "vermelho escuro"],
+    ["nxpw11", "Rein", "#672547", "ameixa escuro"],
+    ["nxpw09", "Vicious", "#711d1f", "vermelho escuro"],
+    ["nxpw19", "Vixen", "#723139", "marrom avermelhado"],
+    ["nxpw04", "Posh", "#8d4d3a", "marrom avermelhado"],
+    ["nxpw33", "Coy", "#9a3a3e", "marrom avermelhado"],
+    ["nxpw06", "Teaser Light", "#ca7f61", "nude terracota"],
+    ["nxpw29", "Taboo", "#e40254", "pink magenta"],
+    ["nxpw27", "Renegade", "#eb3e21", "vermelho alaranjado"],
   ]),
 ];
 
