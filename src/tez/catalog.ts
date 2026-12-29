@@ -1458,6 +1458,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-lm": {
+    brand: "MAC",
+    name: "Lápis de Boca Metamorphosis",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial cremoso, da coleção Metamorphosis.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3604,6 +3611,13 @@ export const PRODUCTS: Product[] = [
   // tester.
   ...shades("mac-bm", "estimada", [
     ["sasa02", "Snapdragon", "#d58f5b", "caramelo"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-lm", "estimada", [
+    ["sas21t", "Spiced Tea", "#a36357", "nude terracota"],
+    ["sayd06", "Chestnut", "#68453b", "marrom escuro"],
+    ["sas295", "Nightingale", "#b91958", "ameixa"],
   ]),
 ];
 

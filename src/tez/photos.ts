@@ -1592,4 +1592,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mac-bm-sasa02": mac("SASA02"),
   "mac-gm-sas914": mac("SAS914"),
   "mac-gm-sas913": mac("SAS913"),
+  "mac-lm-sas21t": mac("SAS21T"),
+  "mac-lm-sayd06": mac("SAYD06"),
+  "mac-lm-sas295": mac("SAS295"),
 };

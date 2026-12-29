@@ -1372,6 +1372,9 @@ export const EANS: Record<string, Ean[]> = {
   "mac-bm-sasa02": [{ code: "0773602785612", source: "marca" }], // Snapdragon
   "mac-gm-sas914": [{ code: "0773602785582", source: "marca" }], // Frolic
   "mac-gm-sas913": [{ code: "0773602785575", source: "marca" }], // Smile
+  "mac-lm-sas21t": [{ code: "0773602785469", source: "marca" }], // Spiced Tea
+  "mac-lm-sayd06": [{ code: "0773602786855", source: "marca" }], // Chestnut
+  "mac-lm-sas295": [{ code: "0773602786947", source: "marca" }], // Nightingale
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
