@@ -1286,6 +1286,8 @@ export const EANS: Record<string, Ean[]> = {
   "mac-ga-s2ad09": [{ code: "0773602729685", source: "marca" }], // Frosting
   "mac-ga-s2ad25": [{ code: "0773602755875", source: "marca" }], // Sublime
   "mac-gb-s2aq01": [{ code: "0773602729562", source: "marca" }], // Ginger Zinger
+  "mac-gv-s6dx17": [{ code: "0773602755813", source: "marca" }], // Viva KIMmittment
+  "mac-gv-scsq31": [{ code: "0773602813568", source: "marca" }], // Damnsel
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

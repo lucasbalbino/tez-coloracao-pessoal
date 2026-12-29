@@ -1398,6 +1398,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mac-gv": {
+    brand: "MAC",
+    name: "Lipglass Air Viva Glam",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho alto, da linha beneficente Viva Glam.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3419,6 +3427,15 @@ export const PRODUCTS: Product[] = [
     ["s2ad10", "Spritz", "#fc373e", "vermelho"],
     ["s2ad06", "Instinct", "#a65a2f", "caramelo"],
     ["s2ad25", "Sublime", "#bb4b95", "pink magenta"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-gv", "estimada", [
+    ["s6dx17", "Viva KIMmittment", "#e41e4a", "vermelho rosado"],
+    ["scsq31", "Damnsel", "#a94641", "marrom avermelhado"],
   ]),
 ];
 
