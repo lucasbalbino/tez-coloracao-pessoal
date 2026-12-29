@@ -781,6 +781,10 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-co-q89368": [{ code: "7891033893683", source: "deduzido" }], // Morango
   "qdb-co-q89369": [{ code: "7891033893690", source: "deduzido" }], // Pessegura
   "qdb-co-q89370": [{ code: "7891033893706", source: "deduzido" }], // Tangerina
+  "qdb-hp-q88739": [{ code: "7891033887392", source: "marca" }], // Penas Açucaradas
+  "qdb-hp-q88738": [{ code: "7891033887385", source: "marca" }], // Lesmas de Geleia
+  "qdb-hp-q56322": [{ code: "7891033563227", source: "deduzido" }], // Bolo de Caldeirão
+  "qdb-hp-q56323": [{ code: "7891033563234", source: "deduzido" }], // Sapo de Chocolate
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

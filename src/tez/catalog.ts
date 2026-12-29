@@ -753,6 +753,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "qdb-hp": {
+    brand: "Quem Disse, Berenice?",
+    name: "Harry Potter",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Bálsamo labial em bastão, de textura cremosa e leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1778,6 +1786,13 @@ export const PRODUCTS: Product[] = [
     ["q59498", "Deleite", "#bd6c6f", "nude rosado"],
     ["q59500", "Pessegura", "#ec7b57", "pêssego"],
     ["q59496", "Cereja Livre", "#a22429", "vermelho"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na foto da textura.
+  ...shades("qdb-hp", "estimada", [
+    ["q88739", "Penas Açucaradas", "#ea588a", "rosa pink"],
+    ["q88738", "Lesmas de Geleia", "#e22e4d", "vermelho rosado"],
+    ["q56322", "Bolo de Caldeirão", "#7c1e25", "vinho"],
+    ["q56323", "Sapo de Chocolate", "#52241e", "marrom escuro"],
   ]),
 ];
 

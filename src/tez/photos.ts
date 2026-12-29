@@ -784,4 +784,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-co-q89368": qdb("Q89368/e7b34c22-3abc-4a59-9bf5-218e246961c1-qdb-89368-cuide-se-bem-morango-03.jpg"),
   "qdb-co-q89369": qdb("Q89369/313b45e3-379a-426a-89bd-7f5e3492883f-qdb-89369-cuide-se-bem-pessegura-03.jpg"),
   "qdb-co-q89370": qdb("Q89370/1ffe7a2c-6118-4f6c-9199-2c364f0ce6b8-qdb-89370-cuide-se-bem-tangerina-02.jpg"),
+  "qdb-hp-q88739": qdb("Q88739/ff20d21a-03d7-4f39-9874-e26da51328aa-qdb-88739-balm-02.jpg"),
+  "qdb-hp-q88738": qdb("Q88738/7cfe7b92-58f2-44db-95ba-209e987f1316-qdb-88738-balm-02.jpg"),
+  "qdb-hp-q56322": qdb("Q56322/3ef859e5-32fc-404e-8401-f27a066f2987-qdb-56322-balm-frontal-02.jpg"),
+  "qdb-hp-q56323": qdb("Q56323/e11b415c-946c-46d4-9c4c-b52a1cd33088-qdb-56323-balm-frontal-01.jpg"),
 };
