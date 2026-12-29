@@ -1233,6 +1233,12 @@ export const LINES = {
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido de alta pigmentação e acabamento matte.",
   },
+  "mny-vi": {
+    brand: "Maybelline",
+    name: "Super Stay Vinyl Ink",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido de alta pigmentação e acabamento vinílico, com brilho espelhado.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2818,6 +2824,30 @@ export const PRODUCTS: Product[] = [
     ["510", "Charmer", "#8b2e27", "vermelho queimado"],
     ["515", "Renegade", "#722716", "marrom avermelhado"],
     ["520", "Champion", "#652d14", "marrom"],
+  ]),
+  // Cores lidas em maybelline.com.br (Keen, em maybelline.es) em 28/12/2026: foto da textura do
+  // produto.
+  // CONFERIR: o brilho pode alterar a leitura. O site declara cores erradas para os nudes, por isso
+  // valeu a textura.
+  ...shades("mny-vi", "estimada", [
+    ["10", "Lippy", "#970f21", "vermelho escuro"],
+    ["15", "Peachy", "#c55554", "rosa queimado"],
+    ["20", "Coy", "#c54a66", "malva rosado"],
+    ["25", "Red-Hot", "#e21111", "vermelho"],
+    ["30", "Unrivaled", "#880a2d", "vinho"],
+    ["35", "Cheeky", "#b05a59", "rosa queimado"],
+    ["40", "Witty", "#8f464c", "marrom rosado"],
+    ["45", "Capricious", "#cd003b", "vermelho rosado"],
+    ["50", "Wicked", "#bb0028", "vermelho cereja"],
+    ["55", "Royal", "#790617", "vermelho escuro"],
+    ["95", "Captivated", "#c47d77", "nude rosado"],
+    ["100", "Charmed", "#c86f6c", "rosa nude"],
+    ["105", "Golden", "#d3675a", "nude terracota"],
+    ["115", "Peppy", "#aa4e4f", "rosa queimado"],
+    ["120", "Punchy", "#985951", "marrom rosado"],
+    ["125", "Keen", "#bc463c", "vermelho queimado"],
+    ["130", "Extra", "#993c2d", "vermelho queimado"],
+    ["135", "Fearless", "#4c282c", "vinho escuro"],
   ]),
 ];
 

@@ -939,6 +939,24 @@ export const EANS: Record<string, Ean[]> = {
   "mny-mi-505": [{ code: "6902395975274", source: "marca" }], // Entertainer
   "mny-mi-515": [{ code: "6902395975298", source: "marca" }, { code: "0041554098242", source: "marca" }], // Renegade
   "mny-mi-520": [{ code: "6902395975304", source: "marca" }, { code: "0041554098259", source: "marca" }], // Champion
+  "mny-vi-10": [{ code: "0041554071047", source: "marca" }, { code: "0000030145559", source: "marca" }], // Lippy
+  "mny-vi-15": [{ code: "0041554071030", source: "marca" }, { code: "0000030148116", source: "marca" }], // Peachy
+  "mny-vi-20": [{ code: "0041554071009", source: "marca" }, { code: "0000030145535", source: "marca" }], // Coy
+  "mny-vi-25": [{ code: "0041554070989", source: "marca" }, { code: "0000030148093", source: "marca" }], // Red-Hot
+  "mny-vi-30": [{ code: "0041554070958", source: "marca" }, { code: "0000030150652", source: "marca" }], // Unrivaled
+  "mny-vi-35": [{ code: "0041554071023", source: "marca" }, { code: "0000030153219", source: "marca" }], // Cheeky
+  "mny-vi-40": [{ code: "0041554071016", source: "marca" }, { code: "0000030145542", source: "marca" }], // Witty
+  "mny-vi-45": [{ code: "0041554070996", source: "marca" }, { code: "0000030148109", source: "marca" }], // Capricious
+  "mny-vi-50": [{ code: "0041554070972", source: "marca" }, { code: "0000030150669", source: "marca" }], // Wicked
+  "mny-vi-55": [{ code: "0041554070965", source: "marca" }, { code: "0000030153226", source: "marca" }], // Royal
+  "mny-vi-95": [{ code: "0041554080421", source: "marca" }, { code: "0000030147492", source: "marca" }], // Captivated
+  "mny-vi-100": [{ code: "0041554080414", source: "marca" }, { code: "0000030150058", source: "marca" }], // Charmed
+  "mny-vi-105": [{ code: "0041554080438", source: "marca" }], // Golden
+  "mny-vi-115": [{ code: "0041554079319", source: "marca" }, { code: "0000030147508", source: "marca" }], // Peppy
+  "mny-vi-120": [{ code: "0041554079302", source: "marca" }, { code: "0000030150065", source: "marca" }], // Punchy
+  "mny-vi-125": [{ code: "0000030152625", source: "marca" }], // Keen
+  "mny-vi-130": [{ code: "0041554080452", source: "marca" }, { code: "0000030144958", source: "marca" }], // Extra
+  "mny-vi-135": [{ code: "0041554080445", source: "marca" }, { code: "0000030147515", source: "marca" }], // Fearless
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
