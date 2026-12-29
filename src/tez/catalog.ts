@@ -540,6 +540,13 @@ export const LINES = {
     desc: "Batom em bastão de textura cremosa.",
     bareNames: true,
   },
+  "qdb-em": {
+    brand: "Quem Disse, Berenice?",
+    name: "Efeito Mate",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1334,6 +1341,15 @@ export const PRODUCTS: Product[] = [
     ["q56867", "Vermelho 350", "#811e25", "vermelho escuro"],
     ["q56869", "Vinho 420", "#5f2029", "vinho escuro"],
     ["q58188", "Malva 540", "#4f1d2e", "roxo amora"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-em", "estimada", [
+    ["q58190", "Nude Marrom 130", "#965746", "nude terracota"],
+    ["q58192", "Rosa 235", "#ad5a6c", "malva rosado"],
+    ["q58189", "Vermelho 330", "#a11919", "vermelho"],
+    ["q58193", "Vermelho 360", "#831820", "vermelho escuro"],
+    ["q58191", "Vinho 430", "#531e26", "vinho escuro"],
+    ["q58194", "Malva 520", "#6f2a46", "ameixa escuro"],
   ]),
 ];
 

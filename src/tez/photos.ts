@@ -625,4 +625,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-cr-q56867": qdb("Q56867/27ba8431-d0d4-450f-af68-7cfd5d88720d-qdb-56867-batom-cremoso-cor-350-frontal-01.jpg"),
   "qdb-cr-q56869": qdb("Q56869/fa4440ce-fd9a-46a8-abba-2f8e73dc1b25-qdb-56869-batom-cremoso-cor-420-frontal-03.jpg"),
   "qdb-cr-q58188": qdb("Q58188/74adbeb7-0a21-469a-8faf-cbf92d47a3c7-qdb-58188-batom-cremoso-cor-540-frontal-03.jpg"),
+  "qdb-em-q58190": qdb("Q58190/725cef62-e9ba-4ecc-97de-3cf943df1321-qdb-58190-batom-mate-cor-130-frontal-01.jpg"),
+  "qdb-em-q58192": qdb("Q58192/18a5cbb2-6b02-42c5-91fa-7e35e944bf7e-qdb-58192-batom-mate-cor-235-frontal-03.jpg"),
+  "qdb-em-q58189": qdb("Q58189/236f2db6-5ef9-48af-99a6-01750952e09e-qdb-58189-batom-mate-cor-330-frontal-04.jpg"),
+  "qdb-em-q58193": qdb("Q58193/5dbd4a84-c5ed-4a28-876f-ccd11ac35868-qdb-58193-batom-mate-cor-360-frontal-01.jpg"),
+  "qdb-em-q58191": qdb("Q58191/94e318b3-f353-41ca-8800-9bedc5354962-qdb-58191-batom-mate-cor-430-frontal-03.jpg"),
+  "qdb-em-q58194": qdb("Q58194/e9ae917d-303a-4f0c-8708-10950c7d1b52-qdb-58194-batom-mate-cor-540-frontal-01.jpg"),
 };
