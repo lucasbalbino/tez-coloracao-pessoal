@@ -960,6 +960,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento cremoso.",
     bareNames: true,
   },
+  "nat-fx": {
+    brand: "Natura",
+    name: "Faces Multimix Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2235,6 +2242,25 @@ export const PRODUCTS: Product[] = [
     ["216440", "Broken Brown", "#6c2522", "marrom avermelhado"],
     ["216426", "Brown Mystic", "#441508", "marrom escuro"],
     ["216442", "Vinho Rocks", "#4c212b", "vinho escuro"],
+  ]),
+  // Cores lidas em natura.com.br em 28/12/2026: amostra chapada oficial de cada tom, lida no arquivo
+  // original do site da marca.
+  // CONFERIR: a amostra do Rosa Kiss Me é mais arroxeada que a bala. Os nomes Hey Honey e Pink
+  // Paradise vieram do BR Catálogos.
+  ...shades("nat-fx", "estimada", [
+    ["116200", "Bege Fresh", "#a85c4f", "nude terracota"],
+    ["116201", "Hey Honey", "#84443a", "marrom avermelhado"],
+    ["116204", "Cobre Sunset", "#ba5a66", "malva rosado"],
+    ["116202", "Rosa Crush", "#e76a82", "rosa pink"],
+    ["116195", "Rosa Kiss Me", "#994465", "malva escuro"],
+    ["116203", "Pink Paradise", "#a41f4c", "pink magenta"],
+    ["116198", "Cereja Drama", "#ac1443", "vermelho cereja"],
+    ["114984", "Coral Fun", "#c54e48", "rosa coral"],
+    ["116186", "Rock N Red", "#c62e2d", "vermelho"],
+    ["116197", "Cobre Mystic", "#9d270d", "laranja queimado"],
+    ["116188", "Vermelho Hot", "#900e10", "vermelho escuro"],
+    ["116193", "Brown Mystic", "#510303", "marrom escuro"],
+    ["116199", "Vinho Rocks", "#421a22", "vinho escuro"],
   ]),
 ];
 
