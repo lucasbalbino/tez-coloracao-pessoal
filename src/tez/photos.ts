@@ -722,4 +722,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "qdb-pp-q86136": qdb("Q86136/9bae2b4a-5ad0-4dff-b141-03d34a23b450-qdb-86136-pop-batom-semi-mate-rosa-01.jpg"),
   "qdb-pp-q86137": qdb("Q86137/78a61123-fe28-46ab-ac6e-dcf0249dc8c3-qdb-86137-pop-batom-semi-mate-vermelho-iconico-01.jpg"),
   "qdb-pp-q86135": qdb("Q86135/8cc8d9ac-6b11-4135-aed7-e09c62b6bb44-qdb-86135-pop-batom-semi-mate-marrom-08.jpg"),
+  "qdb-bf-q90517": qdb("Q90517/e8e78b00-e6b5-4cfc-8195-5c93bf5040b2-qdb-09-26-friends-berestick-avela-chandler-4g-90517-branco.jpg"),
+  "qdb-bf-q90509": qdb("Q90509/282ce640-cf0d-4379-9a8f-3dd29ddc7022-qdb-09-26-friends-berestick-pessego-phoebe-4g-90509-5.jpg"),
+  "qdb-bf-q90516": qdb("Q90516/48e9cd73-1d55-4a3a-832e-2791e22bec1d-qdb-09-26-friends-berestick-rosa-ross-4g-90516-4.jpg"),
+  "qdb-bf-q90510": qdb("Q90510/121dc34d-82b4-4d17-9237-afe42a7b0e8e-qdb-09-26-friends-berestick-vermelho-monica-4g-90510-4.jpg"),
+  "qdb-bf-q90519": qdb("Q90519/eefe57bd-bc93-41e0-86c2-7381c267bfa7-qdb-09-26-friends-berestick-canela-joey-4g-90519-4.jpg"),
+  "qdb-bf-q90508": qdb("Q90508/74feee7a-a04c-4125-b3bb-42db6f38359d-qdb-09-26-friends-berestick-bordo-rachel-4g-90508-5.jpg"),
 };

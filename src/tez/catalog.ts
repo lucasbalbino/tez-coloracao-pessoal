@@ -611,6 +611,13 @@ export const LINES = {
     desc: "Batom em bastão, com tons cremosos e tons semimatte.",
     bareNames: true,
   },
+  "qdb-bf": {
+    brand: "Quem Disse, Berenice?",
+    name: "Berêstick Friends",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -1532,6 +1539,15 @@ export const PRODUCTS: Product[] = [
     ["q86136", "Rosa Supremo", "#b35a63", "malva rosado"],
     ["q86137", "Vermelho Icônico", "#be262f", "vermelho"],
     ["q86135", "Marrom Glacê", "#6c3a2c", "marrom"],
+  ]),
+  // Cores lidas em quemdisseberenice.com.br em 28/12/2026, na amostra de cor da marca.
+  ...shades("qdb-bf", "estimada", [
+    ["q90517", "Avelã Chandler", "#bc8b7c", "nude"],
+    ["q90509", "Pêssego Phoebe", "#ba6d59", "nude pêssego"],
+    ["q90516", "Rosa Ross", "#9c4349", "rosa queimado"],
+    ["q90510", "Vermelho Mônica", "#741614", "vermelho escuro"],
+    ["q90519", "Canela Joey", "#662627", "marrom avermelhado"],
+    ["q90508", "Bordô Rachel", "#401e15", "marrom escuro"],
   ]),
 ];
 

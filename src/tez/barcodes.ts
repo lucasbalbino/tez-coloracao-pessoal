@@ -713,6 +713,12 @@ export const EANS: Record<string, Ean[]> = {
   "qdb-pp-q86136": [{ code: "7891033861361", source: "varejo" }], // Rosa Supremo
   "qdb-pp-q86137": [{ code: "7891033861378", source: "deduzido" }], // Vermelho Icônico
   "qdb-pp-q86135": [{ code: "7891033861354", source: "deduzido" }], // Marrom Glacê
+  "qdb-bf-q90517": [{ code: "7891033905171", source: "deduzido" }], // Avelã Chandler
+  "qdb-bf-q90509": [{ code: "7891033905096", source: "deduzido" }], // Pêssego Phoebe
+  "qdb-bf-q90516": [{ code: "7891033905164", source: "deduzido" }], // Rosa Ross
+  "qdb-bf-q90510": [{ code: "7891033905102", source: "deduzido" }], // Vermelho Mônica
+  "qdb-bf-q90519": [{ code: "7891033905195", source: "deduzido" }], // Canela Joey
+  "qdb-bf-q90508": [{ code: "7891033905089", source: "deduzido" }], // Bordô Rachel
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
