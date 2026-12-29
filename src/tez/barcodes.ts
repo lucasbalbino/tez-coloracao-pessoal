@@ -1220,6 +1220,11 @@ export const EANS: Record<string, Ean[]> = {
   "mac-mm-ny9n15": [{ code: "0773602684953", source: "marca" }], // Lady Danger
   "mac-mm-ny9n09": [{ code: "0773602684892", source: "marca" }], // Taupe
   "mac-mm-ny9n02": [{ code: "0773602684823", source: "marca" }], // Diva
+  "mac-mv-nycx45": [{ code: "0773602693191", source: "marca" }], // Viva Planet
+  "mac-mv-nycx46": [{ code: "0773602707935", source: "marca" }], // Viva Equality
+  "mac-mv-nycx41": [{ code: "0773602686209", source: "marca" }], // Viva Heart
+  "mac-mv-nycx42": [{ code: "0773602686216", source: "marca" }], // Viva Empowered
+  "mac-mv-scsrre": [{ code: "0773602815234", source: "marca" }], // UnNatural Red Head
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

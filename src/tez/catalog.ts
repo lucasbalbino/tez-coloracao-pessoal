@@ -1360,6 +1360,13 @@ export const LINES = {
     desc: "Batom em bastão de cobertura total e acabamento matte sedoso.",
     bareNames: true,
   },
+  "mac-mv": {
+    brand: "MAC",
+    name: "MACximal Viva Glam",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cobertura total e acabamento matte, da linha beneficente Viva Glam.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3313,6 +3320,17 @@ export const PRODUCTS: Product[] = [
     ["ny9n15", "Lady Danger", "#df2a21", "vermelho"],
     ["ny9n09", "Taupe", "#9b4a3c", "marrom avermelhado"],
     ["ny9n02", "Diva", "#6b1b24", "vinho escuro"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: UnNatural Red Head: a amostra do site é a de outro produto (o gloss Damnsel). A cor
+  // foi lida na bala e não bate com a declarada (#481627): confira primeiro este tom.
+  ...shades("mac-mv", "estimada", [
+    ["nycx45", "Viva Planet", "#d7907b", "nude pêssego"],
+    ["nycx46", "Viva Equality", "#b86c59", "nude terracota"],
+    ["nycx41", "Viva Heart", "#b33632", "vermelho queimado"],
+    ["nycx42", "Viva Empowered", "#853d3f", "marrom avermelhado"],
+    ["scsrre", "UnNatural Red Head", "#bc5e5c", "rosa queimado"],
   ]),
 ];
 
