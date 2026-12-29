@@ -46,6 +46,7 @@ export const BRAND_INFO: Record<string, string> = {
   Natura: "Marca brasileira de cosméticos, com as linhas de maquiagem Una e Faces.",
   Maybelline: "Marca estadunidense de maquiagem do grupo L'Oréal.",
   "Boca Rosa": "Marca brasileira de maquiagem criada por Bianca Andrade.",
+  MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
 };
 
 export const LINES = {
@@ -1302,6 +1303,265 @@ export const LINES = {
     name: "Hidra Choco",
     category: "GLOSS · BRILHANTE",
     desc: "Trio de glosses em tons de chocolate, cada um com sua fragrância.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-lg": {
+    brand: "MAC",
+    name: "Lipglass",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho vítreo, com versões transparente, cremosas e peroladas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-lb": {
+    brand: "MAC",
+    name: "Lápis de Boca",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial cremoso, para contornar ou preencher os lábios.",
+    bareNames: true,
+  },
+  "mac-rl": {
+    brand: "MAC",
+    name: "Retro Matte Líquido",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta pigmentação e acabamento matte aveludado.",
+    bareNames: true,
+  },
+  "mac-rm": {
+    brand: "MAC",
+    name: "Retro Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cor intensa e acabamento muito matte.",
+    bareNames: true,
+  },
+  "mac-fr": {
+    brand: "MAC",
+    name: "Frost",
+    category: "BATOM · PEROLADO",
+    desc: "Batom em bastão de cobertura média e acabamento perolado.",
+    bareNames: true,
+  },
+  "mac-rx": {
+    brand: "MAC",
+    name: "Retro Matte Metálico",
+    category: "BATOM LÍQUIDO · METÁLICO",
+    desc: "Batom líquido de efeito metálico.",
+    bareNames: true,
+  },
+  "mac-pk": {
+    brand: "MAC",
+    name: "Powder Kiss",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão leve, de cor suave e acabamento matte difuso.",
+    bareNames: true,
+  },
+  "mac-pl": {
+    brand: "MAC",
+    name: "Powder Kiss Líquido",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido em textura de mousse, de acabamento matte suave.",
+    bareNames: true,
+  },
+  "mac-lu": {
+    brand: "MAC",
+    name: "Lustreglass",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de cobertura leve, com brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-ps": {
+    brand: "MAC",
+    name: "Powder Kiss Slim Stick",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte aveludado.",
+    bareNames: true,
+  },
+  "mac-li": {
+    brand: "MAC",
+    name: "Locked Kiss Ink",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido leve, de cor intensa e acabamento matte.",
+    bareNames: true,
+  },
+  "mac-sq": {
+    brand: "MAC",
+    name: "Squirt",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss em bastão, translúcido e de muito brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-lk": {
+    brand: "MAC",
+    name: "Locked Kiss",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte e longa duração.",
+    bareNames: true,
+  },
+  "mac-mm": {
+    brand: "MAC",
+    name: "MACximal Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cobertura total e acabamento matte sedoso.",
+    bareNames: true,
+  },
+  "mac-mv": {
+    brand: "MAC",
+    name: "MACximal Viva Glam",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cobertura total e acabamento matte, da linha beneficente Viva Glam.",
+    bareNames: true,
+  },
+  "mac-ms": {
+    brand: "MAC",
+    name: "MACximal Satin",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão de cobertura total e acabamento acetinado.",
+    bareNames: true,
+  },
+  "mac-gp": {
+    brand: "MAC",
+    name: "Glow Play Tendertalk",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo em bastão com cor que reage aos lábios de cada pessoa.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-ga": {
+    brand: "MAC",
+    name: "Lipglass Air",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho alto, com versões transparentes, cremosas e peroladas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-gb": {
+    brand: "MAC",
+    name: "Lipglass Blow",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial transparente, de brilho vítreo.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-gv": {
+    brand: "MAC",
+    name: "Lipglass Air Viva Glam",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho alto, da linha beneficente Viva Glam.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-gz": {
+    brand: "MAC",
+    name: "Lip Glazer",
+    category: "LÁPIS LABIAL · BRILHO SUAVE",
+    desc: "Lápis labial automático, de brilho suave.",
+    bareNames: true,
+  },
+  "mac-dz": {
+    brand: "MAC",
+    name: "Dazzlelips Crayon",
+    category: "BATOM EM LÁPIS · COM BRILHO",
+    desc: "Batom cremoso em formato de lápis, com partículas de brilho.",
+    bareNames: true,
+  },
+  "mac-gh": {
+    brand: "MAC",
+    name: "Lipglass Air Holiday",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho alto, das edições de fim de ano.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-pb": {
+    brand: "MAC",
+    name: "Powder Kiss Blur",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cor difusa e acabamento matte.",
+    bareNames: true,
+  },
+  "mac-pm": {
+    brand: "MAC",
+    name: "Powder Kiss Lip + Cheek Mousse",
+    category: "MOUSSE LABIAL · MATTE",
+    desc: "Mousse para lábios e bochechas, de acabamento matte difuso.",
+    bareNames: true,
+  },
+  "mac-bm": {
+    brand: "MAC",
+    name: "Lipglass Blow Metamorphosis",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial dourado, de brilho vítreo, da coleção Metamorphosis.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-gm": {
+    brand: "MAC",
+    name: "Glow Play Tendertalk Metamorphosis",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo em bastão com cor que reage aos lábios de cada pessoa, da coleção Metamorphosis.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-lm": {
+    brand: "MAC",
+    name: "Lápis de Boca Metamorphosis",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial cremoso, da coleção Metamorphosis.",
+    bareNames: true,
+  },
+  "mac-lc": {
+    brand: "MAC",
+    name: "Lipglass Cushion",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor e brilho alto.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-lv": {
+    brand: "MAC",
+    name: "Lustreglass Viva Glam",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de cobertura leve, com brilho, da linha beneficente Viva Glam.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-st": {
+    brand: "MAC",
+    name: "Lustreglass Stainglass",
+    category: "LIP TINT · BRILHANTE",
+    desc: "Lip tint de efeito brilhante, que deixa um fundo de cor nos lábios.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mac-mz": {
+    brand: "MAC",
+    name: "MACximal Matte In Sepia",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de cobertura total e acabamento matte, da coleção In Sepia.",
+    bareNames: true,
+  },
+  "mac-lz": {
+    brand: "MAC",
+    name: "Locked Kiss Ink In Sepia",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de cor intensa e acabamento matte, da coleção In Sepia.",
+    bareNames: true,
+  },
+  "mac-mh": {
+    brand: "MAC",
+    name: "MACximal Satin Holiday",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão de acabamento acetinado, da edição de fim de ano.",
+    bareNames: true,
+  },
+  "mac-ff": {
+    brand: "MAC",
+    name: "Fizzy Feels Holiday",
+    category: "BÁLSAMO LABIAL · PH",
+    desc: "Bálsamo em bastão com brilho e cor que reage aos lábios de cada pessoa, da edição de fim de ano.",
     bareNames: true,
     sheer: true,
   },
@@ -3008,6 +3268,582 @@ export const PRODUCTS: Product[] = [
     ["caramelo", "Caramelo Salgado", "#b74a2e", "laranja queimado"],
     ["ao-leite", "Chocolate ao Leite", "#622314", "marrom escuro"],
     ["quente", "Chocolate Quente", "#290c09", "marrom escuro"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-lg", "estimada", [
+    ["s3ht09", "Cultured", "#ffa0a2", "rosa nude"],
+    ["s3ht32", "Ruby Woo", "#ad101b", "vermelho cereja"],
+    ["s3ht15", "Prrr", "#e8a08e", "nude pêssego"],
+    ["s3ht12", "Please Me", "#eba193", "rosa nude"],
+    ["s3ht03", "Oh Baby", "#d08e70", "caramelo"],
+    ["s3ht05", "Nymphette", "#ed9ba0", "rosa nude"],
+    ["s3ht14", "Love Child", "#ce7d90", "rosa nude"],
+    ["s3ht22", "Spite", "#bf7561", "nude terracota"],
+    ["s3ht24", "Dreamy", "#db8f8d", "rosa nude"],
+    ["s3ht42", "Beaux", "#d98771", "nude pêssego"],
+    ["s3ht17", "Spice", "#cb6c5b", "nude terracota"],
+    ["s3ht1m", "All Things Magical", "#e5939b", "rosa nude"],
+    ["s3ht40", "Candy Box", "#ea918d", "rosa nude"],
+    ["s3ht11", "Lust", "#d2776a", "nude rosado"],
+    ["s3ht5m", "Love Nectar", "#f4a18f", "rosa pêssego"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-lb", "estimada", [
+    ["m38022", "Spice", "#ab7168", "nude terracota"],
+    ["m38006", "Chestnut", "#6f5251", "marrom"],
+    ["m38051", "Dervish", "#bf7075", "nude rosado"],
+    ["s4w933", "Burgundy", "#76464c", "marrom avermelhado"],
+    ["m38091", "Ruby Woo", "#e1444c", "vermelho"],
+    ["m38074", "Boldly Bare", "#bc746b", "marrom rosado"],
+    ["s35z1c", "Centre Of Attention", "#c6313c", "vermelho"],
+    ["m38023", "Stone", "#7d6256", "marrom"],
+    ["m38059", "Soar", "#a3545d", "malva escuro"],
+    ["s35z1p", "Cool Spice", "#a36857", "nude terracota"],
+    ["m38019", "Plum", "#7b4b52", "malva escuro"],
+    ["s4w908", "Cork", "#826053", "marrom"],
+    ["s35z1f", "Greige", "#8e6456", "marrom taupe"],
+    ["s4w934", "Stripdown", "#965e4e", "marrom"],
+    ["s35z1k", "Root For Me!", "#553339", "vinho escuro"],
+    ["m38052", "Subculture", "#b7796e", "nude rosado"],
+    ["s4w925", "Oak", "#b38371", "nude terracota"],
+    ["m38005", "Cherry", "#b63038", "vermelho queimado"],
+    ["m38058", "Nightmoth", "#4d383d", "marrom escuro"],
+    ["s4w907", "Chicory", "#934c50", "marrom avermelhado"],
+    ["s35z1j", "Beige-Turner", "#90534d", "marrom avermelhado"],
+    ["s35z0p", "Chili Rimmed", "#b32f2c", "vermelho"],
+    ["s35z1g", "Flamingo", "#f06b69", "rosa coral"],
+    ["s4w915", "Mahogany", "#714143", "marrom avermelhado"],
+    ["s35z1h", "Grape Expectations", "#53416e", "roxo escuro"],
+    ["s35z1l", "Sweet Talk", "#b35e63", "malva rosado"],
+    ["m38050", "Whirl", "#a6666d", "nude rosado"],
+    ["s35z0r", "Brick-O-La", "#a73a43", "vermelho queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-rl", "estimada", [
+    ["my3n03", "High Drama", "#601e30", "vinho escuro"],
+    ["my3n41", "Topped With Brandy", "#a84e4e", "marrom rosado"],
+    ["my3n05", "LadyBeGood", "#dd8273", "nude rosado"],
+    ["my3n02", "Feels So Grand", "#bf0a24", "vermelho"],
+    ["my3n01", "Fashion Legacy", "#dc0a24", "vermelho"],
+    ["my3n04", "Dance with Me", "#991b3b", "vinho"],
+    ["my3n39", "Burnt Spice", "#b57166", "nude terracota"],
+    ["my3n32", "Carnivorous", "#651a20", "vinho escuro"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-rm", "estimada", [
+    ["m0n914", "Runway Hit", "#cb5852", "rosa queimado"],
+    ["m0n919", "Flat Out Fabulous", "#b22771", "pink magenta"],
+    ["m0n944", "Dangerous", "#cb1911", "vermelho"],
+    ["m0n904", "Ruby Woo", "#a41523", "vermelho"],
+    ["m0n918", "All Fired Up", "#c90d44", "vermelho rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester. Gel e O têm amostra bem diferente da cor declarada pelo site, por causa do efeito
+  // metálico: confira primeiro estes dois.
+  ...shades("mac-fr", "estimada", [
+    ["sk5h2m", "New York Apple", "#9a2f49", "vinho"],
+    ["sk5h0a", "Bronze Shimmer", "#a96342", "caramelo"],
+    ["sk5hcn", "Plum Dandy", "#ab5e71", "malva rosado"],
+    ["sk5h1p", "Gel", "#bc816e", "nude terracota"],
+    ["sk5hcr", "Fresh Moroccan", "#b03448", "vermelho queimado"],
+    ["sk5hal", "Fabby", "#cf7f84", "rosa nude"],
+    ["sk5h0f", "CB96", "#e27250", "coral alaranjado"],
+    ["sk5h72", "Bombshell", "#eb8193", "rosa nude"],
+    ["sk5h01", "Angel", "#dd8086", "rosa nude"],
+    ["sk5h2p", "O", "#843b3c", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-rx", "estimada", [
+    ["s9w215", "Metallic Rose", "#e46081", "rosa pink"],
+    ["s9w214", "Gemz & Roses", "#c36163", "malva rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-pk", "estimada", [
+    ["s4k022", "Fall In Love", "#ff5083", "pink"],
+    ["s4k031", "Devoted To Chili", "#b54b41", "vermelho queimado"],
+    ["s4k013", "Sultriness", "#de8994", "rosa nude"],
+    ["s4k046", "Teddy 2.0", "#d0716a", "nude rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-pl", "estimada", [
+    ["sjc244", "Taken", "#975a50", "marrom rosado"],
+    ["sjc255", "Rekindled", "#4e2e29", "marrom escuro"],
+    ["sjc251", "It's Personal", "#a16e69", "nude rosado"],
+    ["sjc252", "Buffiest", "#8a5d52", "marrom"],
+    ["sjc254", "Chestnut", "#56362b", "marrom escuro"],
+    ["sjc206", "A Little Tamed", "#cc3851", "vermelho rosado"],
+    ["sjc202", "Billion $ Smile", "#fe2f67", "rosa morango"],
+    ["sjc201", "Burning Love", "#81072f", "vinho"],
+    ["sjc214", "Date-Maker", "#c46b66", "marrom rosado"],
+    ["sjc209", "Devoted To Chili", "#9c2b22", "vermelho escuro"],
+    ["sjc253", "Habit", "#96584e", "marrom rosado"],
+    ["sjc205", "MACsmash", "#be0007", "vermelho"],
+    ["sjc204", "Make It Fashun!", "#b31553", "ameixa"],
+    ["sjc212", "Make Love To The Camera", "#791b23", "vermelho escuro"],
+    ["sjc208", "More The Mehr-ier", "#bd596d", "malva rosado"],
+    ["sjc215", "Over The Taupe", "#ac5c55", "marrom rosado"],
+    ["sjc210", "Resort Season", "#ff492d", "coral alaranjado"],
+    ["sjc217", "Sorry Not Sorry", "#ba4533", "laranja queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester. O site vende a linha em duas fichas, a antiga e a nova. Os tons de mesmo nome viraram um
+  // só, com os dois códigos de barras e a cor da ficha nova. Cinco tons só existem na ficha antiga:
+  // Kissmet, Obviously, Succumb to Plum, Posh Pit e TNTeaser. A cor mudou de forma visível entre as
+  // duas fichas em: Work Crush (#b64742 na antiga, #a23422 na nova). It's Yours: a amostra (#750226)
+  // é bem mais escura do que a cor declarada pelo site (#cf8c90). Vale a amostra, que bate com a
+  // foto da bala.
+  ...shades("mac-lu", "estimada", [
+    ["sb4831", "Thanks, It's MAC", "#c76a64", "marrom rosado"],
+    ["sb4830", "Syrup", "#b0626e", "malva rosado"],
+    ["sb4823", "Housewife", "#78211b", "vermelho escuro"],
+    ["sb4826", "Signature Move", "#985448", "marrom rosado"],
+    ["sb4818", "Not Humble, Just Bragging", "#c97785", "malva rosado"],
+    ["sb4832", "Party Trick", "#eab591", "nude"],
+    ["sb4825", "$ellout", "#d07070", "rosa nude"],
+    ["sb4834", "Well, Well, Well", "#ca6a64", "nude terracota"],
+    ["sb4803", "Kissing Strangers", "#752a2f", "marrom avermelhado"],
+    ["sb4812", "I Deserve This", "#62311d", "marrom"],
+    ["sb4814", "Like I Was Saying", "#9a3c31", "vermelho queimado"],
+    ["sb4820", "PDA", "#972928", "vermelho escuro"],
+    ["sb4804", "Beam There, Done That", "#a22b45", "vinho"],
+    ["sb4819", "Oh, Goodie", "#fd6263", "coral"],
+    ["sb4807", "It's Yours", "#750226", "vermelho escuro"],
+    ["sb4806", "Can't Dull My Shine", "#7f3019", "marrom"],
+    ["sb4824", "See Sheer", "#cf494c", "rosa queimado"],
+    ["sb4821", "Pigment Of Your Imagination", "#c14355", "rosa queimado"],
+    ["sb4805", "Business Casual", "#aa3a33", "vermelho queimado"],
+    ["sb4816", "Figgy", "#7a044d", "ameixa escuro"],
+    ["sb4835", "Work Crush", "#a23422", "vermelho queimado"],
+    ["sb4808", "Cockney", "#c80c18", "vermelho"],
+    ["sb4809", "Frienda", "#e6445a", "vermelho rosado"],
+    ["sb4817", "No Photos", "#f1427b", "pink"],
+    ["sb4813", "Lady Bug", "#a91b20", "vermelho cereja"],
+    ["sb4815", "Local Celeb", "#a42c20", "vermelho"],
+    ["sb4810", "Gummy Bare", "#fa3248", "coral"],
+    ["sb4833", "Uncensored", "#5a3829", "marrom escuro"],
+    ["sb4801", "Alone Time", "#9b5850", "marrom rosado"],
+    ["sb4811", "Hug Me", "#a25148", "marrom avermelhado"],
+    ["smxf60", "Kissmet", "#ff554e", "coral"],
+    ["smxf68", "Obviously", "#b13625", "laranja queimado"],
+    ["smxf01", "Succumb to Plum", "#340f1d", "vinho escuro"],
+    ["smxf05", "Posh Pit", "#a64e42", "marrom avermelhado"],
+    ["smxf19", "TNTeaser", "#f72513", "vermelho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-ps", "estimada", [
+    ["nx6609", "Wild Sumac", "#be2d55", "ameixa"],
+    ["nx6612", "Sorry Not Sorry", "#d95f40", "laranja queimado"],
+    ["nx6602", "Ruby New", "#c9122d", "vermelho"],
+    ["nx6605", "Sweet Cinnamon", "#b74339", "vermelho queimado"],
+    ["nx6606", "Stay Curious", "#bb4b52", "rosa queimado"],
+    ["nx6607", "Sheer Outrage", "#e75858", "coral"],
+    ["nx6604", "Over The Taupe", "#925858", "marrom rosado"],
+    ["nx6603", "Mull It Over", "#ba5f50", "nude terracota"],
+    ["nx6611", "Hot Paprika", "#ff4935", "vermelho alaranjado"],
+    ["nx6610", "Gingerella", "#c04d49", "rosa queimado"],
+    ["nx6601", "Devoted to Danger", "#cf1b1e", "vermelho"],
+    ["nx6608", "Brickthrough", "#b65660", "malva rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-li", "estimada", [
+    ["srh923", "Gracious", "#ea3c51", "vermelho rosado"],
+    ["srh913", "Hyperbole", "#e53251", "vermelho rosado"],
+    ["srh905", "Teaser", "#cb6c54", "nude terracota"],
+    ["srh918", "Ruby True", "#d41d2f", "vermelho"],
+    ["srh920", "Gutsy", "#c90000", "vermelho"],
+    ["srh911", "Gossip", "#aa0222", "vermelho cereja"],
+    ["srh904", "Meticulous", "#c1544a", "vermelho queimado"],
+    ["srh902", "Mischief", "#bc5551", "rosa queimado"],
+    ["srh921", "Upgraded", "#b0454c", "rosa queimado"],
+    ["srh912", "Most Curious", "#bf2438", "vermelho cereja"],
+    ["srh908", "Brazen", "#b62401", "vermelho"],
+    ["srh934", "Mull It Over & Over", "#b33438", "vermelho queimado"],
+    ["srh907", "Bodacious", "#a64641", "marrom avermelhado"],
+    ["srh906", "Sophistry", "#9b2916", "vermelho escuro"],
+    ["srh919", "Poncy", "#83151f", "vermelho escuro"],
+    ["srh903", "Posh", "#91461e", "marrom"],
+    ["srh901", "Opulence", "#703148", "ameixa escuro"],
+    ["srh916", "Vixen", "#79182f", "vermelho escuro"],
+    ["srh917", "Carnivore", "#7e1220", "vermelho escuro"],
+    ["srh910", "Emphatic", "#902b22", "vermelho queimado"],
+    ["srh914", "Decadence", "#922a3d", "vinho"],
+    ["srh909", "Vicious", "#b3251d", "vermelho"],
+    ["srh935", "Extra Chili", "#a31901", "vermelho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-sq", "estimada", [
+    ["strj10", "Simulation", "#b26958", "nude terracota"],
+    ["strj07", "Lower Cut", "#7c3b29", "marrom avermelhado"],
+    ["strj04", "Heat Sensor", "#fe3837", "vermelho"],
+    ["strj05", "Amped", "#ff4297", "pink"],
+    ["strj03", "Hazard", "#f7751c", "laranja"],
+    ["strj08", "Violet Beta", "#b17ccd", "lilás"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-lk", "estimada", [
+    ["nxpw23", "Gutsy", "#ca1f27", "vermelho"],
+    ["nxpw22", "Poncy", "#651c1c", "vermelho escuro"],
+    ["nxpw16", "Connoisseur", "#dc5972", "rosa pink"],
+    ["nxpw17", "Mull It Over & Over", "#ca5e4d", "nude terracota"],
+    ["nxpw15", "Mischief", "#ba635b", "marrom rosado"],
+    ["nxpw05", "Meticulous", "#b75f4b", "nude terracota"],
+    ["nxpw01", "Opulence", "#a24751", "marrom rosado"],
+    ["nxpw35", "Extra Chili", "#b32f2c", "vermelho"],
+    ["nxpw21", "Ruby True", "#a11e22", "vermelho"],
+    ["nxpw07", "Sophistry", "#7e261b", "vermelho escuro"],
+    ["nxpw11", "Rein", "#672547", "ameixa escuro"],
+    ["nxpw09", "Vicious", "#711d1f", "vermelho escuro"],
+    ["nxpw19", "Vixen", "#723139", "marrom avermelhado"],
+    ["nxpw04", "Posh", "#8d4d3a", "marrom avermelhado"],
+    ["nxpw33", "Coy", "#9a3a3e", "marrom avermelhado"],
+    ["nxpw06", "Teaser Light", "#ca7f61", "nude terracota"],
+    ["nxpw29", "Taboo", "#e40254", "pink magenta"],
+    ["nxpw27", "Renegade", "#eb3e21", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: Dare Me: o site não tem amostra recortada, e a cor foi lida na bala do batom.
+  // Overstatement: a amostra é mais escura e terrosa do que a cor declarada pelo site (#d13c34).
+  // Vale a amostra, que bate com a bala. Unbothered: o site não tem foto do batom, só da textura; é
+  // ela que aparece no card.
+  ...shades("mac-mm", "estimada", [
+    ["ny9n70", "Mehr", "#a85a5d", "marrom rosado"],
+    ["ny9n3w", "Whirl", "#984b44", "marrom avermelhado"],
+    ["ny9n28", "Twig Twist", "#a24a4d", "marrom rosado"],
+    ["ny9n56", "Cool Teddy", "#b26055", "nude terracota"],
+    ["ny9n03", "Warm Teddy", "#9b4f45", "marrom avermelhado"],
+    ["ny9np8", "Sweet Deal", "#b3524e", "rosa queimado"],
+    ["ny9n38", "Ruby Woo", "#b50c28", "vermelho cereja"],
+    ["ny9n35", "Honeylove", "#d27b6c", "nude rosado"],
+    ["ny9n26", "Go Retro", "#933738", "marrom avermelhado"],
+    ["ny9n37", "Velvet Teddy", "#a0514a", "marrom avermelhado"],
+    ["ny9nhw", "You Wouldn't Get It", "#c05e62", "malva rosado"],
+    ["ny9n06", "Russian Red", "#b6242e", "vermelho"],
+    ["ny9np6", "Get The Hint?", "#c85161", "rosa queimado"],
+    ["ny9n34", "Café Mocha", "#a94e45", "marrom avermelhado"],
+    ["ny9n36", "Kinda Sexy", "#bd6658", "nude terracota"],
+    ["ny9n71", "Yash", "#b26a55", "nude terracota"],
+    ["ny9nj0", "Soar", "#854646", "marrom avermelhado"],
+    ["ny9n33", "Verve Swerve", "#9a4242", "marrom avermelhado"],
+    ["ny9n94", "Sin", "#5a1e25", "vinho escuro"],
+    ["ny9n23", "Iconic Photo", "#8f4935", "marrom avermelhado"],
+    ["ny9n57", "Folio", "#af8067", "nude terracota"],
+    ["ny9n3r", "D For Danger", "#711928", "vermelho escuro"],
+    ["ny9n24", "Lipstick Snob", "#e56886", "rosa pink"],
+    ["ny9n27", "Captive Audience", "#89253d", "vinho"],
+    ["ny9n05", "Marrakesh", "#9c3428", "vermelho queimado"],
+    ["ny9n39", "Avant Garnet", "#983d3a", "marrom avermelhado"],
+    ["ny9n51", "Acting Natural", "#dc9e7d", "nude pêssego"],
+    ["ny9n21", "Mull It To The Max", "#b64f4c", "rosa queimado"],
+    ["ny9n3k", "Antique Velvet", "#512926", "marrom escuro"],
+    ["ny9n2m", "Red Rock", "#c51224", "vermelho"],
+    ["ny9nr3", "Unbothered", "#b94339", "vermelho queimado"],
+    ["ny9nr2", "Hot Girl Pink", "#e72758", "vermelho rosado"],
+    ["ny9n01", "Chili", "#a52a1c", "vermelho"],
+    ["ny9np9", "Keep Dreaming", "#882534", "vermelho escuro"],
+    ["ny9npt", "Forever Curious", "#bc3238", "vermelho"],
+    ["ny9n95", "Smoked Purple", "#501e27", "vinho escuro"],
+    ["ny9n93", "Everybody's Heroine", "#873174", "roxo"],
+    ["ny9n58", "Bare MACximal", "#462722", "marrom escuro"],
+    ["ny9n29", "Mixed Media", "#64242a", "vinho escuro"],
+    ["ny9n52", "Dare Me", "#eb605f", "coral"],
+    ["ny9n77", "Candy Yum Yum", "#ff458e", "pink"],
+    ["ny9n50", "Flamingo", "#ff796e", "coral"],
+    ["ny9n31", "Sugar Dada", "#9c3225", "vermelho queimado"],
+    ["ny9n12", "No CoralAtion", "#e02e2a", "vermelho"],
+    ["ny9n13", "Overstatement", "#b03830", "vermelho queimado"],
+    ["ny9np7", "Ring The Alarm", "#a93338", "vermelho queimado"],
+    ["ny9n15", "Lady Danger", "#df2a21", "vermelho"],
+    ["ny9n09", "Taupe", "#9b4a3c", "marrom avermelhado"],
+    ["ny9n02", "Diva", "#6b1b24", "vinho escuro"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: UnNatural Red Head: a amostra do site é a de outro produto (o gloss Damnsel). A cor
+  // foi lida na bala e não bate com a declarada (#481627): confira primeiro este tom.
+  ...shades("mac-mv", "estimada", [
+    ["nycx45", "Viva Planet", "#d7907b", "nude pêssego"],
+    ["nycx46", "Viva Equality", "#b86c59", "nude terracota"],
+    ["nycx41", "Viva Heart", "#b33632", "vermelho queimado"],
+    ["nycx42", "Viva Empowered", "#853d3f", "marrom avermelhado"],
+    ["scsrre", "UnNatural Red Head", "#bc5e5c", "rosa queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-ms", "estimada", [
+    ["nw9m26", "Blankety", "#d27b6d", "nude rosado"],
+    ["nw9m33", "Crème Cup", "#df756f", "rosa pêssego"],
+    ["nw9m32", "Film Noir", "#371d18", "marrom escuro"],
+    ["nw9m13", "Pink Peppermint", "#ce7c8d", "rosa nude"],
+    ["nw9m39", "Brick-O-La", "#933135", "vermelho queimado"],
+    ["nw9m59", "Stone", "#885d47", "marrom"],
+    ["nw9m61", "Fleshpot", "#e69c85", "nude pêssego"],
+    ["nw9m35", "Saint German", "#f370b3", "pink fúcsia"],
+    ["nw9m45", "Rebel", "#7e003a", "vinho"],
+    ["nw9m16", "Sweetheart", "#b22b31", "vermelho"],
+    ["nw9m62", "Hodge Podge", "#845036", "marrom"],
+    ["nw9m15", "Violet Vaport", "#a3147b", "roxo"],
+    ["nw9m20", "Brave Red", "#c10a28", "vermelho"],
+    ["nw9m01", "Centre Of Attention", "#81001c", "vermelho escuro"],
+    ["nw9m46", "Cyber", "#311219", "vinho escuro"],
+    ["nw9m25", "Myth", "#ef8e77", "nude rosado"],
+    ["nw9m02", "Maraschino, Much?", "#aa0540", "vinho"],
+    ["nw9m10", "Grapefruit Pucker", "#ff7088", "rosa pink"],
+    ["nw9m43", "Lovers Only", "#a3043e", "vinho"],
+    ["nw9m48", "Morange", "#ff4e37", "vermelho alaranjado"],
+    ["nw9m11", "Popstar Pink", "#a90267", "ameixa"],
+    ["nw9m60", "Peachstock", "#e69f75", "nude pêssego"],
+    ["nw9m05", "Call It Cozy", "#cb7a4b", "caramelo"],
+    ["nw9m07", "Truth Be Untold", "#773827", "marrom"],
+    ["nw9m09", "Sitting Pretty", "#a94950", "marrom rosado"],
+    ["nw9m57", "Paramount", "#6a1c18", "vermelho escuro"],
+    ["nw9m34", "Modesty", "#be6962", "marrom rosado"],
+    ["nw9m03", "Left On Red", "#b90107", "vermelho"],
+    ["nw9m04", "Guessing Game", "#4b0b1d", "vinho escuro"],
+    ["nw9m18", "Espresso Yourself", "#752916", "vermelho escuro"],
+    ["nw9m21", "Dubonnet", "#7f1a1a", "vermelho escuro"],
+    ["nw9m30", "Del Rio", "#722a2e", "marrom avermelhado"],
+    ["nw9m29", "Crème In Your Coffee", "#7c342f", "marrom avermelhado"],
+    ["nw9m24", "Crème D'Nude", "#e28f70", "nude pêssego"],
+    ["nw9m37", "Brave", "#a34654", "malva escuro"],
+    ["nw9m44", "Amorous", "#8f3848", "vinho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-ga", "estimada", [
+    ["s2ad03", "Snobbish", "#fa9193", "rosa nude"],
+    ["s2ad08", "Aesthetic", "#783c33", "marrom avermelhado"],
+    ["s2ad04", "Casual", "#a0483e", "marrom avermelhado"],
+    ["s2ad02", "Behaved", "#fdaa94", "nude pêssego"],
+    ["s2ad26", "Accolade", "#d7a58a", "nude"],
+    ["s2ad05", "Talented", "#e12221", "vermelho"],
+    ["s2ad07", "Quality", "#6d3729", "marrom avermelhado"],
+    ["s2ad10", "Spritz", "#fc373e", "vermelho"],
+    ["s2ad06", "Instinct", "#a65a2f", "caramelo"],
+    ["s2ad25", "Sublime", "#bb4b95", "pink magenta"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-gv", "estimada", [
+    ["s6dx17", "Viva KIMmittment", "#e41e4a", "vermelho rosado"],
+    ["scsq31", "Damnsel", "#a94641", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester. A cor foi lida em riscos finos e com brilho. Nightmoth é descrito pela marca como quase
+  // preto, mas o risco é roxo: confira primeiro este tom.
+  ...shades("mac-gz", "estimada", [
+    ["s5ps11", "Syrup", "#c4697a", "malva rosado"],
+    ["s5ps09", "Cool Spice", "#a3614f", "nude terracota"],
+    ["s5ps10", "MACchiato", "#9a523f", "marrom"],
+    ["s5ps12", "Acai", "#863f3b", "marrom avermelhado"],
+    ["s5ps13", "Chestnut", "#714938", "marrom"],
+    ["s5ps05", "Lady Danger", "#ff3f33", "coral alaranjado"],
+    ["s5ps04", "Whirlin'", "#af564e", "marrom rosado"],
+    ["s5ps06", "Marrakesh", "#a12725", "vermelho"],
+    ["s5ps07", "Nightmoth", "#a14282", "roxo"],
+    ["s5ps01", "Root For Me!", "#61362d", "marrom escuro"],
+    ["s5ps03", "Ribbon", "#dd3748", "vermelho rosado"],
+    ["s5ps08", "Velvet Teddy", "#d86c68", "rosa pêssego"],
+    ["s5ps02", "Candy Yum Yum", "#ff61b0", "pink fúcsia"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-dz", "estimada", [
+    ["s9ds05", "Lightning Bug", "#deb199", "nude"],
+    ["s9ds09", "Mauve Matter", "#9d4a46", "marrom avermelhado"],
+    ["s9ds08", "Chandelier", "#f1b19a", "nude pêssego"],
+    ["s9ds10", "Gem Stone", "#b47a6c", "nude terracota"],
+    ["s9ds06", "Moon Rocket", "#efc6ac", "nude pêssego"],
+    ["s9ds01", "Spaced Out", "#f9c6dc", "rosa claro"],
+    ["s9ds04", "Red Halo", "#b22747", "vermelho rosado"],
+    ["s9ds07", "Lunar Violet", "#c179b2", "lilás"],
+    ["s9ds11", "Grapeful", "#751732", "vinho"],
+    ["s9ds03", "Cosmic Plum", "#996168", "malva escuro"],
+    ["s9ds12", "Candy Yum Yummy", "#d22082", "pink magenta"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-gh", "estimada", [
+    ["sb6h29", "Ruby Whoa", "#dc0635", "vermelho"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-pb", "estimada", [
+    ["s4sq22", "Sultriness", "#e25e6b", "rosa coral"],
+    ["s4sq21", "Stay Curious", "#c65658", "rosa queimado"],
+    ["s4sq07", "Good For You", "#623a36", "marrom escuro"],
+    ["s4sq19", "Twenty-Fun", "#b7123e", "vermelho rosado"],
+    ["s4sq08", "Dubonnet Buzz", "#a52d37", "vermelho queimado"],
+    ["s4sq06", "Devoted To Chili", "#b52e2b", "vermelho"],
+    ["s4sq17", "Ready To Mingle", "#d17354", "nude rosado"],
+    ["s4sq12", "On My Mind", "#81225b", "roxo amora"],
+    ["s4sq09", "My Best Life", "#ec3e2c", "vermelho alaranjado"],
+    ["s4sq16", "Mull It Over", "#cb5e54", "rosa coral"],
+    ["s4sq18", "Moving On Up", "#c65844", "laranja queimado"],
+    ["s4sq14", "Marrakesh-Mere", "#9b3324", "vermelho queimado"],
+    ["s4sq13", "Mandarin-O", "#f03c45", "coral"],
+    ["s4sq10", "Off The Market", "#bf7258", "nude terracota"],
+    ["s4sq04", "Chestnut", "#653e36", "marrom escuro"],
+    ["s4sq03", "Brick Through", "#bd353b", "vermelho queimado"],
+    ["s4sq05", "Big Promotion", "#ab6a55", "nude terracota"],
+    ["s4sq02", "A Little Tamed", "#d25257", "rosa queimado"],
+    ["s4sq11", "Be My Bridesmaid", "#d87f7c", "nude rosado"],
+    ["s4sq15", "Girls Weekend", "#c77382", "malva rosado"],
+    ["s4sq20", "Ruby New", "#c3172f", "vermelho"],
+    ["s4sq01", "Taken", "#b76657", "nude terracota"],
+    ["s4sq23", "Teddy 2.0", "#c5695f", "nude terracota"],
+    ["s4sq24", "Turn To The Left", "#6a362f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O produto serve para lábios e bochechas. A nota vale só para o uso nos lábios.
+  ...shades("mac-pm", "estimada", [
+    ["sand08", "More The Mehr-ier", "#ac5162", "malva rosado"],
+    ["sand59", "Velvet Teddy", "#aa5050", "marrom rosado"],
+    ["sand51", "It's Personal", "#a66f6e", "nude rosado"],
+    ["sand44", "Taken", "#8e5448", "marrom avermelhado"],
+    ["sand40", "Ruby Boo", "#9e272c", "vermelho queimado"],
+    ["sand55", "Rekindled", "#3d2824", "marrom escuro"],
+    ["sand56", "Warm Hug", "#c36857", "nude terracota"],
+    ["sand54", "Chestnut", "#402920", "marrom escuro"],
+    ["sand14", "Date-Maker", "#bf6657", "nude terracota"],
+    ["sand07", "Mull It Over", "#cd645a", "nude terracota"],
+    ["sand53", "Habit", "#9a5b4f", "marrom rosado"],
+    ["sand27", "Fashion Emergency", "#822129", "vermelho escuro"],
+    ["sand05", "MACSmash", "#be0108", "vermelho"],
+    ["sand52", "Buffiest", "#5b3d32", "marrom escuro"],
+    ["sand04", "Make It Fashun!", "#ac1252", "ameixa"],
+    ["sand60", "Something Borrowed", "#98355f", "ameixa"],
+    ["sand41", "Rhythm 'N' Roses", "#b2382f", "vermelho queimado"],
+    ["sand10", "Resort Season", "#fe521c", "coral alaranjado"],
+    ["sand21", "Marrakesh-Mere", "#82241f", "vermelho escuro"],
+    ["sand09", "Devoted To Chili", "#690c09", "vermelho escuro"],
+    ["sand57", "Date Night", "#5b112b", "vinho escuro"],
+    ["sand58", "Creamsicle", "#c43b34", "vermelho"],
+    ["sand01", "Burning Love", "#73042f", "vinho"],
+    ["sand02", "Billion $ Smile", "#d71f4c", "vermelho rosado"],
+    ["sand06", "A Little Tamed", "#c63841", "vermelho rosado"],
+    ["sand43", "Pink Roses", "#a2404f", "malva escuro"],
+    ["sand20", "Pretty Pleats!", "#40120f", "vinho escuro"],
+    ["sand15", "Over The Taupe", "#8e4c47", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-bm", "estimada", [
+    ["sasa02", "Snapdragon", "#d58f5b", "caramelo"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-lm", "estimada", [
+    ["sas21t", "Spiced Tea", "#a36357", "nude terracota"],
+    ["sayd06", "Chestnut", "#68453b", "marrom escuro"],
+    ["sas295", "Nightingale", "#b91958", "ameixa"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-lc", "estimada", [
+    ["sb5h12", "Pulse", "#683234", "marrom avermelhado"],
+    ["sb5h05", "Mauvement", "#c2615c", "rosa queimado"],
+    ["sb5h11", "Grapesicle", "#751235", "vinho"],
+    ["sb5h03", "Yum Yum", "#ffafb9", "rosa claro"],
+    ["sb5h04", "Slippery", "#ff6567", "coral"],
+    ["sb5h07", "Carbonated", "#cf5833", "laranja queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-lv", "estimada", [
+    ["scsp36", "Roan Of Arc", "#84231e", "vermelho escuro"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete e, nas amostras em
+  // degradê, a parte de cor cheia.
+  // CONFERIR: O acabamento com brilho ou perolado altera a leitura da cor: confira os tons em um
+  // tester.
+  ...shades("mac-st", "estimada", [
+    ["sb4708", "XOXO", "#c72a32", "vermelho"],
+    ["sb4704", "Cake Topper", "#a2231d", "vermelho"],
+    ["sb4709", "Zoomies", "#b1112b", "vermelho cereja"],
+    ["sb4710", "Sneaky Pink", "#e44c6b", "rosa morango"],
+    ["sb4706", "Grapevinyl", "#75162e", "vinho"],
+    ["sb4707", "See Sheer", "#dd3137", "vermelho"],
+    ["sb4712", "Soda Poppy", "#970e1f", "vermelho escuro"],
+    ["sb4705", "Sizzled Peach", "#cd4d28", "laranja queimado"],
+    ["sb4703", "Traffic", "#ed312c", "vermelho"],
+    ["sb4701", "Trinket", "#cd6c3a", "caramelo"],
+    ["sb4711", "Business Casual", "#b0252b", "vermelho"],
+    ["sb4702", "Posh Pit", "#96332e", "vermelho queimado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: Ruby Woo e Mehr têm a mesma cor da linha MACximal Matte, em outra embalagem e com
+  // outro código de barras.
+  ...shades("mac-mz", "estimada", [
+    ["scbpr0", "Timeless Taupe", "#a24942", "marrom avermelhado"],
+    ["scbp38", "Ruby Woo", "#b50c28", "vermelho cereja"],
+    ["scbp70", "Mehr", "#a85a5d", "marrom rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  // CONFERIR: Boned With Teddy: a amostra é bem mais escura do que a cor declarada pelo site
+  // (#af7e64). Vale a amostra.
+  ...shades("mac-lz", "estimada", [
+    ["scbn36", "Boned With Teddy", "#873d3e", "marrom avermelhado"],
+    ["scbn07", "Bodacious", "#ad453f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-mh", "estimada", [
+    ["sb6j69", "Ruby Woo-La-La", "#c70115", "vermelho"],
+    ["sb6j68", "Naughty Nude", "#e68f7c", "nude pêssego"],
+    ["sb6j71", "Cafe Mocha Latte", "#c95f4e", "nude terracota"],
+    ["sb6j70", "Berry Icon", "#6c1135", "vinho"],
   ]),
 ];
 

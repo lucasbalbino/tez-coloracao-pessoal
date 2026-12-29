@@ -1003,6 +1003,444 @@ export const EANS: Record<string, Ean[]> = {
   "br-sc-1002br00019": [{ code: "7908847802067", source: "marca" }], // Salvamor
   "br-sc-1002br00020": [{ code: "7908847802302", source: "marca" }], // Paulixta
   "br-ls-01303171": [{ code: "7908847803316", source: "marca" }], // Tom único
+  "mac-lg-s3ht09": [{ code: "0773602411498", source: "marca" }], // Cultured
+  "mac-lg-s3ht32": [{ code: "0773602411726", source: "marca" }], // Ruby Woo
+  "mac-lg-s3ht15": [{ code: "0773602411559", source: "marca" }], // Prrr
+  "mac-lg-s3ht12": [{ code: "0773602411528", source: "marca" }], // Please Me
+  "mac-lg-s3ht0t": [{ code: "0773602525706", source: "marca" }], // Very Go Lightly
+  "mac-lg-s3ht07": [{ code: "0773602411474", source: "marca" }], // Oyster Girl
+  "mac-lg-s3ht03": [{ code: "0773602411436", source: "marca" }], // Oh Baby
+  "mac-lg-s3ht05": [{ code: "0773602411450", source: "marca" }], // Nymphette
+  "mac-lg-s3ht14": [{ code: "0773602411542", source: "marca" }], // Love Child
+  "mac-lg-s3ht22": [{ code: "0773602411627", source: "marca" }], // Spite
+  "mac-lg-s3ht24": [{ code: "0773602411641", source: "marca" }], // Dreamy
+  "mac-lg-s3ht42": [{ code: "0773602414994", source: "marca" }], // Beaux
+  "mac-lg-s3ht17": [{ code: "0773602411573", source: "marca" }], // Spice
+  "mac-lg-s3ht1m": [{ code: "0773602525829", source: "marca" }], // All Things Magical
+  "mac-lg-s3ht40": [{ code: "0773602414970", source: "marca" }], // Candy Box
+  "mac-lg-s3ht11": [{ code: "0773602411511", source: "marca" }], // Lust
+  "mac-lg-s3ht5m": [{ code: "0773602559268", source: "marca" }], // Love Nectar
+  "mac-lg-m71p01": [{ code: "0773602003679", source: "marca" }], // Clear
+  "mac-lb-m38022": [{ code: "0773602002160", source: "marca" }], // Spice
+  "mac-lb-m38006": [{ code: "0773602002009", source: "marca" }], // Chestnut
+  "mac-lb-m38051": [{ code: "0773602066414", source: "marca" }], // Dervish
+  "mac-lb-s4w933": [{ code: "0773602430093", source: "marca" }], // Burgundy
+  "mac-lb-m38091": [{ code: "0773602344314", source: "marca" }], // Ruby Woo
+  "mac-lb-m38074": [{ code: "0773602229208", source: "marca" }], // Boldly Bare
+  "mac-lb-s35z1c": [{ code: "0773602736034", source: "marca" }], // Centre Of Attention
+  "mac-lb-m38023": [{ code: "0773602002177", source: "marca" }], // Stone
+  "mac-lb-m38059": [{ code: "0773602084937", source: "marca" }], // Soar
+  "mac-lb-s35z1p": [{ code: "0773602756339", source: "marca" }], // Cool Spice
+  "mac-lb-m38019": [{ code: "0773602002139", source: "marca" }], // Plum
+  "mac-lb-s4w908": [{ code: "0773602430048", source: "marca" }], // Cork
+  "mac-lb-s35z1f": [{ code: "0773602736058", source: "marca" }], // Greige
+  "mac-lb-s4w934": [{ code: "0773602430109", source: "marca" }], // Stripdown
+  "mac-lb-s35z1k": [{ code: "0773602736096", source: "marca" }], // Root For Me!
+  "mac-lb-m38052": [{ code: "0773602066421", source: "marca" }], // Subculture
+  "mac-lb-s4w925": [{ code: "0773602430086", source: "marca" }], // Oak
+  "mac-lb-m38005": [{ code: "0773602001996", source: "marca" }], // Cherry
+  "mac-lb-m38058": [{ code: "0773602084920", source: "marca" }], // Nightmoth
+  "mac-lb-s4w907": [{ code: "0773602430031", source: "marca" }], // Chicory
+  "mac-lb-s35z1j": [{ code: "0773602736089", source: "marca" }], // Beige-Turner
+  "mac-lb-s35z0p": [{ code: "0773602736003", source: "marca" }], // Chili Rimmed
+  "mac-lb-s35z1g": [{ code: "0773602736065", source: "marca" }], // Flamingo
+  "mac-lb-s4w915": [{ code: "0773602430062", source: "marca" }], // Mahogany
+  "mac-lb-s35z1h": [{ code: "0773602736072", source: "marca" }], // Grape Expectations
+  "mac-lb-s35z1l": [{ code: "0773602736102", source: "marca" }], // Sweet Talk
+  "mac-lb-m38050": [{ code: "0773602066407", source: "marca" }], // Whirl
+  "mac-lb-s35z1a": [{ code: "0773602736027", source: "marca" }], // Caviar
+  "mac-lb-s35z0r": [{ code: "0773602741021", source: "marca" }], // Brick-O-La
+  "mac-rl-my3n03": [{ code: "0773602376117", source: "marca" }], // High Drama
+  "mac-rl-my3n41": [{ code: "0773602445257", source: "marca" }], // Topped With Brandy
+  "mac-rl-my3n05": [{ code: "0773602376131", source: "marca" }], // LadyBeGood
+  "mac-rl-my3n02": [{ code: "0773602376100", source: "marca" }], // Feels So Grand
+  "mac-rl-my3n01": [{ code: "0773602376094", source: "marca" }], // Fashion Legacy
+  "mac-rl-my3n04": [{ code: "0773602376124", source: "marca" }], // Dance with Me
+  "mac-rl-my3n39": [{ code: "0773602445233", source: "marca" }], // Burnt Spice
+  "mac-rl-my3n32": [{ code: "0773602445165", source: "marca" }], // Carnivorous
+  "mac-rm-m0n914": [{ code: "0773602314737", source: "marca" }], // Runway Hit
+  "mac-rm-m0n919": [{ code: "0773602314782", source: "marca" }], // Flat Out Fabulous
+  "mac-rm-m0n944": [{ code: "0773602388493", source: "marca" }], // Dangerous
+  "mac-rm-m0n904": [{ code: "0773602040605", source: "marca" }], // Ruby Woo
+  "mac-rm-m0n918": [{ code: "0773602314775", source: "marca" }], // All Fired Up
+  "mac-fr-sk5h2m": [{ code: "0773602577170", source: "marca" }], // New York Apple
+  "mac-fr-sk5h0a": [{ code: "0773602577088", source: "marca" }], // Bronze Shimmer
+  "mac-fr-sk5hcn": [{ code: "0773602577200", source: "marca" }], // Plum Dandy
+  "mac-fr-sk5h1p": [{ code: "0773602577149", source: "marca" }], // Gel
+  "mac-fr-sk5hcr": [{ code: "0773602577132", source: "marca" }], // Fresh Moroccan
+  "mac-fr-sk5hal": [{ code: "0773602577125", source: "marca" }], // Fabby
+  "mac-fr-sk5h0f": [{ code: "0773602577095", source: "marca" }], // CB96
+  "mac-fr-sk5h72": [{ code: "0773602577071", source: "marca" }], // Bombshell
+  "mac-fr-sk5h01": [{ code: "0773602577057", source: "marca" }], // Angel
+  "mac-fr-sk5h2p": [{ code: "0773602577064", source: "marca" }], // O
+  "mac-rx-s9w215": [{ code: "0773602494811", source: "marca" }], // Metallic Rose
+  "mac-rx-s9w214": [{ code: "0773602494804", source: "marca" }], // Gemz & Roses
+  "mac-pk-s4k022": [{ code: "0773602434367", source: "marca" }], // Fall In Love
+  "mac-pk-s4k031": [{ code: "0773602522071", source: "marca" }], // Devoted To Chili
+  "mac-pk-s4k013": [{ code: "0773602426881", source: "marca" }], // Sultriness
+  "mac-pk-s4k046": [{ code: "0773602588800", source: "marca" }], // Teddy 2.0
+  "mac-pl-sjc244": [{ code: "0773602660162", source: "marca" }], // Taken
+  "mac-pl-sjc255": [{ code: "0773602742011", source: "marca" }], // Rekindled
+  "mac-pl-sjc251": [{ code: "0773602741977", source: "marca" }], // It's Personal
+  "mac-pl-sjc252": [{ code: "0773602741984", source: "marca" }], // Buffiest
+  "mac-pl-sjc254": [{ code: "0773602742004", source: "marca" }], // Chestnut
+  "mac-pl-sjc206": [{ code: "0773602567850", source: "marca" }], // A Little Tamed
+  "mac-pl-sjc202": [{ code: "0773602567812", source: "marca" }], // Billion $ Smile
+  "mac-pl-sjc201": [{ code: "0773602567805", source: "marca" }], // Burning Love
+  "mac-pl-sjc214": [{ code: "0773602567935", source: "marca" }], // Date-Maker
+  "mac-pl-sjc209": [{ code: "0773602567881", source: "marca" }], // Devoted To Chili
+  "mac-pl-sjc253": [{ code: "0773602741991", source: "marca" }], // Habit
+  "mac-pl-sjc205": [{ code: "0773602567843", source: "marca" }], // MACsmash
+  "mac-pl-sjc204": [{ code: "0773602567836", source: "marca" }], // Make It Fashun!
+  "mac-pl-sjc212": [{ code: "0773602567911", source: "marca" }], // Make Love To The Camera
+  "mac-pl-sjc208": [{ code: "0773602567874", source: "marca" }], // More The Mehr-ier
+  "mac-pl-sjc207": [{ code: "0773602567867", source: "marca" }], // Mull It Over
+  "mac-pl-sjc215": [{ code: "0773602567942", source: "marca" }], // Over The Taupe
+  "mac-pl-sjc210": [{ code: "0773602567898", source: "marca" }], // Resort Season
+  "mac-pl-sjc217": [{ code: "0773602567966", source: "marca" }], // Sorry Not Sorry
+  "mac-lu-sb4831": [{ code: "0773602790401", source: "marca" }], // Thanks, It's MAC
+  "mac-lu-sb4830": [{ code: "0773602790395", source: "marca" }, { code: "0773602610051", source: "marca" }], // Syrup
+  "mac-lu-sb4823": [{ code: "0773602790326", source: "marca" }], // Housewife
+  "mac-lu-sb4826": [{ code: "0773602790357", source: "marca" }, { code: "0773602742035", source: "marca" }], // Signature Move
+  "mac-lu-sb4818": [{ code: "0773602790272", source: "marca" }], // Not Humble, Just Bragging
+  "mac-lu-sb4832": [{ code: "0773602790418", source: "marca" }], // Party Trick
+  "mac-lu-sb4825": [{ code: "0773602790340", source: "marca" }, { code: "0773602609802", source: "marca" }], // $ellout
+  "mac-lu-sb4834": [{ code: "0773602790432", source: "marca" }, { code: "0773602692668", source: "marca" }], // Well, Well, Well
+  "mac-lu-sb4803": [{ code: "0773602790128", source: "marca" }], // Kissing Strangers
+  "mac-lu-sb4812": [{ code: "0773602790210", source: "marca" }, { code: "0773602609826", source: "marca" }], // I Deserve This
+  "mac-lu-sb4814": [{ code: "0773602790234", source: "marca" }], // Like I Was Saying
+  "mac-lu-sb4820": [{ code: "0773602790296", source: "marca" }], // PDA
+  "mac-lu-sb4804": [{ code: "0773602790135", source: "marca" }, { code: "0773602609918", source: "marca" }], // Beam There, Done That
+  "mac-lu-sb4819": [{ code: "0773602790289", source: "marca" }], // Oh, Goodie
+  "mac-lu-sb4807": [{ code: "0773602790166", source: "marca" }], // It's Yours
+  "mac-lu-sb4806": [{ code: "0773602790159", source: "marca" }, { code: "0773602609857", source: "marca" }], // Can't Dull My Shine
+  "mac-lu-sb4824": [{ code: "0773602790333", source: "marca" }, { code: "0773602610044", source: "marca" }], // See Sheer
+  "mac-lu-sb4821": [{ code: "0773602790302", source: "marca" }, { code: "0773602609901", source: "marca" }], // Pigment Of Your Imagination
+  "mac-lu-sb4805": [{ code: "0773602790142", source: "marca" }, { code: "0773602609833", source: "marca" }], // Business Casual
+  "mac-lu-sb4816": [{ code: "0773602790258", source: "marca" }], // Figgy
+  "mac-lu-sb4802": [{ code: "0773602790111", source: "marca" }], // Sunny Vanilla
+  "mac-lu-sb4828": [{ code: "0773602790371", source: "marca" }], // Lil Squirt
+  "mac-lu-sb4829": [{ code: "0773602790388", source: "marca" }], // Surprise
+  "mac-lu-sb4835": [{ code: "0773602790449", source: "marca" }, { code: "0773602692699", source: "marca" }], // Work Crush
+  "mac-lu-sb4808": [{ code: "0773602790173", source: "marca" }, { code: "0773602610013", source: "marca" }], // Cockney
+  "mac-lu-sb4809": [{ code: "0773602790180", source: "marca" }], // Frienda
+  "mac-lu-sb4817": [{ code: "0773602790265", source: "marca" }, { code: "0773602659333", source: "marca" }], // No Photos
+  "mac-lu-sb4813": [{ code: "0773602790227", source: "marca" }, { code: "0773602610020", source: "marca" }], // Lady Bug
+  "mac-lu-sb4815": [{ code: "0773602790241", source: "marca" }, { code: "0773602609970", source: "marca" }], // Local Celeb
+  "mac-lu-sb4810": [{ code: "0773602790197", source: "marca" }, { code: "0773602692613", source: "marca" }], // Gummy Bare
+  "mac-lu-sb4833": [{ code: "0773602790425", source: "marca" }, { code: "0773602742042", source: "marca" }], // Uncensored
+  "mac-lu-sb4801": [{ code: "0773602790104", source: "marca" }], // Alone Time
+  "mac-lu-sb4811": [{ code: "0773602790203", source: "marca" }, { code: "0773602610037", source: "marca" }], // Hug Me
+  "mac-lu-smxf60": [{ code: "0773602692606", source: "marca" }], // Kissmet
+  "mac-lu-smxf68": [{ code: "0773602692682", source: "marca" }], // Obviously
+  "mac-lu-smxf01": [{ code: "0773602609772", source: "marca" }], // Succumb to Plum
+  "mac-lu-smxf05": [{ code: "0773602609819", source: "marca" }], // Posh Pit
+  "mac-lu-smxf19": [{ code: "0773602609956", source: "marca" }], // TNTeaser
+  "mac-ps-nx6609": [{ code: "0773602672479", source: "marca" }], // Wild Sumac
+  "mac-ps-nx6612": [{ code: "0773602672509", source: "marca" }], // Sorry Not Sorry
+  "mac-ps-nx6602": [{ code: "0773602672400", source: "marca" }], // Ruby New
+  "mac-ps-nx6605": [{ code: "0773602672431", source: "marca" }], // Sweet Cinnamon
+  "mac-ps-nx6606": [{ code: "0773602672448", source: "marca" }], // Stay Curious
+  "mac-ps-nx6607": [{ code: "0773602672455", source: "marca" }], // Sheer Outrage
+  "mac-ps-nx6604": [{ code: "0773602672424", source: "marca" }], // Over The Taupe
+  "mac-ps-nx6603": [{ code: "0773602672417", source: "marca" }], // Mull It Over
+  "mac-ps-nx6611": [{ code: "0773602672493", source: "marca" }], // Hot Paprika
+  "mac-ps-nx6610": [{ code: "0773602672486", source: "marca" }], // Gingerella
+  "mac-ps-nx6601": [{ code: "0773602672394", source: "marca" }], // Devoted to Danger
+  "mac-ps-nx6608": [{ code: "0773602672462", source: "marca" }], // Brickthrough
+  "mac-li-srh923": [{ code: "0773602646197", source: "marca" }], // Gracious
+  "mac-li-srh913": [{ code: "0773602646098", source: "marca" }], // Hyperbole
+  "mac-li-srh905": [{ code: "0773602646012", source: "marca" }], // Teaser
+  "mac-li-srh918": [{ code: "0773602646142", source: "marca" }], // Ruby True
+  "mac-li-srh920": [{ code: "0773602646166", source: "marca" }], // Gutsy
+  "mac-li-srh911": [{ code: "0773602646074", source: "marca" }], // Gossip
+  "mac-li-srh904": [{ code: "0773602646005", source: "marca" }], // Meticulous
+  "mac-li-srh902": [{ code: "0773602645985", source: "marca" }], // Mischief
+  "mac-li-srh921": [{ code: "0773602646173", source: "marca" }], // Upgraded
+  "mac-li-srh912": [{ code: "0773602646081", source: "marca" }], // Most Curious
+  "mac-li-srh908": [{ code: "0773602646043", source: "marca" }], // Brazen
+  "mac-li-srh934": [{ code: "0773602673025", source: "marca" }], // Mull It Over & Over
+  "mac-li-srh907": [{ code: "0773602646036", source: "marca" }], // Bodacious
+  "mac-li-srh906": [{ code: "0773602646029", source: "marca" }], // Sophistry
+  "mac-li-srh919": [{ code: "0773602646159", source: "marca" }], // Poncy
+  "mac-li-srh903": [{ code: "0773602645992", source: "marca" }], // Posh
+  "mac-li-srh901": [{ code: "0773602640904", source: "marca" }], // Opulence
+  "mac-li-srh916": [{ code: "0773602646128", source: "marca" }], // Vixen
+  "mac-li-srh917": [{ code: "0773602646135", source: "marca" }], // Carnivore
+  "mac-li-srh910": [{ code: "0773602646067", source: "marca" }], // Emphatic
+  "mac-li-srh914": [{ code: "0773602646104", source: "marca" }], // Decadence
+  "mac-li-srh909": [{ code: "0773602646050", source: "marca" }], // Vicious
+  "mac-li-srh935": [{ code: "0773602673032", source: "marca" }], // Extra Chili
+  "mac-sq-sb7z03": [{ code: "0773602792702", source: "marca" }], // Lava Sparks
+  "mac-sq-sb7z05": [{ code: "0773602792726", source: "marca" }], // Ruby Sparks
+  "mac-sq-sb7z06": [{ code: "0773602792733", source: "marca" }], // Nova Sparks
+  "mac-sq-sb7z04": [{ code: "0773602792719", source: "marca" }], // Violet Sparks
+  "mac-sq-sb7z02": [{ code: "0773602792696", source: "marca" }], // Squirt Sparks
+  "mac-sq-sb7z01": [{ code: "0773602792689", source: "marca" }], // Solar Sparks
+  "mac-sq-strj10": [{ code: "0773602692248", source: "marca" }], // Simulation
+  "mac-sq-strj07": [{ code: "0773602692217", source: "marca" }], // Lower Cut
+  "mac-sq-strj04": [{ code: "0773602692187", source: "marca" }], // Heat Sensor
+  "mac-sq-strj02": [{ code: "0773602692163", source: "marca" }], // Clear
+  "mac-sq-strj05": [{ code: "0773602692194", source: "marca" }], // Amped
+  "mac-sq-strj03": [{ code: "0773602692170", source: "marca" }], // Hazard
+  "mac-sq-strj08": [{ code: "0773602692224", source: "marca" }], // Violet Beta
+  "mac-sq-strj09": [{ code: "0773602692231", source: "marca" }], // Nova
+  "mac-sq-strj01": [{ code: "0773602692156", source: "marca" }], // Like Squirt
+  "mac-sq-strj06": [{ code: "0773602692200", source: "marca" }], // Jet
+  "mac-lk-nxpw23": [{ code: "0773602679478", source: "marca" }], // Gutsy
+  "mac-lk-nxpw22": [{ code: "0773602679461", source: "marca" }], // Poncy
+  "mac-lk-nxpw16": [{ code: "0773602679409", source: "marca" }], // Connoisseur
+  "mac-lk-nxpw17": [{ code: "0773602679416", source: "marca" }], // Mull It Over & Over
+  "mac-lk-nxpw15": [{ code: "0773602679393", source: "marca" }], // Mischief
+  "mac-lk-nxpw05": [{ code: "0773602679294", source: "marca" }], // Meticulous
+  "mac-lk-nxpw01": [{ code: "0773602679256", source: "marca" }], // Opulence
+  "mac-lk-nxpw35": [{ code: "0773602679591", source: "marca" }], // Extra Chili
+  "mac-lk-nxpw21": [{ code: "0773602679454", source: "marca" }], // Ruby True
+  "mac-lk-nxpw07": [{ code: "0773602679317", source: "marca" }], // Sophistry
+  "mac-lk-nxpw11": [{ code: "0773602679355", source: "marca" }], // Rein
+  "mac-lk-nxpw09": [{ code: "0773602679331", source: "marca" }], // Vicious
+  "mac-lk-nxpw19": [{ code: "0773602679430", source: "marca" }], // Vixen
+  "mac-lk-nxpw04": [{ code: "0773602679287", source: "marca" }], // Posh
+  "mac-lk-nxpw33": [{ code: "0773602679577", source: "marca" }], // Coy
+  "mac-lk-nxpw06": [{ code: "0773602679300", source: "marca" }], // Teaser Light
+  "mac-lk-nxpw29": [{ code: "0773602679539", source: "marca" }], // Taboo
+  "mac-lk-nxpw27": [{ code: "0773602679515", source: "marca" }], // Renegade
+  "mac-mm-ny9n70": [{ code: "0773602685448", source: "marca" }], // Mehr
+  "mac-mm-ny9n3w": [{ code: "0773602685592", source: "marca" }], // Whirl
+  "mac-mm-ny9n28": [{ code: "0773602685080", source: "marca" }], // Twig Twist
+  "mac-mm-ny9n56": [{ code: "0773602741038", source: "marca" }], // Cool Teddy
+  "mac-mm-ny9n03": [{ code: "0773602684830", source: "marca" }], // Warm Teddy
+  "mac-mm-ny9np8": [{ code: "0773602685530", source: "marca" }], // Sweet Deal
+  "mac-mm-ny9n38": [{ code: "0773602685189", source: "marca" }], // Ruby Woo
+  "mac-mm-ny9n35": [{ code: "0773602685158", source: "marca" }], // Honeylove
+  "mac-mm-ny9n26": [{ code: "0773602685066", source: "marca" }], // Go Retro
+  "mac-mm-ny9n37": [{ code: "0773602685172", source: "marca" }], // Velvet Teddy
+  "mac-mm-ny9nhw": [{ code: "0773602685608", source: "marca" }], // You Wouldn't Get It
+  "mac-mm-ny9n06": [{ code: "0773602684861", source: "marca" }], // Russian Red
+  "mac-mm-ny9np6": [{ code: "0773602685516", source: "marca" }], // Get The Hint?
+  "mac-mm-ny9n34": [{ code: "0773602685141", source: "marca" }], // Café Mocha
+  "mac-mm-ny9n36": [{ code: "0773602685165", source: "marca" }], // Kinda Sexy
+  "mac-mm-ny9n71": [{ code: "0773602685455", source: "marca" }], // Yash
+  "mac-mm-ny9nj0": [{ code: "0773602685622", source: "marca" }], // Soar
+  "mac-mm-ny9n33": [{ code: "0773602685134", source: "marca" }], // Verve Swerve
+  "mac-mm-ny9n94": [{ code: "0773602685486", source: "marca" }], // Sin
+  "mac-mm-ny9n23": [{ code: "0773602685035", source: "marca" }], // Iconic Photo
+  "mac-mm-ny9n57": [{ code: "0773602741045", source: "marca" }], // Folio
+  "mac-mm-ny9n3r": [{ code: "0773602685585", source: "marca" }], // D For Danger
+  "mac-mm-ny9n24": [{ code: "0773602685042", source: "marca" }], // Lipstick Snob
+  "mac-mm-ny9n27": [{ code: "0773602685073", source: "marca" }], // Captive Audience
+  "mac-mm-ny9n05": [{ code: "0773602684854", source: "marca" }], // Marrakesh
+  "mac-mm-ny9n39": [{ code: "0773602685196", source: "marca" }], // Avant Garnet
+  "mac-mm-ny9n51": [{ code: "0773602724772", source: "marca" }], // Acting Natural
+  "mac-mm-ny9n21": [{ code: "0773602685011", source: "marca" }], // Mull It To The Max
+  "mac-mm-ny9n3k": [{ code: "0773602685578", source: "marca" }], // Antique Velvet
+  "mac-mm-ny9n2m": [{ code: "0773602685561", source: "marca" }], // Red Rock
+  "mac-mm-ny9nr3": [{ code: "0773602768721", source: "marca" }], // Unbothered
+  "mac-mm-ny9nr2": [{ code: "0773602768714", source: "marca" }], // Hot Girl Pink
+  "mac-mm-ny9n01": [{ code: "0773602684304", source: "marca" }], // Chili
+  "mac-mm-ny9np9": [{ code: "0773602685547", source: "marca" }], // Keep Dreaming
+  "mac-mm-ny9n17": [{ code: "0773602684977", source: "marca" }], // Caviar
+  "mac-mm-ny9npt": [{ code: "0773602685554", source: "marca" }], // Forever Curious
+  "mac-mm-ny9n95": [{ code: "0773602685493", source: "marca" }], // Smoked Purple
+  "mac-mm-ny9n93": [{ code: "0773602685479", source: "marca" }], // Everybody's Heroine
+  "mac-mm-ny9n58": [{ code: "0773602741052", source: "marca" }], // Bare MACximal
+  "mac-mm-ny9n29": [{ code: "0773602685097", source: "marca" }], // Mixed Media
+  "mac-mm-ny9n52": [{ code: "0773602724789", source: "marca" }], // Dare Me
+  "mac-mm-ny9n77": [{ code: "0773602685462", source: "marca" }], // Candy Yum Yum
+  "mac-mm-ny9n50": [{ code: "0773602707928", source: "marca" }], // Flamingo
+  "mac-mm-ny9n31": [{ code: "0773602685110", source: "marca" }], // Sugar Dada
+  "mac-mm-ny9n12": [{ code: "0773602684922", source: "marca" }], // No CoralAtion
+  "mac-mm-ny9n13": [{ code: "0773602684939", source: "marca" }], // Overstatement
+  "mac-mm-ny9np7": [{ code: "0773602685523", source: "marca" }], // Ring The Alarm
+  "mac-mm-ny9n15": [{ code: "0773602684953", source: "marca" }], // Lady Danger
+  "mac-mm-ny9n09": [{ code: "0773602684892", source: "marca" }], // Taupe
+  "mac-mm-ny9n02": [{ code: "0773602684823", source: "marca" }], // Diva
+  "mac-mv-nycx45": [{ code: "0773602693191", source: "marca" }], // Viva Planet
+  "mac-mv-nycx46": [{ code: "0773602707935", source: "marca" }], // Viva Equality
+  "mac-mv-nycx41": [{ code: "0773602686209", source: "marca" }], // Viva Heart
+  "mac-mv-nycx42": [{ code: "0773602686216", source: "marca" }], // Viva Empowered
+  "mac-mv-scsrre": [{ code: "0773602815234", source: "marca" }], // UnNatural Red Head
+  "mac-ms-nw9m26": [{ code: "0773602663620", source: "marca" }], // Blankety
+  "mac-ms-nw9m33": [{ code: "0773602663699", source: "marca" }], // Crème Cup
+  "mac-ms-nw9m32": [{ code: "0773602663682", source: "marca" }], // Film Noir
+  "mac-ms-nw9m13": [{ code: "0773602663484", source: "marca" }], // Pink Peppermint
+  "mac-ms-nw9m39": [{ code: "0773602663750", source: "marca" }], // Brick-O-La
+  "mac-ms-nw9m59": [{ code: "0773602741939", source: "marca" }], // Stone
+  "mac-ms-nw9m61": [{ code: "0773602741953", source: "marca" }], // Fleshpot
+  "mac-ms-nw9m35": [{ code: "0773602663712", source: "marca" }], // Saint German
+  "mac-ms-nw9m45": [{ code: "0773602663811", source: "marca" }], // Rebel
+  "mac-ms-nw9m16": [{ code: "0773602663514", source: "marca" }], // Sweetheart
+  "mac-ms-nw9m62": [{ code: "0773602741960", source: "marca" }], // Hodge Podge
+  "mac-ms-nw9m15": [{ code: "0773602663507", source: "marca" }], // Violet Vaport
+  "mac-ms-nw9m20": [{ code: "0773602663569", source: "marca" }], // Brave Red
+  "mac-ms-nw9m01": [{ code: "0773602663361", source: "marca" }], // Centre Of Attention
+  "mac-ms-nw9m46": [{ code: "0773602663828", source: "marca" }], // Cyber
+  "mac-ms-nw9m25": [{ code: "0773602663613", source: "marca" }], // Myth
+  "mac-ms-nw9m02": [{ code: "0773602663378", source: "marca" }], // Maraschino, Much?
+  "mac-ms-nw9m10": [{ code: "0773602663453", source: "marca" }], // Grapefruit Pucker
+  "mac-ms-nw9m43": [{ code: "0773602663798", source: "marca" }], // Lovers Only
+  "mac-ms-nw9m48": [{ code: "0773602663842", source: "marca" }], // Morange
+  "mac-ms-nw9m11": [{ code: "0773602663460", source: "marca" }], // Popstar Pink
+  "mac-ms-nw9m60": [{ code: "0773602741946", source: "marca" }], // Peachstock
+  "mac-ms-nw9m05": [{ code: "0773602663408", source: "marca" }], // Call It Cozy
+  "mac-ms-nw9m58": [{ code: "0773602719266", source: "marca" }], // Tilted Denim
+  "mac-ms-nw9m07": [{ code: "0773602663422", source: "marca" }], // Truth Be Untold
+  "mac-ms-nw9m09": [{ code: "0773602663446", source: "marca" }], // Sitting Pretty
+  "mac-ms-nw9m57": [{ code: "0773602719259", source: "marca" }], // Paramount
+  "mac-ms-nw9m34": [{ code: "0773602663705", source: "marca" }], // Modesty
+  "mac-ms-nw9m03": [{ code: "0773602663385", source: "marca" }], // Left On Red
+  "mac-ms-nw9m04": [{ code: "0773602663392", source: "marca" }], // Guessing Game
+  "mac-ms-nw9m18": [{ code: "0773602663538", source: "marca" }], // Espresso Yourself
+  "mac-ms-nw9m21": [{ code: "0773602663576", source: "marca" }], // Dubonnet
+  "mac-ms-nw9m30": [{ code: "0773602663668", source: "marca" }], // Del Rio
+  "mac-ms-nw9m29": [{ code: "0773602663651", source: "marca" }], // Crème In Your Coffee
+  "mac-ms-nw9m24": [{ code: "0773602663606", source: "marca" }], // Crème D'Nude
+  "mac-ms-nw9m37": [{ code: "0773602663736", source: "marca" }], // Brave
+  "mac-ms-nw9m44": [{ code: "0773602663804", source: "marca" }], // Amorous
+  "mac-gp-sx5w11": [{ code: "0773602764211", source: "marca" }], // Baby Doll
+  "mac-gp-sx5w13": [{ code: "0773602785339", source: "marca" }], // Smile
+  "mac-gp-sx5w03": [{ code: "0773602713202", source: "marca" }], // Introvert
+  "mac-gp-sx5w01": [{ code: "0773602713189", source: "marca" }], // Favourite
+  "mac-gp-sx5w10": [{ code: "0773602713271", source: "marca" }], // Photogenic
+  "mac-gp-sx5w02": [{ code: "0773602713196", source: "marca" }], // Banter
+  "mac-gp-sx5w05": [{ code: "0773602713226", source: "marca" }], // Serve
+  "mac-gp-sx5w08": [{ code: "0773602713257", source: "marca" }], // Beyond
+  "mac-gp-sx5w04": [{ code: "0773602713219", source: "marca" }], // Candid
+  "mac-gp-sx5w07": [{ code: "0773602713240", source: "marca" }], // Trick
+  "mac-ga-s2ad03": [{ code: "0773602729623", source: "marca" }], // Snobbish
+  "mac-ga-s2ad24": [{ code: "0773602755868", source: "marca" }], // Frozen
+  "mac-ga-s2ad08": [{ code: "0773602729678", source: "marca" }], // Aesthetic
+  "mac-ga-s2ad04": [{ code: "0773602729630", source: "marca" }], // Casual
+  "mac-ga-s2ad02": [{ code: "0773602729616", source: "marca" }], // Behaved
+  "mac-ga-s2ad26": [{ code: "0773602755882", source: "marca" }], // Accolade
+  "mac-ga-s2ad05": [{ code: "0773602729647", source: "marca" }], // Talented
+  "mac-ga-s2ad07": [{ code: "0773602729661", source: "marca" }], // Quality
+  "mac-ga-s2ad01": [{ code: "0773602729555", source: "marca" }], // Zephyr
+  "mac-ga-s2ad10": [{ code: "0773602729692", source: "marca" }], // Spritz
+  "mac-ga-s2ad06": [{ code: "0773602729654", source: "marca" }], // Instinct
+  "mac-ga-s2ad09": [{ code: "0773602729685", source: "marca" }], // Frosting
+  "mac-ga-s2ad25": [{ code: "0773602755875", source: "marca" }], // Sublime
+  "mac-gb-s2aq01": [{ code: "0773602729562", source: "marca" }], // Ginger Zinger
+  "mac-gv-s6dx17": [{ code: "0773602755813", source: "marca" }], // Viva KIMmittment
+  "mac-gv-scsq31": [{ code: "0773602813568", source: "marca" }], // Damnsel
+  "mac-gz-s5ps11": [{ code: "0773602799428", source: "marca" }], // Syrup
+  "mac-gz-s5ps09": [{ code: "0773602799404", source: "marca" }], // Cool Spice
+  "mac-gz-s5ps10": [{ code: "0773602799411", source: "marca" }], // MACchiato
+  "mac-gz-s5ps12": [{ code: "0773602799435", source: "marca" }], // Acai
+  "mac-gz-s5ps13": [{ code: "0773602806355", source: "marca" }], // Chestnut
+  "mac-gz-s5ps05": [{ code: "0773602750870", source: "marca" }], // Lady Danger
+  "mac-gz-s5ps04": [{ code: "0773602750863", source: "marca" }], // Whirlin'
+  "mac-gz-s5ps06": [{ code: "0773602750887", source: "marca" }], // Marrakesh
+  "mac-gz-s5ps07": [{ code: "0773602750894", source: "marca" }], // Nightmoth
+  "mac-gz-s5ps01": [{ code: "0773602750832", source: "marca" }], // Root For Me!
+  "mac-gz-s5ps03": [{ code: "0773602750856", source: "marca" }], // Ribbon
+  "mac-gz-s5ps08": [{ code: "0773602750900", source: "marca" }], // Velvet Teddy
+  "mac-gz-s5ps02": [{ code: "0773602750849", source: "marca" }], // Candy Yum Yum
+  "mac-dz-s9ds05": [{ code: "0773602773183", source: "marca" }], // Lightning Bug
+  "mac-dz-s9ds09": [{ code: "0773602773220", source: "marca" }], // Mauve Matter
+  "mac-dz-s9ds08": [{ code: "0773602773213", source: "marca" }], // Chandelier
+  "mac-dz-s9ds10": [{ code: "0773602773237", source: "marca" }], // Gem Stone
+  "mac-dz-s9ds06": [{ code: "0773602773190", source: "marca" }], // Moon Rocket
+  "mac-dz-s9ds01": [{ code: "0773602773145", source: "marca" }], // Spaced Out
+  "mac-dz-s9ds04": [{ code: "0773602773176", source: "marca" }], // Red Halo
+  "mac-dz-s9ds07": [{ code: "0773602773206", source: "marca" }], // Lunar Violet
+  "mac-dz-s9ds11": [{ code: "0773602773244", source: "marca" }], // Grapeful
+  "mac-dz-s9ds02": [{ code: "0773602773152", source: "marca" }], // Crown Jewel
+  "mac-dz-s9ds03": [{ code: "0773602773169", source: "marca" }], // Cosmic Plum
+  "mac-dz-s9ds12": [{ code: "0773602773251", source: "marca" }], // Candy Yum Yummy
+  "mac-gh-s5zb14": [{ code: "0773602753536", source: "marca" }], // Hint Of Mint
+  "mac-gh-sb6h30": [{ code: "0773602791866", source: "marca" }], // Snowbiz
+  "mac-gh-sb6h28": [{ code: "0773602791842", source: "marca" }], // Snowkissed
+  "mac-gh-sb6h29": [{ code: "0773602791859", source: "marca" }], // Ruby Whoa
+  "mac-pb-s4sq22": [{ code: "0773602746644", source: "marca" }], // Sultriness
+  "mac-pb-s4sq21": [{ code: "0773602746637", source: "marca" }], // Stay Curious
+  "mac-pb-s4sq07": [{ code: "0773602746491", source: "marca" }], // Good For You
+  "mac-pb-s4sq19": [{ code: "0773602746613", source: "marca" }], // Twenty-Fun
+  "mac-pb-s4sq08": [{ code: "0773602746507", source: "marca" }], // Dubonnet Buzz
+  "mac-pb-s4sq06": [{ code: "0773602746484", source: "marca" }], // Devoted To Chili
+  "mac-pb-s4sq17": [{ code: "0773602746590", source: "marca" }], // Ready To Mingle
+  "mac-pb-s4sq12": [{ code: "0773602746545", source: "marca" }], // On My Mind
+  "mac-pb-s4sq09": [{ code: "0773602746514", source: "marca" }], // My Best Life
+  "mac-pb-s4sq16": [{ code: "0773602746583", source: "marca" }], // Mull It Over
+  "mac-pb-s4sq18": [{ code: "0773602746606", source: "marca" }], // Moving On Up
+  "mac-pb-s4sq14": [{ code: "0773602746569", source: "marca" }], // Marrakesh-Mere
+  "mac-pb-s4sq13": [{ code: "0773602746552", source: "marca" }], // Mandarin-O
+  "mac-pb-s4sq10": [{ code: "0773602746521", source: "marca" }], // Off The Market
+  "mac-pb-s4sq04": [{ code: "0773602746460", source: "marca" }], // Chestnut
+  "mac-pb-s4sq03": [{ code: "0773602746453", source: "marca" }], // Brick Through
+  "mac-pb-s4sq05": [{ code: "0773602746477", source: "marca" }], // Big Promotion
+  "mac-pb-s4sq02": [{ code: "0773602746446", source: "marca" }], // A Little Tamed
+  "mac-pb-s4sq11": [{ code: "0773602746538", source: "marca" }], // Be My Bridesmaid
+  "mac-pb-s4sq15": [{ code: "0773602746576", source: "marca" }], // Girls Weekend
+  "mac-pb-s4sq20": [{ code: "0773602746620", source: "marca" }], // Ruby New
+  "mac-pb-s4sq01": [{ code: "0773602746439", source: "marca" }], // Taken
+  "mac-pb-s4sq23": [{ code: "0773602746651", source: "marca" }], // Teddy 2.0
+  "mac-pb-s4sq24": [{ code: "0773602746668", source: "marca" }], // Turn To The Left
+  "mac-pm-sand08": [{ code: "0773602784172", source: "marca" }], // More The Mehr-ier
+  "mac-pm-sand59": [{ code: "0773602784417", source: "marca" }], // Velvet Teddy
+  "mac-pm-sand51": [{ code: "0773602784295", source: "marca" }], // It's Personal
+  "mac-pm-sand44": [{ code: "0773602784288", source: "marca" }], // Taken
+  "mac-pm-sand40": [{ code: "0773602784257", source: "marca" }], // Ruby Boo
+  "mac-pm-sand55": [{ code: "0773602784332", source: "marca" }], // Rekindled
+  "mac-pm-sand56": [{ code: "0773602784387", source: "marca" }], // Warm Hug
+  "mac-pm-sand54": [{ code: "0773602784325", source: "marca" }], // Chestnut
+  "mac-pm-sand14": [{ code: "0773602784202", source: "marca" }], // Date-Maker
+  "mac-pm-sand07": [{ code: "0773602784165", source: "marca" }], // Mull It Over
+  "mac-pm-sand53": [{ code: "0773602784318", source: "marca" }], // Habit
+  "mac-pm-sand27": [{ code: "0773602784240", source: "marca" }], // Fashion Emergency
+  "mac-pm-sand05": [{ code: "0773602784141", source: "marca" }], // MACSmash
+  "mac-pm-sand52": [{ code: "0773602784301", source: "marca" }], // Buffiest
+  "mac-pm-sand04": [{ code: "0773602784134", source: "marca" }], // Make It Fashun!
+  "mac-pm-sand60": [{ code: "0773602786404", source: "marca" }], // Something Borrowed
+  "mac-pm-sand41": [{ code: "0773602784264", source: "marca" }], // Rhythm 'N' Roses
+  "mac-pm-sand10": [{ code: "0773602784196", source: "marca" }], // Resort Season
+  "mac-pm-sand21": [{ code: "0773602784233", source: "marca" }], // Marrakesh-Mere
+  "mac-pm-sand09": [{ code: "0773602784189", source: "marca" }], // Devoted To Chili
+  "mac-pm-sand57": [{ code: "0773602784394", source: "marca" }], // Date Night
+  "mac-pm-sand58": [{ code: "0773602784400", source: "marca" }], // Creamsicle
+  "mac-pm-sand01": [{ code: "0773602784110", source: "marca" }], // Burning Love
+  "mac-pm-sand02": [{ code: "0773602784127", source: "marca" }], // Billion $ Smile
+  "mac-pm-sand06": [{ code: "0773602784158", source: "marca" }], // A Little Tamed
+  "mac-pm-sand43": [{ code: "0773602784271", source: "marca" }], // Pink Roses
+  "mac-pm-sand20": [{ code: "0773602784226", source: "marca" }], // Pretty Pleats!
+  "mac-pm-sand15": [{ code: "0773602784219", source: "marca" }], // Over The Taupe
+  "mac-bm-sasa02": [{ code: "0773602785612", source: "marca" }], // Snapdragon
+  "mac-gm-sas914": [{ code: "0773602785582", source: "marca" }], // Frolic
+  "mac-gm-sas913": [{ code: "0773602785575", source: "marca" }], // Smile
+  "mac-lm-sas21t": [{ code: "0773602785469", source: "marca" }], // Spiced Tea
+  "mac-lm-sayd06": [{ code: "0773602786855", source: "marca" }], // Chestnut
+  "mac-lm-sas295": [{ code: "0773602786947", source: "marca" }], // Nightingale
+  "mac-lc-sb5h12": [{ code: "0773602795765", source: "marca" }], // Pulse
+  "mac-lc-sb5h05": [{ code: "0773602791286", source: "marca" }], // Mauvement
+  "mac-lc-sb5h11": [{ code: "0773602795758", source: "marca" }], // Grapesicle
+  "mac-lc-sb5h03": [{ code: "0773602791262", source: "marca" }], // Yum Yum
+  "mac-lc-sb5h04": [{ code: "0773602791279", source: "marca" }], // Slippery
+  "mac-lc-sb5h01": [{ code: "0773602791248", source: "marca" }], // Sugarrimmed
+  "mac-lc-sb5h07": [{ code: "0773602791309", source: "marca" }], // Carbonated
+  "mac-lv-scsp36": [{ code: "0773602815227", source: "marca" }], // Roan Of Arc
+  "mac-st-sb4708": [{ code: "0773602790012", source: "marca" }], // XOXO
+  "mac-st-sb4704": [{ code: "0773602789979", source: "marca" }], // Cake Topper
+  "mac-st-sb4709": [{ code: "0773602790029", source: "marca" }], // Zoomies
+  "mac-st-sb4710": [{ code: "0773602790036", source: "marca" }], // Sneaky Pink
+  "mac-st-sb4706": [{ code: "0773602789993", source: "marca" }], // Grapevinyl
+  "mac-st-sb4707": [{ code: "0773602790005", source: "marca" }], // See Sheer
+  "mac-st-sb4712": [{ code: "0773602790050", source: "marca" }], // Soda Poppy
+  "mac-st-sb4705": [{ code: "0773602789986", source: "marca" }], // Sizzled Peach
+  "mac-st-sb4703": [{ code: "0773602789962", source: "marca" }], // Traffic
+  "mac-st-sb4701": [{ code: "0773602789948", source: "marca" }], // Trinket
+  "mac-st-sb4711": [{ code: "0773602790043", source: "marca" }], // Business Casual
+  "mac-st-sb4702": [{ code: "0773602789955", source: "marca" }], // Posh Pit
+  "mac-mz-scbpr0": [{ code: "0773602810000", source: "marca" }], // Timeless Taupe
+  "mac-mz-scbp38": [{ code: "0773602809998", source: "marca" }], // Ruby Woo
+  "mac-mz-scbp70": [{ code: "0773602809981", source: "marca" }], // Mehr
+  "mac-lz-scbn36": [{ code: "0773602809967", source: "marca" }], // Boned With Teddy
+  "mac-lz-scbn07": [{ code: "0773602809950", source: "marca" }], // Bodacious
+  "mac-mh-sb6j69": [{ code: "0773602791927", source: "marca" }], // Ruby Woo-La-La
+  "mac-mh-sb6j68": [{ code: "0773602791910", source: "marca" }], // Naughty Nude
+  "mac-mh-sb6j71": [{ code: "0773602794331", source: "marca" }], // Cafe Mocha Latte
+  "mac-mh-sb6j70": [{ code: "0773602791934", source: "marca" }], // Berry Icon
+  "mac-ff-sb6k05": [{ code: "0773602791989", source: "marca" }], // Crystal Caviar
+  "mac-ff-sb6k04": [{ code: "0773602791972", source: "marca" }], // Fizzy Bubbles
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
