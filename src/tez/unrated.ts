@@ -242,6 +242,11 @@ export const UNRATED: Unrated[] = [
   ...tones("mac-lb", "fantasia", [
     ["s35z1a", "Caviar"],
   ]),
+  // Mull It Over (SJC207) aparece no site da MAC sem nenhuma foto. A cor declarada (#d3605b) não foi
+  // conferida, por isso o tom entra como "cor em estudo".
+  ...tones("mac-pl", "amostra", [
+    ["sjc207", "Mull It Over"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

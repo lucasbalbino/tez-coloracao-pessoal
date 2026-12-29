@@ -1044,6 +1044,25 @@ export const EANS: Record<string, Ean[]> = {
   "mac-pk-s4k031": [{ code: "0773602522071", source: "marca" }], // Devoted To Chili
   "mac-pk-s4k013": [{ code: "0773602426881", source: "marca" }], // Sultriness
   "mac-pk-s4k046": [{ code: "0773602588800", source: "marca" }], // Teddy 2.0
+  "mac-pl-sjc244": [{ code: "0773602660162", source: "marca" }], // Taken
+  "mac-pl-sjc255": [{ code: "0773602742011", source: "marca" }], // Rekindled
+  "mac-pl-sjc251": [{ code: "0773602741977", source: "marca" }], // It's Personal
+  "mac-pl-sjc252": [{ code: "0773602741984", source: "marca" }], // Buffiest
+  "mac-pl-sjc254": [{ code: "0773602742004", source: "marca" }], // Chestnut
+  "mac-pl-sjc206": [{ code: "0773602567850", source: "marca" }], // A Little Tamed
+  "mac-pl-sjc202": [{ code: "0773602567812", source: "marca" }], // Billion $ Smile
+  "mac-pl-sjc201": [{ code: "0773602567805", source: "marca" }], // Burning Love
+  "mac-pl-sjc214": [{ code: "0773602567935", source: "marca" }], // Date-Maker
+  "mac-pl-sjc209": [{ code: "0773602567881", source: "marca" }], // Devoted To Chili
+  "mac-pl-sjc253": [{ code: "0773602741991", source: "marca" }], // Habit
+  "mac-pl-sjc205": [{ code: "0773602567843", source: "marca" }], // MACsmash
+  "mac-pl-sjc204": [{ code: "0773602567836", source: "marca" }], // Make It Fashun!
+  "mac-pl-sjc212": [{ code: "0773602567911", source: "marca" }], // Make Love To The Camera
+  "mac-pl-sjc208": [{ code: "0773602567874", source: "marca" }], // More The Mehr-ier
+  "mac-pl-sjc207": [{ code: "0773602567867", source: "marca" }], // Mull It Over
+  "mac-pl-sjc215": [{ code: "0773602567942", source: "marca" }], // Over The Taupe
+  "mac-pl-sjc210": [{ code: "0773602567898", source: "marca" }], // Resort Season
+  "mac-pl-sjc217": [{ code: "0773602567966", source: "marca" }], // Sorry Not Sorry
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

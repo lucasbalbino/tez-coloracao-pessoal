@@ -1309,6 +1309,13 @@ export const LINES = {
     desc: "Batom em bastão leve, de cor suave e acabamento matte difuso.",
     bareNames: true,
   },
+  "mac-pl": {
+    brand: "MAC",
+    name: "Powder Kiss Líquido",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido em textura de mousse, de acabamento matte suave.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -3058,6 +3065,28 @@ export const PRODUCTS: Product[] = [
     ["s4k031", "Devoted To Chili", "#b54b41", "vermelho queimado"],
     ["s4k013", "Sultriness", "#de8994", "rosa nude"],
     ["s4k046", "Teddy 2.0", "#d0716a", "nude rosado"],
+  ]),
+  // Cores lidas em maccosmetics.com.br em 28/12/2026: amostra oficial da textura do produto, com
+  // fundo transparente, convertida para sRGB; vale a cor que mais se repete.
+  ...shades("mac-pl", "estimada", [
+    ["sjc244", "Taken", "#975a50", "marrom rosado"],
+    ["sjc255", "Rekindled", "#4e2e29", "marrom escuro"],
+    ["sjc251", "It's Personal", "#a16e69", "nude rosado"],
+    ["sjc252", "Buffiest", "#8a5d52", "marrom"],
+    ["sjc254", "Chestnut", "#56362b", "marrom escuro"],
+    ["sjc206", "A Little Tamed", "#cc3851", "vermelho rosado"],
+    ["sjc202", "Billion $ Smile", "#fe2f67", "rosa morango"],
+    ["sjc201", "Burning Love", "#81072f", "vinho"],
+    ["sjc214", "Date-Maker", "#c46b66", "marrom rosado"],
+    ["sjc209", "Devoted To Chili", "#9c2b22", "vermelho escuro"],
+    ["sjc253", "Habit", "#96584e", "marrom rosado"],
+    ["sjc205", "MACsmash", "#be0007", "vermelho"],
+    ["sjc204", "Make It Fashun!", "#b31553", "ameixa"],
+    ["sjc212", "Make Love To The Camera", "#791b23", "vermelho escuro"],
+    ["sjc208", "More The Mehr-ier", "#bd596d", "malva rosado"],
+    ["sjc215", "Over The Taupe", "#ac5c55", "marrom rosado"],
+    ["sjc210", "Resort Season", "#ff492d", "coral alaranjado"],
+    ["sjc217", "Sorry Not Sorry", "#ba4533", "laranja queimado"],
   ]),
 ];
 
