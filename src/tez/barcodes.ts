@@ -920,6 +920,17 @@ export const EANS: Record<string, Ean[]> = {
   "br-lt-01303499": [{ code: "7908847803606", source: "marca" }], // Rosa
   "br-lt-013034100": [{ code: "7908847803613", source: "marca" }], // Vermelho
   "br-lt-013034101": [{ code: "7908847803620", source: "marca" }], // Marrom
+  "br-sc-1002br00010": [{ code: "7908847801879", source: "marca" }], // Jampa
+  "br-sc-1002br00011": [{ code: "7908847801886", source: "marca" }], // Jeri
+  "br-sc-1002br00012": [{ code: "7908847801893", source: "marca" }], // Beagá
+  "br-sc-1002br00013": [{ code: "7908847801909", source: "marca" }], // VIX
+  "br-sc-1002br00014": [{ code: "7908847801916", source: "marca" }], // Rildy
+  "br-sc-1002br00015": [{ code: "7908847801923", source: "marca" }], // POA
+  "br-sc-1002br00016": [{ code: "7908847801930", source: "marca" }], // Manaux
+  "br-sc-1002br00017": [{ code: "7908847801947", source: "marca" }], // Tapajós
+  "br-sc-1002br00018": [{ code: "7908847801954", source: "marca" }], // GYN
+  "br-sc-1002br00019": [{ code: "7908847802067", source: "marca" }], // Salvamor
+  "br-sc-1002br00020": [{ code: "7908847802302", source: "marca" }], // Paulixta
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -1250,6 +1250,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "br-sc": {
+    brand: "Boca Rosa",
+    name: "Stick Cor",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2819,6 +2826,20 @@ export const PRODUCTS: Product[] = [
     ["01303499", "Rosa", "#f83b77", "rosa pink"],
     ["013034100", "Vermelho", "#ee314e", "vermelho rosado"],
     ["013034101", "Marrom", "#c0685d", "nude terracota"],
+  ]),
+  // Cores lidas em bocarosa.com.br em 28/12/2026: textura oficial do produto, no centro da amostra.
+  ...shades("br-sc", "estimada", [
+    ["1002br00010", "Jampa", "#ee5a78", "rosa pink"],
+    ["1002br00011", "Jeri", "#fa7873", "coral"],
+    ["1002br00012", "Beagá", "#e46d6a", "rosa coral"],
+    ["1002br00013", "VIX", "#f1968c", "coral claro"],
+    ["1002br00014", "Rildy", "#e97176", "rosa coral"],
+    ["1002br00015", "POA", "#fa9aac", "rosa claro"],
+    ["1002br00016", "Manaux", "#9e2f55", "ameixa"],
+    ["1002br00017", "Tapajós", "#f8444b", "coral"],
+    ["1002br00018", "GYN", "#f38a91", "rosa claro"],
+    ["1002br00019", "Salvamor", "#ea2b45", "vermelho rosado"],
+    ["1002br00020", "Paulixta", "#b7032f", "vermelho cereja"],
   ]),
 ];
 
