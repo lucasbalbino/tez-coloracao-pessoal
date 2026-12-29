@@ -51,8 +51,8 @@ export function ProductPhoto({ product, px, background }: { product: Item; px: S
   return (
     <>
       <Layer key={url(400)} src={url(400)} alt={alt} background={background} loader />
-      {/* Na ficha, a foto do cartão já está pronta e segura o lugar da maior. */}
-      {px === 800 && <Layer key={url(800)} src={url(800)} alt="" background={background} loader={false} />}
+      {/* Na ficha, a foto do cartão já está pronta e segura o lugar da maior, se houver uma. */}
+      {px === 800 && url(800) !== url(400) && <Layer key={url(800)} src={url(800)} alt="" background={background} loader={false} />}
     </>
   );
 }
