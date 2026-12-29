@@ -868,6 +868,7 @@ export const EANS: Record<string, Ean[]> = {
   "bt-hko-bhlo03b": [{ code: "7898741805496", source: "marca" }], // Cute
   "bt-hko-bhlo04b": [{ code: "7898741805502", source: "marca" }], // Birthday
   "bt-cbr-bcbc01b": [{ code: "7908985910471", source: "marca" }], // Tom único
+  "bt-cbp-bccb01b": [{ code: "7908985910242", source: "marca" }], // Tom único
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -906,6 +906,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bt-cbp": {
+    brand: "Bruna Tavares",
+    name: "BT x Coca-Cola Balm Pop Charm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo com cor em um estojo de chaveiro, criado com a Coca-Cola.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
