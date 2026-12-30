@@ -2043,6 +2043,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-mil": {
+    brand: "Eudora",
+    name: "Micro Injection Lapiseira",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lapiseira labial de efeito volumizador, para contorno e preenchimento.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4907,6 +4914,11 @@ export const PRODUCTS: Product[] = [
     ["e89097", "Brown", "#b9573c", "laranja queimado"],
     ["e89098", "Cherry", "#942741", "vinho"],
     ["e94210", "Fúcsia", "#a2153f", "vinho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-mil", "estimada", [
+    ["e94212", "Soft Rose", "#793f3e", "marrom avermelhado"],
+    ["e94213", "Bare Brown", "#4d312b", "marrom escuro"],
   ]),
 ];
 

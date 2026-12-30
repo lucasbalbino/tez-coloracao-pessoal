@@ -2014,4 +2014,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-mig-e89098": qdb("E89098/1aca0fc4-bef9-4c63-a22f-d7a2a95b4f5f-ed-11-26-make-gloss-labial-micro-injection-cherry-89098-1.jpg"),
   "eud-mig-e94210": qdb("E94210/c00a0273-4461-49ef-82e9-bebce6b1a75b-ed-11-26-make-gloss-labial-micro-injection-fuccia-94210-frontal-1.jpg"),
   "eud-mig-e89095": qdb("E89095/1e2b9a36-f83e-4b93-a72d-a4751b22ca3a-make-gloss-labial-micro-injection-pink-extreme-89095.jpg"),
+  "eud-mil-e94212": qdb("E94212/26020ecc-81a3-453e-8d5e-5380204591ef-ed-11-26-eudora-make-lapiseira-contorno-labial-micro-injection-soft-rose-0-3g-94212-1.jpg"),
+  "eud-mil-e94213": qdb("E94213/85a53071-e976-401d-969c-c5ce9ea6fb35-ed-11-26-eudora-make-lapiseira-contorno-labial-micro-injection-bare-brown-03g-94213-1.jpg"),
 };

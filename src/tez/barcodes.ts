@@ -1747,6 +1747,8 @@ export const EANS: Record<string, Ean[]> = {
   "eud-mig-e89098": [{ code: "7891033890989", source: "deduzido" }], // Cherry
   "eud-mig-e94210": [{ code: "7891033942107", source: "deduzido" }], // Fúcsia
   "eud-mig-e89095": [{ code: "7891033890958", source: "deduzido" }], // Pink Extreme
+  "eud-mil-e94212": [{ code: "7891033942121", source: "deduzido" }], // Soft Rose
+  "eud-mil-e94213": [{ code: "7891033942138", source: "varejo" }], // Bare Brown
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
