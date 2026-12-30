@@ -1680,6 +1680,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-ll": {
+    brand: "Océane",
+    name: "Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis para contorno e preenchimento dos lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4099,6 +4106,28 @@ export const PRODUCTS: Product[] = [
     ["ap2001370cr157f", "Maple", "#a74746", "marrom avermelhado"],
     ["ap2001370co009f", "Apricot", "#bc5c4c", "nude terracota"],
     ["ap2001370co047f", "Rosé Pink", "#d26d67", "rosa coral"],
+  ]),
+  // Cores lidas em 28/12/2026: em oceane.com.br, na amostra oficial de cor; os tons fora de linha (bw),
+  // em belezanaweb.com.br, na faixa de cor da base do lápis.
+  // CONFERIR: a faixa é de plástico e saiu mais viva do que a amostra onde deu para comparar. Comece
+  // por Natural Beige e Morning Coffee.
+  ...shades("oce-ll", "estimada", [
+    ["ap2000309cr974f", "Warm Red", "#8e0e1b", "vermelho escuro"],
+    ["ap2000309cr947f", "Lady Rose", "#9d4949", "marrom rosado"],
+    ["ap2000309cr975f", "Frappucino", "#854a42", "marrom"],
+    ["ap2000309cr976f", "Beige Brown", "#97594e", "marrom rosado"],
+    ["ap2000309co092f", "Warm Caramel", "#9c6b5d", "nude"],
+    ["bw36908", "Old Chic", "#c36573", "malva rosado"],
+    ["bw36909", "Delirious", "#ab5ab0", "roxo"],
+    ["bw36910", "Pink Candy", "#e860a1", "pink magenta"],
+    ["bw36911", "Lord Plum", "#af3a6f", "ameixa"],
+    ["bw36912", "Red Flame", "#e8383d", "vermelho"],
+    ["bw36913", "Salmon", "#e88e8e", "rosa nude"],
+    ["bw36914", "Chocolate Nut", "#90383a", "marrom avermelhado"],
+    ["bw36915", "Pink Gaga", "#a8325e", "ameixa"],
+    ["bw36916", "Deep Plum", "#60373a", "marrom escuro"],
+    ["bw46540", "Morning Coffee", "#9c1411", "vermelho cereja"],
+    ["bw46541", "Natural Beige", "#a4443d", "marrom avermelhado"],
   ]),
 ];
 

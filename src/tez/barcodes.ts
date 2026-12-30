@@ -1518,6 +1518,22 @@ export const EANS: Record<string, Ean[]> = {
   "oce-sk-ap2001370cr157f": [{ code: "7908725503727", source: "marca" }], // Maple
   "oce-sk-ap2001370co009f": [{ code: "7908725503710", source: "marca" }], // Apricot
   "oce-sk-ap2001370co047f": [{ code: "7908725504151", source: "marca" }], // Rosé Pink
+  "oce-ll-ap2000309cr974f": [{ code: "7898576395988", source: "marca" }], // Warm Red
+  "oce-ll-ap2000309cr947f": [{ code: "7898576394615", source: "marca" }], // Lady Rose
+  "oce-ll-ap2000309cr975f": [{ code: "7898576395995", source: "marca" }], // Frappucino
+  "oce-ll-ap2000309cr976f": [{ code: "7898576396008", source: "marca" }], // Beige Brown
+  "oce-ll-ap2000309co092f": [{ code: "7908725503543", source: "marca" }], // Warm Caramel
+  "oce-ll-bw36908": [{ code: "7898576394622", source: "varejo" }], // Old Chic
+  "oce-ll-bw36909": [{ code: "7898576394639", source: "varejo" }], // Delirious
+  "oce-ll-bw36910": [{ code: "7898576394646", source: "deduzido" }], // Pink Candy
+  "oce-ll-bw36911": [{ code: "7898576394653", source: "varejo" }], // Lord Plum
+  "oce-ll-bw36912": [{ code: "7898576394660", source: "varejo" }], // Red Flame
+  "oce-ll-bw36913": [{ code: "7898576394677", source: "varejo" }], // Salmon
+  "oce-ll-bw36914": [{ code: "7898576394684", source: "varejo" }], // Chocolate Nut
+  "oce-ll-bw36915": [{ code: "7898576394691", source: "varejo" }], // Pink Gaga
+  "oce-ll-bw36916": [{ code: "7898576394707", source: "varejo" }], // Deep Plum
+  "oce-ll-bw46540": [{ code: "7898576396022", source: "varejo" }], // Morning Coffee
+  "oce-ll-bw46541": [{ code: "7898576396015", source: "varejo" }], // Natural Beige
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

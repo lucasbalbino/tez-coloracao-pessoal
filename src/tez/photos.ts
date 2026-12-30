@@ -26,6 +26,8 @@ const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/ma
 const msc = (id: number, file: string) => (px: number) => `https://mascavo.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const oce = (id: number, file: string) => (px: number) => `https://oceane.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
+/** Fotos mais antigas da Beleza na Web, que usa o mesmo endereço da Quem Disse, Berenice?. */
+const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/5/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1748,4 +1750,20 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-sk-ap2001370cr157f": oce(215867, "AP2001370CR157F_balsamo_labial_nude_soft_kiss_balm_maple_oceane_edition_1.jpg"),
   "oce-sk-ap2001370co009f": oce(215885, "AP2001370CO009F_balsamo_labial_coral_soft_kiss_balm_apricot_oceane_edition_1.jpg"),
   "oce-sk-ap2001370co047f": oce(217568, "AP2001370CO047F_balsamo_labial_rosa_coral_soft_kiss_balm_rose_pink_1.jpg"),
+  "oce-ll-ap2000309cr974f": oce(215769, "AP2000309CR974F_lip_liner_edition_lapis_contorno_labial_warm_red_1.jpg"),
+  "oce-ll-ap2000309cr947f": oce(209590, "AP2000309CR947F_lip_liner_edition_lapis_contorno_labial_lady_rose_1.jpg"),
+  "oce-ll-ap2000309cr975f": oce(209628, "AP2000309CR975F_lip_liner_edition_lapis_contorno_labial_frappucino_1.jpg"),
+  "oce-ll-ap2000309cr976f": oce(213485, "AP2000309CR976F_lip_liner_edition_lapis_contorno_labial_beige_brown_1.jpg"),
+  "oce-ll-ap2000309co092f": oce(213494, "AP2000309CO092F_lapis_de_contorno_labial_marrom_lip_liner_warm_caramel_oceane_edition_1.jpg"),
+  "oce-ll-bw36908": blz("oceane-femme-lip-liner-old-chic-delineador-para-labios-36908-309376535854861980.jpg"),
+  "oce-ll-bw36909": blz("oceane-femme-lip-liner-delirious-36909-6693668651782848639.jpg"),
+  "oce-ll-bw36910": blz("oceane-femme-lip-liner-pink-candy-delineador-para-labios-36910-8905738393383583311.jpg"),
+  "oce-ll-bw36911": blz("oceane-femme-lip-liner-lord-plum-delineador-para-labios-36911-1025295402439786131.jpg"),
+  "oce-ll-bw36912": blz("oceane-femme-lip-liner-red-flame-36912-3990741721977539799.jpg"),
+  "oce-ll-bw36913": blz("oceane-femme-lip-liner-salmon-36913-7782560302472906278.jpg"),
+  "oce-ll-bw36914": blz("oceane-femme-lip-liner-chocolate-nut-delineador-para-labios-36914-7528300279047173968.jpg"),
+  "oce-ll-bw36915": blz("oceane-femme-lip-liner-pink-gaga-delineador-para-labios-36915-2038958662753894341.jpg"),
+  "oce-ll-bw36916": blz("oceane-femme-lip-liner-deep-plum-delineador-para-labios-36916-5025506636706592214.jpg"),
+  "oce-ll-bw46540": blz("oceane-femme-morning-coffee-delineador-labial-46540-1641070334035999713.png"),
+  "oce-ll-bw46541": blz("oceane-femme-natural-beige-delineador-labial-46541-1671785467416982590.png"),
 };
