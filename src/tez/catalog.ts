@@ -2079,6 +2079,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-gmc": {
+    brand: "Eudora",
+    name: "Glam Microplastia",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de cobertura com cor.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4986,6 +4993,13 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-gt", "estimada", [
     ["e93350", "Avelã Sutil", "#ab675e", "nude terracota"],
     ["e93351", "Rosé Natural", "#cd8d81", "nude"],
+  ]),
+  // Cores lidas em eudora.com.br e consultaremedios.com.br em 30/12/2026: mancha de textura do produto sobre
+  // fundo branco, recorte no centro; Nude Rosado pela bala de frente.
+  // CONFERIR: a bala do Nude Rosado tem muito reflexo, e a leitura é pouco segura.
+  ...shades("eud-gmc", "estimada", [
+    ["e10019", "Scarlet Absoluto", "#b33133", "vermelho queimado"],
+    ["e10020", "Nude Rosado", "#9e4f43", "marrom avermelhado"],
   ]),
 ];
 

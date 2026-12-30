@@ -2039,4 +2039,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-gmp-e50481": qdb("E50481/db03072a-c48c-45e6-8ecf-8ad67558fd03-eudora-glam-plump-batom-gloss-vermelho-unico-e50481-frontal-1.jpg"),
   "eud-gt-e93350": qdbs("E93350/93350.png"),
   "eud-gt-e93351": qdbs("E93351/93351.png"),
+  "eud-gmc-e10019": qdbs("E10019/BAT_GLAM_MICROP_ScarletAbsoluto_E10019.jpg"),
+  "eud-gmc-e10020": crm("c0698d7ab891d4e620dea18f9c7d939f613ffb88.jpg"),
 };
