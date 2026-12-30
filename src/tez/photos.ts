@@ -2001,4 +2001,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-tm-e84907": qdb("E84907/4d90382c-6201-45dd-b7a6-d4939589e7a4-e84907-kissme-vermelho-happy-1.jpg"),
   "eud-tm-e84908": qdb("E84908/8990bc1d-89f2-44d3-9b95-41f1075fa9a6-e84908-kissme-rosado-energy-1.jpg"),
   "eud-tm-e86605": qdb("E86605/812222e4-1c68-48b6-91e1-093102603cbd-e86605-kissme-uva-relax-1.jpg"),
+  "eud-mrl-e86434": qdb("E86434/3c1f29b8-a939-4316-9c0d-7240b8a629df-e86434-make-batom-liquido-metals-rose-terracota-1.jpg"),
+  "eud-mrl-e88204": qdb("E88204/e8cbbd9f-9191-4b11-b2fa-b2582f9be531-e88204-make-batom-liquido-metals-rose-malva-refinado-1.jpg"),
 };

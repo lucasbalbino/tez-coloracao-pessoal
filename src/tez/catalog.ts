@@ -2014,6 +2014,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-mrl": {
+    brand: "Eudora",
+    name: "Metals Rosé",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido cremoso, de acabamento brilhante.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4849,6 +4856,13 @@ export const PRODUCTS: Product[] = [
     ["e84907", "Vermelho Happy", "#e20b2d", "vermelho"],
     ["e84908", "Rosado Energy", "#c90478", "pink magenta"],
     ["e86605", "Uva Relax", "#9c165f", "pink magenta"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura. A textura do Terracota Exclusivo é mais terrosa que a amostra, e o
+  // Malva Refinado parece mais claro nos lábios.
+  ...shades("eud-mrl", "estimada", [
+    ["e86434", "Terracota Exclusivo", "#b81727", "vermelho cereja"],
+    ["e88204", "Malva Refinado", "#8d162c", "vinho"],
   ]),
 ];
 
