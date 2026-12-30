@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
 import { failureOf } from "./camera";
-import { BRAND_INFO, LINES, PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
+import { BRAND_INFO, LINES, PRODUCTS, PRODUCT_BY_ID, type Line, type Product } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
@@ -11,7 +11,7 @@ import { compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ran
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { lineFit, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -76,12 +76,24 @@ test("ao informar um produto, a busca já vem escrita, menos quando é um códig
 });
 
 test("clicar na marca ou na linha acha todos os produtos dela", () => {
+  const all = [...PRODUCTS, ...UNRATED];
   for (const field of ["brand", "line"] as const)
-    for (const term of new Set(PRODUCTS.map((p) => p[field]))) {
+    for (const p of new Map(PRODUCTS.map((x) => [x[field], x])).values()) {
+      const term = field === "line" ? lineQuery(p) : p.brand;
       const route = parseRoute(PATHS.search(term));
       assert.ok(route.name === "search");
-      assert.deepEqual(searchProducts(route.q), [...PRODUCTS, ...UNRATED].filter((p) => p[field] === term), term);
+      assert.deepEqual(searchProducts(route.q), all.filter((x) => x[field] === p[field]), term);
     }
+});
+
+test("nome de linha que é um tipo de produto traz todas as marcas", () => {
+  const generic = Object.values(LINES).filter((l: Line) => l.genericName);
+  assert.ok(generic.length);
+  for (const { brand, name } of generic) {
+    const found = searchProducts(name);
+    assert.ok(new Set(found.map((p) => p.brand)).size > 1, name);
+    for (const p of searchProducts(`${brand} ${name}`)) assert.ok(found.includes(p) && p.line === name, p.id);
+  }
 });
 
 test("toda cartela tem história e um nome diferente para cada tom", () => {

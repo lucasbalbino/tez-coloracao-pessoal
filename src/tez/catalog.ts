@@ -13,6 +13,8 @@ export interface Line {
   desc: string;
   /** O código é só da loja, não vem na embalagem: fica no id e fora do nome. */
   bareNames?: boolean;
+  /** O nome é um tipo de produto ("Batom Matte"): a busca por ele traz todas as marcas. */
+  genericName?: boolean;
   /** Gloss, óleo e bálsamo com cor: a página avisa que o resultado varia. Não muda a nota. */
   sheer?: boolean;
 }
@@ -676,6 +678,7 @@ export const LINES = {
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lápis de contorno labial de acabamento matte.",
     bareNames: true,
+    genericName: true,
   },
   "qdb-sl": {
     brand: "Quem Disse, Berenice?",
@@ -736,6 +739,7 @@ export const LINES = {
     desc: "Gloss labial de brilho intenso.",
     bareNames: true,
     sheer: true,
+    genericName: true,
   },
   "qdb-cb": {
     brand: "Quem Disse, Berenice?",
@@ -1277,6 +1281,7 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial retrátil de ponta chanfrada, cremoso e de cor intensa.",
     bareNames: true,
+    genericName: true,
   },
   "br-lt": {
     brand: "Boca Rosa",
@@ -1285,6 +1290,7 @@ export const LINES = {
     desc: "Lip tint líquido para lábios e bochechas, de cor construível.",
     bareNames: true,
     sheer: true,
+    genericName: true,
   },
   "br-sc": {
     brand: "Boca Rosa",
@@ -1640,6 +1646,7 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom cremoso em bastão, de cor intensa e acabamento acetinado.",
     bareNames: true,
+    genericName: true,
   },
   "payot-bm": {
     brand: "Payot",
@@ -1647,6 +1654,7 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de textura aveludada, alta cobertura e acabamento matte.",
     bareNames: true,
+    genericName: true,
   },
   "payot-lm": {
     brand: "Payot",

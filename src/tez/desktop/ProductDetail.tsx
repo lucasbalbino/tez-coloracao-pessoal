@@ -14,7 +14,7 @@ import { ScoreGuide } from "../ScoreGuide";
 import { EndScores, SheerNote } from "../ScoreParts";
 import { SearchLink } from "../SearchLink";
 import { SeasonRanking } from "../SeasonRanking";
-import { similarTo } from "../search";
+import { lineQuery, similarTo } from "../search";
 import { afterLabel, section } from "../space";
 import { isRated, itemById } from "../unrated";
 import type { AppState } from "../useTez";
@@ -127,7 +127,7 @@ export function ProductDetail({
             <MetaRow label="LINHA" T={T}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
                 <Display font={fd} size={19} style={{ lineHeight: 1.05, letterSpacing: "normal" }}>
-                  <SearchLink term={p.line} />
+                  <SearchLink term={lineQuery(p)}>{p.line}</SearchLink>
                 </Display>
                 <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", color: T.muted, textAlign: "right" }}>
                   {p.category}
