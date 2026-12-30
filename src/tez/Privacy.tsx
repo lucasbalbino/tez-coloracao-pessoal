@@ -54,6 +54,7 @@ const SECTIONS: LegalSection[] = [
       ["MAC (Estée Lauder)", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Mascavo", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Vic Beauté", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
+      ["Payot", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
     ],
     after: "Essas empresas atuam em vários países, por isso parte dos dados pode ser tratada fora do Brasil. Também podemos entregar dados quando a lei ou uma ordem judicial exigir.",
   },

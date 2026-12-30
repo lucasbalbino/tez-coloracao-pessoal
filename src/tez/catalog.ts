@@ -49,6 +49,7 @@ export const BRAND_INFO: Record<string, string> = {
   MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
   Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
   "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
+  Payot: "Marca de maquiagem e cuidados com a pele, de origem francesa, no Brasil desde 1953.",
 };
 
 export const LINES = {
@@ -1631,6 +1632,13 @@ export const LINES = {
     name: "Stick Brilhoso",
     category: "MULTIFUNCIONAL · EFEITO",
     desc: "Bastão com brilho para olhos, que também pode ir nos lábios.",
+    bareNames: true,
+  },
+  "payot-bh": {
+    brand: "Payot",
+    name: "Batom Hidratante",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, de cor intensa e acabamento acetinado.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -3998,6 +4006,33 @@ export const PRODUCTS: Product[] = [
   ...shades("vic-sb", "estimada", [
     ["vb01stb02", "Deusa", "#764242", "marrom rosado"],
     ["vb01stb03", "Musa", "#954e4c", "marrom avermelhado"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: bala do batom, na face da frente. As de
+  // Rosa, Vermelho Bordô e Uva vêm de cópias das fotos oficiais em formosa.com.br.
+  // A loja tira o perfil de cor das fotos: Nude 01, Rosa Queimado, Malva e Terracota são Adobe RGB e já
+  // estão convertidas. Não leia de novo sem converter.
+  // CONFERIR: a bala fica à sombra e tende a parecer mais escura do que a cor nos lábios. Primeiro
+  // Terracota, Avelã e Rosa Chá.
+  ...shades("payot-bh", "estimada", [
+    ["48603", "Nude 01", "#9a4443", "marrom rosado"],
+    ["48616", "Nude 02", "#9f4232", "marrom avermelhado"],
+    ["48613", "Rose", "#b55352", "marrom rosado"],
+    ["48612", "Rosa Chá", "#ad505a", "malva rosado"],
+    ["48609", "Cappucino", "#94413b", "marrom avermelhado"],
+    ["48610", "Canela", "#9d3d3c", "marrom avermelhado"],
+    ["48617", "Páprica", "#812820", "vermelho queimado"],
+    ["48618", "Avelã", "#7a3330", "marrom avermelhado"],
+    ["48608", "Malva", "#7c2b2d", "marrom avermelhado"],
+    ["48602", "Terracota", "#5a1c19", "marrom escuro"],
+    ["48619", "Rubi", "#6e0e11", "vermelho escuro"],
+    ["48607", "Rosa Queimado", "#a9363f", "vermelho queimado"],
+    ["48614", "Bordô", "#88393c", "marrom avermelhado"],
+    ["48611", "Cereja", "#cd084c", "vermelho rosado"],
+    ["48615", "Pink", "#c01d61", "pink magenta"],
+    ["48604", "Vermelho", "#920016", "vermelho escuro"],
+    ["48601", "Rosa", "#b0415a", "rosa queimado"],
+    ["48605", "Vermelho Bordô", "#3b0d0c", "vinho escuro"],
+    ["48606", "Uva", "#780d37", "ameixa escuro"],
   ]),
 ];
 

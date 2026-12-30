@@ -36,6 +36,7 @@ npm run deploy
 - [ ] Autorização da MAC (Estée Lauder) para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização da Mascavo para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização da Vic Beauté para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização da Payot para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização das nove marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.

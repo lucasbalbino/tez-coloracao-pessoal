@@ -1,7 +1,7 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC, da Mascavo e da Vic Beauté: para avaliação, com acesso
+// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté e da Payot: para avaliação, com acesso
 // restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
@@ -24,6 +24,7 @@ const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.
 const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/mac_sku_${code}_1x1_${n}.png?width=${px}`;
 const msc = (id: number, file: string) => (px: number) => `https://mascavo.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
+const payot = (id: number, file: string) => (px: number) => `https://payottatix.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1717,4 +1718,20 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vic-sb-vb01stb02": vic(155469, "7898970442332_1.jpg"),
   "vic-sb-vb01stb03": vic(155464, "7898970442349_1.jpg"),
   "vic-sb-vb01stb04": vic(155459, "7898970442356_1.jpg"),
+  "payot-bh-48603": payot(162175, "Batom_hidratante_nude_978.jpg"),
+  "payot-bh-48616": payot(161654, "Batom_hidratante_Nude_02_526.png"),
+  "payot-bh-48613": payot(160525, "Batom_hidratante_Rose_Payot_2.jpg"),
+  "payot-bh-48612": payot(160521, "Batom_hidratante_Rosa_Cha_Payo_339.jpg"),
+  "payot-bh-48609": payot(160509, "Batom_hidratante_cappucino_Pay_930.jpg"),
+  "payot-bh-48610": payot(162257, "Batom_hidratante_Canela_Payot_775.jpg"),
+  "payot-bh-48617": payot(161658, "Batom_Hidratante_Paprica_998.png"),
+  "payot-bh-48618": payot(161662, "Batom_Hidratante_Avela_275.png"),
+  "payot-bh-48608": payot(162187, "Batom_hidratante_malva_670.jpg"),
+  "payot-bh-48602": payot(162169, "Batom_hidratante_terracota_306.jpg"),
+  "payot-bh-48619": payot(162137, "Batom_Hidratante_Rubi_828.png"),
+  "payot-bh-48607": payot(162159, "Batom_hidratante_rosa_queimado_227.jpg"),
+  "payot-bh-48614": payot(162262, "Batom_hidratante_Bordo_Payot_917.jpg"),
+  "payot-bh-48611": payot(162246, "Batom_hidratante_Cereja_Payot_635.jpg"),
+  "payot-bh-48615": payot(162241, "Batom_hidratante_Pink_Payot_807.jpg"),
+  "payot-bh-48604": () => "https://payot.com.br/wp-content/uploads/2025/02/BATOM_HIDRATANTE_3.png",
 };

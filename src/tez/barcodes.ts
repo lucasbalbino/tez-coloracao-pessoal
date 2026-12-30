@@ -1489,6 +1489,25 @@ export const EANS: Record<string, Ean[]> = {
   "vic-sb-vb01stb02": [{ code: "7898970442332", source: "marca" }], // Deusa
   "vic-sb-vb01stb03": [{ code: "7898970442349", source: "marca" }], // Musa
   "vic-sb-vb01stb04": [{ code: "7898970442356", source: "marca" }], // Diva
+  "payot-bh-48603": [{ code: "7896609547335", source: "marca" }], // Nude 01
+  "payot-bh-48616": [{ code: "7896609550557", source: "marca" }], // Nude 02
+  "payot-bh-48613": [{ code: "7896609548882", source: "marca" }], // Rose
+  "payot-bh-48612": [{ code: "7896609548875", source: "marca" }], // Rosa Chá
+  "payot-bh-48609": [{ code: "7896609548844", source: "marca" }], // Cappucino
+  "payot-bh-48610": [{ code: "7896609548851", source: "marca" }], // Canela
+  "payot-bh-48617": [{ code: "7896609550564", source: "marca" }], // Páprica
+  "payot-bh-48618": [{ code: "7896609550571", source: "marca" }], // Avelã
+  "payot-bh-48608": [{ code: "7896609547380", source: "marca" }], // Malva
+  "payot-bh-48602": [{ code: "7896609547328", source: "marca" }], // Terracota
+  "payot-bh-48619": [{ code: "7896609550588", source: "marca" }], // Rubi
+  "payot-bh-48607": [{ code: "7896609547373", source: "marca" }], // Rosa Queimado
+  "payot-bh-48614": [{ code: "7896609548899", source: "marca" }], // Bordô
+  "payot-bh-48611": [{ code: "7896609548868", source: "marca" }], // Cereja
+  "payot-bh-48615": [{ code: "7896609548905", source: "marca" }], // Pink
+  "payot-bh-48604": [{ code: "7896609547342", source: "varejo" }], // Vermelho
+  "payot-bh-48601": [{ code: "7896609547311", source: "varejo" }], // Rosa
+  "payot-bh-48605": [{ code: "7896609547359", source: "varejo" }], // Vermelho Bordô
+  "payot-bh-48606": [{ code: "7896609547366", source: "varejo" }], // Uva
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
