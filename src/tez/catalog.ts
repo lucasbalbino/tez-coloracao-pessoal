@@ -2064,6 +2064,13 @@ export const LINES = {
     desc: "Batom líquido matte em uma ponta e bálsamo labial na outra.",
     bareNames: true,
   },
+  "eud-gmp": {
+    brand: "Eudora",
+    name: "Glam Micro Plump",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão semimatte em uma ponta e gloss volumizador na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4955,6 +4962,16 @@ export const PRODUCTS: Product[] = [
     ["e84879", "Magenta Enigmático", "#a2174e", "pink magenta"],
     ["e84882", "Vermelho Magnífico", "#b22a2e", "vermelho"],
     ["e56761", "Vermelho Imprescindível", "#7c1518", "vermelho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a nota é só do batom; o gloss magenta da outra ponta tem uso opcional. A textura do Rosado
+  // Nobre é igual à do Malva Essencial.
+  ...shades("eud-gmp", "estimada", [
+    ["e50480", "Avelã Magnífico", "#c37760", "nude terracota"],
+    ["e50482", "Terracota Retrô", "#a73d30", "vermelho queimado"],
+    ["e50484", "Malva Essencial", "#9b4c52", "malva escuro"],
+    ["e50483", "Rosado Nobre", "#b74a61", "malva rosado"],
+    ["e50481", "Vermelho Único", "#9f232b", "vermelho"],
   ]),
 ];
 

@@ -1765,6 +1765,11 @@ export const EANS: Record<string, Ean[]> = {
   "eud-dc-e84882": [{ code: "7891033848829", source: "deduzido" }], // Vermelho Magnífico
   "eud-dc-e56761": [{ code: "7891033567614", source: "deduzido" }], // Vermelho Imprescindível
   "eud-dc-e55961": [{ code: "7891033559619", source: "marca" }], // Balm Preenchedor
+  "eud-gmp-e50480": [{ code: "7891033504800", source: "deduzido" }], // Avelã Magnífico
+  "eud-gmp-e50482": [{ code: "7891033504824", source: "deduzido" }], // Terracota Retrô
+  "eud-gmp-e50484": [{ code: "7891033504848", source: "deduzido" }], // Malva Essencial
+  "eud-gmp-e50483": [{ code: "7891033504831", source: "deduzido" }], // Rosado Nobre
+  "eud-gmp-e50481": [{ code: "7891033504817", source: "deduzido" }], // Vermelho Único
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

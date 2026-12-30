@@ -2032,4 +2032,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-dc-e84882": qdb("E84882/e76d25d4-5482-4395-842f-d6037490bede-e84882-duo-vermelho-magnifico-3-5g-1.jpg"),
   "eud-dc-e56761": qdb("E56761/0234896b-446f-430d-a4a0-a6bf2e7d3e79-e56761-duo-clinical-vermelho-imprescindivel-frontal.jpg"),
   "eud-dc-e55961": qdb("E55961/fbf0400f-29d4-464a-b3f8-9b9cc33d7f35-e55961-glam-balm-preenchedor-duo-clinical-50331-5ml-frontal.jpg"),
+  "eud-gmp-e50480": qdb("E50480/eed07398-4c05-410a-8b2d-c9de9b97bafd-eudora-glam-plump-batom-gloss-avela-magnifico-e50480-frontal-1.jpg"),
+  "eud-gmp-e50482": qdb("E50482/415216aa-99dd-45e8-bbb6-e7d9a7fccd57-eudora-glam-plump-batom-gloss-terracota-retro-e50482-frontal-1.jpg"),
+  "eud-gmp-e50484": qdb("E50484/c58561d8-2005-44ab-a5a7-241156314698-eudora-glam-plump-batom-gloss-malva-essencial-e50484-frontal-1.jpg"),
+  "eud-gmp-e50483": qdb("E50483/eb59b591-a184-4349-84e5-d8675020f530-eudora-glam-plump-batom-gloss-rosado-nobre-e50483-frontal-1.jpg"),
+  "eud-gmp-e50481": qdb("E50481/db03072a-c48c-45e6-8ecf-8ad67558fd03-eudora-glam-plump-batom-gloss-vermelho-unico-e50481-frontal-1.jpg"),
 };
