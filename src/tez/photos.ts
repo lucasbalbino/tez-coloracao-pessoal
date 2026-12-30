@@ -2074,4 +2074,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-nsf-e94506": qdb("E94506/cf035dcf-fb5d-44f8-a946-9c6372eec323-e94506-niina-lipoil-rosa-magnifica-1.jpg"),
   "eud-nsf-e94507": qdb("E94507/71f4ec75-c92b-44b9-81ce-85194610a479-e94507-niina-lipoil-rosa-eterna-1.jpg"),
   "eud-nsf-e54614": qdb("E54614/acb883cb-a736-4b89-ab97-3744f4fd0b1d-e56494-niina-secrets-lip-oil-shine-flowers-rosa-negra-7ml-frontal-aberto.jpg"),
+  "eud-nls-e89084": qdb("E89084/06372b29-237f-4016-859d-eab9befd3e7e-e89084-niina-secrets-gloss-labial-luminous-summer-1.jpg"),
+  "eud-nls-e89085": qdb("E89085/b153a6f6-14fe-4579-ae7a-3d3344dacd3f-e89085-niina-secrets-gloss-labial-luminous-summer-1.jpg"),
 };

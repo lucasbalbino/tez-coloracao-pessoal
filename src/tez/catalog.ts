@@ -2130,6 +2130,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-nls": {
+    brand: "Eudora",
+    name: "Niina Secrets Luminous Summer",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss em bisnaga, de acabamento luminoso e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5102,6 +5110,12 @@ export const PRODUCTS: Product[] = [
     ["e94506", "Rosa Magnífica", "#881d13", "vermelho escuro"],
     ["e94507", "Rosa Eterna", "#681511", "vermelho escuro"],
     ["e54614", "Rosa Negra", "#6a2537", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-nls", "estimada", [
+    ["e89084", "Vermelho", "#d1113a", "vermelho rosado"],
+    ["e89085", "Marrom", "#b35c3e", "nude terracota"],
   ]),
 ];
 

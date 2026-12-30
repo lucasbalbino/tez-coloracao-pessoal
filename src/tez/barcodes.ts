@@ -1807,6 +1807,8 @@ export const EANS: Record<string, Ean[]> = {
   "eud-nsf-e94506": [{ code: "7891033945061", source: "deduzido" }], // Rosa Magnífica
   "eud-nsf-e94507": [{ code: "7891033945078", source: "deduzido" }], // Rosa Eterna
   "eud-nsf-e54614": [{ code: "7891033546145", source: "deduzido" }], // Rosa Negra
+  "eud-nls-e89084": [{ code: "7891033890842", source: "deduzido" }], // Vermelho
+  "eud-nls-e89085": [{ code: "7891033890859", source: "deduzido" }], // Marrom
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
