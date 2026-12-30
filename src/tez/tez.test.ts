@@ -349,7 +349,16 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   const maybelline = ["mny-mi-510", "mny-vs-195", "mny-vs-200", "mny-vs-205", "mny-vs-210", "mny-mc-115"];
   // O trio Hidra Choco, da Boca Rosa, só tem o código da caixa, que não diz qual é o tom.
   const choco = ["caramelo", "ao-leite", "quente"].map((c) => `br-hc-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco]);
+  // Na Océane, faltam os de tons que saíram da loja e que o varejo não publica.
+  const oceane = [
+    ["bw20052320", "bw20052321"].map((c) => `oce-lms-${c}`),
+    ["bw32486", "bw32487", "bw32489", "bw32490", "bw32492", "bw32493", "bw32527", "bw32529"].map((c) => `oce-lf-${c}`),
+    ["bw32534", "bw32536", "bw32537", "bw32538", "bw32539", "bw32541", "bw32542", "bw32543"].map((c) => `oce-ltd-${c}`),
+    ["bw32593", "bw32594", "bw32595"].map((c) => `oce-gmp-${c}`),
+    ["bw34960", "bw34961", "bw34962", "bw34963", "bw34964", "bw34966", "bw34967"].map((c) => `oce-adl-${c}`),
+    ["bw34976", "bw34980"].map((c) => `oce-adn-${c}`),
+  ].flat();
+  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
