@@ -1710,6 +1710,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-cap": {
+    brand: "Océane",
+    name: "Capri Lipstick",
+    category: "BATOM · SEMI-MATTE",
+    desc: "Batom em bastão de acabamento semi-matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4165,6 +4172,12 @@ export const PRODUCTS: Product[] = [
   ...shades("oce-lbp", "estimada", [
     ["ap2001186c003f", "Berry", "#94242d", "vermelho escuro"],
     ["ap2001186co009f", "Coral", "#b02629", "vermelho"],
+  ]),
+  // Cores lidas em 28/12/2026: o Godness, na amostra oficial de oceane.com.br; o Beloved, que saiu da
+  // loja, na amostra de belezanaweb.com.br.
+  ...shades("oce-cap", "estimada", [
+    ["ap2001213cr162f", "Godness", "#5f2826", "marrom escuro"],
+    ["bw20065560", "Beloved", "#ab5e50", "nude terracota"],
   ]),
 ];
 
