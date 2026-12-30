@@ -1757,6 +1757,14 @@ export const EANS: Record<string, Ean[]> = {
   "eud-ga-e56644": [{ code: "7891033566440", source: "deduzido" }], // Vermelho Coragem
   "eud-ga-e56636": [{ code: "7891033566365", source: "deduzido" }], // Vermelho Envolvente
   "eud-ga-e56637": [{ code: "7891033566372", source: "deduzido" }], // Vinho Atitude
+  "eud-dc-e84881": [{ code: "7891033848812", source: "deduzido" }], // Rosado Essencial
+  "eud-dc-e84880": [{ code: "7891033848805", source: "deduzido" }], // Mascavo Irresistível
+  "eud-dc-e84878": [{ code: "7891033848782", source: "deduzido" }, { code: "7891033564170", source: "deduzido" }], // Canela Sublime
+  "eud-dc-e53019": [{ code: "7891033530199", source: "deduzido" }], // Pink Único
+  "eud-dc-e84879": [{ code: "7891033848799", source: "deduzido" }, { code: "7891033564217", source: "deduzido" }], // Magenta Enigmático
+  "eud-dc-e84882": [{ code: "7891033848829", source: "deduzido" }], // Vermelho Magnífico
+  "eud-dc-e56761": [{ code: "7891033567614", source: "deduzido" }], // Vermelho Imprescindível
+  "eud-dc-e55961": [{ code: "7891033559619", source: "marca" }], // Balm Preenchedor
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

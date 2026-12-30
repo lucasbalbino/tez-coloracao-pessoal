@@ -2057,6 +2057,13 @@ export const LINES = {
     desc: "Batom em refil para estojo, com tons matte e semimatte.",
     bareNames: true,
   },
+  "eud-dc": {
+    brand: "Eudora",
+    name: "Duo Clinical Micropigmentação",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte em uma ponta e bálsamo labial na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4937,6 +4944,17 @@ export const PRODUCTS: Product[] = [
     ["e56644", "Vermelho Coragem", "#cb363a", "vermelho"],
     ["e56636", "Vermelho Envolvente", "#af2b36", "vermelho queimado"],
     ["e56637", "Vinho Atitude", "#81444b", "malva escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a nota é só do batom; o bálsamo da outra ponta tem cor sutil e uso opcional.
+  ...shades("eud-dc", "estimada", [
+    ["e84881", "Rosado Essencial", "#c6857f", "nude rosado"],
+    ["e84880", "Mascavo Irresistível", "#ab594e", "nude terracota"],
+    ["e84878", "Canela Sublime", "#97322a", "vermelho queimado"],
+    ["e53019", "Pink Único", "#c32d52", "vermelho rosado"],
+    ["e84879", "Magenta Enigmático", "#a2174e", "pink magenta"],
+    ["e84882", "Vermelho Magnífico", "#b22a2e", "vermelho"],
+    ["e56761", "Vermelho Imprescindível", "#7c1518", "vermelho escuro"],
   ]),
 ];
 

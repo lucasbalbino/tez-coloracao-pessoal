@@ -2024,4 +2024,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-ga-e56644": qdb("E56644/7757886f-25d7-4b69-be0e-65d60c8fca46-e56644-glam-batom-amulips-luva-aberto.jpg"),
   "eud-ga-e56636": qdb("E56636/151cca2b-c766-4122-b142-20abb5c58395-e56636-glam-batom-amulips-luva-aberto.jpg"),
   "eud-ga-e56637": qdb("E56637/73b64bc5-ad42-4166-9267-dc382b2041ac-e56637-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-dc-e84881": qdb("E84881/c3fdf4c1-9040-4e20-b215-0dfab6e6bbf2-e84881-duo-rosado-essencial-3-5g.jpg"),
+  "eud-dc-e84880": qdb("E84880/6bbc0f4c-4cae-4242-aa11-b4b26c8e9f14-e84880-duo-mascavo-irresistivel-3-5g.jpg"),
+  "eud-dc-e84878": qdb("E84878/1625089c-6840-4213-8a96-1dabdefde6d2-e84878-duo-canela-3-5g-1.jpg"),
+  "eud-dc-e53019": qdb("E53019/786f67b0-5671-477f-9ad3-4f9a8be01455-e53019-batom-dual-clinical-pink-unico-fechado.jpg"),
+  "eud-dc-e84879": qdb("E84879/7967b7d5-79bd-44aa-bf51-b766e41ead00-e84879-batom-liquido-duo-clinical-magenta-enigmatico-3-5g-1.jpg"),
+  "eud-dc-e84882": qdb("E84882/e76d25d4-5482-4395-842f-d6037490bede-e84882-duo-vermelho-magnifico-3-5g-1.jpg"),
+  "eud-dc-e56761": qdb("E56761/0234896b-446f-430d-a4a0-a6bf2e7d3e79-e56761-duo-clinical-vermelho-imprescindivel-frontal.jpg"),
+  "eud-dc-e55961": qdb("E55961/fbf0400f-29d4-464a-b3f8-9b9cc33d7f35-e55961-glam-balm-preenchedor-duo-clinical-50331-5ml-frontal.jpg"),
 };
