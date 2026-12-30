@@ -1966,4 +1966,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-kmg-e86293": qdb("E86293/2f338e0b-182e-4351-8541-459b7ba3b690-e86293-eudora-kiss-me-gloss-cherry-1.jpg"),
   "eud-kmg-e85006": qdb("E85006/3f44a5e6-21be-433d-a295-7792ea21e112-e85006-make-gloss-kiss-me-incolor-5-2ml-1.jpg"),
   "eud-kmg-e87537": qdb("E87537/0dc2d28b-79f3-4252-9f1d-2fb4bfbd554b-e87537-eudora-make-gloss-labial-kiss-me-gelatos-pistacchio-5-2ml-1.jpg"),
+  "eud-ktc-e89845": qdb("E89845/9200baf9-0f67-4169-82e6-005e5371d3a0-e89845-make-tintcharm-peach-1.jpg"),
+  "eud-ktc-e89846": qdb("E89846/84441f2e-7535-4f58-af39-9dff2f222a68-ed-08-26-make-tintcharm-brown-89846-1.jpg"),
+  "eud-ktc-e89848": qdb("E89848/a9091694-9589-441a-85fb-47634ee14c4b-ed-08-26-make-tintcharm-red-89848-1.jpg"),
+  "eud-ktc-e89849": qdb("E89849/84d2b02b-b437-468f-8017-ac93f1bf9e9c-ed-08-26-make-tintcharm-pink-89849-1.jpg"),
 };

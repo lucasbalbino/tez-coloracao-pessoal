@@ -1698,6 +1698,10 @@ export const EANS: Record<string, Ean[]> = {
   "eud-kmg-e86293": [{ code: "7891033862931", source: "marca" }], // Cherry
   "eud-kmg-e85006": [{ code: "7891033850068", source: "varejo" }], // Incolor
   "eud-kmg-e87537": [{ code: "7891033875375", source: "deduzido" }], // Pistacchio
+  "eud-ktc-e89845": [{ code: "7891033898459", source: "varejo" }], // Peach
+  "eud-ktc-e89846": [{ code: "7891033898466", source: "deduzido" }], // Brown
+  "eud-ktc-e89848": [{ code: "7891033898480", source: "varejo" }], // Red
+  "eud-ktc-e89849": [{ code: "7891033898497", source: "deduzido" }], // Pink
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -1956,6 +1956,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-ktc": {
+    brand: "Eudora",
+    name: "Kiss Me Tint Charm",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor, de acabamento brilhante, para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4724,6 +4732,14 @@ export const PRODUCTS: Product[] = [
     ["e95670", "Canela", "#741b0c", "marrom avermelhado"],
     ["e58257", "Bombom de Avelã", "#712311", "marrom avermelhado"],
     ["e86293", "Cherry", "#651318", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: gota do produto sobre fundo branco, recorte no centro.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-ktc", "estimada", [
+    ["e89845", "Peach", "#cc534d", "rosa queimado"],
+    ["e89846", "Brown", "#843f37", "marrom avermelhado"],
+    ["e89848", "Red", "#992821", "vermelho queimado"],
+    ["e89849", "Pink", "#b34d56", "rosa queimado"],
   ]),
 ];
 
