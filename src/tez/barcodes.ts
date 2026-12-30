@@ -1788,6 +1788,11 @@ export const EANS: Record<string, Ean[]> = {
   "eud-nsp-e90101": [{ code: "7891033901012", source: "deduzido" }], // Vermelho Romântico
   "eud-nsp-e90102": [{ code: "7891033901029", source: "deduzido" }], // Castanho Encantado
   "eud-nsp-e95312": [{ code: "7891033953127", source: "deduzido" }], // Marrom Aveludado
+  "eud-nsl-e90103": [{ code: "7891033901036", source: "deduzido" }], // Rosé Pétala
+  "eud-nsl-e90104": [{ code: "7891033901043", source: "deduzido" }], // Rosa Secreta
+  "eud-nsl-e90105": [{ code: "7891033901050", source: "varejo" }], // Vermelho Romântico
+  "eud-nsl-e90106": [{ code: "7891033901067", source: "varejo" }], // Castanho Encantado
+  "eud-nsl-e95313": [{ code: "7891033953134", source: "deduzido" }], // Marrom Aveludado
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

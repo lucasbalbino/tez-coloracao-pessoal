@@ -2055,4 +2055,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-nsp-e90101": qdb("E90101/1e712478-e5ef-4e56-8a10-c402f8e12e47-ed-10-26-niina-softpetals-batom-verm-romantico-90101-1.jpg"),
   "eud-nsp-e90102": qdb("E90102/0c0b85a9-677e-4a2e-8a76-1a65f0dc527e-ed-10-26-niina-softpetals-batom-castanho-encantado-90102-1.jpg"),
   "eud-nsp-e95312": qdb("E95312/503c7296-4d31-43ff-b5f7-c68ef88bdd1d-ed-10-26-niina-softpetals-batom-marrom-aveludado-95312-1.jpg"),
+  "eud-nsl-e90103": qdb("E90103/499ea64e-afb2-4989-953b-05f7abf191af-ed-10-26-niina-scr-lap-lab-s-petals-r-petala-0-3g-frontal-90103-1.jpg"),
+  "eud-nsl-e90104": qdb("E90104/80735b48-1eb4-4e13-a41b-69960d73860d-ed-10-26-niina-scr-lap-lab-s-petals-r-petala-0-3g-90104-1.jpg"),
+  "eud-nsl-e90105": qdb("E90105/43e2b40c-a9d9-4cd9-a50d-90059855c24d-ed-10-26-niina-scr-lap-lab-s-petals-r-petala-0-3g-90105-1.jpg"),
+  "eud-nsl-e90106": qdb("E90106/b860ad62-5816-4777-8d33-ac2c274757bb-ed-10-26-niina-scr-lap-lab-s-petals-r-petala-0-3g-90106-1.jpg"),
+  "eud-nsl-e95313": qdb("E95313/2cab48ef-153f-49db-9967-28a7a980fb16-lapiseira-labial-niina-secrets-soft-petals-marrom-aveludado-12g.png"),
 };

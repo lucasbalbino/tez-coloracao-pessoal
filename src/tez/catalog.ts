@@ -2100,6 +2100,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento semimatte e efeito esfumado.",
     bareNames: true,
   },
+  "eud-nsl": {
+    brand: "Eudora",
+    name: "Niina Secrets Soft Petals Lapiseira",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lapiseira labial para contorno e preenchimento.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5038,6 +5045,14 @@ export const PRODUCTS: Product[] = [
     ["e90101", "Vermelho Romântico", "#943e31", "marrom avermelhado"],
     ["e90102", "Castanho Encantado", "#8a3f28", "marrom avermelhado"],
     ["e95312", "Marrom Aveludado", "#49201a", "marrom escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-nsl", "estimada", [
+    ["e90103", "Rosé Pétala", "#a25952", "marrom rosado"],
+    ["e90104", "Rosa Secreta", "#a7585b", "marrom rosado"],
+    ["e90105", "Vermelho Romântico", "#923c2f", "marrom avermelhado"],
+    ["e90106", "Castanho Encantado", "#854b3f", "marrom"],
+    ["e95313", "Marrom Aveludado", "#572528", "vinho escuro"],
   ]),
 ];
 
