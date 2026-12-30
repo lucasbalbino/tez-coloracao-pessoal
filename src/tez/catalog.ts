@@ -1756,6 +1756,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-msl": {
+    brand: "Océane",
+    name: "Mariana Saad Lip Liner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial de toque cremoso e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4245,6 +4252,16 @@ export const PRODUCTS: Product[] = [
     ["bw80158", "Berry Pink", "#e84353", "vermelho rosado"],
     ["bw80159", "Yes I Do", "#e2967e", "nude pêssego"],
     ["bw85634", "Sunset", "#ff986f", "pêssego"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo; o True Red, pelo
+  // traço do lápis.
+  // CONFERIR: outra loja mostra Baby Lips e Good Times bem mais claros. O Soulmate aparece arroxeado em
+  // uma das fotos.
+  ...shades("oce-msl", "estimada", [
+    ["bw80163", "Baby Lips", "#924d3e", "marrom rosado"],
+    ["bw80164", "Good Times", "#8f4345", "marrom avermelhado"],
+    ["bw80165", "Soulmate", "#934650", "malva escuro"],
+    ["ep177720", "True Red", "#9c1416", "vermelho cereja"],
   ]),
 ];
 

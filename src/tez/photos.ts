@@ -1792,4 +1792,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-msg-bw80158": qdb("80158/00ba9198-c0e4-49c5-80e5-65949113450f-80158-oceane-berry-pink-gloss-labial-3g.png"),
   "oce-msg-bw80159": qdb("80159/2bb8ccb5-82b6-4783-9a0c-3a65d1cabfc5-80159-oceane-yes-i-do-nude-brilho-labial-3g.png"),
   "oce-msg-bw85634": qdb("85634/be0c71dc-d3ce-441e-b421-481795558763-85634-oceane-lipgloss-sunset-rosa-dourado-brilho-labial-4g.png"),
+  "oce-msl-bw80163": qdb("80163/663b3eff-1875-4f42-abc4-0a6cbf26fe6c-80163-oceane-lip-liner-labial-baby-lips-de-contorno-rosalapis.png"),
+  "oce-msl-bw80164": qdb("80164/0a0d5418-1f75-4beb-8a30-bf42f5a5a6b6-80164-oceane-lip-liner-labial-good-times-lapis-de-contorno-nude.png"),
+  "oce-msl-bw80165": qdb("80165/7c83e2a9-47be-449a-bf0a-6f27ff2686c5-80165-oceane-lip-liner-labial-soulmate-lapis-de-contorno-rosa.png"),
+  "oce-msl-ep177720": epo(1139129, "17490672739376.jpg"),
 };
