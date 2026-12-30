@@ -1768,4 +1768,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-ll-bw46541": blz("oceane-femme-natural-beige-delineador-labial-46541-1671785467416982590.png"),
   "oce-slp-ap2001183c0306f": oce(207237, "AP2001183C0306F_caneta_batom_rosa_silky_lip_pen_magenta_1.jpg"),
   "oce-slp-ap2001183cr157f": oce(207246, "AP2001183CR157F_caneta_batom_nude_silky_lip_pen_mauve_1.jpg"),
+  "oce-lbp-ap2001186cr085f": oce(207403, "AP2001186CR085F_hidratante_labial_transparente_lip_balm_pen_clear_oceane_4_you_1.jpg"),
+  "oce-lbp-ap2001186c003f": oce(207421, "AP2001186C003F_hidratante_labial_vermelho_lip_balm_pen_berry_oceane_4_you_1.jpg"),
+  "oce-lbp-ap2001186co009f": oce(207412, "AP2001186CO009F_hidratante_labial_coral_lip_balm_pen_coral_oceane_4_you_1.jpg"),
 };

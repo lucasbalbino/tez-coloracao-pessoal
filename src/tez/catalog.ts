@@ -1694,6 +1694,14 @@ export const LINES = {
     desc: "Caneta labial líquida, de acabamento matte.",
     bareNames: true,
   },
+  "oce-lbp": {
+    brand: "Océane",
+    name: "4You Lip Balm Pen",
+    category: "BÁLSAMO LABIAL · EM CANETA",
+    desc: "Bálsamo em caneta, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4142,6 +4150,13 @@ export const PRODUCTS: Product[] = [
   ...shades("oce-slp", "estimada", [
     ["ap2001183c0306f", "Magenta", "#a12c25", "marrom avermelhado"],
     ["ap2001183cr157f", "Mauve", "#c55a50", "nude terracota"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha.
+  // CONFERIR: a amostra é uma camada grossa, e a marca descreve as cores como leves: nos lábios devem
+  // ficar bem mais claras.
+  ...shades("oce-lbp", "estimada", [
+    ["ap2001186c003f", "Berry", "#94242d", "vermelho escuro"],
+    ["ap2001186co009f", "Coral", "#b02629", "vermelho"],
   ]),
 ];
 
