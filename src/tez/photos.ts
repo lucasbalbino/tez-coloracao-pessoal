@@ -1801,4 +1801,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-mst-bw20058284": qdb("20058284/266fa807-2d2f-48f6-88e7-814c3746ed3a-20058284-oceane-mari-saad-can-lab-ro-my-ros-12ml.png"),
   "oce-msp-bw88225": qdb("88225/009ee254-dd9c-43d0-86dc-69c65862a657-88225-oceane-filler-primer-suavizador-para-labios-10ml.png"),
   "oce-msb-bw88224": qdb("88224/3ba00ec6-5108-4aef-b420-d11af9b0d2a7-88224-oceane-lip-glowy-balm-reparador-de-labios-12g.png"),
+  "oce-mml-bw20049559": qdb("20049559/032705f1-ac06-4be1-a44c-e1e778c39c97-20049559-oceane-mar-mend-sup-st-verm-bat-liq-42g.png"),
+  "oce-mml-bw20049560": qdb("20049560/7a635427-983a-4db6-92ef-cb67ac659b92-20049560-oceane-mar-mend-diva-rosa-bat-liq-42g.png"),
+  "oce-mml-bw20049561": qdb("20049561/50f70847-9018-4c1d-8276-fb218b21470b-20049561-oceane-mar-mend-charm-nude-bat-liq-42g.png"),
 };

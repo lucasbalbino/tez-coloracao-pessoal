@@ -1792,6 +1792,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-mml": {
+    brand: "Océane",
+    name: "Marília Mendonça Liquid Lipstick",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido da parceria com Marília Mendonça.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4299,6 +4306,12 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
   ...shades("oce-mst", "estimada", [
     ["ep66701", "Red My Lips", "#ce2f2c", "vermelho"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: amostra chapada do varejo, conferida com o frasco.
+  ...shades("oce-mml", "estimada", [
+    ["bw20049559", "Super Star", "#c62224", "vermelho"],
+    ["bw20049560", "Diva", "#c54c66", "malva rosado"],
+    ["bw20049561", "Charm", "#d05753", "rosa queimado"],
   ]),
 ];
 
