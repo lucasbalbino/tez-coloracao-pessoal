@@ -2145,6 +2145,14 @@ export const LINES = {
     desc: "Batom cremoso em uma ponta e lapiseira labial da mesma cor na outra.",
     bareNames: true,
   },
+  "eud-nhb": {
+    brand: "Eudora",
+    name: "Niina Secrets Hidra Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão, com cor que se intensifica em camadas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5131,6 +5139,13 @@ export const PRODUCTS: Product[] = [
     ["e59889", "Malva", "#67132a", "vinho"],
     ["e59890", "Rosa", "#cc446c", "pink magenta"],
     ["e59891", "Vermelho", "#761528", "vermelho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: com uma camada, a cor é mais leve que a amostra.
+  ...shades("eud-nhb", "estimada", [
+    ["e52581", "Caramelo", "#883515", "marrom"],
+    ["e52584", "Rosa", "#ab3f4c", "vermelho rosado"],
+    ["e52583", "Vinho", "#642a38", "vinho escuro"],
   ]),
 ];
 

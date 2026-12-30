@@ -1813,6 +1813,9 @@ export const EANS: Record<string, Ean[]> = {
   "eud-npm-e59889": [{ code: "7891033598892", source: "deduzido" }], // Malva
   "eud-npm-e59890": [{ code: "7891033598908", source: "deduzido" }], // Rosa
   "eud-npm-e59891": [{ code: "7891033598915", source: "deduzido" }], // Vermelho
+  "eud-nhb-e52581": [{ code: "7891033525812", source: "deduzido" }], // Caramelo
+  "eud-nhb-e52584": [{ code: "7891033525843", source: "deduzido" }], // Rosa
+  "eud-nhb-e52583": [{ code: "7891033525836", source: "deduzido" }], // Vinho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

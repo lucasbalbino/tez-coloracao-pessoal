@@ -2080,4 +2080,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-npm-e59889": qdb("E59889/39d70dca-2207-4e9c-92ec-d2d25893e194-59889-niina-secrets-batom-duo-perfect-match-malva-1.jpg"),
   "eud-npm-e59890": qdb("E59890/89444fb7-e5c1-4baa-bf9a-46f9ef36af67-59890-niina-secrets-batom-duo-perfect-match-rosa-1.jpg"),
   "eud-npm-e59891": qdb("E59891/a370d40a-6d9f-435f-80cc-15eeecfc9151-59891-niina-secrets-batom-duo-perfect-match-vermelho-1.jpg"),
+  "eud-nhb-e52581": qdb("E52581/9224ae47-2da7-42bc-97bf-92363676254f-e52581-niina-secrets-hidra-balm-caramelo-aberto.jpg"),
+  "eud-nhb-e52584": qdb("E52584/a1bfaa7c-8196-48e6-a2d7-398fad183269-e52584-niina-secrets-hidra-balm-rosa.jpg"),
+  "eud-nhb-e52583": qdb("E52583/e00a1d83-594e-46f1-b438-90e22a44c099-e52583-niina-secrets-hidra-balm-aberto-vinho.jpg"),
 };
