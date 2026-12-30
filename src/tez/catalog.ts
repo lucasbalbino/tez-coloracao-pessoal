@@ -1641,6 +1641,13 @@ export const LINES = {
     desc: "Batom em bastão, com tons cremosos, semi-matte e matte.",
     bareNames: true,
   },
+  "oce-cml": {
+    brand: "Océane",
+    name: "Color My Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4023,6 +4030,12 @@ export const PRODUCTS: Product[] = [
     ["ap2001152co073f", "Cinnamon", "#8d403f", "marrom avermelhado"],
     ["ap2001152c0303f", "Rosemary", "#9d5c5e", "marrom rosado"],
     ["ap2001152co047f", "Rosé Pink", "#bc5459", "rosa queimado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha.
+  ...shades("oce-cml", "estimada", [
+    ["ap2001151cr156f", "Real Deal", "#bc011c", "vermelho cereja"],
+    ["ap2001151cr157f", "Naked", "#c87056", "nude terracota"],
+    ["ap2001151cr159f", "Hype", "#b4454a", "vermelho queimado"],
   ]),
 ];
 

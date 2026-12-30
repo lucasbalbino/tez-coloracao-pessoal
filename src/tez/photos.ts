@@ -1730,4 +1730,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-tl-ap2001152co073f": oce(217359, "AP2001152CO073F_batom_terracota_matte_the_lipstick_cinnamon_oceane_edition_1.jpg.jpg"),
   "oce-tl-ap2001152c0303f": oce(216241, "AP2001152C0303F_batom_rosa_claro_cremoso_the_lipstick_rosemary_oceane_edition_1.jpg.jpg"),
   "oce-tl-ap2001152co047f": oce(217494, "AP2001152CO047F_batom_glossy_the_lipstick_edition_rose_pink_1.jpg"),
+  "oce-cml-ap2001151cr156f": oce(204936, "AP2001151CR156F_batom_liquido_color_my_lips_oceane_edition_vermelho_real_deal_1.jpg"),
+  "oce-cml-ap2001151cr157f": oce(204918, "AP2001151CR157F_batom_liquido_color_my_lips_oceane_edition_nude_naked_1.jpg"),
+  "oce-cml-ap2001151cr159f": oce(204927, "AP2001151CR159F_batom_liquido_oceane_edition_color_my_lips_rosa_hype_1.jpg"),
 };
