@@ -1489,6 +1489,17 @@ export const EANS: Record<string, Ean[]> = {
   "vic-sb-vb01stb02": [{ code: "7898970442332", source: "marca" }], // Deusa
   "vic-sb-vb01stb03": [{ code: "7898970442349", source: "marca" }], // Musa
   "vic-sb-vb01stb04": [{ code: "7898970442356", source: "marca" }], // Diva
+  "oce-tl-ap2001152cr157f": [{ code: "7898930770062", source: "marca" }], // Sienna
+  "oce-tl-ap2001152c003f": [{ code: "7898930770079", source: "marca" }], // Red Kiss
+  "oce-tl-ap2001152c0306f": [{ code: "7898930770055", source: "marca" }], // Nude Pink
+  "oce-tl-ap2001152cr171f": [{ code: "7908725502324", source: "marca" }], // Spritz
+  "oce-tl-ap2001152cr933f": [{ code: "7908725502331", source: "marca" }], // Bellini
+  "oce-tl-ap2001152c007f": [{ code: "7908725502348", source: "marca" }], // Sangria
+  "oce-tl-ap2001152cr159f": [{ code: "7908725503345", source: "marca" }], // Hibiscus
+  "oce-tl-ap2001152co075f": [{ code: "7908725503352", source: "marca" }], // Clove
+  "oce-tl-ap2001152co073f": [{ code: "7908725503369", source: "marca" }], // Cinnamon
+  "oce-tl-ap2001152c0303f": [{ code: "7908725503376", source: "marca" }], // Rosemary
+  "oce-tl-ap2001152co047f": [{ code: "7908725504144", source: "marca" }], // Rosé Pink
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

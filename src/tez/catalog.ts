@@ -49,6 +49,7 @@ export const BRAND_INFO: Record<string, string> = {
   MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
   Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
   "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
+  Océane: "Marca brasileira de maquiagem e cuidados com a pele.",
 };
 
 export const LINES = {
@@ -1631,6 +1632,13 @@ export const LINES = {
     name: "Stick Brilhoso",
     category: "MULTIFUNCIONAL · EFEITO",
     desc: "Bastão com brilho para olhos, que também pode ir nos lábios.",
+    bareNames: true,
+  },
+  "oce-tl": {
+    brand: "Océane",
+    name: "The Lipstick",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, com tons cremosos, semi-matte e matte.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -3998,6 +4006,23 @@ export const PRODUCTS: Product[] = [
   ...shades("vic-sb", "estimada", [
     ["vb01stb02", "Deusa", "#764242", "marrom rosado"],
     ["vb01stb03", "Musa", "#954e4c", "marrom avermelhado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; o Rosé Pink, pela
+  // bala.
+  // CONFERIR: Hibiscus, Clove e Rosemary parecem mais rosados na pele, nas fotos da marca, do que na
+  // amostra. O Rosemary é descrito como de fundo translúcido.
+  ...shades("oce-tl", "estimada", [
+    ["ap2001152cr157f", "Sienna", "#ad5756", "rosa queimado"],
+    ["ap2001152c003f", "Red Kiss", "#dc162f", "vermelho"],
+    ["ap2001152c0306f", "Nude Pink", "#cc746a", "nude rosado"],
+    ["ap2001152cr171f", "Spritz", "#c42733", "vermelho"],
+    ["ap2001152cr933f", "Bellini", "#ae5852", "nude terracota"],
+    ["ap2001152c007f", "Sangria", "#78312f", "marrom avermelhado"],
+    ["ap2001152cr159f", "Hibiscus", "#7e4149", "marrom avermelhado"],
+    ["ap2001152co075f", "Clove", "#904854", "malva escuro"],
+    ["ap2001152co073f", "Cinnamon", "#8d403f", "marrom avermelhado"],
+    ["ap2001152c0303f", "Rosemary", "#9d5c5e", "marrom rosado"],
+    ["ap2001152co047f", "Rosé Pink", "#bc5459", "rosa queimado"],
   ]),
 ];
 

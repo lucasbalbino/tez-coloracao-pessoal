@@ -1,8 +1,9 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC, da Mascavo e da Vic Beauté: para avaliação, com acesso
-// restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
+// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté e da Océane: para avaliação,
+// com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de
+// divulgar" no README). Parte das fotos da Océane vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -24,6 +25,7 @@ const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.
 const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/mac_sku_${code}_1x1_${n}.png?width=${px}`;
 const msc = (id: number, file: string) => (px: number) => `https://mascavo.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
+const oce = (id: number, file: string) => (px: number) => `https://oceane.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1717,4 +1719,15 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vic-sb-vb01stb02": vic(155469, "7898970442332_1.jpg"),
   "vic-sb-vb01stb03": vic(155464, "7898970442349_1.jpg"),
   "vic-sb-vb01stb04": vic(155459, "7898970442356_1.jpg"),
+  "oce-tl-ap2001152cr157f": oce(204971, "AP2001152CR157F_batom_the_lipstick_oceane_edition_sienna_nude_1.jpg"),
+  "oce-tl-ap2001152c003f": oce(217368, "AP2001152C003F_batom_the_lipstick_oceane_edition_red_kiss_vermelho_1.jpg"),
+  "oce-tl-ap2001152c0306f": oce(204989, "AP2001152C0306F_batom_the_lipstick_oceane_edition_nude_pink_rosa_1.jpg"),
+  "oce-tl-ap2001152cr171f": oce(211507, "AP2001152CR171F_batom_vermelho_cremoso_the_lipstick_spritz_oceane_edition_1.jpg"),
+  "oce-tl-ap2001152cr933f": oce(211508, "AP2001152CR933F_batom_nude_cremoso_the_lipstick_bellini_oceane_edition_1.jpg"),
+  "oce-tl-ap2001152c007f": oce(211512, "AP2001152C007F_batom_marrom_cremoso_the_lipstick_sangria_oceane_edition_1.jpg"),
+  "oce-tl-ap2001152cr159f": oce(217386, "AP2001152CR159F_batom_rosa_cremoso_the_lipstick_hibiscus_oceane_edition_1.jpg.jpg"),
+  "oce-tl-ap2001152co075f": oce(217377, "AP2001152CO075F_batom_rosa_escuro_semi_matte_the_lipstick_clove_oceane_edition_1.jpg.jpg"),
+  "oce-tl-ap2001152co073f": oce(217359, "AP2001152CO073F_batom_terracota_matte_the_lipstick_cinnamon_oceane_edition_1.jpg.jpg"),
+  "oce-tl-ap2001152c0303f": oce(216241, "AP2001152C0303F_batom_rosa_claro_cremoso_the_lipstick_rosemary_oceane_edition_1.jpg.jpg"),
+  "oce-tl-ap2001152co047f": oce(217494, "AP2001152CO047F_batom_glossy_the_lipstick_edition_rose_pink_1.jpg"),
 };
