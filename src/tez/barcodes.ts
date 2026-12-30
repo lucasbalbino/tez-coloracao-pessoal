@@ -1700,6 +1700,168 @@ export const EANS: Record<string, Ean[]> = {
   "payot-bs-20": [{ code: "7896609551981", source: "marca" }], // Licor de Cereja
   "payot-bs-30": [{ code: "7896609551998", source: "marca" }], // Pêssego em Calda
   "payot-bs-40": [{ code: "7896609552131", source: "marca" }], // Bala de Canela
+  "eud-kmm-e84868": [{ code: "7891033848683", source: "deduzido" }, { code: "7891033523320", source: "varejo" }, { code: "7891033708475", source: "varejo" }], // Nude Autoral
+  "eud-kmm-e84865": [{ code: "7891033848652", source: "marca" }], // Nude Estilo
+  "eud-kmm-e84872": [{ code: "7891033848720", source: "marca" }, { code: "7891033507535", source: "varejo" }], // Nude Realce
+  "eud-kmm-e86535": [{ code: "7891033865352", source: "marca" }, { code: "7891033708406", source: "varejo" }], // Nude Caramelo
+  "eud-kmm-e86536": [{ code: "7891033865369", source: "deduzido" }], // Nude Queridinho
+  "eud-kmm-e84870": [{ code: "7891033848706", source: "marca" }, { code: "7891033507542", source: "varejo" }], // Nude Expressão
+  "eud-kmm-e84869": [{ code: "7891033848690", source: "marca" }, { code: "7891033505067", source: "varejo" }], // Nude Destaque
+  "eud-kmm-e84873": [{ code: "7891033848737", source: "deduzido" }, { code: "7891033708390", source: "varejo" }], // Pink Nude
+  "eud-kmm-e84874": [{ code: "7891033848744", source: "deduzido" }, { code: "7891033708420", source: "varejo" }], // Rose Único
+  "eud-kmm-e84867": [{ code: "7891033848676", source: "deduzido" }, { code: "7891033927999", source: "varejo" }], // Marrom Tendência
+  "eud-kmm-e84871": [{ code: "7891033848713", source: "deduzido" }, { code: "7891033505074", source: "varejo" }], // Nude Poder
+  "eud-kmm-e84876": [{ code: "7891033848768", source: "deduzido" }, { code: "7891033928002", source: "varejo" }], // Vermelho Paparazzi
+  "eud-kmm-e52334": [{ code: "7891033523344", source: "deduzido" }, { code: "7891033708499", source: "varejo" }], // Vermelho Moderno
+  "eud-kmm-e85412": [{ code: "7891033854127", source: "marca" }], // Vermelho Viciante
+  "eud-kmm-e84877": [{ code: "7891033848775", source: "deduzido" }, { code: "7891033708413", source: "varejo" }], // Vinho Cabernet
+  "eud-kmm-e55956": [{ code: "7891033559565", source: "deduzido" }], // Rosa Trendy
+  "eud-kmm-e55955": [{ code: "7891033559558", source: "deduzido" }], // Laranja Trendy
+  "eud-kmm-e70850": [{ code: "7891033708505", source: "varejo" }], // Marrom Autêntico
+  "eud-kmm-e70848": [{ code: "7891033708482", source: "varejo" }], // Marrom Potência
+  "eud-kmm-e70844": [{ code: "7891033708444", source: "varejo" }], // Terracota
+  "eud-kmm-e92802": [{ code: "7891033928026", source: "varejo" }], // Rosa Diva
+  "eud-kmm-e92803": [{ code: "7891033928033", source: "varejo" }], // Pink Elétrica
+  "eud-kmm-e73651": [{ code: "7891033736515", source: "varejo" }], // Rosa Fashion
+  "eud-kmm-e70845": [{ code: "7891033708451", source: "varejo" }], // Tapete Vermelho
+  "eud-kmm-e73650": [{ code: "7891033736508", source: "varejo" }], // Vermelho Cetim
+  "eud-kmh-e84863": [{ code: "7891033848638", source: "deduzido" }], // Nude Veludo
+  "eud-kmh-e84859": [{ code: "7891033848591", source: "deduzido" }], // Avelã
+  "eud-kmh-e84860": [{ code: "7891033848607", source: "deduzido" }, { code: "7891033523504", source: "deduzido" }], // Castanho Passarela
+  "eud-kmh-e84862": [{ code: "7891033848621", source: "deduzido" }], // Malva da Moda
+  "eud-kmh-e84864": [{ code: "7891033848645", source: "marca" }], // Rosa Atitude
+  "eud-kmh-e84861": [{ code: "7891033848614", source: "deduzido" }], // Look do Dia
+  "eud-kmh-e86533": [{ code: "7891033865338", source: "marca" }], // Magma Obsessão
+  "eud-kmh-e86534": [{ code: "7891033865345", source: "deduzido" }], // Vermelho Arraso
+  "eud-kmh-e86524": [{ code: "7891033865246", source: "marca" }], // Marrom Desfile
+  "eud-kmh-e58084": [{ code: "7891033580842", source: "deduzido" }], // Marrom Delicious
+  "eud-kmg-e86555": [{ code: "7891033865550", source: "varejo" }], // Rosa Holofote
+  "eud-kmg-e86611": [{ code: "7891033866113", source: "deduzido" }], // Pêssego Flash
+  "eud-kmg-e87745": [{ code: "7891033877454", source: "deduzido" }], // Vanilla Caramel
+  "eud-kmg-e95670": [{ code: "7891033956708", source: "marca" }], // Canela
+  "eud-kmg-e58257": [{ code: "7891033582570", source: "marca" }], // Bombom de Avelã
+  "eud-kmg-e86293": [{ code: "7891033862931", source: "marca" }], // Cherry
+  "eud-kmg-e85006": [{ code: "7891033850068", source: "varejo" }], // Incolor
+  "eud-kmg-e87537": [{ code: "7891033875375", source: "deduzido" }], // Pistacchio
+  "eud-ktc-e89845": [{ code: "7891033898459", source: "varejo" }], // Peach
+  "eud-ktc-e89846": [{ code: "7891033898466", source: "deduzido" }], // Brown
+  "eud-ktc-e89848": [{ code: "7891033898480", source: "varejo" }], // Red
+  "eud-ktc-e89849": [{ code: "7891033898497", source: "deduzido" }], // Pink
+  "eud-kml-e95888": [{ code: "7891033958887", source: "marca" }], // Canela Escuro
+  "eud-kml-e85823": [{ code: "7891033858231", source: "marca" }], // Vermelho Cherry
+  "eud-ms-e87440": [{ code: "7891033874408", source: "deduzido" }], // Nude Conforto
+  "eud-ms-e94516": [{ code: "7891033945160", source: "deduzido" }], // Nude Delicado
+  "eud-ms-e94519": [{ code: "7891033945191", source: "deduzido" }], // Nude Exclusivo
+  "eud-ms-e94517": [{ code: "7891033945177", source: "deduzido" }], // Nude Desejo
+  "eud-ms-e94520": [{ code: "7891033945207", source: "deduzido" }], // Nude Instinto
+  "eud-ms-e94521": [{ code: "7891033945214", source: "deduzido" }], // Nude Supremo
+  "eud-ms-e95367": [{ code: "7891033953677", source: "marca" }], // Canela
+  "eud-ms-e87439": [{ code: "7891033874392", source: "deduzido" }], // Marrom Precioso
+  "eud-ms-e87442": [{ code: "7891033874422", source: "deduzido" }], // Rosado Suave
+  "eud-ms-e79365": [{ code: "7891033793655", source: "deduzido" }], // Vermelho Âmbar
+  "eud-ms-e79364": [{ code: "7891033793648", source: "deduzido" }], // Bordô Aveludado
+  "eud-ms-e79363": [{ code: "7891033793631", source: "deduzido" }], // Fúcsia Valioso
+  "eud-fmt-e87437": [{ code: "7891033874378", source: "varejo" }], // Nude Icônico
+  "eud-fmt-e87436": [{ code: "7891033874361", source: "marca" }], // Rose Vintage
+  "eud-fmt-e87435": [{ code: "7891033874354", source: "varejo" }], // Vermelho Radiante
+  "eud-fmt-e87444": [{ code: "7891033874446", source: "marca" }], // Bordô Intenso
+  "eud-fmt-e87446": [{ code: "7891033874460", source: "marca" }], // Vinho Sublime
+  "eud-fmt-e88164": [{ code: "7891033881642", source: "deduzido" }], // Malva Absoluto
+  "eud-mb-e97809": [{ code: "7891033978090", source: "deduzido" }], // Nude Rosado
+  "eud-mb-e97811": [{ code: "7891033978113", source: "deduzido" }], // Marrom
+  "eud-mb-e97812": [{ code: "7891033978120", source: "deduzido" }], // Vermelho
+  "eud-mb-e97815": [{ code: "7891033978151", source: "deduzido" }], // Malva
+  "eud-tb-e58334": [{ code: "7891033583348", source: "deduzido" }], // Rosa Pink Turbinado
+  "eud-tb-e58333": [{ code: "7891033583331", source: "deduzido" }], // Vermelho Turbinado
+  "eud-tb-e58335": [{ code: "7891033583355", source: "deduzido" }], // Marrom Turbinado
+  "eud-tgm-e58815": [{ code: "7891033588152", source: "deduzido" }], // Nude
+  "eud-tgm-e58816": [{ code: "7891033588169", source: "deduzido" }], // Vermelho
+  "eud-tm-e84907": [{ code: "7891033849079", source: "deduzido" }], // Vermelho Happy
+  "eud-tm-e84908": [{ code: "7891033849086", source: "deduzido" }], // Rosado Energy
+  "eud-tm-e86605": [{ code: "7891033866052", source: "deduzido" }, { code: "7891033939022", source: "deduzido" }], // Uva Relax
+  "eud-mrl-e86434": [{ code: "7891033864348", source: "deduzido" }], // Terracota Exclusivo
+  "eud-mrl-e88204": [{ code: "7891033882045", source: "deduzido" }], // Malva Refinado
+  "eud-gmt-e55880": [{ code: "7891033558803", source: "deduzido" }], // Vermelho Precioso
+  "eud-gmt-e55881": [{ code: "7891033558810", source: "deduzido" }], // Nude Nobre
+  "eud-fi-e95022": [{ code: "7891033950225", source: "deduzido" }], // Nude
+  "eud-fi-e95023": [{ code: "7891033950232", source: "deduzido" }], // Caramel
+  "eud-fi-e95021": [{ code: "7891033950218", source: "deduzido" }], // Red
+  "eud-fi-e95359": [{ code: "7891033953592", source: "deduzido" }], // Berry
+  "eud-mig-e89096": [{ code: "7891033890965", source: "deduzido" }], // Rose
+  "eud-mig-e89097": [{ code: "7891033890972", source: "deduzido" }], // Brown
+  "eud-mig-e89098": [{ code: "7891033890989", source: "deduzido" }], // Cherry
+  "eud-mig-e94210": [{ code: "7891033942107", source: "deduzido" }], // Fúcsia
+  "eud-mig-e89095": [{ code: "7891033890958", source: "deduzido" }], // Pink Extreme
+  "eud-mil-e94212": [{ code: "7891033942121", source: "deduzido" }], // Soft Rose
+  "eud-mil-e94213": [{ code: "7891033942138", source: "varejo" }], // Bare Brown
+  "eud-ga-e56645": [{ code: "7891033566457", source: "deduzido" }], // Marrom Determinado
+  "eud-ga-e56638": [{ code: "7891033566389", source: "deduzido" }], // Marrom Confiante
+  "eud-ga-e56640": [{ code: "7891033566402", source: "deduzido" }], // Malva Incomparável
+  "eud-ga-e56639": [{ code: "7891033566396", source: "deduzido" }], // Rosa Autêntico
+  "eud-ga-e56646": [{ code: "7891033566464", source: "deduzido" }], // Alaranjado Destemido
+  "eud-ga-e56644": [{ code: "7891033566440", source: "deduzido" }], // Vermelho Coragem
+  "eud-ga-e56636": [{ code: "7891033566365", source: "deduzido" }], // Vermelho Envolvente
+  "eud-ga-e56637": [{ code: "7891033566372", source: "deduzido" }], // Vinho Atitude
+  "eud-dc-e84881": [{ code: "7891033848812", source: "deduzido" }], // Rosado Essencial
+  "eud-dc-e84880": [{ code: "7891033848805", source: "deduzido" }], // Mascavo Irresistível
+  "eud-dc-e84878": [{ code: "7891033848782", source: "deduzido" }, { code: "7891033564170", source: "deduzido" }], // Canela Sublime
+  "eud-dc-e53019": [{ code: "7891033530199", source: "deduzido" }], // Pink Único
+  "eud-dc-e84879": [{ code: "7891033848799", source: "deduzido" }, { code: "7891033564217", source: "deduzido" }], // Magenta Enigmático
+  "eud-dc-e84882": [{ code: "7891033848829", source: "deduzido" }], // Vermelho Magnífico
+  "eud-dc-e56761": [{ code: "7891033567614", source: "deduzido" }], // Vermelho Imprescindível
+  "eud-dc-e55961": [{ code: "7891033559619", source: "marca" }], // Balm Preenchedor
+  "eud-gmp-e50480": [{ code: "7891033504800", source: "deduzido" }], // Avelã Magnífico
+  "eud-gmp-e50482": [{ code: "7891033504824", source: "deduzido" }], // Terracota Retrô
+  "eud-gmp-e50484": [{ code: "7891033504848", source: "deduzido" }], // Malva Essencial
+  "eud-gmp-e50483": [{ code: "7891033504831", source: "deduzido" }], // Rosado Nobre
+  "eud-gmp-e50481": [{ code: "7891033504817", source: "deduzido" }], // Vermelho Único
+  "eud-gt-e93350": [{ code: "7891033933501", source: "varejo" }], // Avelã Sutil
+  "eud-gt-e93351": [{ code: "7891033933518", source: "deduzido" }], // Rosé Natural
+  "eud-gmc-e10019": [{ code: "7891033100194", source: "deduzido" }], // Scarlet Absoluto
+  "eud-gmc-e10020": [{ code: "7891033100200", source: "varejo" }], // Nude Rosado
+  "eud-nsm-e54001": [{ code: "7891033540013", source: "deduzido" }, { code: "7891033932702", source: "varejo" }], // Rose Gardênia
+  "eud-nsm-e54004": [{ code: "7891033540044", source: "deduzido" }, { code: "7891033932689", source: "varejo" }], // Terracota Orquídea
+  "eud-nsm-e54000": [{ code: "7891033540006", source: "deduzido" }, { code: "7891033932696", source: "varejo" }], // Pink Peônia
+  "eud-nsm-e54003": [{ code: "7891033540037", source: "deduzido" }, { code: "7891033932672", source: "varejo" }], // Vermelho Hibisco
+  "eud-nsm-e85400": [{ code: "7891033854004", source: "deduzido" }], // Rosa Lótus
+  "eud-nsm-e85404": [{ code: "7891033854042", source: "deduzido" }], // Malva Camélia
+  "eud-nsm-e85403": [{ code: "7891033854035", source: "deduzido" }], // Castanho Begônia
+  "eud-nsm-e85402": [{ code: "7891033854028", source: "deduzido" }], // Marrom Lírio
+  "eud-nsm-e93266": [{ code: "7891033932665", source: "varejo" }], // Vinho Jasmin
+  "eud-nsp-e90093": [{ code: "7891033900930", source: "deduzido" }], // Rosé Pétala
+  "eud-nsp-e90100": [{ code: "7891033901005", source: "deduzido" }], // Rosa Secreta
+  "eud-nsp-e90101": [{ code: "7891033901012", source: "deduzido" }], // Vermelho Romântico
+  "eud-nsp-e90102": [{ code: "7891033901029", source: "deduzido" }], // Castanho Encantado
+  "eud-nsp-e95312": [{ code: "7891033953127", source: "deduzido" }], // Marrom Aveludado
+  "eud-nsl-e90103": [{ code: "7891033901036", source: "deduzido" }], // Rosé Pétala
+  "eud-nsl-e90104": [{ code: "7891033901043", source: "deduzido" }], // Rosa Secreta
+  "eud-nsl-e90105": [{ code: "7891033901050", source: "varejo" }], // Vermelho Romântico
+  "eud-nsl-e90106": [{ code: "7891033901067", source: "varejo" }], // Castanho Encantado
+  "eud-nsl-e95313": [{ code: "7891033953134", source: "deduzido" }], // Marrom Aveludado
+  "eud-ngl-e96600": [{ code: "7891033966004", source: "deduzido" }], // Close-Up
+  "eud-ngl-e96599": [{ code: "7891033965991", source: "deduzido" }], // Flash On
+  "eud-ngl-e96601": [{ code: "7891033966011", source: "deduzido" }], // Zoom In
+  "eud-ngc-e09400": [{ code: "7891033094004", source: "deduzido" }], // Rubi
+  "eud-ngc-e09401": [{ code: "7891033094011", source: "deduzido" }], // Topázio
+  "eud-ngc-e52582": [{ code: "7891033525829", source: "deduzido" }], // Jaspe
+  "eud-ngc-e87584": [{ code: "7891033875849", source: "varejo" }], // Turmalina
+  "eud-ngc-e52585": [{ code: "7891033525850", source: "deduzido" }], // Moon Stone
+  "eud-nsf-e54612": [{ code: "7891033546121", source: "deduzido" }], // Rosa Centifolia
+  "eud-nsf-e54613": [{ code: "7891033546138", source: "deduzido" }], // Rosa Silvestre
+  "eud-nsf-e94505": [{ code: "7891033945054", source: "deduzido" }], // Rosa Sublime
+  "eud-nsf-e94506": [{ code: "7891033945061", source: "deduzido" }], // Rosa Magnífica
+  "eud-nsf-e94507": [{ code: "7891033945078", source: "deduzido" }], // Rosa Eterna
+  "eud-nsf-e54614": [{ code: "7891033546145", source: "deduzido" }], // Rosa Negra
+  "eud-nls-e89084": [{ code: "7891033890842", source: "deduzido" }], // Vermelho
+  "eud-nls-e89085": [{ code: "7891033890859", source: "deduzido" }], // Marrom
+  "eud-npm-e59888": [{ code: "7891033598885", source: "deduzido" }], // Avelã
+  "eud-npm-e59889": [{ code: "7891033598892", source: "deduzido" }], // Malva
+  "eud-npm-e59890": [{ code: "7891033598908", source: "deduzido" }], // Rosa
+  "eud-npm-e59891": [{ code: "7891033598915", source: "deduzido" }], // Vermelho
+  "eud-nhb-e52581": [{ code: "7891033525812", source: "deduzido" }], // Caramelo
+  "eud-nhb-e52584": [{ code: "7891033525843", source: "deduzido" }], // Rosa
+  "eud-nhb-e52583": [{ code: "7891033525836", source: "deduzido" }], // Vinho
+  "eud-nbc-e54600": [{ code: "7891033546008", source: "deduzido" }], // Love You
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

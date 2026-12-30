@@ -54,6 +54,7 @@ export const BRAND_INFO: Record<string, string> = {
   Océane: "Marca brasileira de maquiagem e cuidados com a pele.",
   "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
   Payot: "Marca de maquiagem e cuidados com a pele, de origem francesa, no Brasil desde 1953.",
+  Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
 };
 
 export const LINES = {
@@ -1987,6 +1988,232 @@ export const LINES = {
     name: "Blush Stick Multifuncional Chérie",
     category: "MULTIFUNCIONAL · CREMOSO",
     desc: "Bastão cremoso para lábios, bochechas e olhos.",
+  },
+  "eud-kmm": {
+    brand: "Eudora",
+    name: "Kiss Me Batom Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de acabamento matte.",
+    bareNames: true,
+  },
+  "eud-kmh": {
+    brand: "Eudora",
+    name: "Kiss Me Batom Hidratante",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de cobertura com cor.",
+    bareNames: true,
+  },
+  "eud-kmg": {
+    brand: "Eudora",
+    name: "Kiss Me Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com versões incolores e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-ktc": {
+    brand: "Eudora",
+    name: "Kiss Me Tint Charm",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor, de acabamento brilhante, para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-kml": {
+    brand: "Eudora",
+    name: "Kiss Me Multifuncional",
+    category: "LÁPIS MULTIFUNCIONAL",
+    desc: "Lápis e lapiseira de cor para mais de uma área do rosto, incluindo os lábios.",
+    bareNames: true,
+  },
+  "eud-ms": {
+    brand: "Eudora",
+    name: "Matte Supreme",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta pigmentação e acabamento matte.",
+    bareNames: true,
+  },
+  "eud-fmt": {
+    brand: "Eudora",
+    name: "Forever Matte Tint",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de camada fina e acabamento matte.",
+    bareNames: true,
+  },
+  "eud-mb": {
+    brand: "Eudora",
+    name: "Matte Blur",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de efeito esfumado, para lábios e bochechas.",
+    bareNames: true,
+  },
+  "eud-tb": {
+    brand: "Eudora",
+    name: "Turbo Batom Líquido",
+    category: "BATOM LÍQUIDO · SEMIMATTE",
+    desc: "Batom líquido de alta cobertura e acabamento semimatte.",
+    bareNames: true,
+  },
+  "eud-tgm": {
+    brand: "Eudora",
+    name: "Turbo Glitter Magic",
+    category: "BATOM LÍQUIDO · MATTE COM BRILHO",
+    desc: "Batom líquido matte que solta partículas de brilho ao pressionar os lábios.",
+    bareNames: true,
+  },
+  "eud-tm": {
+    brand: "Eudora",
+    name: "Tint Mood",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido de cor em camadas, para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-mrl": {
+    brand: "Eudora",
+    name: "Metals Rosé",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido cremoso, de acabamento brilhante.",
+    bareNames: true,
+  },
+  "eud-gmt": {
+    brand: "Eudora",
+    name: "Glam Metals",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de textura cremosa.",
+    bareNames: true,
+  },
+  "eud-fi": {
+    brand: "Eudora",
+    name: "Fashion Icon",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido cremoso, de acabamento brilhante, da coleção O Diabo Veste Prada.",
+    bareNames: true,
+  },
+  "eud-mig": {
+    brand: "Eudora",
+    name: "Micro Injection Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito volumizador, com quatro tons e uma versão translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-mil": {
+    brand: "Eudora",
+    name: "Micro Injection Lapiseira",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lapiseira labial de efeito volumizador, para contorno e preenchimento.",
+    bareNames: true,
+  },
+  "eud-ga": {
+    brand: "Eudora",
+    name: "Glam Amulips",
+    category: "BATOM · MATTE",
+    desc: "Batom em refil para estojo, com tons matte e semimatte.",
+    bareNames: true,
+  },
+  "eud-dc": {
+    brand: "Eudora",
+    name: "Duo Clinical Micropigmentação",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte em uma ponta e bálsamo labial na outra.",
+    bareNames: true,
+  },
+  "eud-gmp": {
+    brand: "Eudora",
+    name: "Glam Micro Plump",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão semimatte em uma ponta e gloss volumizador na outra.",
+    bareNames: true,
+  },
+  "eud-gt": {
+    brand: "Eudora",
+    name: "Glam Treat",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho natural.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-gmc": {
+    brand: "Eudora",
+    name: "Glam Microplastia",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de cobertura com cor.",
+    bareNames: true,
+  },
+  "eud-nsm": {
+    brand: "Eudora",
+    name: "Niina Secrets Skinny Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "eud-nsp": {
+    brand: "Eudora",
+    name: "Niina Secrets Soft Petals",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de acabamento semimatte e efeito esfumado.",
+    bareNames: true,
+  },
+  "eud-nsl": {
+    brand: "Eudora",
+    name: "Niina Secrets Soft Petals Lapiseira",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lapiseira labial para contorno e preenchimento.",
+    bareNames: true,
+  },
+  "eud-ngl": {
+    brand: "Eudora",
+    name: "Niina Secrets Glassy Lips",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido de cor e efeito espelhado.",
+    bareNames: true,
+  },
+  "eud-ngc": {
+    brand: "Eudora",
+    name: "Niina Secrets Gloss Crystal",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com tons translúcidos e cremosos.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-nsf": {
+    brand: "Eudora",
+    name: "Niina Secrets Shine Flowers",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor translúcida e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-nls": {
+    brand: "Eudora",
+    name: "Niina Secrets Luminous Summer",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss em bisnaga, de acabamento luminoso e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-npm": {
+    brand: "Eudora",
+    name: "Niina Secrets Perfect Match",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em uma ponta e lapiseira labial da mesma cor na outra.",
+    bareNames: true,
+  },
+  "eud-nhb": {
+    brand: "Eudora",
+    name: "Niina Secrets Hidra Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão, com cor que se intensifica em camadas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "eud-nbc": {
+    brand: "Eudora",
+    name: "Niina Secrets Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de textura cremosa.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -4771,6 +4998,295 @@ export const PRODUCTS: Product[] = [
     ["20", "Licor de Cereja", "#b7334d", "vermelho rosado"],
     ["30", "Pêssego em Calda", "#ff5341", "coral alaranjado"],
     ["40", "Bala de Canela", "#962d32", "vermelho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br e consultaremedios.com.br em 30/12/2026: mancha de textura do produto sobre
+  // fundo branco, recorte no centro; Nude Poder e Vermelho Moderno pela amostra chapada oficial; os oito
+  // tons descontinuados pela face iluminada da bala.
+  // CONFERIR: os oito últimos, já fora de linha, vêm da bala. No Pink Elétrica, no Rosa Trendy e no Laranja
+  // Trendy, a leitura é menos segura.
+  ...shades("eud-kmm", "estimada", [
+    ["e84868", "Nude Autoral", "#a35e59", "marrom rosado"],
+    ["e84865", "Nude Estilo", "#bd715f", "nude terracota"],
+    ["e84872", "Nude Realce", "#ba595d", "rosa queimado"],
+    ["e86535", "Nude Caramelo", "#a65750", "marrom rosado"],
+    ["e86536", "Nude Queridinho", "#a84a48", "rosa queimado"],
+    ["e84870", "Nude Expressão", "#bf695c", "nude terracota"],
+    ["e84869", "Nude Destaque", "#985044", "marrom avermelhado"],
+    ["e84873", "Pink Nude", "#ae5d5c", "marrom rosado"],
+    ["e84874", "Rose Único", "#9a3d4a", "vinho"],
+    ["e84867", "Marrom Tendência", "#823930", "marrom avermelhado"],
+    ["e84871", "Nude Poder", "#841d1e", "vermelho escuro"],
+    ["e84876", "Vermelho Paparazzi", "#811a1d", "vermelho escuro"],
+    ["e52334", "Vermelho Moderno", "#ba2328", "vermelho"],
+    ["e85412", "Vermelho Viciante", "#a9251e", "vermelho"],
+    ["e84877", "Vinho Cabernet", "#6d1f2f", "vinho"],
+    ["e55956", "Rosa Trendy", "#c63147", "vermelho rosado"],
+    ["e55955", "Laranja Trendy", "#ba2824", "vermelho"],
+    ["e70850", "Marrom Autêntico", "#784236", "marrom"],
+    ["e70848", "Marrom Potência", "#a24836", "laranja queimado"],
+    ["e70844", "Terracota", "#bc4e37", "laranja queimado"],
+    ["e92802", "Rosa Diva", "#de5768", "rosa coral"],
+    ["e92803", "Pink Elétrica", "#d4386b", "pink magenta"],
+    ["e73651", "Rosa Fashion", "#71283b", "vinho"],
+    ["e70845", "Tapete Vermelho", "#c9192d", "vermelho"],
+    ["e73650", "Vermelho Cetim", "#b52f2e", "vermelho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro.
+  // CONFERIR: Magma Obsessão é vendido como hidratante, mas a foto e o varejo o tratam como matte. Avelã é
+  // um coral avermelhado na foto oficial.
+  ...shades("eud-kmh", "estimada", [
+    ["e84863", "Nude Veludo", "#a64039", "marrom avermelhado"],
+    ["e84859", "Avelã", "#cd3c46", "vermelho rosado"],
+    ["e84860", "Castanho Passarela", "#8d363a", "marrom avermelhado"],
+    ["e84862", "Malva da Moda", "#ab3352", "vermelho rosado"],
+    ["e84864", "Rosa Atitude", "#a12435", "vermelho queimado"],
+    ["e84861", "Look do Dia", "#632434", "vinho escuro"],
+    ["e86533", "Magma Obsessão", "#a0271c", "vermelho queimado"],
+    ["e86534", "Vermelho Arraso", "#af1a18", "vermelho"],
+    ["e86524", "Marrom Desfile", "#701718", "vermelho escuro"],
+    ["e58084", "Marrom Delicious", "#733c38", "marrom avermelhado"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro, na parte de cor cheia e sem reflexo.
+  // CONFERIR: o brilho e a transparência alteram a leitura; nos lábios, a cor é mais leve.
+  ...shades("eud-kmg", "estimada", [
+    ["e86555", "Rosa Holofote", "#ec716a", "rosa coral"],
+    ["e86611", "Pêssego Flash", "#f39f64", "pêssego"],
+    ["e87745", "Vanilla Caramel", "#962f17", "marrom avermelhado"],
+    ["e95670", "Canela", "#741b0c", "marrom avermelhado"],
+    ["e58257", "Bombom de Avelã", "#712311", "marrom avermelhado"],
+    ["e86293", "Cherry", "#651318", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: gota do produto sobre fundo branco, recorte no centro.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-ktc", "estimada", [
+    ["e89845", "Peach", "#cc534d", "rosa queimado"],
+    ["e89846", "Brown", "#843f37", "marrom avermelhado"],
+    ["e89848", "Red", "#992821", "vermelho queimado"],
+    ["e89849", "Pink", "#b34d56", "rosa queimado"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: traço do produto sobre fundo branco.
+  // CONFERIR: o traço é fino e texturizado, e a leitura é menos segura.
+  ...shades("eud-kml", "estimada", [
+    ["e95888", "Canela Escuro", "#833a29", "marrom avermelhado"],
+    ["e85823", "Vermelho Cherry", "#af1826", "vermelho cereja"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro; Canela pelo frasco de frente.
+  // CONFERIR: Canela vem do frasco, que tem reflexo. Rosado Suave é um vermelho na foto oficial.
+  ...shades("eud-ms", "estimada", [
+    ["e87440", "Nude Conforto", "#c06d5c", "nude terracota"],
+    ["e94516", "Nude Delicado", "#d97984", "rosa nude"],
+    ["e94519", "Nude Exclusivo", "#bb5a5b", "rosa queimado"],
+    ["e94517", "Nude Desejo", "#a55e62", "nude rosado"],
+    ["e94520", "Nude Instinto", "#752b2c", "marrom avermelhado"],
+    ["e94521", "Nude Supremo", "#632e2a", "marrom avermelhado"],
+    ["e95367", "Canela", "#a15346", "marrom avermelhado"],
+    ["e87439", "Marrom Precioso", "#a03c30", "vermelho queimado"],
+    ["e87442", "Rosado Suave", "#bb2b2d", "vermelho"],
+    ["e79365", "Vermelho Âmbar", "#ac1823", "vermelho"],
+    ["e79364", "Bordô Aveludado", "#8e1820", "vermelho escuro"],
+    ["e79363", "Fúcsia Valioso", "#95163c", "vinho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro.
+  ...shades("eud-fmt", "estimada", [
+    ["e87437", "Nude Icônico", "#7f3029", "marrom avermelhado"],
+    ["e87436", "Rose Vintage", "#753234", "marrom avermelhado"],
+    ["e87435", "Vermelho Radiante", "#a21c1b", "vermelho"],
+    ["e87444", "Bordô Intenso", "#7a2a2d", "vermelho escuro"],
+    ["e87446", "Vinho Sublime", "#330d16", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a textura do Vermelho é um pouco mais viva que a amostra.
+  ...shades("eud-mb", "estimada", [
+    ["e97809", "Nude Rosado", "#9f6d66", "nude rosado"],
+    ["e97811", "Marrom", "#925a43", "marrom"],
+    ["e97812", "Vermelho", "#7b231f", "vermelho escuro"],
+    ["e97815", "Malva", "#834a53", "malva escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-tb", "estimada", [
+    ["e58334", "Rosa Pink Turbinado", "#aa3b5c", "rosa queimado"],
+    ["e58333", "Vermelho Turbinado", "#a5212c", "vermelho"],
+    ["e58335", "Marrom Turbinado", "#561a1c", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: as partículas de brilho alteram a leitura.
+  ...shades("eud-tgm", "estimada", [
+    ["e58815", "Nude", "#bc4c36", "laranja queimado"],
+    ["e58816", "Vermelho", "#ca2a32", "vermelho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: em uma camada fina, a cor é mais leve.
+  ...shades("eud-tm", "estimada", [
+    ["e84907", "Vermelho Happy", "#e20b2d", "vermelho"],
+    ["e84908", "Rosado Energy", "#c90478", "pink magenta"],
+    ["e86605", "Uva Relax", "#9c165f", "pink magenta"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura. A textura do Terracota Exclusivo é mais terrosa que a amostra, e o
+  // Malva Refinado parece mais claro nos lábios.
+  ...shades("eud-mrl", "estimada", [
+    ["e86434", "Terracota Exclusivo", "#b81727", "vermelho cereja"],
+    ["e88204", "Malva Refinado", "#8d162c", "vinho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-gmt", "estimada", [
+    ["e55880", "Vermelho Precioso", "#a01a19", "vermelho"],
+    ["e55881", "Nude Nobre", "#7a3434", "marrom avermelhado"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-fi", "estimada", [
+    ["e95022", "Nude", "#c5564d", "rosa queimado"],
+    ["e95023", "Caramel", "#aa7064", "nude terracota"],
+    ["e95021", "Red", "#901913", "vermelho escuro"],
+    ["e95359", "Berry", "#79180f", "vermelho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: foto ampliada da textura do produto, recorte no centro.
+  // CONFERIR: o brilho e a transparência alteram a leitura. A mancha do Brown é mais escura que a foto
+  // ampliada.
+  ...shades("eud-mig", "estimada", [
+    ["e89096", "Rose", "#ce515a", "rosa queimado"],
+    ["e89097", "Brown", "#b9573c", "laranja queimado"],
+    ["e89098", "Cherry", "#942741", "vinho"],
+    ["e94210", "Fúcsia", "#a2153f", "vinho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-mil", "estimada", [
+    ["e94212", "Soft Rose", "#793f3e", "marrom avermelhado"],
+    ["e94213", "Bare Brown", "#4d312b", "marrom escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-ga", "estimada", [
+    ["e56645", "Marrom Determinado", "#714842", "marrom"],
+    ["e56638", "Marrom Confiante", "#934249", "marrom avermelhado"],
+    ["e56640", "Malva Incomparável", "#973a42", "marrom avermelhado"],
+    ["e56639", "Rosa Autêntico", "#a83d5b", "rosa queimado"],
+    ["e56646", "Alaranjado Destemido", "#b5484b", "vermelho queimado"],
+    ["e56644", "Vermelho Coragem", "#cb363a", "vermelho"],
+    ["e56636", "Vermelho Envolvente", "#af2b36", "vermelho queimado"],
+    ["e56637", "Vinho Atitude", "#81444b", "malva escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a nota é só do batom; o bálsamo da outra ponta tem cor sutil e uso opcional.
+  ...shades("eud-dc", "estimada", [
+    ["e84881", "Rosado Essencial", "#c6857f", "nude rosado"],
+    ["e84880", "Mascavo Irresistível", "#ab594e", "nude terracota"],
+    ["e84878", "Canela Sublime", "#97322a", "vermelho queimado"],
+    ["e53019", "Pink Único", "#c32d52", "vermelho rosado"],
+    ["e84879", "Magenta Enigmático", "#a2174e", "pink magenta"],
+    ["e84882", "Vermelho Magnífico", "#b22a2e", "vermelho"],
+    ["e56761", "Vermelho Imprescindível", "#7c1518", "vermelho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a nota é só do batom; o gloss magenta da outra ponta tem uso opcional. A textura do Rosado
+  // Nobre é igual à do Malva Essencial.
+  ...shades("eud-gmp", "estimada", [
+    ["e50480", "Avelã Magnífico", "#c37760", "nude terracota"],
+    ["e50482", "Terracota Retrô", "#a73d30", "vermelho queimado"],
+    ["e50484", "Malva Essencial", "#9b4c52", "malva escuro"],
+    ["e50483", "Rosado Nobre", "#b74a61", "malva rosado"],
+    ["e50481", "Vermelho Único", "#9f232b", "vermelho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-gt", "estimada", [
+    ["e93350", "Avelã Sutil", "#ab675e", "nude terracota"],
+    ["e93351", "Rosé Natural", "#cd8d81", "nude"],
+  ]),
+  // Cores lidas em eudora.com.br e consultaremedios.com.br em 30/12/2026: mancha de textura do produto sobre
+  // fundo branco, recorte no centro; Nude Rosado pela bala de frente.
+  // CONFERIR: a bala do Nude Rosado tem muito reflexo, e a leitura é pouco segura.
+  ...shades("eud-gmc", "estimada", [
+    ["e10019", "Scarlet Absoluto", "#b33133", "vermelho queimado"],
+    ["e10020", "Nude Rosado", "#9e4f43", "marrom avermelhado"],
+  ]),
+  // Cores lidas em eudora.com.br e consultaremedios.com.br em 30/12/2026: amostra chapada oficial de cor da
+  // ficha do produto; Vinho Jasmin pelo frasco de frente.
+  // CONFERIR: Terracota Orquídea é mais viva na amostra que no frasco, e Pink Peônia parece mais arroxeado
+  // nos lábios.
+  ...shades("eud-nsm", "estimada", [
+    ["e54001", "Rose Gardênia", "#e07376", "rosa coral"],
+    ["e54004", "Terracota Orquídea", "#ef6862", "coral"],
+    ["e54000", "Pink Peônia", "#b52651", "pink magenta"],
+    ["e54003", "Vermelho Hibisco", "#b1111d", "vermelho"],
+    ["e85400", "Rosa Lótus", "#7b4e49", "marrom"],
+    ["e85404", "Malva Camélia", "#8e4c4e", "marrom avermelhado"],
+    ["e85403", "Castanho Begônia", "#71322b", "marrom avermelhado"],
+    ["e85402", "Marrom Lírio", "#422320", "marrom escuro"],
+    ["e93266", "Vinho Jasmin", "#602134", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: nos três tons mais escuros, a textura é mais clara e apagada que a amostra.
+  ...shades("eud-nsp", "estimada", [
+    ["e90093", "Rosé Pétala", "#cf8376", "nude rosado"],
+    ["e90100", "Rosa Secreta", "#c35a5e", "rosa queimado"],
+    ["e90101", "Vermelho Romântico", "#943e31", "marrom avermelhado"],
+    ["e90102", "Castanho Encantado", "#8a3f28", "marrom avermelhado"],
+    ["e95312", "Marrom Aveludado", "#49201a", "marrom escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-nsl", "estimada", [
+    ["e90103", "Rosé Pétala", "#a25952", "marrom rosado"],
+    ["e90104", "Rosa Secreta", "#a7585b", "marrom rosado"],
+    ["e90105", "Vermelho Romântico", "#923c2f", "marrom avermelhado"],
+    ["e90106", "Castanho Encantado", "#854b3f", "marrom"],
+    ["e95313", "Marrom Aveludado", "#572528", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-ngl", "estimada", [
+    ["e96600", "Close-Up", "#833a31", "marrom avermelhado"],
+    ["e96599", "Flash On", "#b94256", "rosa queimado"],
+    ["e96601", "Zoom In", "#4e1327", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho e a transparência alteram a leitura. A textura do Turmalina é bem mais escura que a
+  // amostra.
+  ...shades("eud-ngc", "estimada", [
+    ["e09400", "Rubi", "#d35954", "rosa queimado"],
+    ["e09401", "Topázio", "#cb735d", "nude terracota"],
+    ["e52582", "Jaspe", "#d62821", "vermelho"],
+    ["e87584", "Turmalina", "#d39b80", "nude"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: nos lábios, a cor é bem mais leve que a amostra.
+  ...shades("eud-nsf", "estimada", [
+    ["e54612", "Rosa Centifolia", "#f9a879", "pêssego"],
+    ["e54613", "Rosa Silvestre", "#ee8999", "rosa claro"],
+    ["e94505", "Rosa Sublime", "#c90d57", "pink magenta"],
+    ["e94506", "Rosa Magnífica", "#881d13", "vermelho escuro"],
+    ["e94507", "Rosa Eterna", "#681511", "vermelho escuro"],
+    ["e54614", "Rosa Negra", "#6a2537", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-nls", "estimada", [
+    ["e89084", "Vermelho", "#d1113a", "vermelho rosado"],
+    ["e89085", "Marrom", "#b35c3e", "nude terracota"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a amostra do Rosa é bem mais clara e viva que a textura.
+  ...shades("eud-npm", "estimada", [
+    ["e59888", "Avelã", "#812e2a", "marrom avermelhado"],
+    ["e59889", "Malva", "#67132a", "vinho"],
+    ["e59890", "Rosa", "#cc446c", "pink magenta"],
+    ["e59891", "Vermelho", "#761528", "vermelho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: com uma camada, a cor é mais leve que a amostra.
+  ...shades("eud-nhb", "estimada", [
+    ["e52581", "Caramelo", "#883515", "marrom"],
+    ["e52584", "Rosa", "#ab3f4c", "vermelho rosado"],
+    ["e52583", "Vinho", "#642a38", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: bala de frente, recorte na face plana.
+  // CONFERIR: só há fotos da bala, e a leitura é menos segura.
+  ...shades("eud-nbc", "estimada", [
+    ["e54600", "Love You", "#792a2d", "marrom avermelhado"],
   ]),
 ];
 

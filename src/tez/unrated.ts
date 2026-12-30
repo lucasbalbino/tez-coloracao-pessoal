@@ -380,6 +380,15 @@ export const UNRATED: Unrated[] = [
     ["chocolate-nude", "Chocolate Nude"],
   ]),
   ...tones("payot-gl", "transparente", [["49201", "Bali"]]),
+  ...tones("eud-kmg", "transparente", [
+    ["e85006", "Incolor"],
+    ["e87537", "Pistacchio"],
+  ]),
+  // As fotos da ficha, até a da embalagem, são de outro tom.
+  ...tones("eud-fmt", "amostra", [["e88164", "Malva Absoluto"]]),
+  ...tones("eud-mig", "transparente", [["e89095", "Pink Extreme"]]),
+  ...tones("eud-dc", "transparente", [["e55961", "Balm Preenchedor"]]),
+  ...tones("eud-ngc", "transparente", [["e52585", "Moon Stone"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
