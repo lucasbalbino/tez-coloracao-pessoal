@@ -1687,6 +1687,13 @@ export const LINES = {
     desc: "Lápis para contorno e preenchimento dos lábios.",
     bareNames: true,
   },
+  "oce-slp": {
+    brand: "Océane",
+    name: "4You Silky Lip Pen",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial líquida, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4128,6 +4135,13 @@ export const PRODUCTS: Product[] = [
     ["bw36916", "Deep Plum", "#60373a", "marrom escuro"],
     ["bw46540", "Morning Coffee", "#9c1411", "vermelho cereja"],
     ["bw46541", "Natural Beige", "#a4443d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha.
+  // CONFERIR: a marca descreve o Magenta como rosa marcante e o Mauve como rosa claro, mas as amostras
+  // são avermelhadas.
+  ...shades("oce-slp", "estimada", [
+    ["ap2001183c0306f", "Magenta", "#a12c25", "marrom avermelhado"],
+    ["ap2001183cr157f", "Mauve", "#c55a50", "nude terracota"],
   ]),
 ];
 

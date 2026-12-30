@@ -1534,6 +1534,8 @@ export const EANS: Record<string, Ean[]> = {
   "oce-ll-bw36916": [{ code: "7898576394707", source: "varejo" }], // Deep Plum
   "oce-ll-bw46540": [{ code: "7898576396022", source: "varejo" }], // Morning Coffee
   "oce-ll-bw46541": [{ code: "7898576396015", source: "varejo" }], // Natural Beige
+  "oce-slp-ap2001183c0306f": [{ code: "7908725500658", source: "marca" }], // Magenta
+  "oce-slp-ap2001183cr157f": [{ code: "7908725500665", source: "marca" }], // Mauve
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
