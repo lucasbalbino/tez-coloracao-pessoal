@@ -1989,4 +1989,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-fmt-e87435": qdb("E87435/072a1e62-fd82-459c-a72e-c3bba28f284d-e87435-matte-tint-forever-vermelho-radianta-1.jpg"),
   "eud-fmt-e87444": qdb("E87444/5bbfd502-970f-4e76-85b0-ce8fbad9be67-e87444-matte-tint-forever-bordo-intenso-1.jpg"),
   "eud-fmt-e87446": qdb("E87446/db3c91eb-997a-4ed1-b935-ceae79c9d149-e87446-matte-tint-forever-vinho-sublime-1.jpg"),
+  "eud-mb-e97809": qdb("E97809/72add747-a9d1-433f-b6bb-499e9002f099-ed-16-26-eudora-make-batom-liquido-matte-blur-nude-rosado-5ml-97809-1.jpg"),
+  "eud-mb-e97811": qdb("E97811/615751d1-eaff-4224-a0c5-0c7628381f0b-ed-16-26-eudora-make-batom-liquido-matte-blur-marrom-5ml-97811-1.jpg"),
+  "eud-mb-e97812": qdb("E97812/aaf84cab-9df5-4032-b052-6dca90ee73de-ed-16-26-eudora-make-batom-liquido-matte-blur-vermelho-5ml-97812-1.jpg"),
+  "eud-mb-e97815": qdb("E97815/c6b59b89-2d5e-4ba9-90a4-014dd0e88649-ed-16-26-eudora-make-batom-liquido-matte-blur-malva-5ml-97815-1.jpg"),
 };

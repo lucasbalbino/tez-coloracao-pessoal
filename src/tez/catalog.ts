@@ -1985,6 +1985,13 @@ export const LINES = {
     desc: "Batom líquido de camada fina e acabamento matte.",
     bareNames: true,
   },
+  "eud-mb": {
+    brand: "Eudora",
+    name: "Matte Blur",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de efeito esfumado, para lábios e bochechas.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4793,6 +4800,14 @@ export const PRODUCTS: Product[] = [
     ["e87435", "Vermelho Radiante", "#a21c1b", "vermelho"],
     ["e87444", "Bordô Intenso", "#7a2a2d", "vermelho escuro"],
     ["e87446", "Vinho Sublime", "#330d16", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a textura do Vermelho é um pouco mais viva que a amostra.
+  ...shades("eud-mb", "estimada", [
+    ["e97809", "Nude Rosado", "#9f6d66", "nude rosado"],
+    ["e97811", "Marrom", "#925a43", "marrom"],
+    ["e97812", "Vermelho", "#7b231f", "vermelho escuro"],
+    ["e97815", "Malva", "#834a53", "malva escuro"],
   ]),
 ];
 
