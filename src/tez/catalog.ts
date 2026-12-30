@@ -1964,6 +1964,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-kml": {
+    brand: "Eudora",
+    name: "Kiss Me Multifuncional",
+    category: "LÁPIS MULTIFUNCIONAL",
+    desc: "Lápis e lapiseira de cor para mais de uma área do rosto, incluindo os lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4740,6 +4747,12 @@ export const PRODUCTS: Product[] = [
     ["e89846", "Brown", "#843f37", "marrom avermelhado"],
     ["e89848", "Red", "#992821", "vermelho queimado"],
     ["e89849", "Pink", "#b34d56", "rosa queimado"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: traço do produto sobre fundo branco.
+  // CONFERIR: o traço é fino e texturizado, e a leitura é menos segura.
+  ...shades("eud-kml", "estimada", [
+    ["e95888", "Canela Escuro", "#833a29", "marrom avermelhado"],
+    ["e85823", "Vermelho Cherry", "#af1826", "vermelho cereja"],
   ]),
 ];
 

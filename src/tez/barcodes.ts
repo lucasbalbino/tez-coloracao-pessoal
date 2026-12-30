@@ -1702,6 +1702,8 @@ export const EANS: Record<string, Ean[]> = {
   "eud-ktc-e89846": [{ code: "7891033898466", source: "deduzido" }], // Brown
   "eud-ktc-e89848": [{ code: "7891033898480", source: "varejo" }], // Red
   "eud-ktc-e89849": [{ code: "7891033898497", source: "deduzido" }], // Pink
+  "eud-kml-e95888": [{ code: "7891033958887", source: "marca" }], // Canela Escuro
+  "eud-kml-e85823": [{ code: "7891033858231", source: "marca" }], // Vermelho Cherry
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

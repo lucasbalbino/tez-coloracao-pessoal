@@ -1970,4 +1970,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-ktc-e89846": qdb("E89846/84441f2e-7535-4f58-af39-9dff2f222a68-ed-08-26-make-tintcharm-brown-89846-1.jpg"),
   "eud-ktc-e89848": qdb("E89848/a9091694-9589-441a-85fb-47634ee14c4b-ed-08-26-make-tintcharm-red-89848-1.jpg"),
   "eud-ktc-e89849": qdb("E89849/84d2b02b-b437-468f-8017-ac93f1bf9e9c-ed-08-26-make-tintcharm-pink-89849-1.jpg"),
+  "eud-kml-e95888": qdb("E95888/c6a1f28e-1bf6-4661-a95d-a1500aeaa5a7-ed-13-26-eudora-make-lapiseira-adam-canela-300mg-95888-1.jpg"),
+  "eud-kml-e85823": qdb("E85823/74a6fd1b-45fc-47f7-a58c-f4748d35277b-e85823-eudora-kiss-me-lapis-multifuncional-3-1-cherry-vermelho-1-2g.jpg"),
 };
