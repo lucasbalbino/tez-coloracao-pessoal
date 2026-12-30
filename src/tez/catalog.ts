@@ -2153,6 +2153,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-nbc": {
+    brand: "Eudora",
+    name: "Niina Secrets Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5146,6 +5153,11 @@ export const PRODUCTS: Product[] = [
     ["e52581", "Caramelo", "#883515", "marrom"],
     ["e52584", "Rosa", "#ab3f4c", "vermelho rosado"],
     ["e52583", "Vinho", "#642a38", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: bala de frente, recorte na face plana.
+  // CONFERIR: só há fotos da bala, e a leitura é menos segura.
+  ...shades("eud-nbc", "estimada", [
+    ["e54600", "Love You", "#792a2d", "marrom avermelhado"],
   ]),
 ];
 
