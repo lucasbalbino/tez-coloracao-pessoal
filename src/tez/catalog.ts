@@ -1814,6 +1814,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-lms": {
+    brand: "Océane",
+    name: "Larissa Manoela Lip Stain",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de longa duração.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4338,6 +4345,14 @@ export const PRODUCTS: Product[] = [
   ...shades("oce-mmg", "estimada", [
     ["bw20052317", "Nude", "#a6645c", "marrom rosado"],
     ["bw20052318", "Rose", "#c7777e", "malva rosado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo.
+  // CONFERIR: as amostras do varejo não batem com os frascos. No pincel, Moody e Throwback parecem mais
+  // escuros.
+  ...shades("oce-lms", "estimada", [
+    ["bw20052319", "Luxury", "#922547", "vinho"],
+    ["bw20052320", "Moody", "#ba6162", "rosa queimado"],
+    ["bw20052321", "Throwback", "#b25362", "malva rosado"],
   ]),
 ];
 

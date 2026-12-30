@@ -1808,4 +1808,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-mmv-bw20052316": qdb("20052316/70dd2d0a-caeb-4900-8838-f065e1a91cf0-oceane-by-marilia-mendonca-velvet-charm-kiss-nude-batom-32g.png"),
   "oce-mmg-bw20052317": qdb("20052317/824b4bb7-1937-460f-ae90-5d3678300d8e-oceane-by-marilia-mendonca-nude-brilho-labial-38g.png"),
   "oce-mmg-bw20052318": qdb("20052318/6f3e1209-659d-4b82-bc93-808d1d052a6a-oceane-by-marilia-mendonca-rose-brilho-labial-38g.png"),
+  "oce-lms-bw20052319": qdb("20052319/0dd4d60e-436c-4ef9-b16a-80fa8fab6ead-oceane-by-larissa-manoela-lip-stain-luxury-bordo-batom-liquido-5g.png"),
+  "oce-lms-bw20052320": qdb("20052320/195efb32-2ce7-46db-bf72-9cf1ba295c36-oceane-by-larissa-manoela-lip-stain-moody-nude-batom-liquido-5g.png"),
+  "oce-lms-bw20052321": qdb("20052321/ce2a9d91-ca46-44be-8f4d-5fcddc15d5ee-oceane-by-larissa-manoela-lip-stain-throwback-rosado-batom-liquido-5g.png"),
 };
