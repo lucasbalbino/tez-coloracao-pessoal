@@ -383,6 +383,8 @@ export const UNRATED: Unrated[] = [
     ["e85006", "Incolor"],
     ["e87537", "Pistacchio"],
   ]),
+  // As fotos da ficha, até a da embalagem, são de outro tom.
+  ...tones("eud-fmt", "amostra", [["e88164", "Malva Absoluto"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

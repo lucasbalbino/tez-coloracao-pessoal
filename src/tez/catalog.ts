@@ -1978,6 +1978,13 @@ export const LINES = {
     desc: "Batom líquido de alta pigmentação e acabamento matte.",
     bareNames: true,
   },
+  "eud-fmt": {
+    brand: "Eudora",
+    name: "Forever Matte Tint",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de camada fina e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4777,6 +4784,15 @@ export const PRODUCTS: Product[] = [
     ["e79365", "Vermelho Âmbar", "#ac1823", "vermelho"],
     ["e79364", "Bordô Aveludado", "#8e1820", "vermelho escuro"],
     ["e79363", "Fúcsia Valioso", "#95163c", "vinho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro.
+  ...shades("eud-fmt", "estimada", [
+    ["e87437", "Nude Icônico", "#7f3029", "marrom avermelhado"],
+    ["e87436", "Rose Vintage", "#753234", "marrom avermelhado"],
+    ["e87435", "Vermelho Radiante", "#a21c1b", "vermelho"],
+    ["e87444", "Bordô Intenso", "#7a2a2d", "vermelho escuro"],
+    ["e87446", "Vinho Sublime", "#330d16", "vinho escuro"],
   ]),
 ];
 

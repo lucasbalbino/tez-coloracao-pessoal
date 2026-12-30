@@ -1984,4 +1984,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-ms-e79365": qdb("E79365/1f50e23f-db6a-436a-9c85-547574caa656-e79365-batom-supreme-vermelho-ambar-1.jpg"),
   "eud-ms-e79364": qdb("E79364/31c51b95-8644-41ad-aa21-8a2ce76d01e6-e79364-batom-supreme-bordo-aveludado-1.jpg"),
   "eud-ms-e79363": qdb("E79363/90e1c8c3-ce77-4fb9-bfaa-5cb2ddf641c1-e79363-batom-supreme-fuscia-valioso-1.jpg"),
+  "eud-fmt-e87437": qdb("E87437/df256e26-c2bd-426a-a4bd-33ef1e2e9a2e-e87437-matte-tint-forever-nude-iconico-1.jpg"),
+  "eud-fmt-e87436": qdb("E87436/c59eee2d-8df9-404a-b69d-7f639048a6ca-e87436-matte-tint-forever-rose-vintage-1.jpg"),
+  "eud-fmt-e87435": qdb("E87435/072a1e62-fd82-459c-a72e-c3bba28f284d-e87435-matte-tint-forever-vermelho-radianta-1.jpg"),
+  "eud-fmt-e87444": qdb("E87444/5bbfd502-970f-4e76-85b0-ce8fbad9be67-e87444-matte-tint-forever-bordo-intenso-1.jpg"),
+  "eud-fmt-e87446": qdb("E87446/db3c91eb-997a-4ed1-b935-ceae79c9d149-e87446-matte-tint-forever-vinho-sublime-1.jpg"),
 };

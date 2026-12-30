@@ -1716,6 +1716,12 @@ export const EANS: Record<string, Ean[]> = {
   "eud-ms-e79365": [{ code: "7891033793655", source: "deduzido" }], // Vermelho Âmbar
   "eud-ms-e79364": [{ code: "7891033793648", source: "deduzido" }], // Bordô Aveludado
   "eud-ms-e79363": [{ code: "7891033793631", source: "deduzido" }], // Fúcsia Valioso
+  "eud-fmt-e87437": [{ code: "7891033874378", source: "varejo" }], // Nude Icônico
+  "eud-fmt-e87436": [{ code: "7891033874361", source: "marca" }], // Rose Vintage
+  "eud-fmt-e87435": [{ code: "7891033874354", source: "varejo" }], // Vermelho Radiante
+  "eud-fmt-e87444": [{ code: "7891033874446", source: "marca" }], // Bordô Intenso
+  "eud-fmt-e87446": [{ code: "7891033874460", source: "marca" }], // Vinho Sublime
+  "eud-fmt-e88164": [{ code: "7891033881642", source: "deduzido" }], // Malva Absoluto
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
