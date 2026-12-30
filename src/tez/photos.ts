@@ -2009,4 +2009,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-fi-e95023": qdb("E95023/76308b3f-97fa-464d-97fd-517a642c4ad8-e95023-make-batom-liquido-cremoso-o-diabo-veste-prada-miranda-caramel-6ml-1.jpg"),
   "eud-fi-e95021": qdb("E95021/836b0c17-dee0-408a-933d-8d0d94bc8d60-ed-10-26-95021-make-batom-liquido-cremoso-o-diabo-veste-prada-andy-red-6ml-1.jpg"),
   "eud-fi-e95359": qdb("E95359/35660f59-8b60-4f2d-976c-7b33808f5bb7-e95359-make-batom-liquido-cremoso-o-diabo-veste-prada-emily-berry-6ml-1.jpg"),
+  "eud-mig-e89096": qdb("E89096/d785a4a9-038d-4baf-9016-47788c3cc816-ed-11-26-make-gloss-labial-micro-injection-rose-89096-1.jpg"),
+  "eud-mig-e89097": qdb("E89097/89026908-e554-4602-8d0b-d67e3b3ed500-ed-11-26-make-gloss-labial-micro-injection-brown-89097-1.jpg"),
+  "eud-mig-e89098": qdb("E89098/1aca0fc4-bef9-4c63-a22f-d7a2a95b4f5f-ed-11-26-make-gloss-labial-micro-injection-cherry-89098-1.jpg"),
+  "eud-mig-e94210": qdb("E94210/c00a0273-4461-49ef-82e9-bebce6b1a75b-ed-11-26-make-gloss-labial-micro-injection-fuccia-94210-frontal-1.jpg"),
+  "eud-mig-e89095": qdb("E89095/1e2b9a36-f83e-4b93-a72d-a4751b22ca3a-make-gloss-labial-micro-injection-pink-extreme-89095.jpg"),
 };

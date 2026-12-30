@@ -2035,6 +2035,14 @@ export const LINES = {
     desc: "Batom líquido cremoso, de acabamento brilhante, da coleção O Diabo Veste Prada.",
     bareNames: true,
   },
+  "eud-mig": {
+    brand: "Eudora",
+    name: "Micro Injection Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito volumizador, com quatro tons e uma versão translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4890,6 +4898,15 @@ export const PRODUCTS: Product[] = [
     ["e95023", "Caramel", "#aa7064", "nude terracota"],
     ["e95021", "Red", "#901913", "vermelho escuro"],
     ["e95359", "Berry", "#79180f", "vermelho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: foto ampliada da textura do produto, recorte no centro.
+  // CONFERIR: o brilho e a transparência alteram a leitura. A mancha do Brown é mais escura que a foto
+  // ampliada.
+  ...shades("eud-mig", "estimada", [
+    ["e89096", "Rose", "#ce515a", "rosa queimado"],
+    ["e89097", "Brown", "#b9573c", "laranja queimado"],
+    ["e89098", "Cherry", "#942741", "vinho"],
+    ["e94210", "Fúcsia", "#a2153f", "vinho"],
   ]),
 ];
 
