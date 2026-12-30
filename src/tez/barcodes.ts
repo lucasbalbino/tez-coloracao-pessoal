@@ -1545,6 +1545,10 @@ export const EANS: Record<string, Ean[]> = {
   "oce-cag-bw20065561": [{ code: "7908725501204", source: "varejo" }], // Majestic
   "oce-tp-ap2001255cr157f": [{ code: "7908725501754", source: "marca" }], // Nude My Lips
   "oce-tp-ap2001255c1006f": [{ code: "7908725501761", source: "marca" }], // Rose My Lips
+  "oce-ltg-ap2000766cr90": [{ code: "0736532217059", source: "marca" }, { code: "7898925598336", source: "varejo" }], // Obsession
+  "oce-ltg-ap2000766cr159": [{ code: "0736532219114", source: "marca" }, { code: "7898925598398", source: "varejo" }], // Luxe
+  "oce-ltg-bw83277": [{ code: "0736532218599", source: "varejo" }], // Nude Night
+  "oce-ltg-bw83279": [{ code: "0736532219251", source: "varejo" }], // Astral
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

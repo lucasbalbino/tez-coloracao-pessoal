@@ -1732,6 +1732,14 @@ export const LINES = {
     desc: "Caneta labial líquida, de acabamento matte.",
     bareNames: true,
   },
+  "oce-ltg": {
+    brand: "Océane",
+    name: "Nádia Tambasco Lip To Glow",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho uniforme, em formato compacto.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4193,6 +4201,15 @@ export const PRODUCTS: Product[] = [
   ...shades("oce-cap", "estimada", [
     ["ap2001213cr162f", "Godness", "#5f2826", "marrom escuro"],
     ["bw20065560", "Beloved", "#ab5e50", "nude terracota"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; Nude Night e Astral,
+  // que saíram da loja, pelo frasco, em belezanaweb.com.br.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("oce-ltg", "estimada", [
+    ["ap2000766cr90", "Obsession", "#cd7379", "rosa nude"],
+    ["ap2000766cr159", "Luxe", "#dc7678", "rosa nude"],
+    ["bw83277", "Nude Night", "#db9684", "nude pêssego"],
+    ["bw83279", "Astral", "#e4281e", "vermelho"],
   ]),
 ];
 

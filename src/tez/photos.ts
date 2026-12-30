@@ -1777,4 +1777,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-cag-bw20065561": qdb("20065561/56438064-4afa-4f9e-b594-3a577598580d-20065561-oceane-capri-lipgloss-majestic-marrom-4g.png"),
   "oce-tp-ap2001255cr157f": oce(219720, "AP2001255CR157F_caneta_batom_nude_tinted_pen_nude_my_lips_oceane_1.jpg"),
   "oce-tp-ap2001255c1006f": oce(220229, "tintedpenrose_abr27_cinza.jpg"),
+  "oce-ltg-ap2000766cr90": oce(196355, "AP2000766CR90_brilho_labial_rosa_cintilante_nadia_tambasco_lip_to_glow_obsession_18g_1.jpg"),
+  "oce-ltg-ap2000766cr159": oce(196367, "AP2000766CR159_brilho_labial_rosa_nadia_tambasco_lip_to_glow_luxe_18g_1.jpg"),
+  "oce-ltg-bw83277": qdbs("83277/83277_a.png"),
+  "oce-ltg-bw83279": qdbs("83279/83279_a.png"),
 };
