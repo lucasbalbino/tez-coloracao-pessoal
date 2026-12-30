@@ -2021,6 +2021,13 @@ export const LINES = {
     desc: "Batom líquido cremoso, de acabamento brilhante.",
     bareNames: true,
   },
+  "eud-gmt": {
+    brand: "Eudora",
+    name: "Glam Metals",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4863,6 +4870,11 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-mrl", "estimada", [
     ["e86434", "Terracota Exclusivo", "#b81727", "vermelho cereja"],
     ["e88204", "Malva Refinado", "#8d162c", "vinho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-gmt", "estimada", [
+    ["e55880", "Vermelho Precioso", "#a01a19", "vermelho"],
+    ["e55881", "Nude Nobre", "#7a3434", "marrom avermelhado"],
   ]),
 ];
 

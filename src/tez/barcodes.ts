@@ -1736,6 +1736,8 @@ export const EANS: Record<string, Ean[]> = {
   "eud-tm-e86605": [{ code: "7891033866052", source: "deduzido" }, { code: "7891033939022", source: "deduzido" }], // Uva Relax
   "eud-mrl-e86434": [{ code: "7891033864348", source: "deduzido" }], // Terracota Exclusivo
   "eud-mrl-e88204": [{ code: "7891033882045", source: "deduzido" }], // Malva Refinado
+  "eud-gmt-e55880": [{ code: "7891033558803", source: "deduzido" }], // Vermelho Precioso
+  "eud-gmt-e55881": [{ code: "7891033558810", source: "deduzido" }], // Nude Nobre
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

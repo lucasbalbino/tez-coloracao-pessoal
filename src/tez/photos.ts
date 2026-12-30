@@ -2003,4 +2003,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-tm-e86605": qdb("E86605/812222e4-1c68-48b6-91e1-093102603cbd-e86605-kissme-uva-relax-1.jpg"),
   "eud-mrl-e86434": qdb("E86434/3c1f29b8-a939-4316-9c0d-7240b8a629df-e86434-make-batom-liquido-metals-rose-terracota-1.jpg"),
   "eud-mrl-e88204": qdb("E88204/e8cbbd9f-9191-4b11-b2fa-b2582f9be531-e88204-make-batom-liquido-metals-rose-malva-refinado-1.jpg"),
+  "eud-gmt-e55880": qdb("E55880/02a3a9ab-5da4-4b2c-983b-e155a90b4fb9-e55880-eudora-glam-batom-cremoso-metals-cor-vermelho-precioso-3-6g-planta-aberto-01.jpg"),
+  "eud-gmt-e55881": qdb("E55881/df767af5-6c54-44fc-9c6c-f1fadcee38b7-e55881-eudora-glam-batom-cremoso-metals-cor-nude-nobre-3-6g-frontal-aberto.jpg"),
 };
