@@ -1717,6 +1717,14 @@ export const LINES = {
     desc: "Batom em bastão de acabamento semi-matte.",
     bareNames: true,
   },
+  "oce-cag": {
+    brand: "Océane",
+    name: "Capri Lip Gloss",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss translúcido com partículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

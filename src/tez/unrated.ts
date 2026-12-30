@@ -334,6 +334,8 @@ export const UNRATED: Unrated[] = [
   ...tones("oce-lbp", "transparente", [["ap2001186cr085f", "Clear"]]),
   // O frasco é vermelho, mas o produto espalhado aparece quase sem cor.
   ...tones("oce-lof", "amostra", [["ap2001188c0306f", "Rosa Punch"]]),
+  // O frasco é marrom, mas o gloss é descrito como translúcido, com partículas de brilho.
+  ...tones("oce-cag", "amostra", [["bw20065561", "Majestic"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
