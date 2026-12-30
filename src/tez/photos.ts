@@ -2005,4 +2005,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-mrl-e88204": qdb("E88204/e8cbbd9f-9191-4b11-b2fa-b2582f9be531-e88204-make-batom-liquido-metals-rose-malva-refinado-1.jpg"),
   "eud-gmt-e55880": qdb("E55880/02a3a9ab-5da4-4b2c-983b-e155a90b4fb9-e55880-eudora-glam-batom-cremoso-metals-cor-vermelho-precioso-3-6g-planta-aberto-01.jpg"),
   "eud-gmt-e55881": qdb("E55881/df767af5-6c54-44fc-9c6c-f1fadcee38b7-e55881-eudora-glam-batom-cremoso-metals-cor-nude-nobre-3-6g-frontal-aberto.jpg"),
+  "eud-fi-e95022": qdb("E95022/f822de86-f012-4059-ad9a-6b01359c4fa6-e95022-make-batom-liquido-cremoso-o-diabo-veste-prada-nude-6ml-1.jpg"),
+  "eud-fi-e95023": qdb("E95023/76308b3f-97fa-464d-97fd-517a642c4ad8-e95023-make-batom-liquido-cremoso-o-diabo-veste-prada-miranda-caramel-6ml-1.jpg"),
+  "eud-fi-e95021": qdb("E95021/836b0c17-dee0-408a-933d-8d0d94bc8d60-ed-10-26-95021-make-batom-liquido-cremoso-o-diabo-veste-prada-andy-red-6ml-1.jpg"),
+  "eud-fi-e95359": qdb("E95359/35660f59-8b60-4f2d-976c-7b33808f5bb7-e95359-make-batom-liquido-cremoso-o-diabo-veste-prada-emily-berry-6ml-1.jpg"),
 };

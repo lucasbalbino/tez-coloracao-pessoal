@@ -2028,6 +2028,13 @@ export const LINES = {
     desc: "Batom em bastão, de textura cremosa.",
     bareNames: true,
   },
+  "eud-fi": {
+    brand: "Eudora",
+    name: "Fashion Icon",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido cremoso, de acabamento brilhante, da coleção O Diabo Veste Prada.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4875,6 +4882,14 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-gmt", "estimada", [
     ["e55880", "Vermelho Precioso", "#a01a19", "vermelho"],
     ["e55881", "Nude Nobre", "#7a3434", "marrom avermelhado"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-fi", "estimada", [
+    ["e95022", "Nude", "#c5564d", "rosa queimado"],
+    ["e95023", "Caramel", "#aa7064", "nude terracota"],
+    ["e95021", "Red", "#901913", "vermelho escuro"],
+    ["e95359", "Berry", "#79180f", "vermelho escuro"],
   ]),
 ];
 

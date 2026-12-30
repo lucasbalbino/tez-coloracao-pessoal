@@ -1738,6 +1738,10 @@ export const EANS: Record<string, Ean[]> = {
   "eud-mrl-e88204": [{ code: "7891033882045", source: "deduzido" }], // Malva Refinado
   "eud-gmt-e55880": [{ code: "7891033558803", source: "deduzido" }], // Vermelho Precioso
   "eud-gmt-e55881": [{ code: "7891033558810", source: "deduzido" }], // Nude Nobre
+  "eud-fi-e95022": [{ code: "7891033950225", source: "deduzido" }], // Nude
+  "eud-fi-e95023": [{ code: "7891033950232", source: "deduzido" }], // Caramel
+  "eud-fi-e95021": [{ code: "7891033950218", source: "deduzido" }], // Red
+  "eud-fi-e95359": [{ code: "7891033953592", source: "deduzido" }], // Berry
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
