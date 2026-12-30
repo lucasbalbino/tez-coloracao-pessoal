@@ -1,10 +1,12 @@
-// Tez - "Explorar por marca", na Busca, com os logos de até cinco marcas sorteadas.
+// Tez - "Explorar por marca", na Busca, com os logos de cinco marcas sorteadas; "Mostrar mais" abre
+// outras cinco por vez, na ordem do sorteio.
 // A marca escolhida é a própria busca pelo nome dela; tocar de novo desfaz.
-import React from "react";
+import React, { useState } from "react";
 import { FONT_MONO } from "./data";
+import { Button } from "./ds";
 import type { Theme } from "./logic";
 import { navigate, PATHS } from "./route";
-import { brandPicks, normalize } from "./search";
+import { BRAND_COUNT, brandPicks, normalize } from "./search";
 
 /**
  * Os logos oficiais, em vetor, lidos nos sites das marcas em 27/12/2026 (os da
@@ -59,12 +61,19 @@ const LOGOS: Record<string, { box: string; width: number; height: number; d: str
   },
 };
 
-export function BrandFilter({ query, T }: { query: string; T: Theme }) {
+const STEP = 5;
+/** Quantas marcas estão abertas. Fica fora da tela para valer na volta de um produto, como o sorteio. */
+let opened = STEP;
+
+/** No celular, em colunas iguais: duas ou mais por linha, com os logos menores. */
+export function BrandFilter({ query, T, wide = false }: { query: string; T: Theme; wide?: boolean }) {
+  const [count, setCount] = useState(opened);
+  const scale = wide ? 1 : 0.8;
   return (
     <section style={{ marginTop: 32 }}>
       <h2 id="explorar-por-marca" style={{ fontFamily: FONT_MONO, fontWeight: "inherit", fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: "0 0 14px" }}>EXPLORAR POR MARCA</h2>
-      <div role="group" aria-labelledby="explorar-por-marca" style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
-        {brandPicks(query).map((brand) => {
+      <div role="group" aria-labelledby="explorar-por-marca" style={wide ? { display: "flex", flexWrap: "wrap", gap: 10 } : { display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(130px, 1fr))", gap: 10 }}>
+        {brandPicks(query, count).map((brand) => {
           const on = normalize(query) === normalize(brand);
           const logo = LOGOS[brand];
           return (
@@ -75,18 +84,21 @@ export function BrandFilter({ query, T }: { query: string; T: Theme }) {
               aria-pressed={on}
               onClick={() => navigate(PATHS.search(on ? "" : brand), { toResult: !on })}
               style={{
-                display: "inline-flex", alignItems: "center", minHeight: 54, padding: "0 24px", border: `1px solid ${on ? T.accent : T.field}`, borderRadius: 30, cursor: "pointer",
+                display: "inline-flex", alignItems: "center", justifyContent: "center", minWidth: 0, minHeight: wide ? 54 : 48, padding: wide ? "0 24px" : "0 12px", border: `1px solid ${on ? T.accent : T.field}`, borderRadius: 30, cursor: "pointer",
                 background: on ? T.btnBg : T.bg, color: on ? T.btnFg : T.ink, fontFamily: FONT_MONO, fontSize: 15,
               }}
             >
               {logo ? (
-                <svg aria-hidden="true" viewBox={logo.box} width={logo.width} height={logo.height} style={{ display: "block" }}>
+                <svg aria-hidden="true" viewBox={logo.box} width={logo.width * scale} height={logo.height * scale} style={{ display: "block", maxWidth: "100%" }}>
                   <path fill="currentColor" fillRule="evenodd" clipRule="evenodd" d={logo.d} />
                 </svg>
               ) : brand}
             </button>
           );
         })}
+        {count < BRAND_COUNT && (
+          <Button variant="text" size="sm" aria-label="Mostrar mais marcas" onClick={() => setCount(opened = count + STEP)} style={{ minHeight: wide ? 54 : 48, padding: wide ? "0 24px" : "0 4px" }}>Mostrar mais</Button>
+        )}
       </div>
     </section>
   );

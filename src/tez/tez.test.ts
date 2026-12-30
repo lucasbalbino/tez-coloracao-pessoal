@@ -332,6 +332,9 @@ test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparec
   assert.equal(new Set(list).size, Math.min(5, all.length));
   assert.ok(list.every((b) => all.includes(b)));
   assert.deepEqual(brandPicks(""), list);
+  // "Mostrar mais" acrescenta ao fim, sem trocar as que já estão na tela.
+  assert.deepEqual(brandPicks("", 10).slice(0, 5), list);
+  assert.deepEqual([...brandPicks("", all.length)].sort(), [...all].sort());
   for (const b of all) assert.deepEqual(brandPicks(b, 1), [b]);
 });
 
