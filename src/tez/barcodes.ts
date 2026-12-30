@@ -1774,6 +1774,15 @@ export const EANS: Record<string, Ean[]> = {
   "eud-gt-e93351": [{ code: "7891033933518", source: "deduzido" }], // Rosé Natural
   "eud-gmc-e10019": [{ code: "7891033100194", source: "deduzido" }], // Scarlet Absoluto
   "eud-gmc-e10020": [{ code: "7891033100200", source: "varejo" }], // Nude Rosado
+  "eud-nsm-e54001": [{ code: "7891033540013", source: "deduzido" }, { code: "7891033932702", source: "varejo" }], // Rose Gardênia
+  "eud-nsm-e54004": [{ code: "7891033540044", source: "deduzido" }, { code: "7891033932689", source: "varejo" }], // Terracota Orquídea
+  "eud-nsm-e54000": [{ code: "7891033540006", source: "deduzido" }, { code: "7891033932696", source: "varejo" }], // Pink Peônia
+  "eud-nsm-e54003": [{ code: "7891033540037", source: "deduzido" }, { code: "7891033932672", source: "varejo" }], // Vermelho Hibisco
+  "eud-nsm-e85400": [{ code: "7891033854004", source: "deduzido" }], // Rosa Lótus
+  "eud-nsm-e85404": [{ code: "7891033854042", source: "deduzido" }], // Malva Camélia
+  "eud-nsm-e85403": [{ code: "7891033854035", source: "deduzido" }], // Castanho Begônia
+  "eud-nsm-e85402": [{ code: "7891033854028", source: "deduzido" }], // Marrom Lírio
+  "eud-nsm-e93266": [{ code: "7891033932665", source: "varejo" }], // Vinho Jasmin
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

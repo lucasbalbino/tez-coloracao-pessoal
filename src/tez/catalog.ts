@@ -2086,6 +2086,13 @@ export const LINES = {
     desc: "Batom em bastão, de cobertura com cor.",
     bareNames: true,
   },
+  "eud-nsm": {
+    brand: "Eudora",
+    name: "Niina Secrets Skinny Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5000,6 +5007,21 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-gmc", "estimada", [
     ["e10019", "Scarlet Absoluto", "#b33133", "vermelho queimado"],
     ["e10020", "Nude Rosado", "#9e4f43", "marrom avermelhado"],
+  ]),
+  // Cores lidas em eudora.com.br e consultaremedios.com.br em 30/12/2026: amostra chapada oficial de cor da
+  // ficha do produto; Vinho Jasmin pelo frasco de frente.
+  // CONFERIR: Terracota Orquídea é mais viva na amostra que no frasco, e Pink Peônia parece mais arroxeado
+  // nos lábios.
+  ...shades("eud-nsm", "estimada", [
+    ["e54001", "Rose Gardênia", "#e07376", "rosa coral"],
+    ["e54004", "Terracota Orquídea", "#ef6862", "coral"],
+    ["e54000", "Pink Peônia", "#b52651", "pink magenta"],
+    ["e54003", "Vermelho Hibisco", "#b1111d", "vermelho"],
+    ["e85400", "Rosa Lótus", "#7b4e49", "marrom"],
+    ["e85404", "Malva Camélia", "#8e4c4e", "marrom avermelhado"],
+    ["e85403", "Castanho Begônia", "#71322b", "marrom avermelhado"],
+    ["e85402", "Marrom Lírio", "#422320", "marrom escuro"],
+    ["e93266", "Vinho Jasmin", "#602134", "vinho escuro"],
   ]),
 ];
 

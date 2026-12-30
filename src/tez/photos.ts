@@ -2041,4 +2041,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-gt-e93351": qdbs("E93351/93351.png"),
   "eud-gmc-e10019": qdbs("E10019/BAT_GLAM_MICROP_ScarletAbsoluto_E10019.jpg"),
   "eud-gmc-e10020": crm("c0698d7ab891d4e620dea18f9c7d939f613ffb88.jpg"),
+  "eud-nsm-e54001": qdbs("E54001/NIINA-SECRETS-BATOM-SKINNY-MATTE-ROSE-GARDENIA-5ml-v2_E54001.jpg"),
+  "eud-nsm-e54004": qdbs("E54004/NIINA_SECRETS_BATOM_SKINNY_MATTE_TERRACOTA_ORQUIDEA_E54004.jpg"),
+  "eud-nsm-e54000": qdbs("E54000/NIINA-SECRETS-BATOM-SKINNY-MATTE-PINK-PEONIA-5ml-v2_E54000.jpg"),
+  "eud-nsm-e54003": qdbs("E54003/NIINA-SECRETS-BATOM-SKINNY-MATTE-VERMELHO-HIBISCO-5ml-v2_E54003.jpg"),
+  "eud-nsm-e85400": qdb("E85400/224f797e-2558-4973-811e-9fe0533932ab-e85400-niina-secrets-batom-liquido-skinny-matte-rosa-lotus-5ml-1.jpg"),
+  "eud-nsm-e85404": qdb("E85404/1b3dbb8f-b2fa-4e4d-948c-78d266c6a358-e85404-niina-secrets-batom-liquido-skinny-matte-malva-camelia-5ml-1.jpg"),
+  "eud-nsm-e85403": qdb("E85403/4842d272-67cc-45ad-a93b-6038cdb30c54-e85403-niina-secrets-batom-liquido-skinny-matte-castanho-begonia-5ml-1.jpg"),
+  "eud-nsm-e85402": qdb("E85402/0bf5800e-ad55-4b74-897d-098d15f0fb85-e85402-niina-secrets-batom-liquido-skinny-matte-marrom-lirio-5ml-1.jpg"),
+  "eud-nsm-e93266": crm("761171879d51bc1d8aaf9c8a8a5033afdda82d6e.jpg"),
 };
