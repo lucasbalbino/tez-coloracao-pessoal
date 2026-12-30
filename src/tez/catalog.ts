@@ -1806,6 +1806,14 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte.",
     bareNames: true,
   },
+  "oce-mmg": {
+    brand: "Océane",
+    name: "Marília Mendonça Lip Gloss",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss cintilante da parceria com Marília Mendonça.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4324,6 +4332,12 @@ export const PRODUCTS: Product[] = [
   ...shades("oce-mmv", "estimada", [
     ["bw20052315", "Red Star", "#b92638", "vermelho cereja"],
     ["bw20052316", "Charm Kiss", "#b1605a", "nude terracota"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo.
+  // CONFERIR: o brilho altera a leitura da cor. As leituras são a cor de base.
+  ...shades("oce-mmg", "estimada", [
+    ["bw20052317", "Nude", "#a6645c", "marrom rosado"],
+    ["bw20052318", "Rose", "#c7777e", "malva rosado"],
   ]),
 ];
 

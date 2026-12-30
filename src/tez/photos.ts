@@ -1806,4 +1806,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-mml-bw20049561": qdb("20049561/50f70847-9018-4c1d-8276-fb218b21470b-20049561-oceane-mar-mend-charm-nude-bat-liq-42g.png"),
   "oce-mmv-bw20052315": qdb("20052315/629c16c6-bdf7-4cf3-8751-721b64a6f2c9-oceane-by-marilia-mendonca-velvet-red-star-vermelho-batom-32g.png"),
   "oce-mmv-bw20052316": qdb("20052316/70dd2d0a-caeb-4900-8838-f065e1a91cf0-oceane-by-marilia-mendonca-velvet-charm-kiss-nude-batom-32g.png"),
+  "oce-mmg-bw20052317": qdb("20052317/824b4bb7-1937-460f-ae90-5d3678300d8e-oceane-by-marilia-mendonca-nude-brilho-labial-38g.png"),
+  "oce-mmg-bw20052318": qdb("20052318/6f3e1209-659d-4b82-bc93-808d1d052a6a-oceane-by-marilia-mendonca-rose-brilho-labial-38g.png"),
 };
