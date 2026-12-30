@@ -1522,6 +1522,11 @@ export const EANS: Record<string, Ean[]> = {
   "payot-lm-49805": [{ code: "7896609551363", source: "marca" }], // Chocolate
   "payot-lm-49801": [{ code: "7896609549759", source: "marca" }], // Cereja
   "payot-lm-49806": [{ code: "7896609551370", source: "marca" }], // Vinho
+  "payot-gl-49202": [{ code: "7896609548417", source: "marca" }], // Ibiza
+  "payot-gl-49204": [{ code: "7896609548431", source: "marca" }], // Floripa
+  "payot-gl-49203": [{ code: "7896609548424", source: "marca" }], // Búzios
+  "payot-gl-49205": [{ code: "7896609551271", source: "marca" }], // Havaí
+  "payot-gl-49201": [{ code: "7896609548400", source: "marca" }], // Bali
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -327,6 +327,7 @@ export const UNRATED: Unrated[] = [
   ...tones("vic-st", "amostra", [["vb01stt03", "Mistério"]]),
   ...tones("vic-sb", "transparente", [["vb01stb01", "Fada"]]),
   ...tones("vic-sb", "fantasia", [["vb01stb04", "Diva"]]),
+  ...tones("payot-gl", "transparente", [["49201", "Bali"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

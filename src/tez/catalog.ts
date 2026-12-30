@@ -1655,6 +1655,14 @@ export const LINES = {
     desc: "Lápis cremoso de cor intensa, para lábios e olhos.",
     bareNames: true,
   },
+  "payot-gl": {
+    brand: "Payot",
+    name: "Gloss Labial Ácido Hialurônico",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e acabamento brilhante, com versões lisas, cintilantes e uma transparente.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4070,6 +4078,15 @@ export const PRODUCTS: Product[] = [
     ["49805", "Chocolate", "#62372f", "marrom escuro"],
     ["49801", "Cereja", "#d21e30", "vermelho"],
     ["49806", "Vinho", "#960c22", "vermelho escuro"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada oficial. As fotos são
+  // Display P3, e a loja tira o perfil: as cores já estão convertidas. Não leia de novo sem converter.
+  // CONFERIR: o brilho altera a leitura. Ibiza e Búzios têm partículas cintilantes.
+  ...shades("payot-gl", "estimada", [
+    ["49202", "Ibiza", "#ec7e74", "rosa pêssego"],
+    ["49204", "Floripa", "#dd0027", "vermelho"],
+    ["49203", "Búzios", "#a5344a", "vinho"],
+    ["49205", "Havaí", "#873130", "marrom avermelhado"],
   ]),
 ];
 
