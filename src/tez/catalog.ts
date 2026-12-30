@@ -1821,6 +1821,14 @@ export const LINES = {
     desc: "Batom líquido de longa duração.",
     bareNames: true,
   },
+  "oce-lmb": {
+    brand: "Océane",
+    name: "Larissa Manoela Skin Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bisnaga, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4353,6 +4361,13 @@ export const PRODUCTS: Product[] = [
     ["bw20052319", "Luxury", "#922547", "vinho"],
     ["bw20052320", "Moody", "#ba6162", "rosa queimado"],
     ["bw20052321", "Throwback", "#b25362", "malva rosado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: textura do produto.
+  // CONFERIR: o brilho altera a leitura da cor. O Mango tem muito reflexo na foto. O Menta não tem
+  // foto, e o código dele é do Tez.
+  ...shades("oce-lmb", "estimada", [
+    ["ep69025", "Mango", "#d86d43", "coral alaranjado"],
+    ["ep69026", "Cherry", "#b80102", "vermelho cereja"],
   ]),
 ];
 
