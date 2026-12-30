@@ -49,6 +49,7 @@ export const BRAND_INFO: Record<string, string> = {
   MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
   Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
   "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
+  Océane: "Marca brasileira de maquiagem e cuidados com a pele.",
   "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
 };
 
@@ -1632,6 +1633,252 @@ export const LINES = {
     name: "Stick Brilhoso",
     category: "MULTIFUNCIONAL · EFEITO",
     desc: "Bastão com brilho para olhos, que também pode ir nos lábios.",
+    bareNames: true,
+  },
+  "oce-tl": {
+    brand: "Océane",
+    name: "The Lipstick",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, com tons cremosos, semi-matte e matte.",
+    bareNames: true,
+  },
+  "oce-cml": {
+    brand: "Océane",
+    name: "Color My Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "oce-gm": {
+    brand: "Océane",
+    name: "Glossy Me",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com versões cintilantes e uma transparente.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-lo": {
+    brand: "Océane",
+    name: "Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial em gel, de acabamento brilhante e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-lte": {
+    brand: "Océane",
+    name: "Lip Tinted Edition",
+    category: "LIP TINT · BRILHANTE",
+    desc: "Lip tint líquido para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-sk": {
+    brand: "Océane",
+    name: "Soft Kiss Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão, de textura cremosa, brilho e cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-ll": {
+    brand: "Océane",
+    name: "Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis para contorno e preenchimento dos lábios.",
+    bareNames: true,
+  },
+  "oce-slp": {
+    brand: "Océane",
+    name: "4You Silky Lip Pen",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial líquida, de acabamento matte.",
+    bareNames: true,
+  },
+  "oce-lbp": {
+    brand: "Océane",
+    name: "4You Lip Balm Pen",
+    category: "BÁLSAMO LABIAL · EM CANETA",
+    desc: "Bálsamo em caneta, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-lof": {
+    brand: "Océane",
+    name: "4You Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial translúcido, com um leve toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-cap": {
+    brand: "Océane",
+    name: "Capri Lipstick",
+    category: "BATOM · SEMI-MATTE",
+    desc: "Batom em bastão de acabamento semi-matte.",
+    bareNames: true,
+  },
+  "oce-cag": {
+    brand: "Océane",
+    name: "Capri Lip Gloss",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss translúcido com partículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-tp": {
+    brand: "Océane",
+    name: "Tinted Pen",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial líquida, de acabamento matte.",
+    bareNames: true,
+  },
+  "oce-ltg": {
+    brand: "Océane",
+    name: "Nádia Tambasco Lip To Glow",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho uniforme, em formato compacto.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-sl": {
+    brand: "Océane",
+    name: "Nádia Tambasco Sweet Lips",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Revitalizador labial em bastão, cremoso e luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-msg": {
+    brand: "Océane",
+    name: "Mariana Saad Lip Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura consistente, com versões cintilantes e uma matte.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-msl": {
+    brand: "Océane",
+    name: "Mariana Saad Lip Liner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial de toque cremoso e acabamento matte.",
+    bareNames: true,
+  },
+  "oce-msm": {
+    brand: "Océane",
+    name: "Mariana Saad Lipstick Matte",
+    category: "BATOM EM LÁPIS · MATTE",
+    desc: "Batom em formato de lápis, de acabamento matte.",
+    bareNames: true,
+  },
+  "oce-mst": {
+    brand: "Océane",
+    name: "Mariana Saad Tinted Pen",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial líquida, de acabamento matte.",
+    bareNames: true,
+  },
+  "oce-msp": {
+    brand: "Océane",
+    name: "Mariana Saad Filler Primer",
+    category: "PRIMER LABIAL · INCOLOR",
+    desc: "Primer transparente, para usar antes do batom ou do gloss.",
+    bareNames: true,
+  },
+  "oce-msb": {
+    brand: "Océane",
+    name: "Mariana Saad Lip Glowy Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em bisnaga.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-mml": {
+    brand: "Océane",
+    name: "Marília Mendonça Liquid Lipstick",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido da parceria com Marília Mendonça.",
+    bareNames: true,
+  },
+  "oce-mmv": {
+    brand: "Océane",
+    name: "Marília Mendonça Velvet Lipstick",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+    bareNames: true,
+  },
+  "oce-mmg": {
+    brand: "Océane",
+    name: "Marília Mendonça Lip Gloss",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss cintilante da parceria com Marília Mendonça.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-lms": {
+    brand: "Océane",
+    name: "Larissa Manoela Lip Stain",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de longa duração.",
+    bareNames: true,
+  },
+  "oce-lmb": {
+    brand: "Océane",
+    name: "Larissa Manoela Skin Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bisnaga, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-ssf": {
+    brand: "Océane",
+    name: "Sabrina Sato Flush Tint",
+    category: "LIP TINT · BRILHANTE",
+    desc: "Lip tint em gel, de efeito molhado.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-lf": {
+    brand: "Océane",
+    name: "Lip Fash",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de textura cremosa e acabamento matte.",
+    bareNames: true,
+  },
+  "oce-ltd": {
+    brand: "Océane",
+    name: "Lip Tinted",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte, em frasco pequeno.",
+    bareNames: true,
+  },
+  "oce-gmp": {
+    brand: "Océane",
+    name: "Glossy Me Pocket",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss em frasco de 3,5 ml, em tons nude.",
+    bareNames: true,
+    sheer: true,
+  },
+  "oce-mc": {
+    brand: "Océane",
+    name: "My Chubby",
+    category: "BATOM EM LÁPIS · MATTE",
+    desc: "Batom em lápis retrátil, de acabamento matte.",
+    bareNames: true,
+  },
+  "oce-adl": {
+    brand: "Océane",
+    name: "Ale de Souza Lip Fash",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
+  "oce-adn": {
+    brand: "Océane",
+    name: "Ale de Souza Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis para contorno dos lábios.",
     bareNames: true,
   },
   "mky-bc": {
@@ -4051,6 +4298,258 @@ export const PRODUCTS: Product[] = [
   ...shades("vic-sb", "estimada", [
     ["vb01stb02", "Deusa", "#764242", "marrom rosado"],
     ["vb01stb03", "Musa", "#954e4c", "marrom avermelhado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; o Rosé Pink, pela
+  // bala.
+  // CONFERIR: Hibiscus, Clove e Rosemary parecem mais rosados na pele, nas fotos da marca, do que na
+  // amostra. O Rosemary é descrito como de fundo translúcido.
+  ...shades("oce-tl", "estimada", [
+    ["ap2001152cr157f", "Sienna", "#ad5756", "rosa queimado"],
+    ["ap2001152c003f", "Red Kiss", "#dc162f", "vermelho"],
+    ["ap2001152c0306f", "Nude Pink", "#cc746a", "nude rosado"],
+    ["ap2001152cr171f", "Spritz", "#c42733", "vermelho"],
+    ["ap2001152cr933f", "Bellini", "#ae5852", "nude terracota"],
+    ["ap2001152c007f", "Sangria", "#78312f", "marrom avermelhado"],
+    ["ap2001152cr159f", "Hibiscus", "#7e4149", "marrom avermelhado"],
+    ["ap2001152co075f", "Clove", "#904854", "malva escuro"],
+    ["ap2001152co073f", "Cinnamon", "#8d403f", "marrom avermelhado"],
+    ["ap2001152c0303f", "Rosemary", "#9d5c5e", "marrom rosado"],
+    ["ap2001152co047f", "Rosé Pink", "#bc5459", "rosa queimado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha.
+  ...shades("oce-cml", "estimada", [
+    ["ap2001151cr156f", "Real Deal", "#bc011c", "vermelho cereja"],
+    ["ap2001151cr157f", "Naked", "#c87056", "nude terracota"],
+    ["ap2001151cr159f", "Hype", "#b4454a", "vermelho queimado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; o Rosé Pink, pelo
+  // frasco.
+  // CONFERIR: o brilho altera a leitura da cor. O Rose fica menos vivo no frasco do que na amostra, e a
+  // marca chama o Natural Rose de rosa claro, mas a amostra é alaranjada.
+  ...shades("oce-gm", "estimada", [
+    ["ap2001062c0306f", "Rose", "#ef525b", "rosa coral"],
+    ["ap2001062c0303f", "Natural Rose", "#de7559", "coral alaranjado"],
+    ["ap2001062cr157f", "Shimmer Brown", "#e17d69", "nude pêssego"],
+    ["ap2001062co047f", "Rosé Pink", "#cc777b", "rosa nude"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: mancha do produto ao lado da bisnaga, na foto
+  // principal.
+  // CONFERIR: a amostra da ficha é uma camada grossa e muito mais escura. Comece por Ruby e Cocoa. A
+  // foto do Fuchsia parece gerada por IA.
+  ...shades("oce-lo", "estimada", [
+    ["ap2001063c003f", "Ruby", "#f80122", "vermelho"],
+    ["ap2001063c0306f", "Blossom", "#f65b6b", "rosa coral"],
+    ["ap2001063c1313f", "Fuchsia", "#c0254f", "vinho"],
+    ["ap2001063c007f", "Cocoa", "#8a230e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; o Rosé Pink, pela
+  // bala, que é cintilante.
+  // CONFERIR: o brilho altera a leitura da cor. A marca descreve Frisky e Lovely como translúcidos: nos
+  // lábios devem ficar mais claros.
+  ...shades("oce-sk", "estimada", [
+    ["ap2001370c007f", "Frisky", "#6d3734", "marrom avermelhado"],
+    ["ap2001370cr159f", "Lovely", "#9f4149", "vermelho queimado"],
+    ["ap2001370cr157f", "Maple", "#a74746", "marrom avermelhado"],
+    ["ap2001370co009f", "Apricot", "#bc5c4c", "nude terracota"],
+    ["ap2001370co047f", "Rosé Pink", "#d26d67", "rosa coral"],
+  ]),
+  // Cores lidas em 28/12/2026: em oceane.com.br, na amostra oficial de cor; os tons fora de linha (bw),
+  // em belezanaweb.com.br, na faixa de cor da base do lápis.
+  // CONFERIR: a faixa é de plástico e saiu mais viva do que a amostra onde deu para comparar. Comece
+  // por Natural Beige e Morning Coffee.
+  ...shades("oce-ll", "estimada", [
+    ["ap2000309cr974f", "Warm Red", "#8e0e1b", "vermelho escuro"],
+    ["ap2000309cr947f", "Lady Rose", "#9d4949", "marrom rosado"],
+    ["ap2000309cr975f", "Frappucino", "#854a42", "marrom"],
+    ["ap2000309cr976f", "Beige Brown", "#97594e", "marrom rosado"],
+    ["ap2000309co092f", "Warm Caramel", "#9c6b5d", "nude"],
+    ["bw36908", "Old Chic", "#c36573", "malva rosado"],
+    ["bw36909", "Delirious", "#ab5ab0", "roxo"],
+    ["bw36910", "Pink Candy", "#e860a1", "pink magenta"],
+    ["bw36911", "Lord Plum", "#af3a6f", "ameixa"],
+    ["bw36912", "Red Flame", "#e8383d", "vermelho"],
+    ["bw36913", "Salmon", "#e88e8e", "rosa nude"],
+    ["bw36914", "Chocolate Nut", "#90383a", "marrom avermelhado"],
+    ["bw36915", "Pink Gaga", "#a8325e", "ameixa"],
+    ["bw36916", "Deep Plum", "#60373a", "marrom escuro"],
+    ["bw46540", "Morning Coffee", "#9c1411", "vermelho cereja"],
+    ["bw46541", "Natural Beige", "#a4443d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha.
+  // CONFERIR: a marca descreve o Magenta como rosa marcante e o Mauve como rosa claro, mas as amostras
+  // são avermelhadas.
+  ...shades("oce-slp", "estimada", [
+    ["ap2001183c0306f", "Magenta", "#a12c25", "marrom avermelhado"],
+    ["ap2001183cr157f", "Mauve", "#c55a50", "nude terracota"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha.
+  // CONFERIR: a amostra é uma camada grossa, e a marca descreve as cores como leves: nos lábios devem
+  // ficar bem mais claras.
+  ...shades("oce-lbp", "estimada", [
+    ["ap2001186c003f", "Berry", "#94242d", "vermelho escuro"],
+    ["ap2001186co009f", "Coral", "#b02629", "vermelho"],
+  ]),
+  // Cores lidas em 28/12/2026: o Godness, na amostra oficial de oceane.com.br; o Beloved, que saiu da
+  // loja, na amostra de belezanaweb.com.br.
+  ...shades("oce-cap", "estimada", [
+    ["ap2001213cr162f", "Godness", "#5f2826", "marrom escuro"],
+    ["bw20065560", "Beloved", "#ab5e50", "nude terracota"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; Nude Night e Astral,
+  // que saíram da loja, pelo frasco, em belezanaweb.com.br.
+  // CONFERIR: o brilho altera a leitura da cor.
+  ...shades("oce-ltg", "estimada", [
+    ["ap2000766cr90", "Obsession", "#cd7379", "rosa nude"],
+    ["ap2000766cr159", "Luxe", "#dc7678", "rosa nude"],
+    ["bw83277", "Nude Night", "#db9684", "nude pêssego"],
+    ["bw83279", "Astral", "#e4281e", "vermelho"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha, na parte de cor cheia.
+  // CONFERIR: as amostras são camadas translúcidas sobre fundo branco. Nos lábios a cor varia bastante,
+  // sobretudo no Candy.
+  ...shades("oce-sl", "estimada", [
+    ["ap2000901cr111", "Amour", "#fe2f69", "rosa morango"],
+    ["ap2000901c1005f", "Punchy", "#9d4869", "ameixa"],
+    ["ap2000901cr159", "Candy", "#fdc8c6", "rosa claro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e belezanaweb.com.br em 28/12/2026: amostra chapada do
+  // varejo; o Must Have, pelo frasco.
+  // CONFERIR: o brilho altera a leitura da cor. O Sunset é cintilante, e a amostra mostra só a cor de
+  // base. O Yes I Do é o único opaco da linha.
+  ...shades("oce-msg", "estimada", [
+    ["bw80156", "Must Have", "#f7c4c4", "rosa claro"],
+    ["ep56738", "Nude Me", "#e18572", "nude pêssego"],
+    ["bw80158", "Berry Pink", "#e84353", "vermelho rosado"],
+    ["bw80159", "Yes I Do", "#e2967e", "nude pêssego"],
+    ["bw85634", "Sunset", "#ff986f", "pêssego"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo; o True Red, pelo
+  // traço do lápis.
+  // CONFERIR: outra loja mostra Baby Lips e Good Times bem mais claros. O Soulmate aparece arroxeado em
+  // uma das fotos.
+  ...shades("oce-msl", "estimada", [
+    ["bw80163", "Baby Lips", "#924d3e", "marrom rosado"],
+    ["bw80164", "Good Times", "#8f4345", "marrom avermelhado"],
+    ["bw80165", "Soulmate", "#934650", "malva escuro"],
+    ["ep177720", "True Red", "#9c1416", "vermelho cereja"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
+  ...shades("oce-msm", "estimada", [
+    ["ep65999", "Real Red", "#ed2830", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
+  ...shades("oce-mst", "estimada", [
+    ["ep66701", "Red My Lips", "#ce2f2c", "vermelho"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: amostra chapada do varejo, conferida com o frasco.
+  ...shades("oce-mml", "estimada", [
+    ["bw20049559", "Super Star", "#c62224", "vermelho"],
+    ["bw20049560", "Diva", "#c54c66", "malva rosado"],
+    ["bw20049561", "Charm", "#d05753", "rosa queimado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: amostra chapada do varejo, conferida com a bala.
+  ...shades("oce-mmv", "estimada", [
+    ["bw20052315", "Red Star", "#b92638", "vermelho cereja"],
+    ["bw20052316", "Charm Kiss", "#b1605a", "nude terracota"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo.
+  // CONFERIR: o brilho altera a leitura da cor. As leituras são a cor de base.
+  ...shades("oce-mmg", "estimada", [
+    ["bw20052317", "Nude", "#a6645c", "marrom rosado"],
+    ["bw20052318", "Rose", "#c7777e", "malva rosado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo.
+  // CONFERIR: as amostras do varejo não batem com os frascos. No pincel, Moody e Throwback parecem mais
+  // escuros.
+  ...shades("oce-lms", "estimada", [
+    ["bw20052319", "Luxury", "#922547", "vinho"],
+    ["bw20052320", "Moody", "#ba6162", "rosa queimado"],
+    ["bw20052321", "Throwback", "#b25362", "malva rosado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: textura do produto.
+  // CONFERIR: o brilho altera a leitura da cor. O Mango tem muito reflexo na foto. O Menta não tem
+  // foto, e o código dele é do Tez.
+  ...shades("oce-lmb", "estimada", [
+    ["ep69025", "Mango", "#d86d43", "coral alaranjado"],
+    ["ep69026", "Cherry", "#b80102", "vermelho cereja"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
+  // CONFERIR: as três amostras são vermelhos muito vivos e parecidos, com jeito de cor digital. São as
+  // leituras menos seguras da marca: confirme antes das outras.
+  ...shades("oce-ssf", "estimada", [
+    ["ep72847", "Petal", "#f2010e", "vermelho"],
+    ["ep72848", "Crush", "#ff0129", "vermelho"],
+    ["ep72849", "Icon", "#f21008", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: face da bala, em um recorte sem reflexo.
+  // CONFERIR: o Pandora tem reflexo na face lida.
+  ...shades("oce-lf", "estimada", [
+    ["bw32486", "Pinkalicious", "#d95261", "rosa queimado"],
+    ["bw32487", "Cassandra", "#c32828", "vermelho"],
+    ["bw32488", "Raspberry Kiss", "#983055", "ameixa"],
+    ["bw32489", "Vive La Vie", "#e77689", "rosa coral"],
+    ["bw32490", "Pandora", "#c25d68", "malva rosado"],
+    ["bw32491", "Apéro", "#af3a46", "vermelho queimado"],
+    ["bw32492", "Apocalips", "#e64755", "rosa coral"],
+    ["bw32493", "Make Me Scream, Tangerine!", "#ff5742", "coral alaranjado"],
+    ["bw32525", "Gorgeous Nut", "#cb716b", "nude rosado"],
+    ["bw32526", "Sweet Rose", "#d67d74", "nude rosado"],
+    ["bw32527", "Summer Day", "#d96251", "coral alaranjado"],
+    ["bw32528", "Lolla", "#b45e62", "marrom rosado"],
+    ["bw32529", "Crazy Peach", "#ea7940", "laranja"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo.
+  ...shades("oce-ltd", "estimada", [
+    ["bw32534", "New York", "#cc2929", "vermelho"],
+    ["bw32535", "Mônaco", "#c76d65", "nude rosado"],
+    ["bw32536", "Paris", "#daa999", "nude"],
+    ["bw32537", "Milão", "#d67e8f", "malva rosa"],
+    ["bw32538", "London", "#6f2f37", "vinho escuro"],
+    ["bw32539", "Ibiza", "#d3474b", "rosa queimado"],
+    ["bw32540", "São Paulo", "#bc595d", "rosa queimado"],
+    ["bw32541", "Bahamas", "#d02d34", "vermelho"],
+    ["bw32542", "Rio de Janeiro", "#d95938", "coral alaranjado"],
+    ["bw32543", "Toscana", "#c8969b", "malva"],
+    ["bw32544", "Dubai", "#d463a4", "pink fúcsia"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo. É a
+  // versão antiga do Glossy Me.
+  // CONFERIR: o brilho altera a leitura da cor. O Shimmer Glam é cintilante, e a leitura é a cor de
+  // base. O Power Luster está sem foto.
+  ...shades("oce-gmp", "estimada", [
+    ["bw32593", "Power Luster", "#d2877a", "nude rosado"],
+    ["bw32594", "Fab Fash", "#efbcab", "nude pêssego"],
+    ["bw32595", "Shimmer Glam", "#d0a492", "nude"],
+    ["bw32596", "Discrety Beauty", "#be8064", "nude"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: ponta do batom, fora do reflexo.
+  ...shades("oce-mc", "estimada", [
+    ["bw51967", "Downtown", "#b94b49", "vermelho queimado"],
+    ["bw51968", "Trendy", "#b1021a", "vermelho cereja"],
+    ["bw51969", "Street Style", "#ac4f59", "malva rosado"],
+    ["bw51970", "High Low", "#d1534e", "rosa queimado"],
+    ["bw51971", "Hype", "#9d3434", "vermelho queimado"],
+    ["bw51972", "Naked", "#e4a095", "nude"],
+    ["bw51973", "Real Deal", "#7b1623", "vinho"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: face da bala, em um recorte sem reflexo.
+  ...shades("oce-adl", "estimada", [
+    ["bw34960", "Claudia", "#da8690", "rosa nude"],
+    ["bw34961", "Grazi", "#ee7f9e", "malva rosa"],
+    ["bw34962", "Paola", "#fc4950", "coral"],
+    ["bw34963", "Fernanda", "#eb4548", "coral"],
+    ["bw34964", "Debora", "#d64874", "pink magenta"],
+    ["bw34965", "Bruna", "#e64d7f", "pink"],
+    ["bw34966", "Juliana", "#a72331", "vermelho cereja"],
+    ["bw34967", "Taís", "#833238", "marrom avermelhado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: faixa de cor na base do lápis.
+  // CONFERIR: a faixa é de plástico e pode ser mais viva do que o traço.
+  ...shades("oce-adn", "estimada", [
+    ["bw34976", "Fernanda", "#b8284e", "ameixa"],
+    ["bw34977", "Monica", "#af1658", "ameixa"],
+    ["bw34980", "Thalita", "#a4263c", "vinho"],
+    ["bw34981", "Andreia", "#a35a7d", "malva"],
   ]),
   // Cores lidas em loja.marykay.com.br em 28/12/2026: foto oficial da bala, na faixa iluminada ao lado
   // do reflexo.

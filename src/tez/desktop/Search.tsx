@@ -78,7 +78,7 @@ export function Search({
 
         <div style={{ marginTop: 32 }}><SearchBox T={T} compact={false} value={st.searchQuery} onChange={onQuery} onSearch={onSearch} /></div>
         <ColorFilter active={st.color} T={T} />
-        <BrandFilter query={st.submittedQuery} T={T} />
+        <BrandFilter query={st.submittedQuery} T={T} wide />
       </div>
 
       {st.submittedQuery && !results.length && (
