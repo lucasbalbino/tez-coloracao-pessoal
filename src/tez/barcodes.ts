@@ -1533,6 +1533,10 @@ export const EANS: Record<string, Ean[]> = {
   "mky-gu-10250049": [{ code: "7899594005774", source: "marca" }], // Fancy Coral
   "mky-gu-10250056": [{ code: "7899594005767", source: "marca" }], // Beach Bronze
   "mky-gu-10250057": [{ code: "7899594004166", source: "marca" }], // Pink Ballerina
+  "mky-ba-10244807": [{ code: "7899594005361", source: "marca" }], // Red Crush
+  "mky-ba-10244808": [{ code: "7899594005385", source: "marca" }], // Mauve Love
+  "mky-ba-10244809": [{ code: "7899594005392", source: "marca" }], // Coral Love
+  "mky-ba-10244810": [{ code: "7899594005354", source: "marca" }], // Magenta Crush
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

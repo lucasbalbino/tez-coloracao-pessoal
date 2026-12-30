@@ -1663,6 +1663,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mky-ba": {
+    brand: "Mary Kay",
+    name: "Bálsamo Labial com Cor At Play",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão com cor, que pode ser aplicada em camadas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4094,6 +4102,14 @@ export const PRODUCTS: Product[] = [
     ["10250057", "Pink Ballerina", "#e78293", "rosa claro"],
     ["10249012", "Iconic Red", "#cb1f40", "vermelho rosado"],
     ["10249007", "Berry Delight", "#bf1d63", "pink magenta"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: textura oficial.
+  // CONFERIR: a textura é espessa; em uma camada, a cor é mais leve.
+  ...shades("mky-ba", "estimada", [
+    ["10244807", "Red Crush", "#bd0c23", "vermelho"],
+    ["10244808", "Mauve Love", "#bf5350", "rosa queimado"],
+    ["10244809", "Coral Love", "#fb7654", "coral alaranjado"],
+    ["10244810", "Magenta Crush", "#ae265f", "pink magenta"],
   ]),
 ];
 

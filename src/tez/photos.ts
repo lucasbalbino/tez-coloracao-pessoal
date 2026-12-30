@@ -1763,4 +1763,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mky-gu-10250056": mky(158164),
   "mky-gu-10250057": mky(158462),
   "mky-gu-10249012": (px) => `https://www.marykay.com/dw/image/v2/BKGS_PRD/on/demandware.static/-/Sites-us-master-catalog/default/dw460b7fee/hi-res/10001/mary-kay-unlimited-lip-gloss-iconic-red-open.png?sw=${px}&sh=${px}&sm=fit`,
+  "mky-ba-10244807": mky(157836),
+  "mky-ba-10244808": mky(157839),
+  "mky-ba-10244809": mky(157842),
+  "mky-ba-10244810": mky(157845),
 };
