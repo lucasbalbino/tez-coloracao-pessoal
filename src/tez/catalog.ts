@@ -1702,6 +1702,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-lof": {
+    brand: "Océane",
+    name: "4You Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial translúcido, com um leve toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

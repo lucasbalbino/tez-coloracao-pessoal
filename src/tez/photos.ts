@@ -1771,4 +1771,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-lbp-ap2001186cr085f": oce(207403, "AP2001186CR085F_hidratante_labial_transparente_lip_balm_pen_clear_oceane_4_you_1.jpg"),
   "oce-lbp-ap2001186c003f": oce(207421, "AP2001186C003F_hidratante_labial_vermelho_lip_balm_pen_berry_oceane_4_you_1.jpg"),
   "oce-lbp-ap2001186co009f": oce(207412, "AP2001186CO009F_hidratante_labial_coral_lip_balm_pen_coral_oceane_4_you_1.jpg"),
+  "oce-lof-ap2001188c0306f": oce(207394, "AP2001188C0306F_lip_oil_rosa_punch_oceane_4_you_1.jpg"),
 };

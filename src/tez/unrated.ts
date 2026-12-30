@@ -332,6 +332,8 @@ export const UNRATED: Unrated[] = [
   // preto. Na embalagem, o nome é só "Lip Tinted", igual ao da linha antiga.
   ...tones("oce-lte", "amostra", [["ap2001061c0634f", "Pink"]]),
   ...tones("oce-lbp", "transparente", [["ap2001186cr085f", "Clear"]]),
+  // O frasco é vermelho, mas o produto espalhado aparece quase sem cor.
+  ...tones("oce-lof", "amostra", [["ap2001188c0306f", "Rosa Punch"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
