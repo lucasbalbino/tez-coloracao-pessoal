@@ -1993,4 +1993,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-mb-e97811": qdb("E97811/615751d1-eaff-4224-a0c5-0c7628381f0b-ed-16-26-eudora-make-batom-liquido-matte-blur-marrom-5ml-97811-1.jpg"),
   "eud-mb-e97812": qdb("E97812/aaf84cab-9df5-4032-b052-6dca90ee73de-ed-16-26-eudora-make-batom-liquido-matte-blur-vermelho-5ml-97812-1.jpg"),
   "eud-mb-e97815": qdb("E97815/c6b59b89-2d5e-4ba9-90a4-014dd0e88649-ed-16-26-eudora-make-batom-liquido-matte-blur-malva-5ml-97815-1.jpg"),
+  "eud-tb-e58334": qdb("E58334/67132712-5ec8-4570-be96-8e4d8a63d584-e58334-batom-liquido-soul-turbo-aberto.jpg"),
+  "eud-tb-e58333": qdb("E58333/024065e7-181a-4d64-841f-9c67552b538a-e58333-batom-liquido-soul-turbo-aberto.jpg"),
+  "eud-tb-e58335": qdb("E58335/ec5bb611-38d4-413e-974c-601325374e32-e58335-batom-liquido-soul-turbo-aberto.jpg"),
 };

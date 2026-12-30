@@ -1726,6 +1726,9 @@ export const EANS: Record<string, Ean[]> = {
   "eud-mb-e97811": [{ code: "7891033978113", source: "deduzido" }], // Marrom
   "eud-mb-e97812": [{ code: "7891033978120", source: "deduzido" }], // Vermelho
   "eud-mb-e97815": [{ code: "7891033978151", source: "deduzido" }], // Malva
+  "eud-tb-e58334": [{ code: "7891033583348", source: "deduzido" }], // Rosa Pink Turbinado
+  "eud-tb-e58333": [{ code: "7891033583331", source: "deduzido" }], // Vermelho Turbinado
+  "eud-tb-e58335": [{ code: "7891033583355", source: "deduzido" }], // Marrom Turbinado
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

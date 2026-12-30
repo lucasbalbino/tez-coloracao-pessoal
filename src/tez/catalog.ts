@@ -1992,6 +1992,13 @@ export const LINES = {
     desc: "Batom líquido de efeito esfumado, para lábios e bochechas.",
     bareNames: true,
   },
+  "eud-tb": {
+    brand: "Eudora",
+    name: "Turbo Batom Líquido",
+    category: "BATOM LÍQUIDO · SEMIMATTE",
+    desc: "Batom líquido de alta cobertura e acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4808,6 +4815,12 @@ export const PRODUCTS: Product[] = [
     ["e97811", "Marrom", "#925a43", "marrom"],
     ["e97812", "Vermelho", "#7b231f", "vermelho escuro"],
     ["e97815", "Malva", "#834a53", "malva escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-tb", "estimada", [
+    ["e58334", "Rosa Pink Turbinado", "#aa3b5c", "rosa queimado"],
+    ["e58333", "Vermelho Turbinado", "#a5212c", "vermelho"],
+    ["e58335", "Marrom Turbinado", "#561a1c", "vinho escuro"],
   ]),
 ];
 
