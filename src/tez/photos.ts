@@ -1850,4 +1850,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-mc-bw51971": blz("oceane-my-chubby-hype-batom-matte-51971-1456953547924025801.jpg"),
   "oce-mc-bw51972": blz("oceane-my-chubby-naked-batom-matte-51972-8510989488674160027.jpg"),
   "oce-mc-bw51973": blz("oceane-my-chubby-real-deal-batom-matte-51973-6960852768421428486.jpg"),
+  "oce-adl-bw34960": blz("oceane-femme-ale-de-souza-lip-fash-claudia-batom-matte-32g-34960-1612273912277454355.jpg"),
+  "oce-adl-bw34961": blz("oceane-femme-ale-de-souza-lip-fash-grazi-batom-matte-32g-34961-5211556478145246361.jpg"),
+  "oce-adl-bw34962": blz("oceane-femme-ale-de-souza-lip-fash-paola-batom-matte-32g-34962-755600280178045915.png"),
+  "oce-adl-bw34963": blz("oceane-femme-ale-de-souza-lip-fash-fernanda-batom-matte-32g-34963-3726627935453950265.jpg"),
+  "oce-adl-bw34964": blz("oceane-femme-ale-de-souza-lip-fash-debora-batom-matte-32g-34964-2286110585138594849.jpg"),
+  "oce-adl-bw34965": blz("oceane-femme-ale-de-souza-lip-fash-bruna-batom-matte-32g-34965-7993404105399879536.jpg"),
+  "oce-adl-bw34966": blz("oceane-femme-ale-de-souza-lip-fash-juliana-batom-matte-32g-34966-4436614523977091705.jpg"),
+  "oce-adl-bw34967": blz("oceane-femme-ale-de-souza-lip-fash-tais-batom-matte-32g-34967-7900030609870440968.jpg"),
 };

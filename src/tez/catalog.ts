@@ -1866,6 +1866,13 @@ export const LINES = {
     desc: "Batom em lápis retrátil, de acabamento matte.",
     bareNames: true,
   },
+  "oce-adl": {
+    brand: "Océane",
+    name: "Ale de Souza Lip Fash",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4464,6 +4471,17 @@ export const PRODUCTS: Product[] = [
     ["bw51971", "Hype", "#9d3434", "vermelho queimado"],
     ["bw51972", "Naked", "#e4a095", "nude"],
     ["bw51973", "Real Deal", "#7b1623", "vinho"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: face da bala, em um recorte sem reflexo.
+  ...shades("oce-adl", "estimada", [
+    ["bw34960", "Claudia", "#da8690", "rosa nude"],
+    ["bw34961", "Grazi", "#ee7f9e", "malva rosa"],
+    ["bw34962", "Paola", "#fc4950", "coral"],
+    ["bw34963", "Fernanda", "#eb4548", "coral"],
+    ["bw34964", "Debora", "#d64874", "pink magenta"],
+    ["bw34965", "Bruna", "#e64d7f", "pink"],
+    ["bw34966", "Juliana", "#a72331", "vermelho cereja"],
+    ["bw34967", "Taís", "#833238", "marrom avermelhado"],
   ]),
 ];
 
