@@ -1740,6 +1740,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-sl": {
+    brand: "Océane",
+    name: "Nádia Tambasco Sweet Lips",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Revitalizador labial em bastão, cremoso e luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4210,6 +4218,14 @@ export const PRODUCTS: Product[] = [
     ["ap2000766cr159", "Luxe", "#dc7678", "rosa nude"],
     ["bw83277", "Nude Night", "#db9684", "nude pêssego"],
     ["bw83279", "Astral", "#e4281e", "vermelho"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha, na parte de cor cheia.
+  // CONFERIR: as amostras são camadas translúcidas sobre fundo branco. Nos lábios a cor varia bastante,
+  // sobretudo no Candy.
+  ...shades("oce-sl", "estimada", [
+    ["ap2000901cr111", "Amour", "#fe2f69", "rosa morango"],
+    ["ap2000901c1005f", "Punchy", "#9d4869", "ameixa"],
+    ["ap2000901cr159", "Candy", "#fdc8c6", "rosa claro"],
   ]),
 ];
 

@@ -1781,4 +1781,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-ltg-ap2000766cr159": oce(196367, "AP2000766CR159_brilho_labial_rosa_nadia_tambasco_lip_to_glow_luxe_18g_1.jpg"),
   "oce-ltg-bw83277": qdbs("83277/83277_a.png"),
   "oce-ltg-bw83279": qdbs("83279/83279_a.png"),
+  "oce-sl-ap2000901cr111": oce(205170, "197762-800-800.jpg"),
+  "oce-sl-ap2000901c1005f": oce(205173, "197771-800-800.jpg"),
+  "oce-sl-ap2000901cr159": oce(205167, "197780-800-800.jpg"),
 };
