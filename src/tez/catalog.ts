@@ -1829,6 +1829,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-ssf": {
+    brand: "Océane",
+    name: "Sabrina Sato Flush Tint",
+    category: "LIP TINT · BRILHANTE",
+    desc: "Lip tint em gel, de efeito molhado.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4368,6 +4376,14 @@ export const PRODUCTS: Product[] = [
   ...shades("oce-lmb", "estimada", [
     ["ep69025", "Mango", "#d86d43", "coral alaranjado"],
     ["ep69026", "Cherry", "#b80102", "vermelho cereja"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
+  // CONFERIR: as três amostras são vermelhos muito vivos e parecidos, com jeito de cor digital. São as
+  // leituras menos seguras da marca: confirme antes das outras.
+  ...shades("oce-ssf", "estimada", [
+    ["ep72847", "Petal", "#f2010e", "vermelho"],
+    ["ep72848", "Crush", "#ff0129", "vermelho"],
+    ["ep72849", "Icon", "#f21008", "vermelho alaranjado"],
   ]),
 ];
 

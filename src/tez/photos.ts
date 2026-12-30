@@ -1813,4 +1813,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-lms-bw20052321": qdb("20052321/ce2a9d91-ca46-44be-8f4d-5fcddc15d5ee-oceane-by-larissa-manoela-lip-stain-throwback-rosado-batom-liquido-5g.png"),
   "oce-lmb-ep69025": epo(491341, "hidratante-labial-larissa-manoela-by-oceane-skin-balm-mango.jpg"),
   "oce-lmb-ep69026": epo(491349, "hidratante-labial-larissa-manoela-by-oceane-skin-balm-cherry.jpg"),
+  "oce-ssf-ep72847": epo(513475, "brilho-labial-sabrina-sato-by-oceane-flush-tint-petal.jpg"),
+  "oce-ssf-ep72848": epo(513481, "brilho-labial-sabrina-sato-by-oceane-flush-tint-crush.jpg"),
+  "oce-ssf-ep72849": epo(515676, "brilho-labial-sabrina-sato-by-oceane-flush-tint-icon.jpg"),
 };
