@@ -28,6 +28,8 @@ const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vtexi
 const oce = (id: number, file: string) => (px: number) => `https://oceane.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Fotos mais antigas da Beleza na Web, que usa o mesmo endereço da Quem Disse, Berenice?. */
 const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/5/${file}`;
+/** Os tons da Océane que saíram da loja dela usam as fotos da Época Cosméticos e da Beleza na Web. */
+const epo = (id: number, file: string) => (px: number) => `https://epocacosmeticos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1784,4 +1786,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-sl-ap2000901cr111": oce(205170, "197762-800-800.jpg"),
   "oce-sl-ap2000901c1005f": oce(205173, "197771-800-800.jpg"),
   "oce-sl-ap2000901cr159": oce(205167, "197780-800-800.jpg"),
+  "oce-msg-bw80155": qdb("80155/3c2fe67f-f675-4b43-88bf-1d46f5fe37f7-80155-oceane-lust-transparente-lipgloss3g.png"),
+  "oce-msg-bw80156": qdb("80156/4680fd38-078a-46b9-bcd8-2a1df574080f-80156-oceane-must-have-rosa-lipgloss3g.png"),
+  "oce-msg-ep56738": epo(408817, "brilho-labial-mariana-saad-by-oceane-lip-gloss-nude-me.jpg"),
+  "oce-msg-bw80158": qdb("80158/00ba9198-c0e4-49c5-80e5-65949113450f-80158-oceane-berry-pink-gloss-labial-3g.png"),
+  "oce-msg-bw80159": qdb("80159/2bb8ccb5-82b6-4783-9a0c-3a65d1cabfc5-80159-oceane-yes-i-do-nude-brilho-labial-3g.png"),
+  "oce-msg-bw85634": qdb("85634/be0c71dc-d3ce-441e-b421-481795558763-85634-oceane-lipgloss-sunset-rosa-dourado-brilho-labial-4g.png"),
 };

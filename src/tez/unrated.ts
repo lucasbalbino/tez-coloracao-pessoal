@@ -342,6 +342,7 @@ export const UNRATED: Unrated[] = [
     ["ap2001255cr157f", "Nude My Lips"],
     ["ap2001255c1006f", "Rose My Lips"],
   ]),
+  ...tones("oce-msg", "transparente", [["bw80155", "Lust"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

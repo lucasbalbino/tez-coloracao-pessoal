@@ -1748,6 +1748,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-msg": {
+    brand: "Océane",
+    name: "Mariana Saad Lip Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura consistente, com versões cintilantes e uma matte.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4226,6 +4234,17 @@ export const PRODUCTS: Product[] = [
     ["ap2000901cr111", "Amour", "#fe2f69", "rosa morango"],
     ["ap2000901c1005f", "Punchy", "#9d4869", "ameixa"],
     ["ap2000901cr159", "Candy", "#fdc8c6", "rosa claro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e belezanaweb.com.br em 28/12/2026: amostra chapada do
+  // varejo; o Must Have, pelo frasco.
+  // CONFERIR: o brilho altera a leitura da cor. O Sunset é cintilante, e a amostra mostra só a cor de
+  // base. O Yes I Do é o único opaco da linha.
+  ...shades("oce-msg", "estimada", [
+    ["bw80156", "Must Have", "#f7c4c4", "rosa claro"],
+    ["ep56738", "Nude Me", "#e18572", "nude pêssego"],
+    ["bw80158", "Berry Pink", "#e84353", "vermelho rosado"],
+    ["bw80159", "Yes I Do", "#e2967e", "nude pêssego"],
+    ["bw85634", "Sunset", "#ff986f", "pêssego"],
   ]),
 ];
 
