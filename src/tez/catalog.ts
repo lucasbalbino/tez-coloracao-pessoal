@@ -1663,6 +1663,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "payot-g3": {
+    brand: "Payot",
+    name: "Gloss Labial 3D",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento ultrabrilhante, com partículas de brilho.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4087,6 +4094,13 @@ export const PRODUCTS: Product[] = [
     ["49204", "Floripa", "#dd0027", "vermelho"],
     ["49203", "Búzios", "#a5344a", "vinho"],
     ["49205", "Havaí", "#873130", "marrom avermelhado"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada oficial.
+  // CONFERIR: o brilho e as partículas alteram a leitura, sobretudo a de Algodão Doce.
+  ...shades("payot-g3", "estimada", [
+    ["10", "Coral", "#fea48c", "pêssego"],
+    ["20", "Algodão Doce", "#f38aab", "rosa claro"],
+    ["30", "Goiaba", "#cf455c", "rosa queimado"],
   ]),
 ];
 
