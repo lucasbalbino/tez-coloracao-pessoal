@@ -1799,6 +1799,13 @@ export const LINES = {
     desc: "Batom líquido da parceria com Marília Mendonça.",
     bareNames: true,
   },
+  "oce-mmv": {
+    brand: "Océane",
+    name: "Marília Mendonça Velvet Lipstick",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4312,6 +4319,11 @@ export const PRODUCTS: Product[] = [
     ["bw20049559", "Super Star", "#c62224", "vermelho"],
     ["bw20049560", "Diva", "#c54c66", "malva rosado"],
     ["bw20049561", "Charm", "#d05753", "rosa queimado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: amostra chapada do varejo, conferida com a bala.
+  ...shades("oce-mmv", "estimada", [
+    ["bw20052315", "Red Star", "#b92638", "vermelho cereja"],
+    ["bw20052316", "Charm Kiss", "#b1605a", "nude terracota"],
   ]),
 ];
 

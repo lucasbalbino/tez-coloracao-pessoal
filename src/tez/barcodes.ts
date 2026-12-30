@@ -1569,6 +1569,8 @@ export const EANS: Record<string, Ean[]> = {
   "oce-mml-bw20049559": [{ code: "7898576398606", source: "varejo" }], // Super Star
   "oce-mml-bw20049560": [{ code: "7898576399450", source: "varejo" }], // Diva
   "oce-mml-bw20049561": [{ code: "7898576398620", source: "varejo" }], // Charm
+  "oce-mmv-bw20052315": [{ code: "7898576398811", source: "varejo" }], // Red Star
+  "oce-mmv-bw20052316": [{ code: "7898576398828", source: "varejo" }], // Charm Kiss
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
