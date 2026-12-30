@@ -2107,6 +2107,13 @@ export const LINES = {
     desc: "Lapiseira labial para contorno e preenchimento.",
     bareNames: true,
   },
+  "eud-ngl": {
+    brand: "Eudora",
+    name: "Niina Secrets Glassy Lips",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido de cor e efeito espelhado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5053,6 +5060,13 @@ export const PRODUCTS: Product[] = [
     ["e90105", "Vermelho Romântico", "#923c2f", "marrom avermelhado"],
     ["e90106", "Castanho Encantado", "#854b3f", "marrom"],
     ["e95313", "Marrom Aveludado", "#572528", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-ngl", "estimada", [
+    ["e96600", "Close-Up", "#833a31", "marrom avermelhado"],
+    ["e96599", "Flash On", "#b94256", "rosa queimado"],
+    ["e96601", "Zoom In", "#4e1327", "vinho escuro"],
   ]),
 ];
 

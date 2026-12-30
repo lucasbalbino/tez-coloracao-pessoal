@@ -1793,6 +1793,9 @@ export const EANS: Record<string, Ean[]> = {
   "eud-nsl-e90105": [{ code: "7891033901050", source: "varejo" }], // Vermelho Romântico
   "eud-nsl-e90106": [{ code: "7891033901067", source: "varejo" }], // Castanho Encantado
   "eud-nsl-e95313": [{ code: "7891033953134", source: "deduzido" }], // Marrom Aveludado
+  "eud-ngl-e96600": [{ code: "7891033966004", source: "deduzido" }], // Close-Up
+  "eud-ngl-e96599": [{ code: "7891033965991", source: "deduzido" }], // Flash On
+  "eud-ngl-e96601": [{ code: "7891033966011", source: "deduzido" }], // Zoom In
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

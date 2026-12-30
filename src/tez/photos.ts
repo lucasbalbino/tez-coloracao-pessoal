@@ -2060,4 +2060,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-nsl-e90105": qdb("E90105/43e2b40c-a9d9-4cd9-a50d-90059855c24d-ed-10-26-niina-scr-lap-lab-s-petals-r-petala-0-3g-90105-1.jpg"),
   "eud-nsl-e90106": qdb("E90106/b860ad62-5816-4777-8d33-ac2c274757bb-ed-10-26-niina-scr-lap-lab-s-petals-r-petala-0-3g-90106-1.jpg"),
   "eud-nsl-e95313": qdb("E95313/2cab48ef-153f-49db-9967-28a7a980fb16-lapiseira-labial-niina-secrets-soft-petals-marrom-aveludado-12g.png"),
+  "eud-ngl-e96600": qdb("E96600/bbd33fc5-e17b-4c7e-9f4d-4e24079766cd-ed-17-26-niina-secrets-batom-glassy-96660-1.jpg"),
+  "eud-ngl-e96599": qdb("E96599/14d1adee-9846-4154-b8ca-3c527108a951-ed-17-26-niina-secrets-batom-glassy-96599-1.jpg"),
+  "eud-ngl-e96601": qdb("E96601/69043f9b-f92e-4fac-91f0-07837946e58e-ed-17-26-niina-secrets-batom-glassy-96661-1.jpg"),
 };
