@@ -1596,6 +1596,9 @@ export const EANS: Record<string, Ean[]> = {
   "oce-mc-bw51972": [{ code: "7898576397333", source: "varejo" }], // Naked
   "oce-mc-bw51973": [{ code: "7898576397395", source: "varejo" }], // Real Deal
   "oce-adl-bw34965": [{ code: "7898576394394", source: "varejo" }], // Bruna
+  "oce-adn-bw34977": [{ code: "7898576395117", source: "varejo" }], // Monica
+  "oce-adn-bw34981": [{ code: "7898576395155", source: "varejo" }], // Andreia
+  "oce-adn-camila": [{ code: "7898576395209", source: "varejo" }], // Camila
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

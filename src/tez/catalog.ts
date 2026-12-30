@@ -1873,6 +1873,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte e alta cobertura.",
     bareNames: true,
   },
+  "oce-adn": {
+    brand: "Océane",
+    name: "Ale de Souza Lip Liner",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis para contorno dos lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4482,6 +4489,14 @@ export const PRODUCTS: Product[] = [
     ["bw34965", "Bruna", "#e64d7f", "pink"],
     ["bw34966", "Juliana", "#a72331", "vermelho cereja"],
     ["bw34967", "Taís", "#833238", "marrom avermelhado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: faixa de cor na base do lápis.
+  // CONFERIR: a faixa é de plástico e pode ser mais viva do que o traço.
+  ...shades("oce-adn", "estimada", [
+    ["bw34976", "Fernanda", "#b8284e", "ameixa"],
+    ["bw34977", "Monica", "#af1658", "ameixa"],
+    ["bw34980", "Thalita", "#a4263c", "vinho"],
+    ["bw34981", "Andreia", "#a35a7d", "malva"],
   ]),
 ];
 

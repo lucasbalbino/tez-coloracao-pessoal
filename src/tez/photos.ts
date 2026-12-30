@@ -1858,4 +1858,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-adl-bw34965": blz("oceane-femme-ale-de-souza-lip-fash-bruna-batom-matte-32g-34965-7993404105399879536.jpg"),
   "oce-adl-bw34966": blz("oceane-femme-ale-de-souza-lip-fash-juliana-batom-matte-32g-34966-4436614523977091705.jpg"),
   "oce-adl-bw34967": blz("oceane-femme-ale-de-souza-lip-fash-tais-batom-matte-32g-34967-7900030609870440968.jpg"),
+  "oce-adn-bw34976": blz("oceane-femme-ale-de-souza-fernanda-delineador-labial-34976-2750482133812885347.png"),
+  "oce-adn-bw34977": blz("oceane-femme-ale-de-souza-monica-delineador-labial-34977-7143070692321703389.png"),
+  "oce-adn-bw34980": blz("oceane-femme-ale-de-souza-thalita-delineador-labial-34980-8477870571551477584.png"),
+  "oce-adn-bw34981": blz("oceane-femme-ale-de-souza-andreia-delineador-labial-34981-3001491787888505278.png"),
 };

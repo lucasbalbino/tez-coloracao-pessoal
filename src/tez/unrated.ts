@@ -354,6 +354,8 @@ export const UNRATED: Unrated[] = [
   // Só há a ponta da bisnaga, rosada. CONFERIR: pode ser quase sem cor nos lábios.
   ...tones("oce-msb", "amostra", [["bw88224", "Tom único"]]),
   ...tones("oce-lmb", "transparente", [["menta", "Menta"]]),
+  // O Camila só aparece em uma loja, sem foto. O código dele é do Tez.
+  ...tones("oce-adn", "amostra", [["camila", "Camila"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

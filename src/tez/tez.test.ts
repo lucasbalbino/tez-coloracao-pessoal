@@ -356,6 +356,7 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
     ["bw32534", "bw32536", "bw32537", "bw32538", "bw32539", "bw32541", "bw32542", "bw32543"].map((c) => `oce-ltd-${c}`),
     ["bw32593", "bw32594", "bw32595"].map((c) => `oce-gmp-${c}`),
     ["bw34960", "bw34961", "bw34962", "bw34963", "bw34964", "bw34966", "bw34967"].map((c) => `oce-adl-${c}`),
+    ["bw34976", "bw34980"].map((c) => `oce-adn-${c}`),
   ].flat();
   assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane]);
   // Os sem nota podem ter código, mas não precisam.
