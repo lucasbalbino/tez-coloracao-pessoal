@@ -2037,4 +2037,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-gmp-e50484": qdb("E50484/c58561d8-2005-44ab-a5a7-241156314698-eudora-glam-plump-batom-gloss-malva-essencial-e50484-frontal-1.jpg"),
   "eud-gmp-e50483": qdb("E50483/eb59b591-a184-4349-84e5-d8675020f530-eudora-glam-plump-batom-gloss-rosado-nobre-e50483-frontal-1.jpg"),
   "eud-gmp-e50481": qdb("E50481/db03072a-c48c-45e6-8ecf-8ad67558fd03-eudora-glam-plump-batom-gloss-vermelho-unico-e50481-frontal-1.jpg"),
+  "eud-gt-e93350": qdbs("E93350/93350.png"),
+  "eud-gt-e93351": qdbs("E93351/93351.png"),
 };

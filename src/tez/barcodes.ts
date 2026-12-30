@@ -1770,6 +1770,8 @@ export const EANS: Record<string, Ean[]> = {
   "eud-gmp-e50484": [{ code: "7891033504848", source: "deduzido" }], // Malva Essencial
   "eud-gmp-e50483": [{ code: "7891033504831", source: "deduzido" }], // Rosado Nobre
   "eud-gmp-e50481": [{ code: "7891033504817", source: "deduzido" }], // Vermelho Único
+  "eud-gt-e93350": [{ code: "7891033933501", source: "varejo" }], // Avelã Sutil
+  "eud-gt-e93351": [{ code: "7891033933518", source: "deduzido" }], // Rosé Natural
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

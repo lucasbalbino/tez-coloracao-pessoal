@@ -2071,6 +2071,14 @@ export const LINES = {
     desc: "Batom em bastão semimatte em uma ponta e gloss volumizador na outra.",
     bareNames: true,
   },
+  "eud-gt": {
+    brand: "Eudora",
+    name: "Glam Treat",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e brilho natural.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4972,6 +4980,12 @@ export const PRODUCTS: Product[] = [
     ["e50484", "Malva Essencial", "#9b4c52", "malva escuro"],
     ["e50483", "Rosado Nobre", "#b74a61", "malva rosado"],
     ["e50481", "Vermelho Único", "#9f232b", "vermelho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("eud-gt", "estimada", [
+    ["e93350", "Avelã Sutil", "#ab675e", "nude terracota"],
+    ["e93351", "Rosé Natural", "#cd8d81", "nude"],
   ]),
 ];
 
