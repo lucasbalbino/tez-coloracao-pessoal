@@ -1998,4 +1998,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-tb-e58335": qdb("E58335/ec5bb611-38d4-413e-974c-601325374e32-e58335-batom-liquido-soul-turbo-aberto.jpg"),
   "eud-tgm-e58815": qdb("E58815/48ade024-eb0d-49d7-a2b0-72ab6ebe1f6a-e58815-gloss-turbo-nude-1.jpg"),
   "eud-tgm-e58816": qdb("E58816/dba63ab4-4298-47cb-baea-60935fa311af-e58816-gloss-turbo-vermelho-1.jpg"),
+  "eud-tm-e84907": qdb("E84907/4d90382c-6201-45dd-b7a6-d4939589e7a4-e84907-kissme-vermelho-happy-1.jpg"),
+  "eud-tm-e84908": qdb("E84908/8990bc1d-89f2-44d3-9b95-41f1075fa9a6-e84908-kissme-rosado-energy-1.jpg"),
+  "eud-tm-e86605": qdb("E86605/812222e4-1c68-48b6-91e1-093102603cbd-e86605-kissme-uva-relax-1.jpg"),
 };

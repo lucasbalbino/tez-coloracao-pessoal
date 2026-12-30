@@ -2006,6 +2006,14 @@ export const LINES = {
     desc: "Batom líquido matte que solta partículas de brilho ao pressionar os lábios.",
     bareNames: true,
   },
+  "eud-tm": {
+    brand: "Eudora",
+    name: "Tint Mood",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido de cor em camadas, para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4834,6 +4842,13 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-tgm", "estimada", [
     ["e58815", "Nude", "#bc4c36", "laranja queimado"],
     ["e58816", "Vermelho", "#ca2a32", "vermelho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: em uma camada fina, a cor é mais leve.
+  ...shades("eud-tm", "estimada", [
+    ["e84907", "Vermelho Happy", "#e20b2d", "vermelho"],
+    ["e84908", "Rosado Energy", "#c90478", "pink magenta"],
+    ["e86605", "Uva Relax", "#9c165f", "pink magenta"],
   ]),
 ];
 
