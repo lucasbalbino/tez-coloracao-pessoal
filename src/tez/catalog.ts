@@ -1648,6 +1648,13 @@ export const LINES = {
     desc: "Batom em bastão de textura aveludada, alta cobertura e acabamento matte.",
     bareNames: true,
   },
+  "payot-lm": {
+    brand: "Payot",
+    name: "Lápis Multifuncional",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis cremoso de cor intensa, para lábios e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4054,6 +4061,15 @@ export const PRODUCTS: Product[] = [
     ["771606", "Cacau", "#6b3f36", "marrom escuro"],
     ["771604", "Carmim", "#aa192d", "vermelho cereja"],
     ["771607", "Pimenta Rosa", "#a03b51", "vinho"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra do quadro oficial com os 6 tons.
+  ...shades("payot-lm", "estimada", [
+    ["49803", "Caramelo", "#ab685c", "marrom rosado"],
+    ["49802", "Canela", "#8f4b42", "marrom avermelhado"],
+    ["49804", "Hibisco", "#8a4549", "marrom rosado"],
+    ["49805", "Chocolate", "#62372f", "marrom escuro"],
+    ["49801", "Cereja", "#d21e30", "vermelho"],
+    ["49806", "Vinho", "#960c22", "vermelho escuro"],
   ]),
 ];
 

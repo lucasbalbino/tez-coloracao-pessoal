@@ -1742,4 +1742,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "payot-bm-771606": payot(162889, "7896609551585-1.png"),
   "payot-bm-771604": payot(161765, "Batom_Matte_Payot_Carmim_850.png"),
   "payot-bm-771607": payot(162895, "7896609551592-1.png"),
+  "payot-lm-49803": payot(163141, "7896609549773-1.png"),
+  "payot-lm-49802": payot(163136, "7896609549766-1.png"),
+  "payot-lm-49804": payot(163146, "7896609549780-1.png"),
+  "payot-lm-49805": payot(163151, "7896609551363-1.png"),
+  "payot-lm-49801": payot(163131, "7896609549759-1.png"),
+  "payot-lm-49806": payot(163156, "7896609551370-1.png"),
 };
