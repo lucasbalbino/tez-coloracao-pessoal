@@ -1664,6 +1664,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-lte": {
+    brand: "Océane",
+    name: "Lip Tinted Edition",
+    category: "LIP TINT · BRILHANTE",
+    desc: "Lip tint líquido para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

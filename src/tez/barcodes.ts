@@ -1512,6 +1512,7 @@ export const EANS: Record<string, Ean[]> = {
   "oce-lo-ap2001063c0306f": [{ code: "7898576397845", source: "marca" }], // Blossom
   "oce-lo-ap2001063c1313f": [{ code: "7898576397821", source: "marca" }], // Fuchsia
   "oce-lo-ap2001063c007f": [{ code: "7908725502126", source: "marca" }], // Cocoa
+  "oce-lte-ap2001061c0634f": [{ code: "7898576397791", source: "marca" }], // Pink
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

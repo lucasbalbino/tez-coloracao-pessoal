@@ -1742,4 +1742,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-lo-ap2001063c0306f": oce(210926, "AP2001063C0306F_hidratante_labial_rosa_lip_oil_blossom_oceane_edition_1.jpg"),
   "oce-lo-ap2001063c1313f": oce(219431, "Gemini_Generated_Image_rhm7p4rhm7p4rhm7.jpg"),
   "oce-lo-ap2001063c007f": oce(210924, "AP2001063C007F_lip_oil_cocoa_oceane_edition_1.jpg"),
+  "oce-lte-ap2001061c0634f": oce(202402, "AP2001061C0634F_brilho_labial_rosa_lip_tinted_ink_oceane_edition_1.jpg"),
 };
