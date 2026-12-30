@@ -1508,6 +1508,10 @@ export const EANS: Record<string, Ean[]> = {
   "oce-gm-ap2001062cr157f": [{ code: "7908725500368", source: "marca" }], // Shimmer Brown
   "oce-gm-ap2001062cr085f": [{ code: "7908725500375", source: "marca" }], // Glazed
   "oce-gm-ap2001062co047f": [{ code: "7908725504168", source: "marca" }], // Rosé Pink
+  "oce-lo-ap2001063c003f": [{ code: "7898576397838", source: "marca" }], // Ruby
+  "oce-lo-ap2001063c0306f": [{ code: "7898576397845", source: "marca" }], // Blossom
+  "oce-lo-ap2001063c1313f": [{ code: "7898576397821", source: "marca" }], // Fuchsia
+  "oce-lo-ap2001063c007f": [{ code: "7908725502126", source: "marca" }], // Cocoa
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -1656,6 +1656,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-lo": {
+    brand: "Océane",
+    name: "Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial em gel, de acabamento brilhante e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4054,6 +4062,16 @@ export const PRODUCTS: Product[] = [
     ["ap2001062c0303f", "Natural Rose", "#de7559", "coral alaranjado"],
     ["ap2001062cr157f", "Shimmer Brown", "#e17d69", "nude pêssego"],
     ["ap2001062co047f", "Rosé Pink", "#cc777b", "rosa nude"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: mancha do produto ao lado da bisnaga, na foto
+  // principal.
+  // CONFERIR: a amostra da ficha é uma camada grossa e muito mais escura. Comece por Ruby e Cocoa. A
+  // foto do Fuchsia parece gerada por IA.
+  ...shades("oce-lo", "estimada", [
+    ["ap2001063c003f", "Ruby", "#f80122", "vermelho"],
+    ["ap2001063c0306f", "Blossom", "#f65b6b", "rosa coral"],
+    ["ap2001063c1313f", "Fuchsia", "#c0254f", "vinho"],
+    ["ap2001063c007f", "Cocoa", "#8a230e", "marrom avermelhado"],
   ]),
 ];
 
