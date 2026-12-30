@@ -2122,6 +2122,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-nsf": {
+    brand: "Eudora",
+    name: "Niina Secrets Shine Flowers",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor translúcida e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5084,6 +5092,16 @@ export const PRODUCTS: Product[] = [
     ["e09401", "Topázio", "#cb735d", "nude terracota"],
     ["e52582", "Jaspe", "#d62821", "vermelho"],
     ["e87584", "Turmalina", "#d39b80", "nude"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: nos lábios, a cor é bem mais leve que a amostra.
+  ...shades("eud-nsf", "estimada", [
+    ["e54612", "Rosa Centifolia", "#f9a879", "pêssego"],
+    ["e54613", "Rosa Silvestre", "#ee8999", "rosa claro"],
+    ["e94505", "Rosa Sublime", "#c90d57", "pink magenta"],
+    ["e94506", "Rosa Magnífica", "#881d13", "vermelho escuro"],
+    ["e94507", "Rosa Eterna", "#681511", "vermelho escuro"],
+    ["e54614", "Rosa Negra", "#6a2537", "vinho escuro"],
   ]),
 ];
 

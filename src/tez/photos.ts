@@ -2068,4 +2068,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-ngc-e52582": qdb("E52582/a7661165-4104-43d1-8b68-bc715babcf08-niina-gloss-crystal-agata-e52582-principal-1.jpg"),
   "eud-ngc-e87584": qdb("E87584/f6f206de-c161-426f-bd30-c17cf9a59aa7-e87584-niina-secrets-gloss-crystal-cream-turmalina-2.jpg"),
   "eud-ngc-e52585": qdb("E52585/1f0d9310-2611-43d6-8d23-5c2591b953d7-niina-gloss-moon-stone-e52585-principal-1.jpg"),
+  "eud-nsf-e54612": qdb("E54612/5e5ec1cd-c140-46dc-90f3-3318790c2461-e54612-niina-secrets-lip-oil-shine-flowers-rosa-centifolia-7ml-angulada-aberto.jpg"),
+  "eud-nsf-e54613": qdb("E54613/9663e729-3131-4a03-a86c-fb8e1b8d376e-e56493-niina-secrets-lip-oil-shine-flowers-rosa-silvestre-7ml-frontal-aberto.jpg"),
+  "eud-nsf-e94505": qdb("E94505/dc9035ae-1659-4274-b57f-a836eaa13e9a-e94505-niina-lipoil-rosa-sublime-1.jpg"),
+  "eud-nsf-e94506": qdb("E94506/cf035dcf-fb5d-44f8-a946-9c6372eec323-e94506-niina-lipoil-rosa-magnifica-1.jpg"),
+  "eud-nsf-e94507": qdb("E94507/71f4ec75-c92b-44b9-81ce-85194610a479-e94507-niina-lipoil-rosa-eterna-1.jpg"),
+  "eud-nsf-e54614": qdb("E54614/acb883cb-a736-4b89-ab97-3744f4fd0b1d-e56494-niina-secrets-lip-oil-shine-flowers-rosa-negra-7ml-frontal-aberto.jpg"),
 };

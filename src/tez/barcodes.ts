@@ -1801,6 +1801,12 @@ export const EANS: Record<string, Ean[]> = {
   "eud-ngc-e52582": [{ code: "7891033525829", source: "deduzido" }], // Jaspe
   "eud-ngc-e87584": [{ code: "7891033875849", source: "varejo" }], // Turmalina
   "eud-ngc-e52585": [{ code: "7891033525850", source: "deduzido" }], // Moon Stone
+  "eud-nsf-e54612": [{ code: "7891033546121", source: "deduzido" }], // Rosa Centifolia
+  "eud-nsf-e54613": [{ code: "7891033546138", source: "deduzido" }], // Rosa Silvestre
+  "eud-nsf-e94505": [{ code: "7891033945054", source: "deduzido" }], // Rosa Sublime
+  "eud-nsf-e94506": [{ code: "7891033945061", source: "deduzido" }], // Rosa Magnífica
+  "eud-nsf-e94507": [{ code: "7891033945078", source: "deduzido" }], // Rosa Eterna
+  "eud-nsf-e54614": [{ code: "7891033546145", source: "deduzido" }], // Rosa Negra
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
