@@ -1844,6 +1844,13 @@ export const LINES = {
     desc: "Batom em bastão, de textura cremosa e acabamento matte.",
     bareNames: true,
   },
+  "oce-ltd": {
+    brand: "Océane",
+    name: "Lip Tinted",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte, em frasco pequeno.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4408,6 +4415,20 @@ export const PRODUCTS: Product[] = [
     ["bw32527", "Summer Day", "#d96251", "coral alaranjado"],
     ["bw32528", "Lolla", "#b45e62", "marrom rosado"],
     ["bw32529", "Crazy Peach", "#ea7940", "laranja"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo.
+  ...shades("oce-ltd", "estimada", [
+    ["bw32534", "New York", "#cc2929", "vermelho"],
+    ["bw32535", "Mônaco", "#c76d65", "nude rosado"],
+    ["bw32536", "Paris", "#daa999", "nude"],
+    ["bw32537", "Milão", "#d67e8f", "malva rosa"],
+    ["bw32538", "London", "#6f2f37", "vinho escuro"],
+    ["bw32539", "Ibiza", "#d3474b", "rosa queimado"],
+    ["bw32540", "São Paulo", "#bc595d", "rosa queimado"],
+    ["bw32541", "Bahamas", "#d02d34", "vermelho"],
+    ["bw32542", "Rio de Janeiro", "#d95938", "coral alaranjado"],
+    ["bw32543", "Toscana", "#c8969b", "malva"],
+    ["bw32544", "Dubai", "#d463a4", "pink fúcsia"],
   ]),
 ];
 
