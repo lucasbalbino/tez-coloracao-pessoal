@@ -2093,6 +2093,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "eud-nsp": {
+    brand: "Eudora",
+    name: "Niina Secrets Soft Petals",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de acabamento semimatte e efeito esfumado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5022,6 +5029,15 @@ export const PRODUCTS: Product[] = [
     ["e85403", "Castanho Begônia", "#71322b", "marrom avermelhado"],
     ["e85402", "Marrom Lírio", "#422320", "marrom escuro"],
     ["e93266", "Vinho Jasmin", "#602134", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: nos três tons mais escuros, a textura é mais clara e apagada que a amostra.
+  ...shades("eud-nsp", "estimada", [
+    ["e90093", "Rosé Pétala", "#cf8376", "nude rosado"],
+    ["e90100", "Rosa Secreta", "#c35a5e", "rosa queimado"],
+    ["e90101", "Vermelho Romântico", "#943e31", "marrom avermelhado"],
+    ["e90102", "Castanho Encantado", "#8a3f28", "marrom avermelhado"],
+    ["e95312", "Marrom Aveludado", "#49201a", "marrom escuro"],
   ]),
 ];
 

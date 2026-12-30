@@ -2050,4 +2050,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-nsm-e85403": qdb("E85403/4842d272-67cc-45ad-a93b-6038cdb30c54-e85403-niina-secrets-batom-liquido-skinny-matte-castanho-begonia-5ml-1.jpg"),
   "eud-nsm-e85402": qdb("E85402/0bf5800e-ad55-4b74-897d-098d15f0fb85-e85402-niina-secrets-batom-liquido-skinny-matte-marrom-lirio-5ml-1.jpg"),
   "eud-nsm-e93266": crm("761171879d51bc1d8aaf9c8a8a5033afdda82d6e.jpg"),
+  "eud-nsp-e90093": qdb("E90093/3f9012db-fad3-4b8d-a024-5c0f58fc24bf-ed-10-26-niina-softpetals-batom-rosa-petala-90093-1.jpg"),
+  "eud-nsp-e90100": qdb("E90100/dc6c8530-2689-4bb2-82e1-27d1247ac60e-ed-10-26-niina-softpetals-batom-rosa-secreta-90100-1.jpg"),
+  "eud-nsp-e90101": qdb("E90101/1e712478-e5ef-4e56-8a10-c402f8e12e47-ed-10-26-niina-softpetals-batom-verm-romantico-90101-1.jpg"),
+  "eud-nsp-e90102": qdb("E90102/0c0b85a9-677e-4a2e-8a76-1a65f0dc527e-ed-10-26-niina-softpetals-batom-castanho-encantado-90102-1.jpg"),
+  "eud-nsp-e95312": qdb("E95312/503c7296-4d31-43ff-b5f7-c68ef88bdd1d-ed-10-26-niina-softpetals-batom-marrom-aveludado-95312-1.jpg"),
 };
