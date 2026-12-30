@@ -1579,6 +1579,11 @@ export const EANS: Record<string, Ean[]> = {
   "oce-ssf-ep72847": [{ code: "0736532215512", source: "varejo" }], // Petal
   "oce-ssf-ep72848": [{ code: "0736532219190", source: "varejo" }], // Crush
   "oce-ssf-ep72849": [{ code: "0736532219541", source: "varejo" }], // Icon
+  "oce-lf-bw32488": [{ code: "7898576392192", source: "varejo" }], // Raspberry Kiss
+  "oce-lf-bw32491": [{ code: "7898576392239", source: "varejo" }], // Apéro
+  "oce-lf-bw32525": [{ code: "7898576394127", source: "varejo" }], // Gorgeous Nut
+  "oce-lf-bw32526": [{ code: "7898576394134", source: "varejo" }], // Sweet Rose
+  "oce-lf-bw32528": [{ code: "7898576394165", source: "varejo" }], // Lolla
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -352,6 +352,7 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   // Na Océane, faltam os de tons que saíram da loja e que o varejo não publica.
   const oceane = [
     ["bw20052320", "bw20052321"].map((c) => `oce-lms-${c}`),
+    ["bw32486", "bw32487", "bw32489", "bw32490", "bw32492", "bw32493", "bw32527", "bw32529"].map((c) => `oce-lf-${c}`),
   ].flat();
   assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane]);
   // Os sem nota podem ter código, mas não precisam.

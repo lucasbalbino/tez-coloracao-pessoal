@@ -1837,6 +1837,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-lf": {
+    brand: "Océane",
+    name: "Lip Fash",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de textura cremosa e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4384,6 +4391,23 @@ export const PRODUCTS: Product[] = [
     ["ep72847", "Petal", "#f2010e", "vermelho"],
     ["ep72848", "Crush", "#ff0129", "vermelho"],
     ["ep72849", "Icon", "#f21008", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: face da bala, em um recorte sem reflexo.
+  // CONFERIR: o Pandora tem reflexo na face lida.
+  ...shades("oce-lf", "estimada", [
+    ["bw32486", "Pinkalicious", "#d95261", "rosa queimado"],
+    ["bw32487", "Cassandra", "#c32828", "vermelho"],
+    ["bw32488", "Raspberry Kiss", "#983055", "ameixa"],
+    ["bw32489", "Vive La Vie", "#e77689", "rosa coral"],
+    ["bw32490", "Pandora", "#c25d68", "malva rosado"],
+    ["bw32491", "Apéro", "#af3a46", "vermelho queimado"],
+    ["bw32492", "Apocalips", "#e64755", "rosa coral"],
+    ["bw32493", "Make Me Scream, Tangerine!", "#ff5742", "coral alaranjado"],
+    ["bw32525", "Gorgeous Nut", "#cb716b", "nude rosado"],
+    ["bw32526", "Sweet Rose", "#d67d74", "nude rosado"],
+    ["bw32527", "Summer Day", "#d96251", "coral alaranjado"],
+    ["bw32528", "Lolla", "#b45e62", "marrom rosado"],
+    ["bw32529", "Crazy Peach", "#ea7940", "laranja"],
   ]),
 ];
 
