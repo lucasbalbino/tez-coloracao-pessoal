@@ -1670,6 +1670,12 @@ export const LINES = {
     desc: "Gloss de acabamento ultrabrilhante, com partículas de brilho.",
     sheer: true,
   },
+  "payot-bs": {
+    brand: "Payot",
+    name: "Blush Stick Multifuncional Chérie",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4101,6 +4107,14 @@ export const PRODUCTS: Product[] = [
     ["10", "Coral", "#fea48c", "pêssego"],
     ["20", "Algodão Doce", "#f38aab", "rosa claro"],
     ["30", "Goiaba", "#cf455c", "rosa queimado"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada oficial de cada tom.
+  // CONFERIR: Bala de Canela é mais clara e alaranjada no quadro com os quatro tons (#ae3e38).
+  ...shades("payot-bs", "estimada", [
+    ["10", "Torta de Romã", "#b31d2b", "vermelho cereja"],
+    ["20", "Licor de Cereja", "#b7334d", "vermelho rosado"],
+    ["30", "Pêssego em Calda", "#ff5341", "coral alaranjado"],
+    ["40", "Bala de Canela", "#962d32", "vermelho escuro"],
   ]),
 ];
 

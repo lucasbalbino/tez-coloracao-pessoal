@@ -1756,4 +1756,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "payot-g3-10": payot(163002, "7896609551011-1.png"),
   "payot-g3-20": payot(163010, "7896609551028-1.png"),
   "payot-g3-30": payot(163018, "7896609551035-1.png"),
+  "payot-bs-10": payot(162852, "7896609551974-1.png"),
+  "payot-bs-20": payot(162861, "7896609551981-0.png"),
+  "payot-bs-30": payot(162871, "7896609551998-1.png"),
+  "payot-bs-40": payot(162880, "7896609552131-1.png"),
 };
