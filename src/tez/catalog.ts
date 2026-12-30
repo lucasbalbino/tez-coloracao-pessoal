@@ -51,6 +51,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
   Océane: "Marca brasileira de maquiagem e cuidados com a pele.",
   "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
+  Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
 };
 
 export const LINES = {
@@ -1932,6 +1933,13 @@ export const LINES = {
     desc: "Bálsamo em creme com cor, em bisnaga de ponta emborrachada.",
     bareNames: true,
     sheer: true,
+  },
+  "eud-kmm": {
+    brand: "Eudora",
+    name: "Kiss Me Batom Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de acabamento matte.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -4642,6 +4650,38 @@ export const PRODUCTS: Product[] = [
   ...shades("mky-lb", "estimada", [
     ["10252874", "Raspberry Sorbet", "#ef365e", "rosa morango"],
     ["10252875", "Dulce Latte", "#833940", "vinho"],
+  ]),
+  // Cores lidas em eudora.com.br e consultaremedios.com.br em 30/12/2026: mancha de textura do produto sobre
+  // fundo branco, recorte no centro; Nude Poder e Vermelho Moderno pela amostra chapada oficial; os oito
+  // tons descontinuados pela face iluminada da bala.
+  // CONFERIR: os oito últimos, já fora de linha, vêm da bala. No Pink Elétrica, no Rosa Trendy e no Laranja
+  // Trendy, a leitura é menos segura.
+  ...shades("eud-kmm", "estimada", [
+    ["e84868", "Nude Autoral", "#a35e59", "marrom rosado"],
+    ["e84865", "Nude Estilo", "#bd715f", "nude terracota"],
+    ["e84872", "Nude Realce", "#ba595d", "rosa queimado"],
+    ["e86535", "Nude Caramelo", "#a65750", "marrom rosado"],
+    ["e86536", "Nude Queridinho", "#a84a48", "rosa queimado"],
+    ["e84870", "Nude Expressão", "#bf695c", "nude terracota"],
+    ["e84869", "Nude Destaque", "#985044", "marrom avermelhado"],
+    ["e84873", "Pink Nude", "#ae5d5c", "marrom rosado"],
+    ["e84874", "Rose Único", "#9a3d4a", "vinho"],
+    ["e84867", "Marrom Tendência", "#823930", "marrom avermelhado"],
+    ["e84871", "Nude Poder", "#841d1e", "vermelho escuro"],
+    ["e84876", "Vermelho Paparazzi", "#811a1d", "vermelho escuro"],
+    ["e52334", "Vermelho Moderno", "#ba2328", "vermelho"],
+    ["e85412", "Vermelho Viciante", "#a9251e", "vermelho"],
+    ["e84877", "Vinho Cabernet", "#6d1f2f", "vinho"],
+    ["e55956", "Rosa Trendy", "#c63147", "vermelho rosado"],
+    ["e55955", "Laranja Trendy", "#ba2824", "vermelho"],
+    ["e70850", "Marrom Autêntico", "#784236", "marrom"],
+    ["e70848", "Marrom Potência", "#a24836", "laranja queimado"],
+    ["e70844", "Terracota", "#bc4e37", "laranja queimado"],
+    ["e92802", "Rosa Diva", "#de5768", "rosa coral"],
+    ["e92803", "Pink Elétrica", "#d4386b", "pink magenta"],
+    ["e73651", "Rosa Fashion", "#71283b", "vinho"],
+    ["e70845", "Tapete Vermelho", "#c9192d", "vermelho"],
+    ["e73650", "Vermelho Cetim", "#b52f2e", "vermelho"],
   ]),
 ];
 

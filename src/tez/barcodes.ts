@@ -1655,6 +1655,31 @@ export const EANS: Record<string, Ean[]> = {
   "mky-lr-10224839": [{ code: "7899594004579", source: "marca" }], // Berry
   "mky-lb-10252874": [{ code: "7899594006368", source: "marca" }], // Raspberry Sorbet
   "mky-lb-10252875": [{ code: "7899594006375", source: "marca" }], // Dulce Latte
+  "eud-kmm-e84868": [{ code: "7891033848683", source: "deduzido" }, { code: "7891033523320", source: "varejo" }, { code: "7891033708475", source: "varejo" }], // Nude Autoral
+  "eud-kmm-e84865": [{ code: "7891033848652", source: "marca" }], // Nude Estilo
+  "eud-kmm-e84872": [{ code: "7891033848720", source: "marca" }, { code: "7891033507535", source: "varejo" }], // Nude Realce
+  "eud-kmm-e86535": [{ code: "7891033865352", source: "marca" }, { code: "7891033708406", source: "varejo" }], // Nude Caramelo
+  "eud-kmm-e86536": [{ code: "7891033865369", source: "deduzido" }], // Nude Queridinho
+  "eud-kmm-e84870": [{ code: "7891033848706", source: "marca" }, { code: "7891033507542", source: "varejo" }], // Nude Expressão
+  "eud-kmm-e84869": [{ code: "7891033848690", source: "marca" }, { code: "7891033505067", source: "varejo" }], // Nude Destaque
+  "eud-kmm-e84873": [{ code: "7891033848737", source: "deduzido" }, { code: "7891033708390", source: "varejo" }], // Pink Nude
+  "eud-kmm-e84874": [{ code: "7891033848744", source: "deduzido" }, { code: "7891033708420", source: "varejo" }], // Rose Único
+  "eud-kmm-e84867": [{ code: "7891033848676", source: "deduzido" }, { code: "7891033927999", source: "varejo" }], // Marrom Tendência
+  "eud-kmm-e84871": [{ code: "7891033848713", source: "deduzido" }, { code: "7891033505074", source: "varejo" }], // Nude Poder
+  "eud-kmm-e84876": [{ code: "7891033848768", source: "deduzido" }, { code: "7891033928002", source: "varejo" }], // Vermelho Paparazzi
+  "eud-kmm-e52334": [{ code: "7891033523344", source: "deduzido" }, { code: "7891033708499", source: "varejo" }], // Vermelho Moderno
+  "eud-kmm-e85412": [{ code: "7891033854127", source: "marca" }], // Vermelho Viciante
+  "eud-kmm-e84877": [{ code: "7891033848775", source: "deduzido" }, { code: "7891033708413", source: "varejo" }], // Vinho Cabernet
+  "eud-kmm-e55956": [{ code: "7891033559565", source: "deduzido" }], // Rosa Trendy
+  "eud-kmm-e55955": [{ code: "7891033559558", source: "deduzido" }], // Laranja Trendy
+  "eud-kmm-e70850": [{ code: "7891033708505", source: "varejo" }], // Marrom Autêntico
+  "eud-kmm-e70848": [{ code: "7891033708482", source: "varejo" }], // Marrom Potência
+  "eud-kmm-e70844": [{ code: "7891033708444", source: "varejo" }], // Terracota
+  "eud-kmm-e92802": [{ code: "7891033928026", source: "varejo" }], // Rosa Diva
+  "eud-kmm-e92803": [{ code: "7891033928033", source: "varejo" }], // Pink Elétrica
+  "eud-kmm-e73651": [{ code: "7891033736515", source: "varejo" }], // Rosa Fashion
+  "eud-kmm-e70845": [{ code: "7891033708451", source: "varejo" }], // Tapete Vermelho
+  "eud-kmm-e73650": [{ code: "7891033736508", source: "varejo" }], // Vermelho Cetim
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

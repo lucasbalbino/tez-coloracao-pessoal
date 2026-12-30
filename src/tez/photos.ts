@@ -1,14 +1,15 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane e da Mary Kay: para avaliação,
-// com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de
-// divulgar" no README). Parte das fotos da Océane vem de lojas.
+// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay e da Eudora: para
+// avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de
+// divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
 const eva = (id: string) => (px: number) => `https://assets.joqhl8w6.on-eva.io/image/${px}/0/${id}.webp`;
 const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/shop/files/${file}&width=${px}`;
+/** Serve também à Eudora, do mesmo grupo. */
 const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
 /** As fotos mais antigas da loja ficam em outra pasta. */
 const qdbs = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/products/${file}`;
@@ -31,6 +32,8 @@ const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images
 /** Os tons da Océane que saíram da loja dela usam as fotos da Época Cosméticos e da Beleza na Web. */
 const epo = (id: number, file: string) => (px: number) => `https://epocacosmeticos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arquivos/ids/${id}-${px}-auto`;
+/** Os tons da Eudora que saíram da loja dela usam as fotos do Consulta Remédios. O tamanho é um só. */
+const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/product_variation_images/full/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1920,4 +1923,29 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mky-lr-10224839": mky(157222),
   "mky-lb-10252874": mky(158489),
   "mky-lb-10252875": mky(158494),
+  "eud-kmm-e84868": qdb("E84868/c48152a0-8a32-42a1-8d5f-5c6d70f3465a-e84868-make-bat-mate-k-m-nud-autrl-v4-3-7g-1.jpg"),
+  "eud-kmm-e84865": qdb("E84865/e2bac27a-4eb6-478d-ae02-ae27d8ca61d9-e84865-batom-matte-nude-estilo-eudora-make-kiss-me-37g-1.png"),
+  "eud-kmm-e84872": qdb("E84872/24e7bdda-5175-424b-896f-d9ec4f4a6b41-e84872-batom-matte-nude-realce-eudora-make-kiss-me-37g-1.png"),
+  "eud-kmm-e86535": qdb("E86535/9da27b29-dc64-4478-85f0-cda8bf44b5e2-ed-08-26-make-bat-mate-k-m-nud-caramelo-3-7g-86535-1.jpg"),
+  "eud-kmm-e86536": qdb("E86536/398eed3e-2194-4dd2-877c-cac7f54e8914-ed-08-26-make-bat-mate-k-m-nude-querid-3-7g-86536-1.jpg"),
+  "eud-kmm-e84870": qdb("E84870/eaa52b0d-8190-49c4-9913-c4b97d8dbd6e-e84870-make-bat-mate-k-m-nude-express-3-7g-1.jpg"),
+  "eud-kmm-e84869": qdb("E84869/a3e9527d-67c5-4bd0-a9a4-75d965b7f283-e84869-batom-matte-nude-destaque-eudora-make-kiss-me-37g-1.png"),
+  "eud-kmm-e84873": qdb("E84873/5a7da9b9-27dd-417f-8e7a-57288e50ab2c-e84873-make-bat-mate-k-m-pink-nude-v5-3-7g-1.jpg"),
+  "eud-kmm-e84874": qdb("E84874/3a401f00-dbd4-4b82-b9c8-9ddf21cd28b8-e84874-make-bat-mate-k-m-ros-unico-v4-3-7g-1.jpg"),
+  "eud-kmm-e84867": qdb("E84867/ac451912-2c1d-4df9-9d87-912ef9116698-e84867-make-bat-mate-k-m-marr-tend-v4-3-7g-1.jpg"),
+  "eud-kmm-e84871": qdb("E84871/1b880bc8-7837-41c5-8faf-4d244a28878a-batom-soul-kissme-trend-colors-nudepoder-e50507.jpg"),
+  "eud-kmm-e84876": qdb("E84876/04cda36b-6783-473c-8c43-4792e7afe7d9-e84876-make-bat-mate-k-m-verm-papar-v4-3-7g-1.jpg"),
+  "eud-kmm-e52334": qdb("E52334/8f500011-e358-4009-9f49-98938e18a2fb-e52334-soul-batom-mate-vermelho-moderno-frontal.jpg"),
+  "eud-kmm-e85412": qdb("E85412/98694243-e212-4573-a4e1-b03f416f2724-e85412-kiss-me-batom-bala-matte-vermelho-1.jpg"),
+  "eud-kmm-e84877": qdb("E84877/4cc8175e-cdc2-4231-a89f-0a342d700092-e84877-make-bat-mate-k-m-vin-cbrnt-v4-3-7g-1.jpg"),
+  "eud-kmm-e55956": qdb("E55956/5b5fe46f-3044-40f3-8b65-37eb425f9f5d-e55956-soul-kissme-batom-color-blocking.jpg"),
+  "eud-kmm-e55955": qdb("E55955/a7dd08fe-7841-42c3-ac79-ecdb36449965-e55955-soul-k-m-bat-trend-clrs-lar-style-3-7g.jpg"),
+  "eud-kmm-e70850": crm("8291c9cad1aa998963d70592eafc528b6432a68e.jpg"),
+  "eud-kmm-e70848": crm("50ede7907bd35e8d8de841d76d4267d212512c2d.jpg"),
+  "eud-kmm-e70844": crm("b6c779508c561531eace6353ca11219494377af0.jpg"),
+  "eud-kmm-e92802": crm("1f1da6057225b45466dce198f246f3d5b29137bd.jpg"),
+  "eud-kmm-e92803": crm("ea0e900ad614906986de3876e5650283f54af31a.jpg"),
+  "eud-kmm-e73651": crm("4428ee946b4c62fceb32595efe151d691beac82b.jpg"),
+  "eud-kmm-e70845": crm("d97431d73862fc26b72f5df86cd7dc586b24b9af.jpg"),
+  "eud-kmm-e73650": crm("494a67ea95e825131574efc59cf7d397f47dbd38.jpg"),
 };
