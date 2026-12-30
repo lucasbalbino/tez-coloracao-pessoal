@@ -1775,4 +1775,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-cap-ap2001213cr162f": oce(218529, "DEZ26_0002s_0001_Objeto-Inteligente-de-Vetor-copiar-45.jpg"),
   "oce-cap-bw20065560": qdb("20065560/652bb316-e586-44c8-9143-d56380cac375-20065560-oceane-capri-lipstick-beloved-nude-35g.png"),
   "oce-cag-bw20065561": qdb("20065561/56438064-4afa-4f9e-b594-3a577598580d-20065561-oceane-capri-lipgloss-majestic-marrom-4g.png"),
+  "oce-tp-ap2001255cr157f": oce(219720, "AP2001255CR157F_caneta_batom_nude_tinted_pen_nude_my_lips_oceane_1.jpg"),
+  "oce-tp-ap2001255c1006f": oce(220229, "tintedpenrose_abr27_cinza.jpg"),
 };

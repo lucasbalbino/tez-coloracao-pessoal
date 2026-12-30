@@ -1725,6 +1725,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-tp": {
+    brand: "Océane",
+    name: "Tinted Pen",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial líquida, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

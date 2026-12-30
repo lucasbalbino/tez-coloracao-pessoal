@@ -1543,6 +1543,8 @@ export const EANS: Record<string, Ean[]> = {
   "oce-cap-ap2001213cr162f": [{ code: "7908725501174", source: "marca" }], // Godness
   "oce-cap-bw20065560": [{ code: "7908725501181", source: "varejo" }], // Beloved
   "oce-cag-bw20065561": [{ code: "7908725501204", source: "varejo" }], // Majestic
+  "oce-tp-ap2001255cr157f": [{ code: "7908725501754", source: "marca" }], // Nude My Lips
+  "oce-tp-ap2001255c1006f": [{ code: "7908725501761", source: "marca" }], // Rose My Lips
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

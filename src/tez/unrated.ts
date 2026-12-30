@@ -336,6 +336,12 @@ export const UNRATED: Unrated[] = [
   ...tones("oce-lof", "amostra", [["ap2001188c0306f", "Rosa Punch"]]),
   // O frasco é marrom, mas o gloss é descrito como translúcido, com partículas de brilho.
   ...tones("oce-cag", "amostra", [["bw20065561", "Majestic"]]),
+  // A amostra oficial é rosa clara, a do varejo tem outro tom e, nas fotos da marca, os lábios ficam
+  // cor de vinho.
+  ...tones("oce-tp", "amostra", [
+    ["ap2001255cr157f", "Nude My Lips"],
+    ["ap2001255c1006f", "Rose My Lips"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
