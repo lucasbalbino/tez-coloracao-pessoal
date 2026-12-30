@@ -1680,6 +1680,16 @@ export const EANS: Record<string, Ean[]> = {
   "eud-kmm-e73651": [{ code: "7891033736515", source: "varejo" }], // Rosa Fashion
   "eud-kmm-e70845": [{ code: "7891033708451", source: "varejo" }], // Tapete Vermelho
   "eud-kmm-e73650": [{ code: "7891033736508", source: "varejo" }], // Vermelho Cetim
+  "eud-kmh-e84863": [{ code: "7891033848638", source: "deduzido" }], // Nude Veludo
+  "eud-kmh-e84859": [{ code: "7891033848591", source: "deduzido" }], // Avelã
+  "eud-kmh-e84860": [{ code: "7891033848607", source: "deduzido" }, { code: "7891033523504", source: "deduzido" }], // Castanho Passarela
+  "eud-kmh-e84862": [{ code: "7891033848621", source: "deduzido" }], // Malva da Moda
+  "eud-kmh-e84864": [{ code: "7891033848645", source: "marca" }], // Rosa Atitude
+  "eud-kmh-e84861": [{ code: "7891033848614", source: "deduzido" }], // Look do Dia
+  "eud-kmh-e86533": [{ code: "7891033865338", source: "marca" }], // Magma Obsessão
+  "eud-kmh-e86534": [{ code: "7891033865345", source: "deduzido" }], // Vermelho Arraso
+  "eud-kmh-e86524": [{ code: "7891033865246", source: "marca" }], // Marrom Desfile
+  "eud-kmh-e58084": [{ code: "7891033580842", source: "deduzido" }], // Marrom Delicious
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

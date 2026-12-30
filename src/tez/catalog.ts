@@ -1941,6 +1941,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento matte.",
     bareNames: true,
   },
+  "eud-kmh": {
+    brand: "Eudora",
+    name: "Kiss Me Batom Hidratante",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de cobertura com cor.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4682,6 +4689,22 @@ export const PRODUCTS: Product[] = [
     ["e73651", "Rosa Fashion", "#71283b", "vinho"],
     ["e70845", "Tapete Vermelho", "#c9192d", "vermelho"],
     ["e73650", "Vermelho Cetim", "#b52f2e", "vermelho"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro.
+  // CONFERIR: Magma Obsessão é vendido como hidratante, mas a foto e o varejo o tratam como matte. Avelã é
+  // um coral avermelhado na foto oficial.
+  ...shades("eud-kmh", "estimada", [
+    ["e84863", "Nude Veludo", "#a64039", "marrom avermelhado"],
+    ["e84859", "Avelã", "#cd3c46", "vermelho rosado"],
+    ["e84860", "Castanho Passarela", "#8d363a", "marrom avermelhado"],
+    ["e84862", "Malva da Moda", "#ab3352", "vermelho rosado"],
+    ["e84864", "Rosa Atitude", "#a12435", "vermelho queimado"],
+    ["e84861", "Look do Dia", "#632434", "vinho escuro"],
+    ["e86533", "Magma Obsessão", "#a0271c", "vermelho queimado"],
+    ["e86534", "Vermelho Arraso", "#af1a18", "vermelho"],
+    ["e86524", "Marrom Desfile", "#701718", "vermelho escuro"],
+    ["e58084", "Marrom Delicious", "#733c38", "marrom avermelhado"],
   ]),
 ];
 
