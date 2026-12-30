@@ -1672,6 +1672,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-sk": {
+    brand: "Océane",
+    name: "Soft Kiss Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão, de textura cremosa, brilho e cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4080,6 +4088,17 @@ export const PRODUCTS: Product[] = [
     ["ap2001063c0306f", "Blossom", "#f65b6b", "rosa coral"],
     ["ap2001063c1313f", "Fuchsia", "#c0254f", "vinho"],
     ["ap2001063c007f", "Cocoa", "#8a230e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; o Rosé Pink, pela
+  // bala, que é cintilante.
+  // CONFERIR: o brilho altera a leitura da cor. A marca descreve Frisky e Lovely como translúcidos: nos
+  // lábios devem ficar mais claros.
+  ...shades("oce-sk", "estimada", [
+    ["ap2001370c007f", "Frisky", "#6d3734", "marrom avermelhado"],
+    ["ap2001370cr159f", "Lovely", "#9f4149", "vermelho queimado"],
+    ["ap2001370cr157f", "Maple", "#a74746", "marrom avermelhado"],
+    ["ap2001370co009f", "Apricot", "#bc5c4c", "nude terracota"],
+    ["ap2001370co047f", "Rosé Pink", "#d26d67", "rosa coral"],
   ]),
 ];
 

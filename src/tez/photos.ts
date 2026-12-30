@@ -1743,4 +1743,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-lo-ap2001063c1313f": oce(219431, "Gemini_Generated_Image_rhm7p4rhm7p4rhm7.jpg"),
   "oce-lo-ap2001063c007f": oce(210924, "AP2001063C007F_lip_oil_cocoa_oceane_edition_1.jpg"),
   "oce-lte-ap2001061c0634f": oce(202402, "AP2001061C0634F_brilho_labial_rosa_lip_tinted_ink_oceane_edition_1.jpg"),
+  "oce-sk-ap2001370c007f": oce(215858, "AP2001370C007F_balsamo_labial_marrom_soft_kiss_falm_frisky_oceane_edition_1.jpg"),
+  "oce-sk-ap2001370cr159f": oce(215876, "AP2001370CR159F_balsamo_labial_rosa_soft_kiss_balm_lovely_oceane_edition_1.jpg"),
+  "oce-sk-ap2001370cr157f": oce(215867, "AP2001370CR157F_balsamo_labial_nude_soft_kiss_balm_maple_oceane_edition_1.jpg"),
+  "oce-sk-ap2001370co009f": oce(215885, "AP2001370CO009F_balsamo_labial_coral_soft_kiss_balm_apricot_oceane_edition_1.jpg"),
+  "oce-sk-ap2001370co047f": oce(217568, "AP2001370CO047F_balsamo_labial_rosa_coral_soft_kiss_balm_rose_pink_1.jpg"),
 };
