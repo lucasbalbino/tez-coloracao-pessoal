@@ -1734,4 +1734,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "payot-bh-48611": payot(162246, "Batom_hidratante_Cereja_Payot_635.jpg"),
   "payot-bh-48615": payot(162241, "Batom_hidratante_Pink_Payot_807.jpg"),
   "payot-bh-48604": () => "https://payot.com.br/wp-content/uploads/2025/02/BATOM_HIDRATANTE_3.png",
+  "payot-bm-771602": payot(161771, "7896609550748-1.png"),
+  "payot-bm-771605": payot(161768, "Batom_Matte_Payot_Nude_Caramel_984.png"),
+  "payot-bm-771608": payot(162901, "7896609551608-1.png"),
+  "payot-bm-771601": payot(161756, "Batom_Matte_Payot_Misterio_381.png"),
+  "payot-bm-771603": payot(161762, "Batom_Matte_Payot_Bombom_180.png"),
+  "payot-bm-771606": payot(162889, "7896609551585-1.png"),
+  "payot-bm-771604": payot(161765, "Batom_Matte_Payot_Carmim_850.png"),
+  "payot-bm-771607": payot(162895, "7896609551592-1.png"),
 };

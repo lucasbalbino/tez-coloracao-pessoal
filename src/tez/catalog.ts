@@ -1641,6 +1641,13 @@ export const LINES = {
     desc: "Batom cremoso em bastão, de cor intensa e acabamento acetinado.",
     bareNames: true,
   },
+  "payot-bm": {
+    brand: "Payot",
+    name: "Batom Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de textura aveludada, alta cobertura e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4033,6 +4040,20 @@ export const PRODUCTS: Product[] = [
     ["48601", "Rosa", "#b0415a", "rosa queimado"],
     ["48605", "Vermelho Bordô", "#3b0d0c", "vinho escuro"],
     ["48606", "Uva", "#780d37", "ameixa escuro"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada do quadro oficial com
+  // os 8 tons; a de Mistério, na amostra individual.
+  // CONFERIR: Mistério (no quadro, #b05d67), Pimenta Rosa (na foto individual, #964f61) e Nude Vintage
+  // (#925555).
+  ...shades("payot-bm", "estimada", [
+    ["771602", "Nude Rosado", "#c16967", "marrom rosado"],
+    ["771605", "Nude Caramelo", "#c96255", "nude terracota"],
+    ["771608", "Nude Vintage", "#9d4e4d", "marrom rosado"],
+    ["771601", "Mistério", "#b55e5c", "marrom rosado"],
+    ["771603", "Bombom", "#8f453b", "marrom avermelhado"],
+    ["771606", "Cacau", "#6b3f36", "marrom escuro"],
+    ["771604", "Carmim", "#aa192d", "vermelho cereja"],
+    ["771607", "Pimenta Rosa", "#a03b51", "vinho"],
   ]),
 ];
 
