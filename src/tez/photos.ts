@@ -1843,4 +1843,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-gmp-bw32594": blz("oceane-glossy-me-fab-fash-gloss-labial-35ml-32594-791436946520165085.jpg"),
   "oce-gmp-bw32595": blz("oceane-glossy-me-shimmer-glam-gloss-labial-35ml-32595-7021386037740548867.jpg"),
   "oce-gmp-bw32596": blz("oceane-glossy-me-discrety-beauty-gloss-labial-35ml-32596-2423416326756874320.jpg"),
+  "oce-mc-bw51967": blz("oceane-my-chubby-downtown-batom-matte-51967-2861849290637885196.jpg"),
+  "oce-mc-bw51968": blz("oceane-my-chubby-trendy-batom-matte-51968-5621778474480677177.jpg"),
+  "oce-mc-bw51969": blz("oceane-my-chubby-street-style-batom-matte-51969-7328130270281682790.jpg"),
+  "oce-mc-bw51970": blz("oceane-my-chubby-high-low-batom-matte-51970-6893189449668511298.jpg"),
+  "oce-mc-bw51971": blz("oceane-my-chubby-hype-batom-matte-51971-1456953547924025801.jpg"),
+  "oce-mc-bw51972": blz("oceane-my-chubby-naked-batom-matte-51972-8510989488674160027.jpg"),
+  "oce-mc-bw51973": blz("oceane-my-chubby-real-deal-batom-matte-51973-6960852768421428486.jpg"),
 };

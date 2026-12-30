@@ -1859,6 +1859,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "oce-mc": {
+    brand: "Océane",
+    name: "My Chubby",
+    category: "BATOM EM LÁPIS · MATTE",
+    desc: "Batom em lápis retrátil, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4447,6 +4454,16 @@ export const PRODUCTS: Product[] = [
     ["bw32594", "Fab Fash", "#efbcab", "nude pêssego"],
     ["bw32595", "Shimmer Glam", "#d0a492", "nude"],
     ["bw32596", "Discrety Beauty", "#be8064", "nude"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: ponta do batom, fora do reflexo.
+  ...shades("oce-mc", "estimada", [
+    ["bw51967", "Downtown", "#b94b49", "vermelho queimado"],
+    ["bw51968", "Trendy", "#b1021a", "vermelho cereja"],
+    ["bw51969", "Street Style", "#ac4f59", "malva rosado"],
+    ["bw51970", "High Low", "#d1534e", "rosa queimado"],
+    ["bw51971", "Hype", "#9d3434", "vermelho queimado"],
+    ["bw51972", "Naked", "#e4a095", "nude"],
+    ["bw51973", "Real Deal", "#7b1623", "vinho"],
   ]),
 ];
 

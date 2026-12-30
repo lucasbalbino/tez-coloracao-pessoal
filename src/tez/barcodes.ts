@@ -1588,6 +1588,13 @@ export const EANS: Record<string, Ean[]> = {
   "oce-ltd-bw32540": [{ code: "7898576394295", source: "varejo" }], // São Paulo
   "oce-ltd-bw32544": [{ code: "7898576394332", source: "varejo" }], // Dubai
   "oce-gmp-bw32596": [{ code: "7898576392291", source: "varejo" }], // Discrety Beauty
+  "oce-mc-bw51967": [{ code: "7898576397371", source: "varejo" }], // Downtown
+  "oce-mc-bw51968": [{ code: "7898576397388", source: "varejo" }], // Trendy
+  "oce-mc-bw51969": [{ code: "7898576397340", source: "varejo" }], // Street Style
+  "oce-mc-bw51970": [{ code: "7898576397357", source: "varejo" }], // High Low
+  "oce-mc-bw51971": [{ code: "7898576397364", source: "varejo" }], // Hype
+  "oce-mc-bw51972": [{ code: "7898576397333", source: "varejo" }], // Naked
+  "oce-mc-bw51973": [{ code: "7898576397395", source: "varejo" }], // Real Deal
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
