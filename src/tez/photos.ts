@@ -1800,4 +1800,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-mst-ep66701": epo(474815, "caneta-batom-mariana-saad-by-oceane-tinted-pen-my-lips-vermelho--3-.jpg"),
   "oce-mst-bw20058284": qdb("20058284/266fa807-2d2f-48f6-88e7-814c3746ed3a-20058284-oceane-mari-saad-can-lab-ro-my-ros-12ml.png"),
   "oce-msp-bw88225": qdb("88225/009ee254-dd9c-43d0-86dc-69c65862a657-88225-oceane-filler-primer-suavizador-para-labios-10ml.png"),
+  "oce-msb-bw88224": qdb("88224/3ba00ec6-5108-4aef-b420-d11af9b0d2a7-88224-oceane-lip-glowy-balm-reparador-de-labios-12g.png"),
 };

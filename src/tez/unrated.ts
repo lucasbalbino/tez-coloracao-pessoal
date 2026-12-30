@@ -351,6 +351,8 @@ export const UNRATED: Unrated[] = [
     ["pink", "Pink My Lips"],
   ]),
   ...tones("oce-msp", "transparente", [["bw88225", "Tom único"]]),
+  // Só há a ponta da bisnaga, rosada. CONFERIR: pode ser quase sem cor nos lábios.
+  ...tones("oce-msb", "amostra", [["bw88224", "Tom único"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

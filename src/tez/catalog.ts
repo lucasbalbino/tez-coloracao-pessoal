@@ -1784,6 +1784,14 @@ export const LINES = {
     desc: "Primer transparente, para usar antes do batom ou do gloss.",
     bareNames: true,
   },
+  "oce-msb": {
+    brand: "Océane",
+    name: "Mariana Saad Lip Glowy Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em bisnaga.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
