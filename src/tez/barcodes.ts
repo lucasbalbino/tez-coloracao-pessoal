@@ -1562,6 +1562,7 @@ export const EANS: Record<string, Ean[]> = {
   "oce-msl-bw80164": [{ code: "0736532215932", source: "varejo" }], // Good Times
   "oce-msl-bw80165": [{ code: "0736532219848", source: "varejo" }], // Soulmate
   "oce-msl-ep177720": [{ code: "7898576398958", source: "varejo" }, { code: "0736532218957", source: "varejo" }], // True Red
+  "oce-msm-ep65999": [{ code: "0736532218421", source: "varejo" }], // Real Red
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

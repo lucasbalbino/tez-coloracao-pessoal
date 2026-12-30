@@ -1763,6 +1763,13 @@ export const LINES = {
     desc: "Lápis labial de toque cremoso e acabamento matte.",
     bareNames: true,
   },
+  "oce-msm": {
+    brand: "Océane",
+    name: "Mariana Saad Lipstick Matte",
+    category: "BATOM EM LÁPIS · MATTE",
+    desc: "Batom em formato de lápis, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4262,6 +4269,10 @@ export const PRODUCTS: Product[] = [
     ["bw80164", "Good Times", "#8f4345", "marrom avermelhado"],
     ["bw80165", "Soulmate", "#934650", "malva escuro"],
     ["ep177720", "True Red", "#9c1416", "vermelho cereja"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
+  ...shades("oce-msm", "estimada", [
+    ["ep65999", "Real Red", "#ed2830", "vermelho"],
   ]),
 ];
 
