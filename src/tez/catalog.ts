@@ -1671,6 +1671,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mky-lr": {
+    brand: "Mary Kay",
+    name: "Lápis Retrátil para os Lábios",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial retrátil, de fórmula cremosa e à prova d'água.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4110,6 +4117,17 @@ export const PRODUCTS: Product[] = [
     ["10244808", "Mauve Love", "#bf5350", "rosa queimado"],
     ["10244809", "Coral Love", "#fb7654", "coral alaranjado"],
     ["10244810", "Magenta Crush", "#ae265f", "pink magenta"],
+  ]),
+  // Cores lidas em loja.marykay.com.br e marykay.com em 28/12/2026: amostra chapada oficial da
+  // loja dos Estados Unidos; Hot Pink, pela foto do lápis.
+  // CONFERIR: a amostra do Hot Pink é rosa-lilás e não bate com as fotos do lápis, que são pink magenta.
+  ...shades("mky-lr", "estimada", [
+    ["10224832", "Beige Nude", "#c17e70", "nude rosado"],
+    ["10224834", "Auburn Nude", "#a45951", "marrom rosado"],
+    ["10224836", "Rose", "#c36975", "malva rosado"],
+    ["10224837", "Hot Pink", "#c9276c", "pink magenta"],
+    ["10224838", "Red", "#aa0312", "vermelho"],
+    ["10224839", "Berry", "#5e092b", "vinho escuro"],
   ]),
 ];
 
