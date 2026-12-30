@@ -1749,6 +1749,14 @@ export const EANS: Record<string, Ean[]> = {
   "eud-mig-e89095": [{ code: "7891033890958", source: "deduzido" }], // Pink Extreme
   "eud-mil-e94212": [{ code: "7891033942121", source: "deduzido" }], // Soft Rose
   "eud-mil-e94213": [{ code: "7891033942138", source: "varejo" }], // Bare Brown
+  "eud-ga-e56645": [{ code: "7891033566457", source: "deduzido" }], // Marrom Determinado
+  "eud-ga-e56638": [{ code: "7891033566389", source: "deduzido" }], // Marrom Confiante
+  "eud-ga-e56640": [{ code: "7891033566402", source: "deduzido" }], // Malva Incomparável
+  "eud-ga-e56639": [{ code: "7891033566396", source: "deduzido" }], // Rosa Autêntico
+  "eud-ga-e56646": [{ code: "7891033566464", source: "deduzido" }], // Alaranjado Destemido
+  "eud-ga-e56644": [{ code: "7891033566440", source: "deduzido" }], // Vermelho Coragem
+  "eud-ga-e56636": [{ code: "7891033566365", source: "deduzido" }], // Vermelho Envolvente
+  "eud-ga-e56637": [{ code: "7891033566372", source: "deduzido" }], // Vinho Atitude
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

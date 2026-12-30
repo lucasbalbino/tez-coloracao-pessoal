@@ -2050,6 +2050,13 @@ export const LINES = {
     desc: "Lapiseira labial de efeito volumizador, para contorno e preenchimento.",
     bareNames: true,
   },
+  "eud-ga": {
+    brand: "Eudora",
+    name: "Glam Amulips",
+    category: "BATOM · MATTE",
+    desc: "Batom em refil para estojo, com tons matte e semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4919,6 +4926,17 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-mil", "estimada", [
     ["e94212", "Soft Rose", "#793f3e", "marrom avermelhado"],
     ["e94213", "Bare Brown", "#4d312b", "marrom escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  ...shades("eud-ga", "estimada", [
+    ["e56645", "Marrom Determinado", "#714842", "marrom"],
+    ["e56638", "Marrom Confiante", "#934249", "marrom avermelhado"],
+    ["e56640", "Malva Incomparável", "#973a42", "marrom avermelhado"],
+    ["e56639", "Rosa Autêntico", "#a83d5b", "rosa queimado"],
+    ["e56646", "Alaranjado Destemido", "#b5484b", "vermelho queimado"],
+    ["e56644", "Vermelho Coragem", "#cb363a", "vermelho"],
+    ["e56636", "Vermelho Envolvente", "#af2b36", "vermelho queimado"],
+    ["e56637", "Vinho Atitude", "#81444b", "malva escuro"],
   ]),
 ];
 

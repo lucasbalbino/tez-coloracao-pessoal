@@ -2016,4 +2016,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-mig-e89095": qdb("E89095/1e2b9a36-f83e-4b93-a72d-a4751b22ca3a-make-gloss-labial-micro-injection-pink-extreme-89095.jpg"),
   "eud-mil-e94212": qdb("E94212/26020ecc-81a3-453e-8d5e-5380204591ef-ed-11-26-eudora-make-lapiseira-contorno-labial-micro-injection-soft-rose-0-3g-94212-1.jpg"),
   "eud-mil-e94213": qdb("E94213/85a53071-e976-401d-969c-c5ce9ea6fb35-ed-11-26-eudora-make-lapiseira-contorno-labial-micro-injection-bare-brown-03g-94213-1.jpg"),
+  "eud-ga-e56645": qdb("E56645/14431509-39f3-4f09-a9ba-4b7feb2bf941-e56645-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-ga-e56638": qdb("E56638/c47ebaf6-42b5-4ae8-b755-f1fb219b983e-e56638-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-ga-e56640": qdb("E56640/f873c422-010b-40fa-a3c8-d648af390baf-e56640-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-ga-e56639": qdb("E56639/bd8e5340-8cd0-4a4f-9e29-92f03e8404a9-e56639-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-ga-e56646": qdb("E56646/c7fb0937-e117-4d4a-92b7-7ef7f716c8c9-e56646-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-ga-e56644": qdb("E56644/7757886f-25d7-4b69-be0e-65d60c8fca46-e56644-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-ga-e56636": qdb("E56636/151cca2b-c766-4122-b142-20abb5c58395-e56636-glam-batom-amulips-luva-aberto.jpg"),
+  "eud-ga-e56637": qdb("E56637/73b64bc5-ad42-4166-9267-dc382b2041ac-e56637-glam-batom-amulips-luva-aberto.jpg"),
 };
