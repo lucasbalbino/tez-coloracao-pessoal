@@ -1502,6 +1502,17 @@ export const EANS: Record<string, Ean[]> = {
   "mky-bc-10022958": [{ code: "7899594001233", source: "marca" }], // Dusty Rose
   "mky-bc-10022942": [{ code: "7899594001189", source: "marca" }], // Apple Berry
   "mky-bc-10022955": [{ code: "7899594001226", source: "marca" }], // Tanned
+  "mky-bm-10129103": [{ code: "7899594001103", source: "marca" }], // Nude Passione
+  "mky-bm-10160643": [{ code: "7899594001134", source: "marca" }], // Delicato Nude
+  "mky-bm-10102679": [{ code: "7899594001097", source: "marca" }], // Red Amore
+  "mky-bm-10102678": [{ code: "7899594001080", source: "marca" }], // Roma Red
+  "mky-bm-10160645": [{ code: "7899594001158", source: "marca" }], // Magnifico Pink
+  "mky-bm-10102670": [{ code: "7899594001059", source: "marca" }], // Bellissimo Nude
+  "mky-bm-10160642": [{ code: "7899594001127", source: "marca" }], // Essenziale Nude
+  "mky-bm-10102674": [{ code: "7899594001073", source: "marca" }], // Dolce Pink
+  "mky-bm-10129104": [{ code: "7899594001110", source: "marca" }], // Favorito Nude
+  "mky-bm-10102671": [{ code: "7899594001066", source: "marca" }], // Fiore Rose
+  "mky-bm-10160644": [{ code: "7899594001141", source: "marca" }], // Venezia Violet
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

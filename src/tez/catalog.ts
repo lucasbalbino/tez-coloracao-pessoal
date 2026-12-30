@@ -1641,6 +1641,13 @@ export const LINES = {
     desc: "Batom em bastão cremoso, de alta cobertura e acabamento radiante.",
     bareNames: true,
   },
+  "mky-bm": {
+    brand: "Mary Kay",
+    name: "Batom Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e cobertura intensa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4024,6 +4031,21 @@ export const PRODUCTS: Product[] = [
     ["10022958", "Dusty Rose", "#e27e6e", "coral"],
     ["10022942", "Apple Berry", "#9a322a", "vermelho queimado"],
     ["10022955", "Tanned", "#d2755c", "nude terracota"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: foto oficial da bala, na face plana do topo.
+  // CONFERIR: na foto em boca, o Venezia Violet é mais escuro e mais roxo do que na bala.
+  ...shades("mky-bm", "estimada", [
+    ["10129103", "Nude Passione", "#92474c", "marrom rosado"],
+    ["10160643", "Delicato Nude", "#95545c", "malva escuro"],
+    ["10102679", "Red Amore", "#78172a", "vinho"],
+    ["10102678", "Roma Red", "#99191a", "vermelho escuro"],
+    ["10160645", "Magnifico Pink", "#ba214c", "vermelho rosado"],
+    ["10102670", "Bellissimo Nude", "#b76c59", "nude terracota"],
+    ["10160642", "Essenziale Nude", "#8e5453", "marrom rosado"],
+    ["10102674", "Dolce Pink", "#9a2960", "pink magenta"],
+    ["10129104", "Favorito Nude", "#86564c", "marrom"],
+    ["10102671", "Fiore Rose", "#964e79", "malva escuro"],
+    ["10160644", "Venezia Violet", "#89246a", "roxo amora"],
   ]),
 ];
 
