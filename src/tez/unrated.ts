@@ -343,6 +343,13 @@ export const UNRATED: Unrated[] = [
     ["ap2001255c1006f", "Rose My Lips"],
   ]),
   ...tones("oce-msg", "transparente", [["bw80155", "Lust"]]),
+  // No Rose My Lips, uma loja mostra cor de vinho e outra, um traço rosa. Nude e Pink My Lips só são
+  // citados na descrição da linha: não têm foto, e os códigos são do Tez.
+  ...tones("oce-mst", "amostra", [
+    ["bw20058284", "Rose My Lips"],
+    ["nude", "Nude My Lips"],
+    ["pink", "Pink My Lips"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

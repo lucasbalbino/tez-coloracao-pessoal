@@ -1797,4 +1797,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-msl-bw80165": qdb("80165/7c83e2a9-47be-449a-bf0a-6f27ff2686c5-80165-oceane-lip-liner-labial-soulmate-lapis-de-contorno-rosa.png"),
   "oce-msl-ep177720": epo(1139129, "17490672739376.jpg"),
   "oce-msm-ep65999": epo(468848, "batom-matte-mariana-saad-by-oceane-lipstick-matte-real-red.jpg"),
+  "oce-mst-ep66701": epo(474815, "caneta-batom-mariana-saad-by-oceane-tinted-pen-my-lips-vermelho--3-.jpg"),
+  "oce-mst-bw20058284": qdb("20058284/266fa807-2d2f-48f6-88e7-814c3746ed3a-20058284-oceane-mari-saad-can-lab-ro-my-ros-12ml.png"),
 };

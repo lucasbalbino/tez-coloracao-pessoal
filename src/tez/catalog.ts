@@ -1770,6 +1770,13 @@ export const LINES = {
     desc: "Batom em formato de lápis, de acabamento matte.",
     bareNames: true,
   },
+  "oce-mst": {
+    brand: "Océane",
+    name: "Mariana Saad Tinted Pen",
+    category: "CANETA LABIAL · MATTE",
+    desc: "Caneta labial líquida, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4273,6 +4280,10 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
   ...shades("oce-msm", "estimada", [
     ["ep65999", "Real Red", "#ed2830", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 28/12/2026: amostra chapada do varejo.
+  ...shades("oce-mst", "estimada", [
+    ["ep66701", "Red My Lips", "#ce2f2c", "vermelho"],
   ]),
 ];
 
