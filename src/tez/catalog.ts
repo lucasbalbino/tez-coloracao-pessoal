@@ -1648,6 +1648,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte e cobertura intensa.",
     bareNames: true,
   },
+  "mky-lm": {
+    brand: "Mary Kay",
+    name: "Batom Líquido Matte At Play",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4046,6 +4053,22 @@ export const PRODUCTS: Product[] = [
     ["10129104", "Favorito Nude", "#86564c", "marrom"],
     ["10102671", "Fiore Rose", "#964e79", "malva escuro"],
     ["10160644", "Venezia Violet", "#89246a", "roxo amora"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: foto oficial do frasco, na faixa de cor da base.
+  // CONFERIR: a faixa da base é um pouco mais clara do que o centro do frasco.
+  ...shades("mky-lm", "estimada", [
+    ["10222440", "Call Me Rose", "#965657", "marrom rosado"],
+    ["10222441", "Almost Pink", "#b17577", "malva rosado"],
+    ["10222444", "Peach Party", "#d39383", "nude pêssego"],
+    ["10222445", "Red My Mind", "#a03731", "vermelho queimado"],
+    ["10222447", "Red Alert", "#932026", "vermelho escuro"],
+    ["10222448", "Berry Strong", "#702f33", "vinho escuro"],
+    ["10222449", "I <3 Lilac", "#8f3743", "vinho"],
+    ["10222450", "Raspberry Kiss", "#aa354b", "vermelho rosado"],
+    ["10222451", "Brick My Heart", "#a44d32", "laranja queimado"],
+    ["10222452", "Desert Sunset", "#c9806f", "nude terracota"],
+    ["10222453", "Chai Adore You", "#883633", "marrom avermelhado"],
+    ["10222454", "Taupe That", "#b68c83", "nude rosado"],
   ]),
 ];
 

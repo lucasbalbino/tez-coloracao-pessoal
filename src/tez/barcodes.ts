@@ -1513,6 +1513,18 @@ export const EANS: Record<string, Ean[]> = {
   "mky-bm-10129104": [{ code: "7899594001110", source: "marca" }], // Favorito Nude
   "mky-bm-10102671": [{ code: "7899594001066", source: "marca" }], // Fiore Rose
   "mky-bm-10160644": [{ code: "7899594001141", source: "marca" }], // Venezia Violet
+  "mky-lm-10222440": [{ code: "7899594004661", source: "marca" }], // Call Me Rose
+  "mky-lm-10222441": [{ code: "7899594004678", source: "marca" }], // Almost Pink
+  "mky-lm-10222444": [{ code: "7899594004708", source: "marca" }], // Peach Party
+  "mky-lm-10222445": [{ code: "7899594004715", source: "marca" }], // Red My Mind
+  "mky-lm-10222447": [{ code: "7899594004623", source: "marca" }], // Red Alert
+  "mky-lm-10222448": [{ code: "7899594004647", source: "marca" }], // Berry Strong
+  "mky-lm-10222449": [{ code: "7899594004722", source: "marca" }], // I <3 Lilac
+  "mky-lm-10222450": [{ code: "7899594004739", source: "marca" }], // Raspberry Kiss
+  "mky-lm-10222451": [{ code: "7899594004746", source: "marca" }], // Brick My Heart
+  "mky-lm-10222452": [{ code: "7899594004753", source: "marca" }], // Desert Sunset
+  "mky-lm-10222453": [{ code: "7899594004760", source: "marca" }], // Chai Adore You
+  "mky-lm-10222454": [{ code: "7899594004630", source: "marca" }], // Taupe That
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

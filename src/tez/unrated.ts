@@ -331,6 +331,17 @@ export const UNRATED: Unrated[] = [
   ...tones("mky-bc", "amostra", [
     ["10022953", "Toffee"],
   ]),
+  // Saíram da vitrine, sem amostra nem código oficial: o código é o nome.
+  ...tones("mky-lm", "amostra", [
+    ["coral-me-back", "Coral Me Back"],
+    ["pinking-of-you", "Pinking of You"],
+    ["pink-it-over", "Pink It Over"],
+    ["pink-blast", "Pink Blast"],
+    ["mad-for-magenta", "Mad for Magenta"],
+    ["electric-orange", "Electric Orange"],
+    ["spicy-red", "Spicy Red"],
+    ["spiced-truffle", "Spiced Truffle"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
