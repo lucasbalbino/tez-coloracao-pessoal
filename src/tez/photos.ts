@@ -2076,4 +2076,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-nsf-e54614": qdb("E54614/acb883cb-a736-4b89-ab97-3744f4fd0b1d-e56494-niina-secrets-lip-oil-shine-flowers-rosa-negra-7ml-frontal-aberto.jpg"),
   "eud-nls-e89084": qdb("E89084/06372b29-237f-4016-859d-eab9befd3e7e-e89084-niina-secrets-gloss-labial-luminous-summer-1.jpg"),
   "eud-nls-e89085": qdb("E89085/b153a6f6-14fe-4579-ae7a-3d3344dacd3f-e89085-niina-secrets-gloss-labial-luminous-summer-1.jpg"),
+  "eud-npm-e59888": qdb("E59888/2319aca9-3ece-40f6-9155-81ae3295f002-e59888-niina-secrets-batom-duo-perfect-match-avela-1.jpg"),
+  "eud-npm-e59889": qdb("E59889/39d70dca-2207-4e9c-92ec-d2d25893e194-59889-niina-secrets-batom-duo-perfect-match-malva-1.jpg"),
+  "eud-npm-e59890": qdb("E59890/89444fb7-e5c1-4baa-bf9a-46f9ef36af67-59890-niina-secrets-batom-duo-perfect-match-rosa-1.jpg"),
+  "eud-npm-e59891": qdb("E59891/a370d40a-6d9f-435f-80cc-15eeecfc9151-59891-niina-secrets-batom-duo-perfect-match-vermelho-1.jpg"),
 };

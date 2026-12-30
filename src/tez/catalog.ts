@@ -2138,6 +2138,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "eud-npm": {
+    brand: "Eudora",
+    name: "Niina Secrets Perfect Match",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em uma ponta e lapiseira labial da mesma cor na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5116,6 +5123,14 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-nls", "estimada", [
     ["e89084", "Vermelho", "#d1113a", "vermelho rosado"],
     ["e89085", "Marrom", "#b35c3e", "nude terracota"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: a amostra do Rosa é bem mais clara e viva que a textura.
+  ...shades("eud-npm", "estimada", [
+    ["e59888", "Avelã", "#812e2a", "marrom avermelhado"],
+    ["e59889", "Malva", "#67132a", "vinho"],
+    ["e59890", "Rosa", "#cc446c", "pink magenta"],
+    ["e59891", "Vermelho", "#761528", "vermelho escuro"],
   ]),
 ];
 
