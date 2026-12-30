@@ -1525,6 +1525,14 @@ export const EANS: Record<string, Ean[]> = {
   "mky-lm-10222452": [{ code: "7899594004753", source: "marca" }], // Desert Sunset
   "mky-lm-10222453": [{ code: "7899594004760", source: "marca" }], // Chai Adore You
   "mky-lm-10222454": [{ code: "7899594004630", source: "marca" }], // Taupe That
+  "mky-gu-10246732": [{ code: "7899594005811", source: "marca" }], // Lilac Love
+  "mky-gu-10246733": [{ code: "7899594005798", source: "marca" }], // Cherry Red
+  "mky-gu-10246734": [{ code: "7899594005804", source: "marca" }], // Rose Noir
+  "mky-gu-10250046": [{ code: "7899594004159", source: "marca" }], // Unique Mauve
+  "mky-gu-10250047": [{ code: "7899594005781", source: "marca" }], // Tawny Nude
+  "mky-gu-10250049": [{ code: "7899594005774", source: "marca" }], // Fancy Coral
+  "mky-gu-10250056": [{ code: "7899594005767", source: "marca" }], // Beach Bronze
+  "mky-gu-10250057": [{ code: "7899594004166", source: "marca" }], // Pink Ballerina
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

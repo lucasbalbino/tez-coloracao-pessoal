@@ -349,7 +349,9 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   const maybelline = ["mny-mi-510", "mny-vs-195", "mny-vs-200", "mny-vs-205", "mny-vs-210", "mny-mc-115"];
   // O trio Hidra Choco, da Boca Rosa, só tem o código da caixa, que não diz qual é o tom.
   const choco = ["caramelo", "ao-leite", "quente"].map((c) => `br-hc-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco]);
+  // Na Mary Kay, a loja deixou um vazio, e dois só existem na loja dos Estados Unidos, sem código.
+  const maryKay = ["10250055", "10249012", "10249007"].map((c) => `mky-gu-${c}`);
+  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...maryKay]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);

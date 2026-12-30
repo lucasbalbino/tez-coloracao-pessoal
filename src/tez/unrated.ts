@@ -342,6 +342,14 @@ export const UNRATED: Unrated[] = [
     ["spicy-red", "Spicy Red"],
     ["spiced-truffle", "Spiced Truffle"],
   ]),
+  ...tones("mky-gu", "transparente", [
+    ["10249017", "Sheer Illusion"],
+  ]),
+  // Edições limitadas sem amostra nem código oficial: o código é o nome.
+  ...tones("mky-gu", "amostra", [
+    ["copper-aura", "Copper Aura"],
+    ["chocolate-nude", "Chocolate Nude"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

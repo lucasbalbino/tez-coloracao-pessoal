@@ -1655,6 +1655,14 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e alta cobertura.",
     bareNames: true,
   },
+  "mky-gu": {
+    brand: "Mary Kay",
+    name: "Mary Kay Unlimited",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve, em versões cremosas, peroladas e com brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4069,6 +4077,23 @@ export const PRODUCTS: Product[] = [
     ["10222452", "Desert Sunset", "#c9806f", "nude terracota"],
     ["10222453", "Chai Adore You", "#883633", "marrom avermelhado"],
     ["10222454", "Taupe That", "#b68c83", "nude rosado"],
+  ]),
+  // Cores lidas em loja.marykay.com.br e marykay.com em 28/12/2026: amostra chapada oficial da
+  // loja dos Estados Unidos; Lilac Love, Cherry Red e Rose Noir, pela textura oficial.
+  // CONFERIR: o brilho e a pérola alteram a leitura. Iconic Red e Berry Delight usam o código da loja dos
+  // Estados Unidos.
+  ...shades("mky-gu", "estimada", [
+    ["10246732", "Lilac Love", "#ce758a", "malva rosado"],
+    ["10246733", "Cherry Red", "#8d010a", "vermelho escuro"],
+    ["10246734", "Rose Noir", "#672921", "marrom avermelhado"],
+    ["10250046", "Unique Mauve", "#b25a58", "rosa queimado"],
+    ["10250047", "Tawny Nude", "#874d3f", "marrom"],
+    ["10250049", "Fancy Coral", "#f3998b", "rosa pêssego"],
+    ["10250055", "Nude Blush", "#b36561", "rosa nude"],
+    ["10250056", "Beach Bronze", "#d19469", "caramelo"],
+    ["10250057", "Pink Ballerina", "#e78293", "rosa claro"],
+    ["10249012", "Iconic Red", "#cb1f40", "vermelho rosado"],
+    ["10249007", "Berry Delight", "#bf1d63", "pink magenta"],
   ]),
 ];
 
