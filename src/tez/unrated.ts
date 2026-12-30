@@ -327,6 +327,10 @@ export const UNRATED: Unrated[] = [
   ...tones("vic-st", "amostra", [["vb01stt03", "Mistério"]]),
   ...tones("vic-sb", "transparente", [["vb01stb01", "Fada"]]),
   ...tones("vic-sb", "fantasia", [["vb01stb04", "Diva"]]),
+  // A bala do site é vermelho-escura, e a foto em boca é um nude avermelhado.
+  ...tones("mky-bc", "amostra", [
+    ["10022953", "Toffee"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -1489,6 +1489,19 @@ export const EANS: Record<string, Ean[]> = {
   "vic-sb-vb01stb02": [{ code: "7898970442332", source: "marca" }], // Deusa
   "vic-sb-vb01stb03": [{ code: "7898970442349", source: "marca" }], // Musa
   "vic-sb-vb01stb04": [{ code: "7898970442356", source: "marca" }], // Diva
+  "mky-bc-10022936": [{ code: "7899594001165", source: "marca" }], // Amber Suede
+  "mky-bc-10022937": [{ code: "7899594001172", source: "marca" }], // Gingerbread
+  "mky-bc-10022965": [{ code: "7899594001257", source: "marca" }], // Red
+  "mky-bc-10029472": [{ code: "7899594001264", source: "marca" }], // Pink Passion
+  "mky-bc-10029478": [{ code: "7899594001271", source: "marca" }], // Icy Peach
+  "mky-bc-10040717": [{ code: "7899594001288", source: "marca" }], // Fuchsia
+  "mky-bc-10022954": [{ code: "7899594001219", source: "marca" }], // Shell
+  "mky-bc-10022953": [{ code: "7899594001202", source: "marca" }], // Toffee
+  "mky-bc-10022961": [{ code: "7899594001240", source: "marca" }], // Hibiscus
+  "mky-bc-10022952": [{ code: "7899594001196", source: "marca" }], // Frosted Rose
+  "mky-bc-10022958": [{ code: "7899594001233", source: "marca" }], // Dusty Rose
+  "mky-bc-10022942": [{ code: "7899594001189", source: "marca" }], // Apple Berry
+  "mky-bc-10022955": [{ code: "7899594001226", source: "marca" }], // Tanned
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

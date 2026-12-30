@@ -1,7 +1,7 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC, da Mascavo e da Vic Beauté: para avaliação, com acesso
+// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté e da Mary Kay: para avaliação, com acesso
 // restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no README).
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
@@ -24,6 +24,7 @@ const choco = (side: "left" | "center" | "right") => () => `https://cdn.shopify.
 const mac = (code: string, n = 0) => (px: number) => `https://sdcdn.io/mac/br/mac_sku_${code}_1x1_${n}.png?width=${px}`;
 const msc = (id: number, file: string) => (px: number) => `https://mascavo.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
+const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arquivos/ids/${id}-${px}-auto`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1717,4 +1718,16 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vic-sb-vb01stb02": vic(155469, "7898970442332_1.jpg"),
   "vic-sb-vb01stb03": vic(155464, "7898970442349_1.jpg"),
   "vic-sb-vb01stb04": vic(155459, "7898970442356_1.jpg"),
+  "mky-bc-10022936": mky(157127),
+  "mky-bc-10022937": mky(157131),
+  "mky-bc-10022965": mky(155999),
+  "mky-bc-10029472": mky(157121),
+  "mky-bc-10029478": mky(157135),
+  "mky-bc-10040717": mky(157129),
+  "mky-bc-10022954": mky(157117),
+  "mky-bc-10022961": mky(157123),
+  "mky-bc-10022952": mky(155570),
+  "mky-bc-10022958": mky(157125),
+  "mky-bc-10022942": mky(157133),
+  "mky-bc-10022955": mky(157137),
 };

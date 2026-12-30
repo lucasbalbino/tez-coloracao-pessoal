@@ -49,6 +49,7 @@ export const BRAND_INFO: Record<string, string> = {
   MAC: "Marca canadense de maquiagem, criada em Toronto e hoje do grupo Estée Lauder.",
   Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
   "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
+  "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
 };
 
 export const LINES = {
@@ -1631,6 +1632,13 @@ export const LINES = {
     name: "Stick Brilhoso",
     category: "MULTIFUNCIONAL · EFEITO",
     desc: "Bastão com brilho para olhos, que também pode ir nos lábios.",
+    bareNames: true,
+  },
+  "mky-bc": {
+    brand: "Mary Kay",
+    name: "Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão cremoso, de alta cobertura e acabamento radiante.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -3998,6 +4006,24 @@ export const PRODUCTS: Product[] = [
   ...shades("vic-sb", "estimada", [
     ["vb01stb02", "Deusa", "#764242", "marrom rosado"],
     ["vb01stb03", "Musa", "#954e4c", "marrom avermelhado"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: foto oficial da bala, na faixa iluminada ao lado
+  // do reflexo.
+  // CONFERIR: a bala tem reflexo e sombra fortes, e os tons claros tendem a sair mais claros do que nos
+  // lábios. Amber Suede, Gingerbread, Hibiscus e Frosted Rose parecem perolados.
+  ...shades("mky-bc", "estimada", [
+    ["10022936", "Amber Suede", "#a7293e", "vermelho rosado"],
+    ["10022937", "Gingerbread", "#974938", "marrom avermelhado"],
+    ["10022965", "Red", "#881a1e", "vermelho escuro"],
+    ["10029472", "Pink Passion", "#de5f70", "rosa coral"],
+    ["10029478", "Icy Peach", "#e56b63", "coral"],
+    ["10040717", "Fuchsia", "#9f2a4a", "ameixa"],
+    ["10022954", "Shell", "#bd5b57", "rosa queimado"],
+    ["10022961", "Hibiscus", "#b01d3a", "vermelho cereja"],
+    ["10022952", "Frosted Rose", "#cc828c", "malva rosado"],
+    ["10022958", "Dusty Rose", "#e27e6e", "coral"],
+    ["10022942", "Apple Berry", "#9a322a", "vermelho queimado"],
+    ["10022955", "Tanned", "#d2755c", "nude terracota"],
   ]),
 ];
 
