@@ -1948,6 +1948,14 @@ export const LINES = {
     desc: "Batom em bastão, cremoso e de cobertura com cor.",
     bareNames: true,
   },
+  "eud-kmg": {
+    brand: "Eudora",
+    name: "Kiss Me Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com versões incolores e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4705,6 +4713,17 @@ export const PRODUCTS: Product[] = [
     ["e86534", "Vermelho Arraso", "#af1a18", "vermelho"],
     ["e86524", "Marrom Desfile", "#701718", "vermelho escuro"],
     ["e58084", "Marrom Delicious", "#733c38", "marrom avermelhado"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro, na parte de cor cheia e sem reflexo.
+  // CONFERIR: o brilho e a transparência alteram a leitura; nos lábios, a cor é mais leve.
+  ...shades("eud-kmg", "estimada", [
+    ["e86555", "Rosa Holofote", "#ec716a", "rosa coral"],
+    ["e86611", "Pêssego Flash", "#f39f64", "pêssego"],
+    ["e87745", "Vanilla Caramel", "#962f17", "marrom avermelhado"],
+    ["e95670", "Canela", "#741b0c", "marrom avermelhado"],
+    ["e58257", "Bombom de Avelã", "#712311", "marrom avermelhado"],
+    ["e86293", "Cherry", "#651318", "vinho escuro"],
   ]),
 ];
 

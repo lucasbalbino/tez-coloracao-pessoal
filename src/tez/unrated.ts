@@ -379,6 +379,10 @@ export const UNRATED: Unrated[] = [
     ["copper-aura", "Copper Aura"],
     ["chocolate-nude", "Chocolate Nude"],
   ]),
+  ...tones("eud-kmg", "transparente", [
+    ["e85006", "Incolor"],
+    ["e87537", "Pistacchio"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

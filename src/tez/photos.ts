@@ -1958,4 +1958,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-kmh-e86534": qdb("E86534/51f7d656-9a10-48e6-9734-ed4bf8036d4a-e84534-make-bat-hid-k-m-vermelho-arraso-3-7g-1.jpg"),
   "eud-kmh-e86524": qdb("E86524/d6b495b1-7002-4a2a-99bf-2fa2ac46570d-e86524-make-bat-hid-k-m-marrom-desfile-3-7g-1.jpg"),
   "eud-kmh-e58084": qdb("E58084/b507ccf9-d808-4be1-bbb9-a613d4acc451-e58084-soul-kiss-me-batom-hid-marrom-delicious-3-7g-aberto.jpg"),
+  "eud-kmg-e86555": qdb("E86555/97db5164-dd2d-49c3-a66b-2f82d4539402-e86555-make-gloss-kiss-me-rosa-holofote-5-2ml-1.jpg"),
+  "eud-kmg-e86611": qdb("E86611/2cf13cc9-a9dc-412e-b01a-eed9c2fe6d7d-e86611-make-gloss-kiss-me-pessego-flash-1.jpg"),
+  "eud-kmg-e87745": qdb("E87745/ad922c50-4968-469c-b875-875fac5e0d43-e87745-eudora-make-gloss-labial-kiss-me-gelatos-vailla-caramel-5-2ml-1.jpg"),
+  "eud-kmg-e95670": qdb("E95670/437e5787-0924-457e-be23-21fba4dd17fd-ed-13-26-eudora-make-gloss-adam-canela-5-2-ml-95670-1.jpg"),
+  "eud-kmg-e58257": qdb("E58257/6d6d552f-381a-4816-bf32-80395d20d4e4-e58257-soul-kiss-me-gloss-doces-finos-bombom-de-avela-5-2ml-frontal.jpg"),
+  "eud-kmg-e86293": qdb("E86293/2f338e0b-182e-4351-8541-459b7ba3b690-e86293-eudora-kiss-me-gloss-cherry-1.jpg"),
+  "eud-kmg-e85006": qdb("E85006/3f44a5e6-21be-433d-a295-7792ea21e112-e85006-make-gloss-kiss-me-incolor-5-2ml-1.jpg"),
+  "eud-kmg-e87537": qdb("E87537/0dc2d28b-79f3-4252-9f1d-2fb4bfbd554b-e87537-eudora-make-gloss-labial-kiss-me-gelatos-pistacchio-5-2ml-1.jpg"),
 };

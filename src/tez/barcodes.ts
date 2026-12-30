@@ -1690,6 +1690,14 @@ export const EANS: Record<string, Ean[]> = {
   "eud-kmh-e86534": [{ code: "7891033865345", source: "deduzido" }], // Vermelho Arraso
   "eud-kmh-e86524": [{ code: "7891033865246", source: "marca" }], // Marrom Desfile
   "eud-kmh-e58084": [{ code: "7891033580842", source: "deduzido" }], // Marrom Delicious
+  "eud-kmg-e86555": [{ code: "7891033865550", source: "varejo" }], // Rosa Holofote
+  "eud-kmg-e86611": [{ code: "7891033866113", source: "deduzido" }], // Pêssego Flash
+  "eud-kmg-e87745": [{ code: "7891033877454", source: "deduzido" }], // Vanilla Caramel
+  "eud-kmg-e95670": [{ code: "7891033956708", source: "marca" }], // Canela
+  "eud-kmg-e58257": [{ code: "7891033582570", source: "marca" }], // Bombom de Avelã
+  "eud-kmg-e86293": [{ code: "7891033862931", source: "marca" }], // Cherry
+  "eud-kmg-e85006": [{ code: "7891033850068", source: "varejo" }], // Incolor
+  "eud-kmg-e87537": [{ code: "7891033875375", source: "deduzido" }], // Pistacchio
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
