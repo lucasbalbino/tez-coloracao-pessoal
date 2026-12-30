@@ -1733,4 +1733,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-cml-ap2001151cr156f": oce(204936, "AP2001151CR156F_batom_liquido_color_my_lips_oceane_edition_vermelho_real_deal_1.jpg"),
   "oce-cml-ap2001151cr157f": oce(204918, "AP2001151CR157F_batom_liquido_color_my_lips_oceane_edition_nude_naked_1.jpg"),
   "oce-cml-ap2001151cr159f": oce(204927, "AP2001151CR159F_batom_liquido_oceane_edition_color_my_lips_rosa_hype_1.jpg"),
+  "oce-gm-ap2001062c0306f": oce(202316, "AP2001062C0306F_brilho_labial_rosa_glossy_me_rose_oceane_eition_1.jpg"),
+  "oce-gm-ap2001062c0303f": oce(205941, "AP2001062C0303F_brilho_labial_rose_glossy_me_edition_1.jpg"),
+  "oce-gm-ap2001062cr157f": oce(204945, "AP2001062CR157F_brilho_labial_glossy_me_oceane_edition_nude_shimmer_brown_1.jpg"),
+  "oce-gm-ap2001062cr085f": oce(204954, "AP2001062CR085F_brilho_labial_glossy_me_oceane_edition_transparente_glazed_1.jpg"),
+  "oce-gm-ap2001062co047f": oce(217485, "AP2001062CO047F_brilho_labial_glossy_glossy_me_rose_pink_1.jpg"),
 };

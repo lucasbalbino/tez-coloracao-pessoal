@@ -1648,6 +1648,14 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "oce-gm": {
+    brand: "Océane",
+    name: "Glossy Me",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com versões cintilantes e uma transparente.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4036,6 +4044,16 @@ export const PRODUCTS: Product[] = [
     ["ap2001151cr156f", "Real Deal", "#bc011c", "vermelho cereja"],
     ["ap2001151cr157f", "Naked", "#c87056", "nude terracota"],
     ["ap2001151cr159f", "Hype", "#b4454a", "vermelho queimado"],
+  ]),
+  // Cores lidas em oceane.com.br em 28/12/2026: amostra oficial de cor da ficha; o Rosé Pink, pelo
+  // frasco.
+  // CONFERIR: o brilho altera a leitura da cor. O Rose fica menos vivo no frasco do que na amostra, e a
+  // marca chama o Natural Rose de rosa claro, mas a amostra é alaranjada.
+  ...shades("oce-gm", "estimada", [
+    ["ap2001062c0306f", "Rose", "#ef525b", "rosa coral"],
+    ["ap2001062c0303f", "Natural Rose", "#de7559", "coral alaranjado"],
+    ["ap2001062cr157f", "Shimmer Brown", "#e17d69", "nude pêssego"],
+    ["ap2001062co047f", "Rosé Pink", "#cc777b", "rosa nude"],
   ]),
 ];
 

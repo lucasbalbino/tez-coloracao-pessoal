@@ -1503,6 +1503,11 @@ export const EANS: Record<string, Ean[]> = {
   "oce-cml-ap2001151cr156f": [{ code: "7898930770024", source: "marca" }], // Real Deal
   "oce-cml-ap2001151cr157f": [{ code: "7898930770031", source: "marca" }], // Naked
   "oce-cml-ap2001151cr159f": [{ code: "7898930770048", source: "marca" }], // Hype
+  "oce-gm-ap2001062c0306f": [{ code: "7898576397807", source: "marca" }], // Rose
+  "oce-gm-ap2001062c0303f": [{ code: "7898576397814", source: "marca" }], // Natural Rose
+  "oce-gm-ap2001062cr157f": [{ code: "7908725500368", source: "marca" }], // Shimmer Brown
+  "oce-gm-ap2001062cr085f": [{ code: "7908725500375", source: "marca" }], // Glazed
+  "oce-gm-ap2001062co047f": [{ code: "7908725504168", source: "marca" }], // Rosé Pink
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
