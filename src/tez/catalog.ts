@@ -1678,6 +1678,14 @@ export const LINES = {
     desc: "Lápis labial retrátil, de fórmula cremosa e à prova d'água.",
     bareNames: true,
   },
+  "mky-lb": {
+    brand: "Mary Kay",
+    name: "Lip Butter",
+    category: "BÁLSAMO LABIAL · EM CREME",
+    desc: "Bálsamo em creme com cor, em bisnaga de ponta emborrachada.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4128,6 +4136,13 @@ export const PRODUCTS: Product[] = [
     ["10224837", "Hot Pink", "#c9276c", "pink magenta"],
     ["10224838", "Red", "#aa0312", "vermelho"],
     ["10224839", "Berry", "#5e092b", "vinho escuro"],
+  ]),
+  // Cores lidas em loja.marykay.com.br e marykay.com em 28/12/2026: amostra chapada oficial da
+  // loja dos Estados Unidos.
+  // CONFERIR: a textura espalhada do Dulce Latte é bem mais clara e rosada do que a amostra.
+  ...shades("mky-lb", "estimada", [
+    ["10252874", "Raspberry Sorbet", "#ef365e", "rosa morango"],
+    ["10252875", "Dulce Latte", "#833940", "vinho"],
   ]),
 ];
 

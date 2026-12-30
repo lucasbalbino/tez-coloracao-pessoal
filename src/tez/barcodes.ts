@@ -1543,6 +1543,8 @@ export const EANS: Record<string, Ean[]> = {
   "mky-lr-10224837": [{ code: "7899594004555", source: "marca" }], // Hot Pink
   "mky-lr-10224838": [{ code: "7899594004562", source: "marca" }], // Red
   "mky-lr-10224839": [{ code: "7899594004579", source: "marca" }], // Berry
+  "mky-lb-10252874": [{ code: "7899594006368", source: "marca" }], // Raspberry Sorbet
+  "mky-lb-10252875": [{ code: "7899594006375", source: "marca" }], // Dulce Latte
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

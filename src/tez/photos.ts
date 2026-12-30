@@ -1773,4 +1773,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mky-lr-10224837": mky(157220),
   "mky-lr-10224838": mky(157221),
   "mky-lr-10224839": mky(157222),
+  "mky-lb-10252874": mky(158489),
+  "mky-lb-10252875": mky(158494),
 };
