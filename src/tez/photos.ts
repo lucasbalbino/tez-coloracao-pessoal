@@ -1,7 +1,7 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté e da Océane: para avaliação,
+// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane e da Mary Kay: para avaliação,
 // com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de
 // divulgar" no README). Parte das fotos da Océane vem de lojas.
 //
@@ -30,6 +30,7 @@ const oce = (id: number, file: string) => (px: number) => `https://oceane.vtexim
 const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/5/${file}`;
 /** Os tons da Océane que saíram da loja dela usam as fotos da Época Cosméticos e da Beleza na Web. */
 const epo = (id: number, file: string) => (px: number) => `https://epocacosmeticos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
+const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arquivos/ids/${id}-${px}-auto`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -1862,4 +1863,61 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-adn-bw34977": blz("oceane-femme-ale-de-souza-monica-delineador-labial-34977-7143070692321703389.png"),
   "oce-adn-bw34980": blz("oceane-femme-ale-de-souza-thalita-delineador-labial-34980-8477870571551477584.png"),
   "oce-adn-bw34981": blz("oceane-femme-ale-de-souza-andreia-delineador-labial-34981-3001491787888505278.png"),
+  "mky-bc-10022936": mky(157127),
+  "mky-bc-10022937": mky(157131),
+  "mky-bc-10022965": mky(155999),
+  "mky-bc-10029472": mky(157121),
+  "mky-bc-10029478": mky(157135),
+  "mky-bc-10040717": mky(157129),
+  "mky-bc-10022954": mky(157117),
+  "mky-bc-10022961": mky(157123),
+  "mky-bc-10022952": mky(155570),
+  "mky-bc-10022958": mky(157125),
+  "mky-bc-10022942": mky(157133),
+  "mky-bc-10022955": mky(157137),
+  "mky-bm-10129103": mky(158064),
+  "mky-bm-10160643": mky(157141),
+  "mky-bm-10102679": mky(157143),
+  "mky-bm-10102678": mky(157145),
+  "mky-bm-10160645": mky(157147),
+  "mky-bm-10102670": mky(157149),
+  "mky-bm-10160642": mky(157151),
+  "mky-bm-10102674": mky(157153),
+  "mky-bm-10129104": mky(157155),
+  "mky-bm-10102671": mky(157157),
+  "mky-bm-10160644": mky(157159),
+  "mky-lm-10222440": mky(157165),
+  "mky-lm-10222441": mky(157168),
+  "mky-lm-10222444": mky(157177),
+  "mky-lm-10222445": mky(157180),
+  "mky-lm-10222447": mky(157184),
+  "mky-lm-10222448": mky(157187),
+  "mky-lm-10222449": mky(157190),
+  "mky-lm-10222450": mky(157193),
+  "mky-lm-10222451": mky(157196),
+  "mky-lm-10222452": mky(157199),
+  "mky-lm-10222453": mky(157202),
+  "mky-lm-10222454": mky(157205),
+  "mky-gu-10246732": mky(158158),
+  "mky-gu-10246733": mky(158155),
+  "mky-gu-10246734": mky(158161),
+  "mky-gu-10250046": mky(158759),
+  "mky-gu-10250047": mky(158168),
+  "mky-gu-10250049": mky(158166),
+  "mky-gu-10250055": mky(158766),
+  "mky-gu-10250056": mky(158164),
+  "mky-gu-10250057": mky(158462),
+  "mky-gu-10249012": (px) => `https://www.marykay.com/dw/image/v2/BKGS_PRD/on/demandware.static/-/Sites-us-master-catalog/default/dw460b7fee/hi-res/10001/mary-kay-unlimited-lip-gloss-iconic-red-open.png?sw=${px}&sh=${px}&sm=fit`,
+  "mky-ba-10244807": mky(157836),
+  "mky-ba-10244808": mky(157839),
+  "mky-ba-10244809": mky(157842),
+  "mky-ba-10244810": mky(157845),
+  "mky-lr-10224832": mky(157217),
+  "mky-lr-10224834": mky(157218),
+  "mky-lr-10224836": mky(157219),
+  "mky-lr-10224837": mky(157220),
+  "mky-lr-10224838": mky(157221),
+  "mky-lr-10224839": mky(157222),
+  "mky-lb-10252874": mky(158489),
+  "mky-lb-10252875": mky(158494),
 };

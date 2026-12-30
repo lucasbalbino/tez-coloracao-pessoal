@@ -1599,6 +1599,62 @@ export const EANS: Record<string, Ean[]> = {
   "oce-adn-bw34977": [{ code: "7898576395117", source: "varejo" }], // Monica
   "oce-adn-bw34981": [{ code: "7898576395155", source: "varejo" }], // Andreia
   "oce-adn-camila": [{ code: "7898576395209", source: "varejo" }], // Camila
+  "mky-bc-10022936": [{ code: "7899594001165", source: "marca" }], // Amber Suede
+  "mky-bc-10022937": [{ code: "7899594001172", source: "marca" }], // Gingerbread
+  "mky-bc-10022965": [{ code: "7899594001257", source: "marca" }], // Red
+  "mky-bc-10029472": [{ code: "7899594001264", source: "marca" }], // Pink Passion
+  "mky-bc-10029478": [{ code: "7899594001271", source: "marca" }], // Icy Peach
+  "mky-bc-10040717": [{ code: "7899594001288", source: "marca" }], // Fuchsia
+  "mky-bc-10022954": [{ code: "7899594001219", source: "marca" }], // Shell
+  "mky-bc-10022953": [{ code: "7899594001202", source: "marca" }], // Toffee
+  "mky-bc-10022961": [{ code: "7899594001240", source: "marca" }], // Hibiscus
+  "mky-bc-10022952": [{ code: "7899594001196", source: "marca" }], // Frosted Rose
+  "mky-bc-10022958": [{ code: "7899594001233", source: "marca" }], // Dusty Rose
+  "mky-bc-10022942": [{ code: "7899594001189", source: "marca" }], // Apple Berry
+  "mky-bc-10022955": [{ code: "7899594001226", source: "marca" }], // Tanned
+  "mky-bm-10129103": [{ code: "7899594001103", source: "marca" }], // Nude Passione
+  "mky-bm-10160643": [{ code: "7899594001134", source: "marca" }], // Delicato Nude
+  "mky-bm-10102679": [{ code: "7899594001097", source: "marca" }], // Red Amore
+  "mky-bm-10102678": [{ code: "7899594001080", source: "marca" }], // Roma Red
+  "mky-bm-10160645": [{ code: "7899594001158", source: "marca" }], // Magnifico Pink
+  "mky-bm-10102670": [{ code: "7899594001059", source: "marca" }], // Bellissimo Nude
+  "mky-bm-10160642": [{ code: "7899594001127", source: "marca" }], // Essenziale Nude
+  "mky-bm-10102674": [{ code: "7899594001073", source: "marca" }], // Dolce Pink
+  "mky-bm-10129104": [{ code: "7899594001110", source: "marca" }], // Favorito Nude
+  "mky-bm-10102671": [{ code: "7899594001066", source: "marca" }], // Fiore Rose
+  "mky-bm-10160644": [{ code: "7899594001141", source: "marca" }], // Venezia Violet
+  "mky-lm-10222440": [{ code: "7899594004661", source: "marca" }], // Call Me Rose
+  "mky-lm-10222441": [{ code: "7899594004678", source: "marca" }], // Almost Pink
+  "mky-lm-10222444": [{ code: "7899594004708", source: "marca" }], // Peach Party
+  "mky-lm-10222445": [{ code: "7899594004715", source: "marca" }], // Red My Mind
+  "mky-lm-10222447": [{ code: "7899594004623", source: "marca" }], // Red Alert
+  "mky-lm-10222448": [{ code: "7899594004647", source: "marca" }], // Berry Strong
+  "mky-lm-10222449": [{ code: "7899594004722", source: "marca" }], // I <3 Lilac
+  "mky-lm-10222450": [{ code: "7899594004739", source: "marca" }], // Raspberry Kiss
+  "mky-lm-10222451": [{ code: "7899594004746", source: "marca" }], // Brick My Heart
+  "mky-lm-10222452": [{ code: "7899594004753", source: "marca" }], // Desert Sunset
+  "mky-lm-10222453": [{ code: "7899594004760", source: "marca" }], // Chai Adore You
+  "mky-lm-10222454": [{ code: "7899594004630", source: "marca" }], // Taupe That
+  "mky-gu-10246732": [{ code: "7899594005811", source: "marca" }], // Lilac Love
+  "mky-gu-10246733": [{ code: "7899594005798", source: "marca" }], // Cherry Red
+  "mky-gu-10246734": [{ code: "7899594005804", source: "marca" }], // Rose Noir
+  "mky-gu-10250046": [{ code: "7899594004159", source: "marca" }], // Unique Mauve
+  "mky-gu-10250047": [{ code: "7899594005781", source: "marca" }], // Tawny Nude
+  "mky-gu-10250049": [{ code: "7899594005774", source: "marca" }], // Fancy Coral
+  "mky-gu-10250056": [{ code: "7899594005767", source: "marca" }], // Beach Bronze
+  "mky-gu-10250057": [{ code: "7899594004166", source: "marca" }], // Pink Ballerina
+  "mky-ba-10244807": [{ code: "7899594005361", source: "marca" }], // Red Crush
+  "mky-ba-10244808": [{ code: "7899594005385", source: "marca" }], // Mauve Love
+  "mky-ba-10244809": [{ code: "7899594005392", source: "marca" }], // Coral Love
+  "mky-ba-10244810": [{ code: "7899594005354", source: "marca" }], // Magenta Crush
+  "mky-lr-10224832": [{ code: "7899594004524", source: "marca" }], // Beige Nude
+  "mky-lr-10224834": [{ code: "7899594004531", source: "marca" }], // Auburn Nude
+  "mky-lr-10224836": [{ code: "7899594004548", source: "marca" }], // Rose
+  "mky-lr-10224837": [{ code: "7899594004555", source: "marca" }], // Hot Pink
+  "mky-lr-10224838": [{ code: "7899594004562", source: "marca" }], // Red
+  "mky-lr-10224839": [{ code: "7899594004579", source: "marca" }], // Berry
+  "mky-lb-10252874": [{ code: "7899594006368", source: "marca" }], // Raspberry Sorbet
+  "mky-lb-10252875": [{ code: "7899594006375", source: "marca" }], // Dulce Latte
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

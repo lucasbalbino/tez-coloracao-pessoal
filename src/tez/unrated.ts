@@ -356,6 +356,29 @@ export const UNRATED: Unrated[] = [
   ...tones("oce-lmb", "transparente", [["menta", "Menta"]]),
   // O Camila só aparece em uma loja, sem foto. O código dele é do Tez.
   ...tones("oce-adn", "amostra", [["camila", "Camila"]]),
+  // A bala do site é vermelho-escura, e a foto em boca é um nude avermelhado.
+  ...tones("mky-bc", "amostra", [
+    ["10022953", "Toffee"],
+  ]),
+  // Saíram da vitrine, sem amostra nem código oficial: o código é o nome.
+  ...tones("mky-lm", "amostra", [
+    ["coral-me-back", "Coral Me Back"],
+    ["pinking-of-you", "Pinking of You"],
+    ["pink-it-over", "Pink It Over"],
+    ["pink-blast", "Pink Blast"],
+    ["mad-for-magenta", "Mad for Magenta"],
+    ["electric-orange", "Electric Orange"],
+    ["spicy-red", "Spicy Red"],
+    ["spiced-truffle", "Spiced Truffle"],
+  ]),
+  ...tones("mky-gu", "transparente", [
+    ["10249017", "Sheer Illusion"],
+  ]),
+  // Edições limitadas sem amostra nem código oficial: o código é o nome.
+  ...tones("mky-gu", "amostra", [
+    ["copper-aura", "Copper Aura"],
+    ["chocolate-nude", "Chocolate Nude"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

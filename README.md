@@ -38,7 +38,8 @@ npm run deploy
 - [ ] Autorização da Vic Beauté para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização da Océane para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons fora de linha
       vêm da Beleza na Web e da Época Cosméticos: confirmar também com essas lojas.
-- [ ] Autorização das dez marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
+- [ ] Autorização da Mary Kay para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização das onze marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Revisão jurídica dos termos de uso e da política de privacidade.

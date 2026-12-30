@@ -50,6 +50,7 @@ export const BRAND_INFO: Record<string, string> = {
   Mascavo: "Marca brasileira de maquiagem criada por Mariana Saad.",
   "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
   Océane: "Marca brasileira de maquiagem e cuidados com a pele.",
+  "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
 };
 
 export const LINES = {
@@ -1879,6 +1880,58 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis para contorno dos lábios.",
     bareNames: true,
+  },
+  "mky-bc": {
+    brand: "Mary Kay",
+    name: "Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão cremoso, de alta cobertura e acabamento radiante.",
+    bareNames: true,
+  },
+  "mky-bm": {
+    brand: "Mary Kay",
+    name: "Batom Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e cobertura intensa.",
+    bareNames: true,
+  },
+  "mky-lm": {
+    brand: "Mary Kay",
+    name: "Batom Líquido Matte At Play",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
+  "mky-gu": {
+    brand: "Mary Kay",
+    name: "Mary Kay Unlimited",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve, em versões cremosas, peroladas e com brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mky-ba": {
+    brand: "Mary Kay",
+    name: "Bálsamo Labial com Cor At Play",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão com cor, que pode ser aplicada em camadas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mky-lr": {
+    brand: "Mary Kay",
+    name: "Lápis Retrátil para os Lábios",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial retrátil, de fórmula cremosa e à prova d'água.",
+    bareNames: true,
+  },
+  "mky-lb": {
+    brand: "Mary Kay",
+    name: "Lip Butter",
+    category: "BÁLSAMO LABIAL · EM CREME",
+    desc: "Bálsamo em creme com cor, em bisnaga de ponta emborrachada.",
+    bareNames: true,
+    sheer: true,
   },
 } satisfies Record<string, Line>;
 
@@ -4497,6 +4550,98 @@ export const PRODUCTS: Product[] = [
     ["bw34977", "Monica", "#af1658", "ameixa"],
     ["bw34980", "Thalita", "#a4263c", "vinho"],
     ["bw34981", "Andreia", "#a35a7d", "malva"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: foto oficial da bala, na faixa iluminada ao lado
+  // do reflexo.
+  // CONFERIR: a bala tem reflexo e sombra fortes, e os tons claros tendem a sair mais claros do que nos
+  // lábios. Amber Suede, Gingerbread, Hibiscus e Frosted Rose parecem perolados.
+  ...shades("mky-bc", "estimada", [
+    ["10022936", "Amber Suede", "#a7293e", "vermelho rosado"],
+    ["10022937", "Gingerbread", "#974938", "marrom avermelhado"],
+    ["10022965", "Red", "#881a1e", "vermelho escuro"],
+    ["10029472", "Pink Passion", "#de5f70", "rosa coral"],
+    ["10029478", "Icy Peach", "#e56b63", "coral"],
+    ["10040717", "Fuchsia", "#9f2a4a", "ameixa"],
+    ["10022954", "Shell", "#bd5b57", "rosa queimado"],
+    ["10022961", "Hibiscus", "#b01d3a", "vermelho cereja"],
+    ["10022952", "Frosted Rose", "#cc828c", "malva rosado"],
+    ["10022958", "Dusty Rose", "#e27e6e", "coral"],
+    ["10022942", "Apple Berry", "#9a322a", "vermelho queimado"],
+    ["10022955", "Tanned", "#d2755c", "nude terracota"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: foto oficial da bala, na face plana do topo.
+  // CONFERIR: na foto em boca, o Venezia Violet é mais escuro e mais roxo do que na bala.
+  ...shades("mky-bm", "estimada", [
+    ["10129103", "Nude Passione", "#92474c", "marrom rosado"],
+    ["10160643", "Delicato Nude", "#95545c", "malva escuro"],
+    ["10102679", "Red Amore", "#78172a", "vinho"],
+    ["10102678", "Roma Red", "#99191a", "vermelho escuro"],
+    ["10160645", "Magnifico Pink", "#ba214c", "vermelho rosado"],
+    ["10102670", "Bellissimo Nude", "#b76c59", "nude terracota"],
+    ["10160642", "Essenziale Nude", "#8e5453", "marrom rosado"],
+    ["10102674", "Dolce Pink", "#9a2960", "pink magenta"],
+    ["10129104", "Favorito Nude", "#86564c", "marrom"],
+    ["10102671", "Fiore Rose", "#964e79", "malva escuro"],
+    ["10160644", "Venezia Violet", "#89246a", "roxo amora"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: foto oficial do frasco, na faixa de cor da base.
+  // CONFERIR: a faixa da base é um pouco mais clara do que o centro do frasco.
+  ...shades("mky-lm", "estimada", [
+    ["10222440", "Call Me Rose", "#965657", "marrom rosado"],
+    ["10222441", "Almost Pink", "#b17577", "malva rosado"],
+    ["10222444", "Peach Party", "#d39383", "nude pêssego"],
+    ["10222445", "Red My Mind", "#a03731", "vermelho queimado"],
+    ["10222447", "Red Alert", "#932026", "vermelho escuro"],
+    ["10222448", "Berry Strong", "#702f33", "vinho escuro"],
+    ["10222449", "I <3 Lilac", "#8f3743", "vinho"],
+    ["10222450", "Raspberry Kiss", "#aa354b", "vermelho rosado"],
+    ["10222451", "Brick My Heart", "#a44d32", "laranja queimado"],
+    ["10222452", "Desert Sunset", "#c9806f", "nude terracota"],
+    ["10222453", "Chai Adore You", "#883633", "marrom avermelhado"],
+    ["10222454", "Taupe That", "#b68c83", "nude rosado"],
+  ]),
+  // Cores lidas em loja.marykay.com.br e marykay.com em 28/12/2026: amostra chapada oficial da
+  // loja dos Estados Unidos; Lilac Love, Cherry Red e Rose Noir, pela textura oficial.
+  // CONFERIR: o brilho e a pérola alteram a leitura. Iconic Red e Berry Delight usam o código da loja dos
+  // Estados Unidos.
+  ...shades("mky-gu", "estimada", [
+    ["10246732", "Lilac Love", "#ce758a", "malva rosado"],
+    ["10246733", "Cherry Red", "#8d010a", "vermelho escuro"],
+    ["10246734", "Rose Noir", "#672921", "marrom avermelhado"],
+    ["10250046", "Unique Mauve", "#b25a58", "rosa queimado"],
+    ["10250047", "Tawny Nude", "#874d3f", "marrom"],
+    ["10250049", "Fancy Coral", "#f3998b", "rosa pêssego"],
+    ["10250055", "Nude Blush", "#b36561", "rosa nude"],
+    ["10250056", "Beach Bronze", "#d19469", "caramelo"],
+    ["10250057", "Pink Ballerina", "#e78293", "rosa claro"],
+    ["10249012", "Iconic Red", "#cb1f40", "vermelho rosado"],
+    ["10249007", "Berry Delight", "#bf1d63", "pink magenta"],
+  ]),
+  // Cores lidas em loja.marykay.com.br em 28/12/2026: textura oficial.
+  // CONFERIR: a textura é espessa; em uma camada, a cor é mais leve.
+  ...shades("mky-ba", "estimada", [
+    ["10244807", "Red Crush", "#bd0c23", "vermelho"],
+    ["10244808", "Mauve Love", "#bf5350", "rosa queimado"],
+    ["10244809", "Coral Love", "#fb7654", "coral alaranjado"],
+    ["10244810", "Magenta Crush", "#ae265f", "pink magenta"],
+  ]),
+  // Cores lidas em loja.marykay.com.br e marykay.com em 28/12/2026: amostra chapada oficial da
+  // loja dos Estados Unidos; Hot Pink, pela foto do lápis.
+  // CONFERIR: a amostra do Hot Pink é rosa-lilás e não bate com as fotos do lápis, que são pink magenta.
+  ...shades("mky-lr", "estimada", [
+    ["10224832", "Beige Nude", "#c17e70", "nude rosado"],
+    ["10224834", "Auburn Nude", "#a45951", "marrom rosado"],
+    ["10224836", "Rose", "#c36975", "malva rosado"],
+    ["10224837", "Hot Pink", "#c9276c", "pink magenta"],
+    ["10224838", "Red", "#aa0312", "vermelho"],
+    ["10224839", "Berry", "#5e092b", "vinho escuro"],
+  ]),
+  // Cores lidas em loja.marykay.com.br e marykay.com em 28/12/2026: amostra chapada oficial da
+  // loja dos Estados Unidos.
+  // CONFERIR: a textura espalhada do Dulce Latte é bem mais clara e rosada do que a amostra.
+  ...shades("mky-lb", "estimada", [
+    ["10252874", "Raspberry Sorbet", "#ef365e", "rosa morango"],
+    ["10252875", "Dulce Latte", "#833940", "vinho"],
   ]),
 ];
 
