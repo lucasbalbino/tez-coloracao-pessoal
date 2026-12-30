@@ -1971,6 +1971,13 @@ export const LINES = {
     desc: "Lápis e lapiseira de cor para mais de uma área do rosto, incluindo os lábios.",
     bareNames: true,
   },
+  "eud-ms": {
+    brand: "Eudora",
+    name: "Matte Supreme",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta pigmentação e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4753,6 +4760,23 @@ export const PRODUCTS: Product[] = [
   ...shades("eud-kml", "estimada", [
     ["e95888", "Canela Escuro", "#833a29", "marrom avermelhado"],
     ["e85823", "Vermelho Cherry", "#af1826", "vermelho cereja"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: mancha de textura do produto sobre fundo branco, recorte no
+  // centro; Canela pelo frasco de frente.
+  // CONFERIR: Canela vem do frasco, que tem reflexo. Rosado Suave é um vermelho na foto oficial.
+  ...shades("eud-ms", "estimada", [
+    ["e87440", "Nude Conforto", "#c06d5c", "nude terracota"],
+    ["e94516", "Nude Delicado", "#d97984", "rosa nude"],
+    ["e94519", "Nude Exclusivo", "#bb5a5b", "rosa queimado"],
+    ["e94517", "Nude Desejo", "#a55e62", "nude rosado"],
+    ["e94520", "Nude Instinto", "#752b2c", "marrom avermelhado"],
+    ["e94521", "Nude Supremo", "#632e2a", "marrom avermelhado"],
+    ["e95367", "Canela", "#a15346", "marrom avermelhado"],
+    ["e87439", "Marrom Precioso", "#a03c30", "vermelho queimado"],
+    ["e87442", "Rosado Suave", "#bb2b2d", "vermelho"],
+    ["e79365", "Vermelho Âmbar", "#ac1823", "vermelho"],
+    ["e79364", "Bordô Aveludado", "#8e1820", "vermelho escuro"],
+    ["e79363", "Fúcsia Valioso", "#95163c", "vinho"],
   ]),
 ];
 

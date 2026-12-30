@@ -1704,6 +1704,18 @@ export const EANS: Record<string, Ean[]> = {
   "eud-ktc-e89849": [{ code: "7891033898497", source: "deduzido" }], // Pink
   "eud-kml-e95888": [{ code: "7891033958887", source: "marca" }], // Canela Escuro
   "eud-kml-e85823": [{ code: "7891033858231", source: "marca" }], // Vermelho Cherry
+  "eud-ms-e87440": [{ code: "7891033874408", source: "deduzido" }], // Nude Conforto
+  "eud-ms-e94516": [{ code: "7891033945160", source: "deduzido" }], // Nude Delicado
+  "eud-ms-e94519": [{ code: "7891033945191", source: "deduzido" }], // Nude Exclusivo
+  "eud-ms-e94517": [{ code: "7891033945177", source: "deduzido" }], // Nude Desejo
+  "eud-ms-e94520": [{ code: "7891033945207", source: "deduzido" }], // Nude Instinto
+  "eud-ms-e94521": [{ code: "7891033945214", source: "deduzido" }], // Nude Supremo
+  "eud-ms-e95367": [{ code: "7891033953677", source: "marca" }], // Canela
+  "eud-ms-e87439": [{ code: "7891033874392", source: "deduzido" }], // Marrom Precioso
+  "eud-ms-e87442": [{ code: "7891033874422", source: "deduzido" }], // Rosado Suave
+  "eud-ms-e79365": [{ code: "7891033793655", source: "deduzido" }], // Vermelho Âmbar
+  "eud-ms-e79364": [{ code: "7891033793648", source: "deduzido" }], // Bordô Aveludado
+  "eud-ms-e79363": [{ code: "7891033793631", source: "deduzido" }], // Fúcsia Valioso
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
