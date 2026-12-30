@@ -1840,4 +1840,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "oce-ltd-bw32542": blz("oceane-femme-lip-tinted-rio-de-janeiro-batom-liquido-matte-15ml-32542-7765644957007169733.png"),
   "oce-ltd-bw32543": blz("oceane-femme-lip-tinted-toscana-batom-liquido-matte-15ml-32543-8986157953832959044.png"),
   "oce-ltd-bw32544": blz("oceane-femme-lip-tinted-dubai-batom-liquido-matte-15ml-32544-7560976457933997453.png"),
+  "oce-gmp-bw32594": blz("oceane-glossy-me-fab-fash-gloss-labial-35ml-32594-791436946520165085.jpg"),
+  "oce-gmp-bw32595": blz("oceane-glossy-me-shimmer-glam-gloss-labial-35ml-32595-7021386037740548867.jpg"),
+  "oce-gmp-bw32596": blz("oceane-glossy-me-discrety-beauty-gloss-labial-35ml-32596-2423416326756874320.jpg"),
 };

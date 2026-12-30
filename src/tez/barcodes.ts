@@ -1587,6 +1587,7 @@ export const EANS: Record<string, Ean[]> = {
   "oce-ltd-bw32535": [{ code: "7898576394240", source: "varejo" }], // Mônaco
   "oce-ltd-bw32540": [{ code: "7898576394295", source: "varejo" }], // São Paulo
   "oce-ltd-bw32544": [{ code: "7898576394332", source: "varejo" }], // Dubai
+  "oce-gmp-bw32596": [{ code: "7898576392291", source: "varejo" }], // Discrety Beauty
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

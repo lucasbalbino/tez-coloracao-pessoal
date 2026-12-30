@@ -1851,6 +1851,14 @@ export const LINES = {
     desc: "Batom líquido matte, em frasco pequeno.",
     bareNames: true,
   },
+  "oce-gmp": {
+    brand: "Océane",
+    name: "Glossy Me Pocket",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss em frasco de 3,5 ml, em tons nude.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -4429,6 +4437,16 @@ export const PRODUCTS: Product[] = [
     ["bw32542", "Rio de Janeiro", "#d95938", "coral alaranjado"],
     ["bw32543", "Toscana", "#c8969b", "malva"],
     ["bw32544", "Dubai", "#d463a4", "pink fúcsia"],
+  ]),
+  // Cores lidas em belezanaweb.com.br em 28/12/2026: frasco, em um recorte sem letras nem reflexo. É a
+  // versão antiga do Glossy Me.
+  // CONFERIR: o brilho altera a leitura da cor. O Shimmer Glam é cintilante, e a leitura é a cor de
+  // base. O Power Luster está sem foto.
+  ...shades("oce-gmp", "estimada", [
+    ["bw32593", "Power Luster", "#d2877a", "nude rosado"],
+    ["bw32594", "Fab Fash", "#efbcab", "nude pêssego"],
+    ["bw32595", "Shimmer Glam", "#d0a492", "nude"],
+    ["bw32596", "Discrety Beauty", "#be8064", "nude"],
   ]),
 ];
 
