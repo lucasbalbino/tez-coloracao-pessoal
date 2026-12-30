@@ -1655,6 +1655,51 @@ export const EANS: Record<string, Ean[]> = {
   "mky-lr-10224839": [{ code: "7899594004579", source: "marca" }], // Berry
   "mky-lb-10252874": [{ code: "7899594006368", source: "marca" }], // Raspberry Sorbet
   "mky-lb-10252875": [{ code: "7899594006375", source: "marca" }], // Dulce Latte
+  "payot-bh-48603": [{ code: "7896609547335", source: "marca" }], // Nude 01
+  "payot-bh-48616": [{ code: "7896609550557", source: "marca" }], // Nude 02
+  "payot-bh-48613": [{ code: "7896609548882", source: "marca" }], // Rose
+  "payot-bh-48612": [{ code: "7896609548875", source: "marca" }], // Rosa Chá
+  "payot-bh-48609": [{ code: "7896609548844", source: "marca" }], // Cappucino
+  "payot-bh-48610": [{ code: "7896609548851", source: "marca" }], // Canela
+  "payot-bh-48617": [{ code: "7896609550564", source: "marca" }], // Páprica
+  "payot-bh-48618": [{ code: "7896609550571", source: "marca" }], // Avelã
+  "payot-bh-48608": [{ code: "7896609547380", source: "marca" }], // Malva
+  "payot-bh-48602": [{ code: "7896609547328", source: "marca" }], // Terracota
+  "payot-bh-48619": [{ code: "7896609550588", source: "marca" }], // Rubi
+  "payot-bh-48607": [{ code: "7896609547373", source: "marca" }], // Rosa Queimado
+  "payot-bh-48614": [{ code: "7896609548899", source: "marca" }], // Bordô
+  "payot-bh-48611": [{ code: "7896609548868", source: "marca" }], // Cereja
+  "payot-bh-48615": [{ code: "7896609548905", source: "marca" }], // Pink
+  "payot-bh-48604": [{ code: "7896609547342", source: "varejo" }], // Vermelho
+  "payot-bh-48601": [{ code: "7896609547311", source: "varejo" }], // Rosa
+  "payot-bh-48605": [{ code: "7896609547359", source: "varejo" }], // Vermelho Bordô
+  "payot-bh-48606": [{ code: "7896609547366", source: "varejo" }], // Uva
+  "payot-bm-771602": [{ code: "7896609550748", source: "marca" }], // Nude Rosado
+  "payot-bm-771605": [{ code: "7896609550779", source: "marca" }], // Nude Caramelo
+  "payot-bm-771608": [{ code: "7896609551608", source: "marca" }], // Nude Vintage
+  "payot-bm-771601": [{ code: "7896609550731", source: "marca" }], // Mistério
+  "payot-bm-771603": [{ code: "7896609550755", source: "marca" }], // Bombom
+  "payot-bm-771606": [{ code: "7896609551585", source: "marca" }], // Cacau
+  "payot-bm-771604": [{ code: "7896609550762", source: "marca" }], // Carmim
+  "payot-bm-771607": [{ code: "7896609551592", source: "marca" }], // Pimenta Rosa
+  "payot-lm-49803": [{ code: "7896609549773", source: "marca" }], // Caramelo
+  "payot-lm-49802": [{ code: "7896609549766", source: "marca" }], // Canela
+  "payot-lm-49804": [{ code: "7896609549780", source: "marca" }], // Hibisco
+  "payot-lm-49805": [{ code: "7896609551363", source: "marca" }], // Chocolate
+  "payot-lm-49801": [{ code: "7896609549759", source: "marca" }], // Cereja
+  "payot-lm-49806": [{ code: "7896609551370", source: "marca" }], // Vinho
+  "payot-gl-49202": [{ code: "7896609548417", source: "marca" }], // Ibiza
+  "payot-gl-49204": [{ code: "7896609548431", source: "marca" }], // Floripa
+  "payot-gl-49203": [{ code: "7896609548424", source: "marca" }], // Búzios
+  "payot-gl-49205": [{ code: "7896609551271", source: "marca" }], // Havaí
+  "payot-gl-49201": [{ code: "7896609548400", source: "marca" }], // Bali
+  "payot-g3-10": [{ code: "7896609551011", source: "marca" }], // Coral
+  "payot-g3-20": [{ code: "7896609551028", source: "marca" }], // Algodão Doce
+  "payot-g3-30": [{ code: "7896609551035", source: "marca" }], // Goiaba
+  "payot-bs-10": [{ code: "7896609551974", source: "marca" }], // Torta de Romã
+  "payot-bs-20": [{ code: "7896609551981", source: "marca" }], // Licor de Cereja
+  "payot-bs-30": [{ code: "7896609551998", source: "marca" }], // Pêssego em Calda
+  "payot-bs-40": [{ code: "7896609552131", source: "marca" }], // Bala de Canela
   "eud-kmm-e84868": [{ code: "7891033848683", source: "deduzido" }, { code: "7891033523320", source: "varejo" }, { code: "7891033708475", source: "varejo" }], // Nude Autoral
   "eud-kmm-e84865": [{ code: "7891033848652", source: "marca" }], // Nude Estilo
   "eud-kmm-e84872": [{ code: "7891033848720", source: "marca" }, { code: "7891033507535", source: "varejo" }], // Nude Realce

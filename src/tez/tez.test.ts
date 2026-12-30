@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
 import { failureOf } from "./camera";
-import { BRAND_INFO, LINES, PRODUCTS, PRODUCT_BY_ID, type Product } from "./catalog";
+import { BRAND_INFO, lineDesc, LINES, PRODUCTS, PRODUCT_BY_ID, type Line, type Product } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
@@ -11,14 +11,17 @@ import { compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ran
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { lineFit, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
 import { firstPerson } from "./shareStory";
 import { birthdayText, editErrors, today } from "./profile";
 import { parseSaved } from "./storage";
-import { isRated, itemById, REASONS, UNRATED } from "./unrated";
+import { isRated, itemById, REASONS, UNRATED, type Item } from "./unrated";
+
+/** Marcas diferentes podem ter linhas de mesmo nome. */
+const sameLine = (a: Item, b: Item) => a.brand === b.brand && a.line === b.line;
 
 test("catálogo sem códigos repetidos e com cores válidas", () => {
   assert.equal(new Set(PRODUCTS.map((p) => p.id)).size, PRODUCTS.length);
@@ -76,12 +79,32 @@ test("ao informar um produto, a busca já vem escrita, menos quando é um códig
 });
 
 test("clicar na marca ou na linha acha todos os produtos dela", () => {
+  const all = [...PRODUCTS, ...UNRATED];
   for (const field of ["brand", "line"] as const)
-    for (const term of new Set(PRODUCTS.map((p) => p[field]))) {
+    for (const p of new Map(PRODUCTS.map((x) => [`${x.brand} ${x[field]}`, x])).values()) {
+      const term = field === "line" ? lineQuery(p) : p.brand;
       const route = parseRoute(PATHS.search(term));
       assert.ok(route.name === "search");
-      assert.deepEqual(searchProducts(route.q), [...PRODUCTS, ...UNRATED].filter((p) => p[field] === term), term);
+      assert.deepEqual(searchProducts(route.q), all.filter((x) => x.brand === p.brand && x[field] === p[field]), term);
     }
+});
+
+test("linhas de mesmo nome, em marcas diferentes, têm cada uma a sua descrição e um nome genérico", () => {
+  const lines: Line[] = Object.values(LINES);
+  for (const l of lines) {
+    assert.equal(lineDesc({ brand: l.brand, line: l.name }), l.desc, l.name);
+    assert.ok(l.genericName || lines.filter((x) => x.name === l.name).length === 1, l.name);
+  }
+});
+
+test("nome de linha que é um tipo de produto traz todas as marcas", () => {
+  const generic = Object.values(LINES).filter((l: Line) => l.genericName);
+  assert.ok(generic.length);
+  for (const { brand, name } of generic) {
+    const found = searchProducts(name);
+    assert.ok(new Set(found.map((p) => p.brand)).size > 1, name);
+    for (const p of searchProducts(`${brand} ${name}`)) assert.ok(found.includes(p) && p.line === name, p.id);
+  }
 });
 
 test("toda cartela tem história e um nome diferente para cada tom", () => {
@@ -237,9 +260,9 @@ test("os outros tons da linha combinam com a cartela, do melhor ao pior, sem o p
     for (const { key } of SEASONS) {
       const list = lineTonesFor(p, key);
       const at = `${p.id} ${key}`;
-      const fits = PRODUCTS.filter((x) => x.line === p.line && x.id !== p.id && scoreOf(x, key) >= GREAT);
+      const fits = PRODUCTS.filter((x) => sameLine(x, p) && x.id !== p.id && scoreOf(x, key) >= GREAT);
       assert.equal(list.length, scoreOf(p, key) >= USABLE ? Math.min(4, fits.length) : 0, at);
-      assert.ok(list.every((x) => x.id !== p.id && x.line === p.line && scoreOf(x, key) >= GREAT), at);
+      assert.ok(list.every((x) => x.id !== p.id && sameLine(x, p) && scoreOf(x, key) >= GREAT), at);
       const scores = list.map((x) => scoreOf(x, key));
       assert.deepEqual(scores, fits.map((x) => scoreOf(x, key)).sort((a, b) => b - a).slice(0, 4).slice(0, list.length), at);
       shown += list.length;
@@ -455,8 +478,8 @@ test("na página do sem nota, até quatro tons da linha com 70 ou mais, ou os me
       const { list, other } = picksFor(p, key);
       const at = `${p.id} ${key}`;
       assert.ok(list.length > 0 && list.length <= 4, at);
-      assert.ok(list.every((x) => scoreOf(x, key) >= GREAT && (x.line === p.line) !== other), at);
-      assert.equal(other, !PRODUCTS.some((x) => x.line === p.line && scoreOf(x, key) >= GREAT), at);
+      assert.ok(list.every((x) => scoreOf(x, key) >= GREAT && sameLine(x, p) !== other), at);
+      assert.equal(other, !PRODUCTS.some((x) => sameLine(x, p) && scoreOf(x, key) >= GREAT), at);
       seen.add(other);
     }
   assert.ok(seen.has(false));

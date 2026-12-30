@@ -1,9 +1,9 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay e da Eudora: para
-// avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de
-// divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
+// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot e da
+// Eudora: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada
+// marca (ver "Antes de divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -32,6 +32,7 @@ const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images
 /** Os tons da Océane que saíram da loja dela usam as fotos da Época Cosméticos e da Beleza na Web. */
 const epo = (id: number, file: string) => (px: number) => `https://epocacosmeticos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arquivos/ids/${id}-${px}-auto`;
+const payot = (id: number, file: string) => (px: number) => `https://payottatix.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Os tons da Eudora que saíram da loja dela usam as fotos do Consulta Remédios. O tamanho é um só. */
 const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/product_variation_images/full/${file}`;
 
@@ -1923,6 +1924,48 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mky-lr-10224839": mky(157222),
   "mky-lb-10252874": mky(158489),
   "mky-lb-10252875": mky(158494),
+  "payot-bh-48603": payot(162175, "Batom_hidratante_nude_978.jpg"),
+  "payot-bh-48616": payot(161654, "Batom_hidratante_Nude_02_526.png"),
+  "payot-bh-48613": payot(160525, "Batom_hidratante_Rose_Payot_2.jpg"),
+  "payot-bh-48612": payot(160521, "Batom_hidratante_Rosa_Cha_Payo_339.jpg"),
+  "payot-bh-48609": payot(160509, "Batom_hidratante_cappucino_Pay_930.jpg"),
+  "payot-bh-48610": payot(162257, "Batom_hidratante_Canela_Payot_775.jpg"),
+  "payot-bh-48617": payot(161658, "Batom_Hidratante_Paprica_998.png"),
+  "payot-bh-48618": payot(161662, "Batom_Hidratante_Avela_275.png"),
+  "payot-bh-48608": payot(162187, "Batom_hidratante_malva_670.jpg"),
+  "payot-bh-48602": payot(162169, "Batom_hidratante_terracota_306.jpg"),
+  "payot-bh-48619": payot(162137, "Batom_Hidratante_Rubi_828.png"),
+  "payot-bh-48607": payot(162159, "Batom_hidratante_rosa_queimado_227.jpg"),
+  "payot-bh-48614": payot(162262, "Batom_hidratante_Bordo_Payot_917.jpg"),
+  "payot-bh-48611": payot(162246, "Batom_hidratante_Cereja_Payot_635.jpg"),
+  "payot-bh-48615": payot(162241, "Batom_hidratante_Pink_Payot_807.jpg"),
+  "payot-bh-48604": () => "https://payot.com.br/wp-content/uploads/2025/02/BATOM_HIDRATANTE_3.png",
+  "payot-bm-771602": payot(161771, "7896609550748-1.png"),
+  "payot-bm-771605": payot(161768, "Batom_Matte_Payot_Nude_Caramel_984.png"),
+  "payot-bm-771608": payot(162901, "7896609551608-1.png"),
+  "payot-bm-771601": payot(161756, "Batom_Matte_Payot_Misterio_381.png"),
+  "payot-bm-771603": payot(161762, "Batom_Matte_Payot_Bombom_180.png"),
+  "payot-bm-771606": payot(162889, "7896609551585-1.png"),
+  "payot-bm-771604": payot(161765, "Batom_Matte_Payot_Carmim_850.png"),
+  "payot-bm-771607": payot(162895, "7896609551592-1.png"),
+  "payot-lm-49803": payot(163141, "7896609549773-1.png"),
+  "payot-lm-49802": payot(163136, "7896609549766-1.png"),
+  "payot-lm-49804": payot(163146, "7896609549780-1.png"),
+  "payot-lm-49805": payot(163151, "7896609551363-1.png"),
+  "payot-lm-49801": payot(163131, "7896609549759-1.png"),
+  "payot-lm-49806": payot(163156, "7896609551370-1.png"),
+  "payot-gl-49202": payot(160718, "Gloss_labial_payot_ibiza_492.jpg"),
+  "payot-gl-49204": payot(160726, "Gloss_labial_payot_floripa_656.jpg"),
+  "payot-gl-49203": payot(160722, "Gloss_labial_payot_buzios_735.jpg"),
+  "payot-gl-49205": payot(162225, "-_0002_Still_Gloss_Havai_fechado.jpg"),
+  "payot-gl-49201": payot(160714, "Gloss_labial_payot_bali_282.jpg"),
+  "payot-g3-10": payot(163002, "7896609551011-1.png"),
+  "payot-g3-20": payot(163010, "7896609551028-1.png"),
+  "payot-g3-30": payot(163018, "7896609551035-1.png"),
+  "payot-bs-10": payot(162852, "7896609551974-1.png"),
+  "payot-bs-20": payot(162861, "7896609551981-0.png"),
+  "payot-bs-30": payot(162871, "7896609551998-1.png"),
+  "payot-bs-40": payot(162880, "7896609552131-1.png"),
   "eud-kmm-e84868": qdb("E84868/c48152a0-8a32-42a1-8d5f-5c6d70f3465a-e84868-make-bat-mate-k-m-nud-autrl-v4-3-7g-1.jpg"),
   "eud-kmm-e84865": qdb("E84865/e2bac27a-4eb6-478d-ae02-ae27d8ca61d9-e84865-batom-matte-nude-estilo-eudora-make-kiss-me-37g-1.png"),
   "eud-kmm-e84872": qdb("E84872/24e7bdda-5175-424b-896f-d9ec4f4a6b41-e84872-batom-matte-nude-realce-eudora-make-kiss-me-37g-1.png"),

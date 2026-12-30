@@ -379,6 +379,7 @@ export const UNRATED: Unrated[] = [
     ["copper-aura", "Copper Aura"],
     ["chocolate-nude", "Chocolate Nude"],
   ]),
+  ...tones("payot-gl", "transparente", [["49201", "Bali"]]),
   ...tones("eud-kmg", "transparente", [
     ["e85006", "Incolor"],
     ["e87537", "Pistacchio"],
