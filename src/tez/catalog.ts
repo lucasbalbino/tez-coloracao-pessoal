@@ -1777,6 +1777,13 @@ export const LINES = {
     desc: "Caneta labial líquida, de acabamento matte.",
     bareNames: true,
   },
+  "oce-msp": {
+    brand: "Océane",
+    name: "Mariana Saad Filler Primer",
+    category: "PRIMER LABIAL · INCOLOR",
+    desc: "Primer transparente, para usar antes do batom ou do gloss.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
