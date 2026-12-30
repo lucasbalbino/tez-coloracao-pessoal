@@ -2063,4 +2063,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-ngl-e96600": qdb("E96600/bbd33fc5-e17b-4c7e-9f4d-4e24079766cd-ed-17-26-niina-secrets-batom-glassy-96660-1.jpg"),
   "eud-ngl-e96599": qdb("E96599/14d1adee-9846-4154-b8ca-3c527108a951-ed-17-26-niina-secrets-batom-glassy-96599-1.jpg"),
   "eud-ngl-e96601": qdb("E96601/69043f9b-f92e-4fac-91f0-07837946e58e-ed-17-26-niina-secrets-batom-glassy-96661-1.jpg"),
+  "eud-ngc-e09400": qdbs("E09400/BATOM-GLOSS-CRYSTAL-RUBI-NIINA_E09400_ABERTO_.jpg"),
+  "eud-ngc-e09401": qdbs("E09401/BATOM-GLOSS-CRYSTAL-TOPAZIO-NIINA_E09401_ABERTO_.jpg"),
+  "eud-ngc-e52582": qdb("E52582/a7661165-4104-43d1-8b68-bc715babcf08-niina-gloss-crystal-agata-e52582-principal-1.jpg"),
+  "eud-ngc-e87584": qdb("E87584/f6f206de-c161-426f-bd30-c17cf9a59aa7-e87584-niina-secrets-gloss-crystal-cream-turmalina-2.jpg"),
+  "eud-ngc-e52585": qdb("E52585/1f0d9310-2611-43d6-8d23-5c2591b953d7-niina-gloss-moon-stone-e52585-principal-1.jpg"),
 };

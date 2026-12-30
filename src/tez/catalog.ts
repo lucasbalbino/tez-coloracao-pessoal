@@ -2114,6 +2114,14 @@ export const LINES = {
     desc: "Batom líquido de cor e efeito espelhado.",
     bareNames: true,
   },
+  "eud-ngc": {
+    brand: "Eudora",
+    name: "Niina Secrets Gloss Crystal",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com tons translúcidos e cremosos.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5067,6 +5075,15 @@ export const PRODUCTS: Product[] = [
     ["e96600", "Close-Up", "#833a31", "marrom avermelhado"],
     ["e96599", "Flash On", "#b94256", "rosa queimado"],
     ["e96601", "Zoom In", "#4e1327", "vinho escuro"],
+  ]),
+  // Cores lidas em eudora.com.br em 30/12/2026: amostra chapada oficial de cor da ficha do produto.
+  // CONFERIR: o brilho e a transparência alteram a leitura. A textura do Turmalina é bem mais escura que a
+  // amostra.
+  ...shades("eud-ngc", "estimada", [
+    ["e09400", "Rubi", "#d35954", "rosa queimado"],
+    ["e09401", "Topázio", "#cb735d", "nude terracota"],
+    ["e52582", "Jaspe", "#d62821", "vermelho"],
+    ["e87584", "Turmalina", "#d39b80", "nude"],
   ]),
 ];
 

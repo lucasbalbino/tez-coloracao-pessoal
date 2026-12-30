@@ -1796,6 +1796,11 @@ export const EANS: Record<string, Ean[]> = {
   "eud-ngl-e96600": [{ code: "7891033966004", source: "deduzido" }], // Close-Up
   "eud-ngl-e96599": [{ code: "7891033965991", source: "deduzido" }], // Flash On
   "eud-ngl-e96601": [{ code: "7891033966011", source: "deduzido" }], // Zoom In
+  "eud-ngc-e09400": [{ code: "7891033094004", source: "deduzido" }], // Rubi
+  "eud-ngc-e09401": [{ code: "7891033094011", source: "deduzido" }], // Topázio
+  "eud-ngc-e52582": [{ code: "7891033525829", source: "deduzido" }], // Jaspe
+  "eud-ngc-e87584": [{ code: "7891033875849", source: "varejo" }], // Turmalina
+  "eud-ngc-e52585": [{ code: "7891033525850", source: "deduzido" }], // Moon Stone
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

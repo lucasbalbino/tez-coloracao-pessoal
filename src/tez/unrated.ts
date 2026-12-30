@@ -387,6 +387,7 @@ export const UNRATED: Unrated[] = [
   ...tones("eud-fmt", "amostra", [["e88164", "Malva Absoluto"]]),
   ...tones("eud-mig", "transparente", [["e89095", "Pink Extreme"]]),
   ...tones("eud-dc", "transparente", [["e55961", "Balm Preenchedor"]]),
+  ...tones("eud-ngc", "transparente", [["e52585", "Moon Stone"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
