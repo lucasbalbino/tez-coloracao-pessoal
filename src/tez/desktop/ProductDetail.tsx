@@ -3,7 +3,7 @@
 // numa coluna fixa (sticky) à direita, que acompanha a rolagem da ficha.
 import React from "react";
 import { FONT_MONO } from "../data";
-import { BRAND_INFO, LINE_DESC } from "../catalog";
+import { BRAND_INFO, lineDesc } from "../catalog";
 import { analyze, describe, endsOf, scoreOf, verdictOf, type CardTheme, type Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
 import { LineTones, TryOn } from "../BuyingGuide";
@@ -14,7 +14,7 @@ import { ScoreGuide } from "../ScoreGuide";
 import { EndScores, SheerNote } from "../ScoreParts";
 import { SearchLink } from "../SearchLink";
 import { SeasonRanking } from "../SeasonRanking";
-import { similarTo } from "../search";
+import { lineQuery, similarTo } from "../search";
 import { afterLabel, section } from "../space";
 import { isRated, itemById } from "../unrated";
 import type { AppState } from "../useTez";
@@ -112,7 +112,7 @@ export function ProductDetail({
           </div>
 
           <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.65, color: T.ink, margin: "28px 0 0", textWrap: "pretty" }}>
-            {rated ? describe(rated) : LINE_DESC[p.line]}
+            {rated ? describe(rated) : lineDesc(p)}
           </p>
 
           <div style={{ marginTop: 32, borderTop: `1px solid ${T.line}`, paddingTop: 32, display: "flex", flexDirection: "column", gap: 24 }}>
@@ -127,7 +127,7 @@ export function ProductDetail({
             <MetaRow label="LINHA" T={T}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
                 <Display font={fd} size={19} style={{ lineHeight: 1.05, letterSpacing: "normal" }}>
-                  <SearchLink term={p.line} />
+                  <SearchLink term={lineQuery(p)}>{p.line}</SearchLink>
                 </Display>
                 <span style={{ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".1em", color: T.muted, textAlign: "right" }}>
                   {p.category}

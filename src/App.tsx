@@ -9,7 +9,7 @@ import {
   SWATCH_NAME,
   FONT_EDITORIAL,
 } from "./tez/data";
-import { BRAND_INFO, LINE_DESC } from "./tez/catalog";
+import { BRAND_INFO, lineDesc } from "./tez/catalog";
 import { analyze, describe, endsOf, scoreOf, mix, verdictOf } from "./tez/logic";
 import { isRated, itemById } from "./tez/unrated";
 import { NoScore } from "./tez/NoScore";
@@ -44,7 +44,7 @@ import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts } from ".
 import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
-import { byScore, ofColor, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
+import { byScore, lineQuery, ofColor, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
 import { Copyright } from "./tez/LegalPage";
 import { Privacy } from "./tez/Privacy";
 import { Terms } from "./tez/Terms";
@@ -399,7 +399,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
         </div>
 
         <div style={{ marginTop: 24 }}>
-          <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: 0 }}>{rated ? describe(rated) : LINE_DESC[p.line]}</p>
+          <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: 0 }}>{rated ? describe(rated) : lineDesc(p)}</p>
           <div style={{ marginTop: 24, borderTop: `1px solid ${T.line}`, paddingTop: 24, display: "flex", flexDirection: "column", gap: 20 }}>
             <div style={{ display: "flex", gap: 11 }}>
               <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 66, flexShrink: 0, paddingTop: 2 }}>MARCA</span>
@@ -411,7 +411,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
             <div style={{ display: "flex", gap: 11 }}>
               <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 66, flexShrink: 0, paddingTop: 2 }}>LINHA</span>
               <div style={{ flex: 1, minWidth: 0, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
-                <span style={{ fontFamily: fd, fontSize: 16, lineHeight: 1.05 }}><SearchLink term={p.line} /></span>
+                <span style={{ fontFamily: fd, fontSize: 16, lineHeight: 1.05 }}><SearchLink term={lineQuery(p)}>{p.line}</SearchLink></span>
                 <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".1em", color: T.muted, textAlign: "right" }}>{p.category}</span>
               </div>
             </div>

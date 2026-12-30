@@ -1,6 +1,6 @@
 // Tez - color, theme and scoring helpers, ported from Tez.dc.html.
 import { INST, SEASON_BY_KEY, SEASONS, MAIN_LABEL, META, type Season } from "./data";
-import { LINE_DESC, type Product } from "./catalog";
+import { lineDesc, type Product } from "./catalog";
 import { axesOf, gapsOf, scoreAxes, targetOf, type AxisKey } from "./color";
 
 // --- color helpers ---
@@ -124,7 +124,7 @@ export function describe(p: Product): string {
     const w = wordsFor(e);
     return `um ${e.color}: ${w.temp.toLowerCase()}, ${LIGHT_PROSE[w.light]} e ${CHROMA_PROSE[w.chroma]}`;
   });
-  return `${LINE_DESC[p.line]} ${two ? `Uma ponta é ${one}. A outra é ${two}.` : `A cor é ${one}.`}`;
+  return `${lineDesc(p)} ${two ? `Uma ponta é ${one}. A outra é ${two}.` : `A cor é ${one}.`}`;
 }
 
 /** A nota em palavras. */

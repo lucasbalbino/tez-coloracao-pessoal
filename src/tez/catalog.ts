@@ -13,6 +13,8 @@ export interface Line {
   desc: string;
   /** O código é só da loja, não vem na embalagem: fica no id e fora do nome. */
   bareNames?: boolean;
+  /** O nome é um tipo de produto ("Batom Matte"): a busca por ele traz todas as marcas. */
+  genericName?: boolean;
   /** Gloss, óleo e bálsamo com cor: a página avisa que o resultado varia. Não muda a nota. */
   sheer?: boolean;
 }
@@ -51,6 +53,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Vic Beauté": "Marca brasileira de maquiagem criada por Vic Ceridono.",
   Océane: "Marca brasileira de maquiagem e cuidados com a pele.",
   "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
+  Payot: "Marca de maquiagem e cuidados com a pele, de origem francesa, no Brasil desde 1953.",
 };
 
 export const LINES = {
@@ -677,6 +680,7 @@ export const LINES = {
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lápis de contorno labial de acabamento matte.",
     bareNames: true,
+    genericName: true,
   },
   "qdb-sl": {
     brand: "Quem Disse, Berenice?",
@@ -737,6 +741,7 @@ export const LINES = {
     desc: "Gloss labial de brilho intenso.",
     bareNames: true,
     sheer: true,
+    genericName: true,
   },
   "qdb-cb": {
     brand: "Quem Disse, Berenice?",
@@ -1278,6 +1283,7 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial retrátil de ponta chanfrada, cremoso e de cor intensa.",
     bareNames: true,
+    genericName: true,
   },
   "br-lt": {
     brand: "Boca Rosa",
@@ -1286,6 +1292,7 @@ export const LINES = {
     desc: "Lip tint líquido para lábios e bochechas, de cor construível.",
     bareNames: true,
     sheer: true,
+    genericName: true,
   },
   "br-sc": {
     brand: "Boca Rosa",
@@ -1664,6 +1671,7 @@ export const LINES = {
     desc: "Óleo labial em gel, de acabamento brilhante e com cor.",
     bareNames: true,
     sheer: true,
+    genericName: true,
   },
   "oce-lte": {
     brand: "Océane",
@@ -1687,6 +1695,7 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis para contorno e preenchimento dos lábios.",
     bareNames: true,
+    genericName: true,
   },
   "oce-slp": {
     brand: "Océane",
@@ -1887,6 +1896,7 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom em bastão cremoso, de alta cobertura e acabamento radiante.",
     bareNames: true,
+    genericName: true,
   },
   "mky-bm": {
     brand: "Mary Kay",
@@ -1894,6 +1904,7 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de acabamento matte e cobertura intensa.",
     bareNames: true,
+    genericName: true,
   },
   "mky-lm": {
     brand: "Mary Kay",
@@ -1932,6 +1943,50 @@ export const LINES = {
     desc: "Bálsamo em creme com cor, em bisnaga de ponta emborrachada.",
     bareNames: true,
     sheer: true,
+  },
+  "payot-bh": {
+    brand: "Payot",
+    name: "Batom Hidratante",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, de cor intensa e acabamento acetinado.",
+    bareNames: true,
+    genericName: true,
+  },
+  "payot-bm": {
+    brand: "Payot",
+    name: "Batom Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de textura aveludada, alta cobertura e acabamento matte.",
+    bareNames: true,
+    genericName: true,
+  },
+  "payot-lm": {
+    brand: "Payot",
+    name: "Lápis Multifuncional",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis cremoso de cor intensa, para lábios e olhos.",
+    bareNames: true,
+  },
+  "payot-gl": {
+    brand: "Payot",
+    name: "Gloss Labial Ácido Hialurônico",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de textura leve e acabamento brilhante, com versões lisas, cintilantes e uma transparente.",
+    bareNames: true,
+    sheer: true,
+  },
+  "payot-g3": {
+    brand: "Payot",
+    name: "Gloss Labial 3D",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento ultrabrilhante, com partículas de brilho.",
+    sheer: true,
+  },
+  "payot-bs": {
+    brand: "Payot",
+    name: "Blush Stick Multifuncional Chérie",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Bastão cremoso para lábios, bochechas e olhos.",
   },
 } satisfies Record<string, Line>;
 
@@ -4643,8 +4698,84 @@ export const PRODUCTS: Product[] = [
     ["10252874", "Raspberry Sorbet", "#ef365e", "rosa morango"],
     ["10252875", "Dulce Latte", "#833940", "vinho"],
   ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: bala do batom, na face da frente. As de
+  // Rosa, Vermelho Bordô e Uva vêm de cópias das fotos oficiais em formosa.com.br.
+  // A loja tira o perfil de cor das fotos: Nude 01, Rosa Queimado, Malva e Terracota são Adobe RGB e já
+  // estão convertidas. Não leia de novo sem converter.
+  // CONFERIR: a bala fica à sombra e tende a parecer mais escura do que a cor nos lábios. Primeiro
+  // Terracota, Avelã e Rosa Chá.
+  ...shades("payot-bh", "estimada", [
+    ["48603", "Nude 01", "#9a4443", "marrom rosado"],
+    ["48616", "Nude 02", "#9f4232", "marrom avermelhado"],
+    ["48613", "Rose", "#b55352", "marrom rosado"],
+    ["48612", "Rosa Chá", "#ad505a", "malva rosado"],
+    ["48609", "Cappucino", "#94413b", "marrom avermelhado"],
+    ["48610", "Canela", "#9d3d3c", "marrom avermelhado"],
+    ["48617", "Páprica", "#812820", "vermelho queimado"],
+    ["48618", "Avelã", "#7a3330", "marrom avermelhado"],
+    ["48608", "Malva", "#7c2b2d", "marrom avermelhado"],
+    ["48602", "Terracota", "#5a1c19", "marrom escuro"],
+    ["48619", "Rubi", "#6e0e11", "vermelho escuro"],
+    ["48607", "Rosa Queimado", "#a9363f", "vermelho queimado"],
+    ["48614", "Bordô", "#88393c", "marrom avermelhado"],
+    ["48611", "Cereja", "#cd084c", "vermelho rosado"],
+    ["48615", "Pink", "#c01d61", "pink magenta"],
+    ["48604", "Vermelho", "#920016", "vermelho escuro"],
+    ["48601", "Rosa", "#b0415a", "rosa queimado"],
+    ["48605", "Vermelho Bordô", "#3b0d0c", "vinho escuro"],
+    ["48606", "Uva", "#780d37", "ameixa escuro"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada do quadro oficial com
+  // os 8 tons; a de Mistério, na amostra individual.
+  // CONFERIR: Mistério (no quadro, #b05d67), Pimenta Rosa (na foto individual, #964f61) e Nude Vintage
+  // (#925555).
+  ...shades("payot-bm", "estimada", [
+    ["771602", "Nude Rosado", "#c16967", "marrom rosado"],
+    ["771605", "Nude Caramelo", "#c96255", "nude terracota"],
+    ["771608", "Nude Vintage", "#9d4e4d", "marrom rosado"],
+    ["771601", "Mistério", "#b55e5c", "marrom rosado"],
+    ["771603", "Bombom", "#8f453b", "marrom avermelhado"],
+    ["771606", "Cacau", "#6b3f36", "marrom escuro"],
+    ["771604", "Carmim", "#aa192d", "vermelho cereja"],
+    ["771607", "Pimenta Rosa", "#a03b51", "vinho"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra do quadro oficial com os 6 tons.
+  ...shades("payot-lm", "estimada", [
+    ["49803", "Caramelo", "#ab685c", "marrom rosado"],
+    ["49802", "Canela", "#8f4b42", "marrom avermelhado"],
+    ["49804", "Hibisco", "#8a4549", "marrom rosado"],
+    ["49805", "Chocolate", "#62372f", "marrom escuro"],
+    ["49801", "Cereja", "#d21e30", "vermelho"],
+    ["49806", "Vinho", "#960c22", "vermelho escuro"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada oficial. As fotos são
+  // Display P3, e a loja tira o perfil: as cores já estão convertidas. Não leia de novo sem converter.
+  // CONFERIR: o brilho altera a leitura. Ibiza e Búzios têm partículas cintilantes.
+  ...shades("payot-gl", "estimada", [
+    ["49202", "Ibiza", "#ec7e74", "rosa pêssego"],
+    ["49204", "Floripa", "#dd0027", "vermelho"],
+    ["49203", "Búzios", "#a5344a", "vinho"],
+    ["49205", "Havaí", "#873130", "marrom avermelhado"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada oficial.
+  // CONFERIR: o brilho e as partículas alteram a leitura, sobretudo a de Algodão Doce.
+  ...shades("payot-g3", "estimada", [
+    ["10", "Coral", "#fea48c", "pêssego"],
+    ["20", "Algodão Doce", "#f38aab", "rosa claro"],
+    ["30", "Goiaba", "#cf455c", "rosa queimado"],
+  ]),
+  // Cores lidas em lojapayot.com.br e payot.com.br em 30/12/2026: amostra espalhada oficial de cada tom.
+  // CONFERIR: Bala de Canela é mais clara e alaranjada no quadro com os quatro tons (#ae3e38).
+  ...shades("payot-bs", "estimada", [
+    ["10", "Torta de Romã", "#b31d2b", "vermelho cereja"],
+    ["20", "Licor de Cereja", "#b7334d", "vermelho rosado"],
+    ["30", "Pêssego em Calda", "#ff5341", "coral alaranjado"],
+    ["40", "Bala de Canela", "#962d32", "vermelho escuro"],
+  ]),
 ];
 
 export const PRODUCT_BY_ID: Record<string, Product> = Object.fromEntries(PRODUCTS.map((p) => [p.id, p]));
 
-export const LINE_DESC: Record<string, string> = Object.fromEntries(Object.values(LINES).map((l) => [l.name, l.desc]));
+const LINE_DESC: Record<string, string> = Object.fromEntries(Object.values(LINES).map((l) => [`${l.brand} ${l.name}`, l.desc]));
+/** A descrição da linha. Marcas diferentes podem ter linhas de mesmo nome ("Batom Matte"). */
+export const lineDesc = (p: { brand: string; line: string }) => LINE_DESC[`${p.brand} ${p.line}`];

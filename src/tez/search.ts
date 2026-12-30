@@ -1,6 +1,6 @@
 // Tez - busca no catálogo e produtos próximos.
 import { findByEan, toEan13 } from "./barcodes";
-import { BRAND_INFO, LINES, PRODUCTS, type Product } from "./catalog";
+import { BRAND_INFO, LINES, PRODUCTS, type Line, type Product } from "./catalog";
 import { distance, labOf } from "./color";
 import { endsOf, GREAT, scoreOf, USABLE } from "./logic";
 import { isRated, UNRATED, type Item, type Unrated } from "./unrated";
@@ -10,21 +10,36 @@ export const normalize = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const wordsOf = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter(Boolean);
 
+const GENERIC = new Set(Object.values(LINES).filter((l: Line) => l.genericName).map((l) => l.name));
+
+/** A busca que traz só a linha do produto. Com nome genérico, precisa da marca: "Payot Batom Matte". */
+export const lineQuery = (p: Item) => (GENERIC.has(p.line) ? `${p.brand} ${p.line}` : p.line);
+
+/**
+ * Os produtos de cada marca e de cada linha, pelo nome exato, com ou sem a marca antes.
+ * "Smart Fusion" é uma linha: não traz os lápis Smart Fusion Lip Pencil.
+ */
+const NAMED = (() => {
+  const map = new Map<string, Item[]>();
+  for (const p of [...PRODUCTS, ...UNRATED])
+    for (const name of new Set([p.brand, lineQuery(p), `${p.brand} ${p.line}`].map((s) => wordsOf(s).join(" "))))
+      map.set(name, [...(map.get(name) ?? []), p]);
+  return map;
+})();
+
 /**
  * O produto do código de barras digitado; se não for um código do catálogo, os da
- * marca ou da linha com exatamente esse nome; senão, os que contêm todos os termos,
- * em qualquer ordem. Os sem nota vêm no fim.
+ * marca ou da linha com exatamente esse nome (ver NAMED); senão, os que contêm todos
+ * os termos, em qualquer ordem. Os sem nota vêm no fim.
  */
 export function searchProducts(query: string): Item[] {
   const scanned = findByEan(query);
   if (scanned) return [scanned];
   const terms = wordsOf(query);
   if (!terms.length) return [];
-  const all: Item[] = [...PRODUCTS, ...UNRATED];
-  // "Smart Fusion" é uma linha: não traz os lápis Smart Fusion Lip Pencil.
-  const named = all.filter((p) => [p.brand, p.line].some((name) => wordsOf(name).join(" ") === terms.join(" ")));
-  if (named.length) return named;
-  return all.filter((p) => {
+  const named = NAMED.get(terms.join(" "));
+  if (named) return [...named];
+  return [...PRODUCTS, ...UNRATED].filter((p) => {
     const text = normalize([p.name, p.brand, p.line, p.category, p.color, isRated(p) && p.color2].filter(Boolean).join(" "));
     return terms.every((t) => text.includes(t));
   });
