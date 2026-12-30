@@ -9,7 +9,7 @@ import {
   SWATCH_NAME,
   FONT_EDITORIAL,
 } from "./tez/data";
-import { BRAND_INFO, LINE_DESC } from "./tez/catalog";
+import { BRAND_INFO, lineDesc } from "./tez/catalog";
 import { analyze, describe, endsOf, scoreOf, mix, verdictOf } from "./tez/logic";
 import { isRated, itemById } from "./tez/unrated";
 import { NoScore } from "./tez/NoScore";
@@ -399,7 +399,7 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
         </div>
 
         <div style={{ marginTop: 24 }}>
-          <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: 0 }}>{rated ? describe(rated) : LINE_DESC[p.line]}</p>
+          <p style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.6, color: T.ink, margin: 0 }}>{rated ? describe(rated) : lineDesc(p)}</p>
           <div style={{ marginTop: 24, borderTop: `1px solid ${T.line}`, paddingTop: 24, display: "flex", flexDirection: "column", gap: 20 }}>
             <div style={{ display: "flex", gap: 11 }}>
               <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".12em", color: T.muted, width: 66, flexShrink: 0, paddingTop: 2 }}>MARCA</span>

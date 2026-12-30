@@ -29,16 +29,13 @@ export function ReasonIcon({ reason, px = 18 }: { reason: Reason; px?: number })
   );
 }
 
-/** No card. As alturas são as da nota e da barra, para os cards da linha ficarem alinhados. */
+/** No card. A altura é a da nota com a barra, para os cards da linha ficarem alinhados. */
 export function ReasonLine({ reason, theme }: { reason: Reason; theme: CardTheme }) {
   return (
-    <>
-      <div style={{ display: "flex", alignItems: "center", gap: 7, minHeight: 27, marginTop: 4, fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.2, color: theme.muted }}>
-        <ReasonIcon reason={reason} />
-        {REASONS[reason].short}
-      </div>
-      <div style={{ borderTop: `1px dashed ${theme.muted}`, opacity: 0.5, margin: "3px 0 8px" }} />
-    </>
+    <div style={{ display: "flex", alignItems: "center", gap: 7, minHeight: 27, margin: "4px 0 12px", fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.2, color: theme.muted }}>
+      <ReasonIcon reason={reason} />
+      {REASONS[reason].short}
+    </div>
   );
 }
 

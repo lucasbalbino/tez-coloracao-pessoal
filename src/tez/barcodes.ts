@@ -1489,6 +1489,172 @@ export const EANS: Record<string, Ean[]> = {
   "vic-sb-vb01stb02": [{ code: "7898970442332", source: "marca" }], // Deusa
   "vic-sb-vb01stb03": [{ code: "7898970442349", source: "marca" }], // Musa
   "vic-sb-vb01stb04": [{ code: "7898970442356", source: "marca" }], // Diva
+  "oce-tl-ap2001152cr157f": [{ code: "7898930770062", source: "marca" }], // Sienna
+  "oce-tl-ap2001152c003f": [{ code: "7898930770079", source: "marca" }], // Red Kiss
+  "oce-tl-ap2001152c0306f": [{ code: "7898930770055", source: "marca" }], // Nude Pink
+  "oce-tl-ap2001152cr171f": [{ code: "7908725502324", source: "marca" }], // Spritz
+  "oce-tl-ap2001152cr933f": [{ code: "7908725502331", source: "marca" }], // Bellini
+  "oce-tl-ap2001152c007f": [{ code: "7908725502348", source: "marca" }], // Sangria
+  "oce-tl-ap2001152cr159f": [{ code: "7908725503345", source: "marca" }], // Hibiscus
+  "oce-tl-ap2001152co075f": [{ code: "7908725503352", source: "marca" }], // Clove
+  "oce-tl-ap2001152co073f": [{ code: "7908725503369", source: "marca" }], // Cinnamon
+  "oce-tl-ap2001152c0303f": [{ code: "7908725503376", source: "marca" }], // Rosemary
+  "oce-tl-ap2001152co047f": [{ code: "7908725504144", source: "marca" }], // Rosé Pink
+  "oce-cml-ap2001151cr156f": [{ code: "7898930770024", source: "marca" }], // Real Deal
+  "oce-cml-ap2001151cr157f": [{ code: "7898930770031", source: "marca" }], // Naked
+  "oce-cml-ap2001151cr159f": [{ code: "7898930770048", source: "marca" }], // Hype
+  "oce-gm-ap2001062c0306f": [{ code: "7898576397807", source: "marca" }], // Rose
+  "oce-gm-ap2001062c0303f": [{ code: "7898576397814", source: "marca" }], // Natural Rose
+  "oce-gm-ap2001062cr157f": [{ code: "7908725500368", source: "marca" }], // Shimmer Brown
+  "oce-gm-ap2001062cr085f": [{ code: "7908725500375", source: "marca" }], // Glazed
+  "oce-gm-ap2001062co047f": [{ code: "7908725504168", source: "marca" }], // Rosé Pink
+  "oce-lo-ap2001063c003f": [{ code: "7898576397838", source: "marca" }], // Ruby
+  "oce-lo-ap2001063c0306f": [{ code: "7898576397845", source: "marca" }], // Blossom
+  "oce-lo-ap2001063c1313f": [{ code: "7898576397821", source: "marca" }], // Fuchsia
+  "oce-lo-ap2001063c007f": [{ code: "7908725502126", source: "marca" }], // Cocoa
+  "oce-lte-ap2001061c0634f": [{ code: "7898576397791", source: "marca" }], // Pink
+  "oce-sk-ap2001370c007f": [{ code: "7908725503697", source: "marca" }], // Frisky
+  "oce-sk-ap2001370cr159f": [{ code: "7908725503703", source: "marca" }], // Lovely
+  "oce-sk-ap2001370cr157f": [{ code: "7908725503727", source: "marca" }], // Maple
+  "oce-sk-ap2001370co009f": [{ code: "7908725503710", source: "marca" }], // Apricot
+  "oce-sk-ap2001370co047f": [{ code: "7908725504151", source: "marca" }], // Rosé Pink
+  "oce-ll-ap2000309cr974f": [{ code: "7898576395988", source: "marca" }], // Warm Red
+  "oce-ll-ap2000309cr947f": [{ code: "7898576394615", source: "marca" }], // Lady Rose
+  "oce-ll-ap2000309cr975f": [{ code: "7898576395995", source: "marca" }], // Frappucino
+  "oce-ll-ap2000309cr976f": [{ code: "7898576396008", source: "marca" }], // Beige Brown
+  "oce-ll-ap2000309co092f": [{ code: "7908725503543", source: "marca" }], // Warm Caramel
+  "oce-ll-bw36908": [{ code: "7898576394622", source: "varejo" }], // Old Chic
+  "oce-ll-bw36909": [{ code: "7898576394639", source: "varejo" }], // Delirious
+  "oce-ll-bw36910": [{ code: "7898576394646", source: "deduzido" }], // Pink Candy
+  "oce-ll-bw36911": [{ code: "7898576394653", source: "varejo" }], // Lord Plum
+  "oce-ll-bw36912": [{ code: "7898576394660", source: "varejo" }], // Red Flame
+  "oce-ll-bw36913": [{ code: "7898576394677", source: "varejo" }], // Salmon
+  "oce-ll-bw36914": [{ code: "7898576394684", source: "varejo" }], // Chocolate Nut
+  "oce-ll-bw36915": [{ code: "7898576394691", source: "varejo" }], // Pink Gaga
+  "oce-ll-bw36916": [{ code: "7898576394707", source: "varejo" }], // Deep Plum
+  "oce-ll-bw46540": [{ code: "7898576396022", source: "varejo" }], // Morning Coffee
+  "oce-ll-bw46541": [{ code: "7898576396015", source: "varejo" }], // Natural Beige
+  "oce-slp-ap2001183c0306f": [{ code: "7908725500658", source: "marca" }], // Magenta
+  "oce-slp-ap2001183cr157f": [{ code: "7908725500665", source: "marca" }], // Mauve
+  "oce-lbp-ap2001186cr085f": [{ code: "7908725500733", source: "marca" }], // Clear
+  "oce-lbp-ap2001186c003f": [{ code: "7908725500740", source: "marca" }], // Berry
+  "oce-lbp-ap2001186co009f": [{ code: "7908725500757", source: "marca" }], // Coral
+  "oce-lof-ap2001188c0306f": [{ code: "7908725500795", source: "marca" }], // Rosa Punch
+  "oce-cap-ap2001213cr162f": [{ code: "7908725501174", source: "marca" }], // Godness
+  "oce-cap-bw20065560": [{ code: "7908725501181", source: "varejo" }], // Beloved
+  "oce-cag-bw20065561": [{ code: "7908725501204", source: "varejo" }], // Majestic
+  "oce-tp-ap2001255cr157f": [{ code: "7908725501754", source: "marca" }], // Nude My Lips
+  "oce-tp-ap2001255c1006f": [{ code: "7908725501761", source: "marca" }], // Rose My Lips
+  "oce-ltg-ap2000766cr90": [{ code: "0736532217059", source: "marca" }, { code: "7898925598336", source: "varejo" }], // Obsession
+  "oce-ltg-ap2000766cr159": [{ code: "0736532219114", source: "marca" }, { code: "7898925598398", source: "varejo" }], // Luxe
+  "oce-ltg-bw83277": [{ code: "0736532218599", source: "varejo" }], // Nude Night
+  "oce-ltg-bw83279": [{ code: "0736532219251", source: "varejo" }], // Astral
+  "oce-sl-ap2000901cr111": [{ code: "0736532215284", source: "marca" }, { code: "7898930769066", source: "varejo" }], // Amour
+  "oce-sl-ap2000901c1005f": [{ code: "7898576399818", source: "marca" }], // Punchy
+  "oce-sl-ap2000901cr159": [{ code: "0736532216083", source: "marca" }, { code: "7898576399863", source: "varejo" }], // Candy
+  "oce-msg-bw80155": [{ code: "7898576399498", source: "varejo" }], // Lust
+  "oce-msg-bw80156": [{ code: "7898576398453", source: "varejo" }], // Must Have
+  "oce-msg-ep56738": [{ code: "7898930769998", source: "varejo" }], // Nude Me
+  "oce-msg-bw80158": [{ code: "7898576398439", source: "varejo" }], // Berry Pink
+  "oce-msg-bw80159": [{ code: "7898930770987", source: "varejo" }], // Yes I Do
+  "oce-msg-bw85634": [{ code: "7898576399351", source: "varejo" }], // Sunset
+  "oce-msl-bw80163": [{ code: "7898576398972", source: "varejo" }, { code: "0736532218469", source: "varejo" }], // Baby Lips
+  "oce-msl-bw80164": [{ code: "0736532215932", source: "varejo" }], // Good Times
+  "oce-msl-bw80165": [{ code: "0736532219848", source: "varejo" }], // Soulmate
+  "oce-msl-ep177720": [{ code: "7898576398958", source: "varejo" }, { code: "0736532218957", source: "varejo" }], // True Red
+  "oce-msm-ep65999": [{ code: "0736532218421", source: "varejo" }], // Real Red
+  "oce-mst-ep66701": [{ code: "7898576398903", source: "varejo" }], // Red My Lips
+  "oce-mst-bw20058284": [{ code: "7898576398934", source: "varejo" }], // Rose My Lips
+  "oce-msp-bw88225": [{ code: "0736532217479", source: "varejo" }], // Filler Primer
+  "oce-mml-bw20049559": [{ code: "7898576398606", source: "varejo" }], // Super Star
+  "oce-mml-bw20049560": [{ code: "7898576399450", source: "varejo" }], // Diva
+  "oce-mml-bw20049561": [{ code: "7898576398620", source: "varejo" }], // Charm
+  "oce-mmv-bw20052315": [{ code: "7898576398811", source: "varejo" }], // Red Star
+  "oce-mmv-bw20052316": [{ code: "7898576398828", source: "varejo" }], // Charm Kiss
+  "oce-mmg-bw20052317": [{ code: "7898576399566", source: "varejo" }], // Nude
+  "oce-mmg-bw20052318": [{ code: "7898576398682", source: "varejo" }], // Rose
+  "oce-lms-bw20052319": [{ code: "7898576399306", source: "varejo" }], // Luxury
+  "oce-lmb-ep69025": [{ code: "7898576399184", source: "varejo" }], // Mango
+  "oce-lmb-ep69026": [{ code: "7898576398569", source: "varejo" }], // Cherry
+  "oce-ssf-ep72847": [{ code: "0736532215512", source: "varejo" }], // Petal
+  "oce-ssf-ep72848": [{ code: "0736532219190", source: "varejo" }], // Crush
+  "oce-ssf-ep72849": [{ code: "0736532219541", source: "varejo" }], // Icon
+  "oce-lf-bw32488": [{ code: "7898576392192", source: "varejo" }], // Raspberry Kiss
+  "oce-lf-bw32491": [{ code: "7898576392239", source: "varejo" }], // Apéro
+  "oce-lf-bw32525": [{ code: "7898576394127", source: "varejo" }], // Gorgeous Nut
+  "oce-lf-bw32526": [{ code: "7898576394134", source: "varejo" }], // Sweet Rose
+  "oce-lf-bw32528": [{ code: "7898576394165", source: "varejo" }], // Lolla
+  "oce-ltd-bw32535": [{ code: "7898576394240", source: "varejo" }], // Mônaco
+  "oce-ltd-bw32540": [{ code: "7898576394295", source: "varejo" }], // São Paulo
+  "oce-ltd-bw32544": [{ code: "7898576394332", source: "varejo" }], // Dubai
+  "oce-gmp-bw32596": [{ code: "7898576392291", source: "varejo" }], // Discrety Beauty
+  "oce-mc-bw51967": [{ code: "7898576397371", source: "varejo" }], // Downtown
+  "oce-mc-bw51968": [{ code: "7898576397388", source: "varejo" }], // Trendy
+  "oce-mc-bw51969": [{ code: "7898576397340", source: "varejo" }], // Street Style
+  "oce-mc-bw51970": [{ code: "7898576397357", source: "varejo" }], // High Low
+  "oce-mc-bw51971": [{ code: "7898576397364", source: "varejo" }], // Hype
+  "oce-mc-bw51972": [{ code: "7898576397333", source: "varejo" }], // Naked
+  "oce-mc-bw51973": [{ code: "7898576397395", source: "varejo" }], // Real Deal
+  "oce-adl-bw34965": [{ code: "7898576394394", source: "varejo" }], // Bruna
+  "oce-adn-bw34977": [{ code: "7898576395117", source: "varejo" }], // Monica
+  "oce-adn-bw34981": [{ code: "7898576395155", source: "varejo" }], // Andreia
+  "oce-adn-camila": [{ code: "7898576395209", source: "varejo" }], // Camila
+  "mky-bc-10022936": [{ code: "7899594001165", source: "marca" }], // Amber Suede
+  "mky-bc-10022937": [{ code: "7899594001172", source: "marca" }], // Gingerbread
+  "mky-bc-10022965": [{ code: "7899594001257", source: "marca" }], // Red
+  "mky-bc-10029472": [{ code: "7899594001264", source: "marca" }], // Pink Passion
+  "mky-bc-10029478": [{ code: "7899594001271", source: "marca" }], // Icy Peach
+  "mky-bc-10040717": [{ code: "7899594001288", source: "marca" }], // Fuchsia
+  "mky-bc-10022954": [{ code: "7899594001219", source: "marca" }], // Shell
+  "mky-bc-10022953": [{ code: "7899594001202", source: "marca" }], // Toffee
+  "mky-bc-10022961": [{ code: "7899594001240", source: "marca" }], // Hibiscus
+  "mky-bc-10022952": [{ code: "7899594001196", source: "marca" }], // Frosted Rose
+  "mky-bc-10022958": [{ code: "7899594001233", source: "marca" }], // Dusty Rose
+  "mky-bc-10022942": [{ code: "7899594001189", source: "marca" }], // Apple Berry
+  "mky-bc-10022955": [{ code: "7899594001226", source: "marca" }], // Tanned
+  "mky-bm-10129103": [{ code: "7899594001103", source: "marca" }], // Nude Passione
+  "mky-bm-10160643": [{ code: "7899594001134", source: "marca" }], // Delicato Nude
+  "mky-bm-10102679": [{ code: "7899594001097", source: "marca" }], // Red Amore
+  "mky-bm-10102678": [{ code: "7899594001080", source: "marca" }], // Roma Red
+  "mky-bm-10160645": [{ code: "7899594001158", source: "marca" }], // Magnifico Pink
+  "mky-bm-10102670": [{ code: "7899594001059", source: "marca" }], // Bellissimo Nude
+  "mky-bm-10160642": [{ code: "7899594001127", source: "marca" }], // Essenziale Nude
+  "mky-bm-10102674": [{ code: "7899594001073", source: "marca" }], // Dolce Pink
+  "mky-bm-10129104": [{ code: "7899594001110", source: "marca" }], // Favorito Nude
+  "mky-bm-10102671": [{ code: "7899594001066", source: "marca" }], // Fiore Rose
+  "mky-bm-10160644": [{ code: "7899594001141", source: "marca" }], // Venezia Violet
+  "mky-lm-10222440": [{ code: "7899594004661", source: "marca" }], // Call Me Rose
+  "mky-lm-10222441": [{ code: "7899594004678", source: "marca" }], // Almost Pink
+  "mky-lm-10222444": [{ code: "7899594004708", source: "marca" }], // Peach Party
+  "mky-lm-10222445": [{ code: "7899594004715", source: "marca" }], // Red My Mind
+  "mky-lm-10222447": [{ code: "7899594004623", source: "marca" }], // Red Alert
+  "mky-lm-10222448": [{ code: "7899594004647", source: "marca" }], // Berry Strong
+  "mky-lm-10222449": [{ code: "7899594004722", source: "marca" }], // I <3 Lilac
+  "mky-lm-10222450": [{ code: "7899594004739", source: "marca" }], // Raspberry Kiss
+  "mky-lm-10222451": [{ code: "7899594004746", source: "marca" }], // Brick My Heart
+  "mky-lm-10222452": [{ code: "7899594004753", source: "marca" }], // Desert Sunset
+  "mky-lm-10222453": [{ code: "7899594004760", source: "marca" }], // Chai Adore You
+  "mky-lm-10222454": [{ code: "7899594004630", source: "marca" }], // Taupe That
+  "mky-gu-10246732": [{ code: "7899594005811", source: "marca" }], // Lilac Love
+  "mky-gu-10246733": [{ code: "7899594005798", source: "marca" }], // Cherry Red
+  "mky-gu-10246734": [{ code: "7899594005804", source: "marca" }], // Rose Noir
+  "mky-gu-10250046": [{ code: "7899594004159", source: "marca" }], // Unique Mauve
+  "mky-gu-10250047": [{ code: "7899594005781", source: "marca" }], // Tawny Nude
+  "mky-gu-10250049": [{ code: "7899594005774", source: "marca" }], // Fancy Coral
+  "mky-gu-10250056": [{ code: "7899594005767", source: "marca" }], // Beach Bronze
+  "mky-gu-10250057": [{ code: "7899594004166", source: "marca" }], // Pink Ballerina
+  "mky-ba-10244807": [{ code: "7899594005361", source: "marca" }], // Red Crush
+  "mky-ba-10244808": [{ code: "7899594005385", source: "marca" }], // Mauve Love
+  "mky-ba-10244809": [{ code: "7899594005392", source: "marca" }], // Coral Love
+  "mky-ba-10244810": [{ code: "7899594005354", source: "marca" }], // Magenta Crush
+  "mky-lr-10224832": [{ code: "7899594004524", source: "marca" }], // Beige Nude
+  "mky-lr-10224834": [{ code: "7899594004531", source: "marca" }], // Auburn Nude
+  "mky-lr-10224836": [{ code: "7899594004548", source: "marca" }], // Rose
+  "mky-lr-10224837": [{ code: "7899594004555", source: "marca" }], // Hot Pink
+  "mky-lr-10224838": [{ code: "7899594004562", source: "marca" }], // Red
+  "mky-lr-10224839": [{ code: "7899594004579", source: "marca" }], // Berry
+  "mky-lb-10252874": [{ code: "7899594006368", source: "marca" }], // Raspberry Sorbet
+  "mky-lb-10252875": [{ code: "7899594006375", source: "marca" }], // Dulce Latte
   "payot-bh-48603": [{ code: "7896609547335", source: "marca" }], // Nude 01
   "payot-bh-48616": [{ code: "7896609550557", source: "marca" }], // Nude 02
   "payot-bh-48613": [{ code: "7896609548882", source: "marca" }], // Rose

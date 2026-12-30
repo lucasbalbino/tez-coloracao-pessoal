@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
 import { failureOf } from "./camera";
-import { BRAND_INFO, LINES, PRODUCTS, PRODUCT_BY_ID, type Line, type Product } from "./catalog";
+import { BRAND_INFO, lineDesc, LINES, PRODUCTS, PRODUCT_BY_ID, type Line, type Product } from "./catalog";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
@@ -18,7 +18,10 @@ import { neighborsOf, relationOf } from "./relations";
 import { firstPerson } from "./shareStory";
 import { birthdayText, editErrors, today } from "./profile";
 import { parseSaved } from "./storage";
-import { isRated, itemById, REASONS, UNRATED } from "./unrated";
+import { isRated, itemById, REASONS, UNRATED, type Item } from "./unrated";
+
+/** Marcas diferentes podem ter linhas de mesmo nome. */
+const sameLine = (a: Item, b: Item) => a.brand === b.brand && a.line === b.line;
 
 test("catálogo sem códigos repetidos e com cores válidas", () => {
   assert.equal(new Set(PRODUCTS.map((p) => p.id)).size, PRODUCTS.length);
@@ -78,12 +81,20 @@ test("ao informar um produto, a busca já vem escrita, menos quando é um códig
 test("clicar na marca ou na linha acha todos os produtos dela", () => {
   const all = [...PRODUCTS, ...UNRATED];
   for (const field of ["brand", "line"] as const)
-    for (const p of new Map(PRODUCTS.map((x) => [x[field], x])).values()) {
+    for (const p of new Map(PRODUCTS.map((x) => [`${x.brand} ${x[field]}`, x])).values()) {
       const term = field === "line" ? lineQuery(p) : p.brand;
       const route = parseRoute(PATHS.search(term));
       assert.ok(route.name === "search");
-      assert.deepEqual(searchProducts(route.q), all.filter((x) => x[field] === p[field]), term);
+      assert.deepEqual(searchProducts(route.q), all.filter((x) => x.brand === p.brand && x[field] === p[field]), term);
     }
+});
+
+test("linhas de mesmo nome, em marcas diferentes, têm cada uma a sua descrição e um nome genérico", () => {
+  const lines: Line[] = Object.values(LINES);
+  for (const l of lines) {
+    assert.equal(lineDesc({ brand: l.brand, line: l.name }), l.desc, l.name);
+    assert.ok(l.genericName || lines.filter((x) => x.name === l.name).length === 1, l.name);
+  }
 });
 
 test("nome de linha que é um tipo de produto traz todas as marcas", () => {
@@ -249,9 +260,9 @@ test("os outros tons da linha combinam com a cartela, do melhor ao pior, sem o p
     for (const { key } of SEASONS) {
       const list = lineTonesFor(p, key);
       const at = `${p.id} ${key}`;
-      const fits = PRODUCTS.filter((x) => x.line === p.line && x.id !== p.id && scoreOf(x, key) >= GREAT);
+      const fits = PRODUCTS.filter((x) => sameLine(x, p) && x.id !== p.id && scoreOf(x, key) >= GREAT);
       assert.equal(list.length, scoreOf(p, key) >= USABLE ? Math.min(4, fits.length) : 0, at);
-      assert.ok(list.every((x) => x.id !== p.id && x.line === p.line && scoreOf(x, key) >= GREAT), at);
+      assert.ok(list.every((x) => x.id !== p.id && sameLine(x, p) && scoreOf(x, key) >= GREAT), at);
       const scores = list.map((x) => scoreOf(x, key));
       assert.deepEqual(scores, fits.map((x) => scoreOf(x, key)).sort((a, b) => b - a).slice(0, 4).slice(0, list.length), at);
       shown += list.length;
@@ -344,6 +355,9 @@ test("as marcas são sorteadas, até cinco, e a que está na busca sempre aparec
   assert.equal(new Set(list).size, Math.min(5, all.length));
   assert.ok(list.every((b) => all.includes(b)));
   assert.deepEqual(brandPicks(""), list);
+  // "Mostrar mais" acrescenta ao fim, sem trocar as que já estão na tela.
+  assert.deepEqual(brandPicks("", 10).slice(0, 5), list);
+  assert.deepEqual([...brandPicks("", all.length)].sort(), [...all].sort());
   for (const b of all) assert.deepEqual(brandPicks(b, 1), [b]);
 });
 
@@ -361,7 +375,18 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   const maybelline = ["mny-mi-510", "mny-vs-195", "mny-vs-200", "mny-vs-205", "mny-vs-210", "mny-mc-115"];
   // O trio Hidra Choco, da Boca Rosa, só tem o código da caixa, que não diz qual é o tom.
   const choco = ["caramelo", "ao-leite", "quente"].map((c) => `br-hc-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco]);
+  // Na Océane, faltam os de tons que saíram da loja e que o varejo não publica.
+  const oceane = [
+    ["bw20052320", "bw20052321"].map((c) => `oce-lms-${c}`),
+    ["bw32486", "bw32487", "bw32489", "bw32490", "bw32492", "bw32493", "bw32527", "bw32529"].map((c) => `oce-lf-${c}`),
+    ["bw32534", "bw32536", "bw32537", "bw32538", "bw32539", "bw32541", "bw32542", "bw32543"].map((c) => `oce-ltd-${c}`),
+    ["bw32593", "bw32594", "bw32595"].map((c) => `oce-gmp-${c}`),
+    ["bw34960", "bw34961", "bw34962", "bw34963", "bw34964", "bw34966", "bw34967"].map((c) => `oce-adl-${c}`),
+    ["bw34976", "bw34980"].map((c) => `oce-adn-${c}`),
+  ].flat();
+  // Na Mary Kay, a loja deixou um vazio, e dois só existem na loja dos Estados Unidos, sem código.
+  const maryKay = ["10250055", "10249012", "10249007"].map((c) => `mky-gu-${c}`);
+  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
@@ -453,8 +478,8 @@ test("na página do sem nota, até quatro tons da linha com 70 ou mais, ou os me
       const { list, other } = picksFor(p, key);
       const at = `${p.id} ${key}`;
       assert.ok(list.length > 0 && list.length <= 4, at);
-      assert.ok(list.every((x) => scoreOf(x, key) >= GREAT && (x.line === p.line) !== other), at);
-      assert.equal(other, !PRODUCTS.some((x) => x.line === p.line && scoreOf(x, key) >= GREAT), at);
+      assert.ok(list.every((x) => scoreOf(x, key) >= GREAT && sameLine(x, p) !== other), at);
+      assert.equal(other, !PRODUCTS.some((x) => sameLine(x, p) && scoreOf(x, key) >= GREAT), at);
       seen.add(other);
     }
   assert.ok(seen.has(false));

@@ -178,6 +178,8 @@ export function homePicks(season: string | null, n: number): Product[] {
   return byScore(list.slice(0, n), season);
 }
 
+export const BRAND_COUNT = Object.keys(BRAND_INFO).length;
+
 let brandOrder: string[] | undefined;
 
 /**

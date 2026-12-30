@@ -327,6 +327,58 @@ export const UNRATED: Unrated[] = [
   ...tones("vic-st", "amostra", [["vb01stt03", "Mistério"]]),
   ...tones("vic-sb", "transparente", [["vb01stb01", "Fada"]]),
   ...tones("vic-sb", "fantasia", [["vb01stb04", "Diva"]]),
+  ...tones("oce-gm", "transparente", [["ap2001062cr085f", "Glazed"]]),
+  // Na foto da marca, o produto vai do magenta ao vermelho conforme a espessura, e o frasco é quase
+  // preto. Na embalagem, o nome é só "Lip Tinted", igual ao da linha antiga.
+  ...tones("oce-lte", "amostra", [["ap2001061c0634f", "Pink"]]),
+  ...tones("oce-lbp", "transparente", [["ap2001186cr085f", "Clear"]]),
+  // O frasco é vermelho, mas o produto espalhado aparece quase sem cor.
+  ...tones("oce-lof", "amostra", [["ap2001188c0306f", "Rosa Punch"]]),
+  // O frasco é marrom, mas o gloss é descrito como translúcido, com partículas de brilho.
+  ...tones("oce-cag", "amostra", [["bw20065561", "Majestic"]]),
+  // A amostra oficial é rosa clara, a do varejo tem outro tom e, nas fotos da marca, os lábios ficam
+  // cor de vinho.
+  ...tones("oce-tp", "amostra", [
+    ["ap2001255cr157f", "Nude My Lips"],
+    ["ap2001255c1006f", "Rose My Lips"],
+  ]),
+  ...tones("oce-msg", "transparente", [["bw80155", "Lust"]]),
+  // No Rose My Lips, uma loja mostra cor de vinho e outra, um traço rosa. Nude e Pink My Lips só são
+  // citados na descrição da linha: não têm foto, e os códigos são do Tez.
+  ...tones("oce-mst", "amostra", [
+    ["bw20058284", "Rose My Lips"],
+    ["nude", "Nude My Lips"],
+    ["pink", "Pink My Lips"],
+  ]),
+  ...tones("oce-msp", "transparente", [["bw88225", "Tom único"]]),
+  // Só há a ponta da bisnaga, rosada. CONFERIR: pode ser quase sem cor nos lábios.
+  ...tones("oce-msb", "amostra", [["bw88224", "Tom único"]]),
+  ...tones("oce-lmb", "transparente", [["menta", "Menta"]]),
+  // O Camila só aparece em uma loja, sem foto. O código dele é do Tez.
+  ...tones("oce-adn", "amostra", [["camila", "Camila"]]),
+  // A bala do site é vermelho-escura, e a foto em boca é um nude avermelhado.
+  ...tones("mky-bc", "amostra", [
+    ["10022953", "Toffee"],
+  ]),
+  // Saíram da vitrine, sem amostra nem código oficial: o código é o nome.
+  ...tones("mky-lm", "amostra", [
+    ["coral-me-back", "Coral Me Back"],
+    ["pinking-of-you", "Pinking of You"],
+    ["pink-it-over", "Pink It Over"],
+    ["pink-blast", "Pink Blast"],
+    ["mad-for-magenta", "Mad for Magenta"],
+    ["electric-orange", "Electric Orange"],
+    ["spicy-red", "Spicy Red"],
+    ["spiced-truffle", "Spiced Truffle"],
+  ]),
+  ...tones("mky-gu", "transparente", [
+    ["10249017", "Sheer Illusion"],
+  ]),
+  // Edições limitadas sem amostra nem código oficial: o código é o nome.
+  ...tones("mky-gu", "amostra", [
+    ["copper-aura", "Copper Aura"],
+    ["chocolate-nude", "Chocolate Nude"],
+  ]),
   ...tones("payot-gl", "transparente", [["49201", "Bali"]]),
 ];
 
