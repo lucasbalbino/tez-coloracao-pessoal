@@ -2507,6 +2507,13 @@ export const LINES = {
     desc: "Delineador labial retrátil de acabamento matte.",
     bareNames: true,
   },
+  "avon-ucc": {
+    brand: "Avon",
+    name: "Ultra Color Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala de acabamento cremoso, com FPS 50.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5861,6 +5868,24 @@ export const PRODUCTS: Product[] = [
     ["245292", "Marrom Rubi", "#904147", "marrom avermelhado"],
     ["245293", "Vermelho Mais Quente", "#ff3c43", "vermelho"],
     ["245294", "Uva Rosada", "#972b42", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ucc", "estimada", [
+    ["177741", "Vermelho Puro", "#c90e2b", "vermelho"],
+    ["177743", "Nude Puro", "#843c29", "marrom avermelhado"],
+    ["177745", "Marrom Puro", "#7c2721", "vermelho escuro"],
+    ["177753", "Vermelho Glamour", "#982029", "vermelho escuro"],
+    ["177758", "Nude Chic", "#9c5e47", "nude terracota"],
+    ["177762", "Vermelho Supremo", "#a40442", "vinho"],
+    ["177765", "Malva Rosado", "#a52644", "vermelho rosado"],
+    ["177766", "Rosa Queimado", "#c9646a", "malva rosado"],
+    ["177769", "Nude Terracota", "#b04e35", "laranja queimado"],
+    ["177770", "Rosa Canela", "#9b272e", "vermelho escuro"],
+    ["177780", "Rose Malva", "#bb3443", "vermelho queimado"],
+    ["177790", "Malva Belo", "#740e36", "vinho"],
+    ["177801", "Marrom Glam", "#75332d", "marrom avermelhado"],
+    ["177806", "Nude Cappuccino", "#a64840", "marrom avermelhado"],
   ]),
 ];
 
