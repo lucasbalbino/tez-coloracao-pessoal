@@ -2543,6 +2543,13 @@ export const LINES = {
     desc: "Batom líquido cremoso de acabamento semimatte.",
     bareNames: true,
   },
+  "avon-um": {
+    brand: "Avon",
+    name: "Ultramatte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala de acabamento matte, com FPS 15.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5976,6 +5983,27 @@ export const PRODUCTS: Product[] = [
     ["135553", "Rosé Destemido", "#a30c4d", "vinho"],
     ["135554", "Rose Singular", "#a44653", "malva rosado"],
     ["156977", "Malva Marcante", "#7d2236", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Rosê Frio, Vermelho Riqueza e Vermelho Tendência, bala do batom.
+  // CONFERIR: Vermelho Tendência. O site mostra nele a mesma amostra do Nude Marsala, então a cor veio da bala.
+  // O código antigo (135083), esgotado, tem bala mais amarronzada (#8d3434).
+  ...shades("avon-um", "estimada", [
+    ["135534", "Amora", "#6d2338", "vinho"],
+    ["135536", "Nude Marrom", "#632023", "marrom avermelhado"],
+    ["135538", "Orquídea", "#81235d", "roxo"],
+    ["135539", "Nude Rose", "#a0484a", "marrom rosado"],
+    ["135540", "Nude Terracota", "#8c2a0f", "marrom avermelhado"],
+    ["135541", "Malva", "#ae3744", "vermelho queimado"],
+    ["135546", "Cereja", "#762039", "vinho"],
+    ["135547", "Vinho", "#743140", "vinho"],
+    ["136178", "Nude Bege", "#b16250", "nude terracota"],
+    ["136179", "Rosê Frio", "#9b4741", "marrom avermelhado"],
+    ["136181", "Vinho Bordô", "#5f232e", "vinho escuro"],
+    ["169182", "Vermelho Riqueza", "#791e23", "vermelho escuro"],
+    ["173066", "Vermelho Tendência", "#9a2230", "vermelho escuro"],
+    ["173068", "Nude Marsala", "#a05454", "marrom rosado"],
+    ["173069", "Goiaba", "#ae1649", "vermelho rosado"],
   ]),
 ];
 

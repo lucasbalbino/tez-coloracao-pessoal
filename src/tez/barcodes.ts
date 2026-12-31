@@ -1995,6 +1995,8 @@ export const EANS: Record<string, Ean[]> = {
   "avon-psg-148390": [{ code: "7909189318025", source: "varejo" }], // Nude Pérola
   "avon-psp-159444": [{ code: "7909189337743", source: "varejo" }], // Vinho Profundo
   "avon-ucl-135089": [{ code: "7909189211982", source: "varejo" }], // Marsala Profundo
+  "avon-um-135539": [{ code: "7909189263523", source: "varejo" }], // Nude Rose
+  "avon-um-135540": [{ code: "7909189263530", source: "varejo" }], // Nude Terracota
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
