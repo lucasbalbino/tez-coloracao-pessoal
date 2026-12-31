@@ -2223,6 +2223,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "bot-mbm": {
+    brand: "O Boticário",
+    name: "Make B. Batom Mate",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de acabamento matte e embalagem refilável.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5306,6 +5313,14 @@ export const PRODUCTS: Product[] = [
     ["b88016", "Brown Wine", "#611315", "vinho escuro"],
     ["b88017", "Red Boost", "#a51012", "vermelho"],
     ["b88018", "Warm Cashmere", "#71322b", "marrom avermelhado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mbm", "estimada", [
+    ["b81618", "Red Supreme", "#7e2020", "vermelho escuro"],
+    ["b81621", "Orange Fever", "#d64145", "vermelho rosado"],
+    ["b81623", "Violet", "#8c2f4a", "vinho"],
+    ["b81624", "Hot Brown", "#9e4644", "marrom avermelhado"],
+    ["b81626", "Rose Fabulous", "#b75959", "rosa queimado"],
   ]),
 ];
 
