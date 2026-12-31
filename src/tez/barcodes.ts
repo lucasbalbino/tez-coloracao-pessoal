@@ -2018,6 +2018,13 @@ export const EANS: Record<string, Ean[]> = {
   "avon-ctmm-188005": [{ code: "7909189365104", source: "varejo" }], // Batida de Vinho
   "avon-ctmm-188006": [{ code: "7909189365111", source: "varejo" }], // Nude Plenitude
   "avon-ctmm-188007": [{ code: "7909189364978", source: "varejo" }], // Pink Dopamina
+  "avon-cth-135581": [{ code: "7909189239368", source: "varejo" }], // Vermelho Café
+  "avon-cth-135582": [{ code: "7909189239313", source: "varejo" }], // Goiaba
+  "avon-cth-135583": [{ code: "7909189239399", source: "varejo" }], // Bombom
+  "avon-cth-135584": [{ code: "7909189239382", source: "varejo" }], // Grape
+  "avon-cth-135585": [{ code: "7909189239337", source: "varejo" }], // Vermelho Pop
+  "avon-cth-135586": [{ code: "7909189239320", source: "varejo" }], // Pipoca Doce
+  "avon-cth-135588": [{ code: "7909189239306", source: "varejo" }], // Rosa Chiclete
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

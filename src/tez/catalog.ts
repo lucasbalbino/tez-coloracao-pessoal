@@ -2622,6 +2622,13 @@ export const LINES = {
     desc: "Batom matte da coleção Astral.",
     bareNames: true,
   },
+  "avon-cth": {
+    brand: "Avon",
+    name: "Color Trend Kiss Hidra",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala cremoso e hidratante.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6199,6 +6206,19 @@ export const PRODUCTS: Product[] = [
     ["163472", "Laranja Astral", "#fd4835", "vermelho alaranjado"],
     ["163473", "Vermelho", "#fc0c27", "vermelho"],
     ["163474", "Rose Vênus", "#8d315a", "ameixa"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-cth", "estimada", [
+    ["135580", "Carmim", "#541029", "vinho escuro"],
+    ["135581", "Vermelho Café", "#7e212c", "vermelho escuro"],
+    ["135582", "Goiaba", "#c23f4d", "vermelho rosado"],
+    ["135583", "Bombom", "#85362f", "marrom avermelhado"],
+    ["135584", "Grape", "#ba3054", "vermelho rosado"],
+    ["135585", "Vermelho Pop", "#ab0b25", "vermelho cereja"],
+    ["135586", "Pipoca Doce", "#8e2826", "vermelho escuro"],
+    ["135587", "Flamingo", "#c56245", "nude terracota"],
+    ["135588", "Rosa Chiclete", "#db346c", "pink"],
   ]),
 ];
 
