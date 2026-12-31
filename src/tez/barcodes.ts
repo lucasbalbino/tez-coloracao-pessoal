@@ -1910,6 +1910,7 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mub-b86340": [{ code: "7891033863402", source: "deduzido" }], // Lace Red
   "bot-mub-b86339": [{ code: "7891033863396", source: "deduzido" }], // Lace Ballet
   "bot-mub-b87271": [{ code: "7891033872718", source: "deduzido" }], // Lace Rose
+  "bot-mna-b86353": [{ code: "7891033863532", source: "marca" }], // Ai Que Loucura
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

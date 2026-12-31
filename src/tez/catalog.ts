@@ -2286,6 +2286,13 @@ export const LINES = {
     desc: "Batom cremoso em bastão, da coleção Urban Ballet.",
     bareNames: true,
   },
+  "bot-mna": {
+    brand: "O Boticário",
+    name: "Make B. By Narcisa",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção com Narcisa Tamborindeguy.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5436,6 +5443,10 @@ export const PRODUCTS: Product[] = [
   ...shades("bot-mub", "estimada", [
     ["b85164", "Lace Wine", "#430f13", "vinho escuro"],
     ["b86340", "Lace Red", "#740013", "vermelho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mna", "estimada", [
+    ["b86353", "Ai Que Loucura", "#b00e40", "pink magenta"],
   ]),
 ];
 
