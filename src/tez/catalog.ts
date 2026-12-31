@@ -3671,6 +3671,14 @@ export const LINES = {
     desc: "Batom líquido multiuso da coleção com princesas e vilãs da Disney.",
     bareNames: true,
   },
+  "vult-gv": {
+    brand: "Vult",
+    name: "Vult Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss labial de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8519,6 +8527,15 @@ export const PRODUCTS: Product[] = [
     ["jasmine", "Jasmine", "#b04e41", "nude terracota"],
     ["malevola", "Malévola", "#540636", "ameixa escuro"],
     ["rainha-ma", "Rainha Má", "#a41819", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-gv", "estimada", [
+    ["01", "Cor 01", "#b76a62", "marrom rosado"],
+    ["02", "Cor 02", "#db6798", "rosa pink"],
+    ["03", "Cor 03", "#ba3d65", "pink magenta"],
+    ["04", "Cor 04", "#94122a", "vermelho escuro"],
+    ["05", "Cor 05", "#4e0c16", "vinho escuro"],
   ]),
 ];
 

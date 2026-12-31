@@ -3369,4 +3369,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-bl-jasmine": epo(407141, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-jasmine.jpg"),
   "vult-bl-malevola": epo(407150, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-malevola.jpg"),
   "vult-bl-rainha-ma": epo(410600, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-rainha-ma.jpg"),
+  "vult-gv-01": epo(335472, "3740-2.jpg"),
+  "vult-gv-02": epo(335476, "3757-2.jpg"),
+  "vult-gv-03": epo(335479, "3764-2.jpg"),
+  "vult-gv-04": epo(335493, "3825-2.jpg"),
+  "vult-gv-05": epo(335494, "3832-2.jpg"),
+  "vult-gv-incolor": epo(335495, "3733-2.jpg"),
 };
