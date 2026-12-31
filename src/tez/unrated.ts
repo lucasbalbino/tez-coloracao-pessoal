@@ -709,6 +709,7 @@ export const UNRATED: Unrated[] = [
     ["1334", "Cometa"],
     ["1335", "Estrelinha"],
   ]),
+  ...tones("vzl-cg", "amostra", [["cherry", "Cherry"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

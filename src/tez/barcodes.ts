@@ -2752,6 +2752,7 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-ll-pink": [{ code: "7898640657417", source: "varejo" }], // Pop Pink
   "vzl-ll-kiss": [{ code: "7898640657424", source: "varejo" }], // Pop Kiss
   "vzl-ll-berry": [{ code: "7898640657431", source: "varejo" }], // Pop Berry
+  "vzl-cg-cherry": [{ code: "7908517907184", source: "varejo" }], // Cherry
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
