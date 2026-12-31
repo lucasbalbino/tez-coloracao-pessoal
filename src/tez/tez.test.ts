@@ -55,7 +55,7 @@ test("só a entrada e as páginas legais abrem sem conta", () => {
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("veil PESSEGO").map((p) => p.id), ["kiko-lmv-09"]);
   assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13", "kiko-3dx-11"]);
-  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787", "vult-cl-103773"]);
+  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787", "vult-cl-103773", "c1g-mv-merlot", "c1g-mv-savana"]);
   assert.deepEqual(searchProducts("  "), []);
 });
 
@@ -445,7 +445,9 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   const vult = ["vult-lr-37422"];
   // No Batom Balão, da Vizzela, a loja da marca e o varejo trocam entre si os códigos destes dois.
   const vizzela = ["1338", "1339"].map((c) => `vzl-bi-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela]);
+  // Na Contém 1g, faltam os que não têm código publicado ou que as lojas trocam entre si.
+  const contem1g = ["c1g-mv-glam-orange", "c1g-mv-euforia"];
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);

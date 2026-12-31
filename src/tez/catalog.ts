@@ -60,6 +60,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
   Vult: "Marca brasileira de maquiagem e cuidados pessoais do Grupo Boticário.",
   Vizzela: "Marca brasileira de maquiagem e cuidados com a pele.",
+  "Contém 1g": "Marca brasileira de maquiagem.",
 };
 
 export const LINES = {
@@ -3797,6 +3798,13 @@ export const LINES = {
     desc: "Bálsamo labial líquido de acabamento brilhante, em versões com e sem cor.",
     bareNames: true,
     sheer: true,
+  },
+  "c1g-mv": {
+    brand: "Contém 1g",
+    name: "Batom Matte Velvet",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de textura aveludada e acabamento matte.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -8760,6 +8768,28 @@ export const PRODUCTS: Product[] = [
   ...shades("vzl-zx", "estimada", [
     ["velvet", "Red Velvet", "#8e0118", "vermelho escuro"],
     ["yogurt", "Frozen Yogurt", "#ff344d", "vermelho rosado"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra chapada oficial, recorte no centro, com conversão para sRGB.
+  // CONFERIR: Oito tons saíram da loja (Havana em diante), e as fotos deles podem sair do ar.
+  ...shades("c1g-mv", "estimada", [
+    ["honey", "Honey", "#d26f5d", "coral"],
+    ["merlot", "Merlot", "#8b2b3f", "vinho"],
+    ["classico", "Clássico", "#ac4d50", "rosa queimado"],
+    ["terracota", "Terracota", "#903b34", "marrom avermelhado"],
+    ["tulle", "Tulle", "#b66373", "malva rosado"],
+    ["brulee", "Brulée", "#b26056", "nude terracota"],
+    ["bionica", "Biônica", "#c97b85", "malva rosado"],
+    ["rebulico", "Rebuliço", "#af746a", "marrom rosado"],
+    ["savana", "Savana", "#7b2b32", "vinho"],
+    ["furiosa", "Furiosa", "#bf3c42", "vermelho rosado"],
+    ["havana", "Havana", "#733e2c", "marrom"],
+    ["vampirona", "Vampirona", "#643d3c", "marrom escuro"],
+    ["implacavel", "Implacável", "#f12443", "vermelho rosado"],
+    ["perigo", "Perigo", "#cd282c", "vermelho"],
+    ["grito", "Grito", "#bb49a1", "roxo"],
+    ["violet-kiss", "Violet Kiss", "#913677", "roxo"],
+    ["glam-orange", "Glam Orange", "#b8572d", "laranja queimado"],
+    ["euforia", "Euforia", "#852c50", "ameixa"],
   ]),
 ];
 

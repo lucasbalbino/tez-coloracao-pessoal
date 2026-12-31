@@ -2988,6 +2988,22 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-zx-velvet": [{ code: "7908517905357", source: "varejo" }], // Red Velvet
   "vzl-zx-yogurt": [{ code: "7908517905364", source: "varejo" }], // Frozen Yogurt
   "vzl-zx-vanilla": [{ code: "7908517905371", source: "varejo" }], // Vanilla Cake
+  "c1g-mv-honey": [{ code: "7908335404551", source: "marca" }], // Honey
+  "c1g-mv-merlot": [{ code: "7908335409754", source: "marca" }], // Merlot
+  "c1g-mv-classico": [{ code: "7908335403554", source: "marca" }], // Clássico
+  "c1g-mv-terracota": [{ code: "7908335403547", source: "marca" }], // Terracota
+  "c1g-mv-tulle": [{ code: "7908335409747", source: "marca" }], // Tulle
+  "c1g-mv-brulee": [{ code: "7908335409730", source: "marca" }], // Brulée
+  "c1g-mv-bionica": [{ code: "7908335403639", source: "marca" }], // Biônica
+  "c1g-mv-rebulico": [{ code: "7908335403622", source: "marca" }], // Rebuliço
+  "c1g-mv-savana": [{ code: "7908335404568", source: "marca" }], // Savana
+  "c1g-mv-furiosa": [{ code: "7908335403585", source: "marca" }], // Furiosa
+  "c1g-mv-havana": [{ code: "7908335403561", source: "varejo" }], // Havana
+  "c1g-mv-vampirona": [{ code: "7908335403615", source: "varejo" }], // Vampirona
+  "c1g-mv-implacavel": [{ code: "7908335403578", source: "varejo" }], // Implacável
+  "c1g-mv-perigo": [{ code: "7908335403592", source: "varejo" }], // Perigo
+  "c1g-mv-grito": [{ code: "7908335403608", source: "varejo" }], // Grito
+  "c1g-mv-violet-kiss": [{ code: "7908335404537", source: "varejo" }], // Violet Kiss
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -2,7 +2,7 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult e da Vizzela: para avaliação, com acesso
+// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela e da Contém 1g: para avaliação, com acesso
 // restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
 // README). Parte das fotos da Océane, da Eudora, da Vult e da Vizzela vem de lojas.
 //
@@ -48,6 +48,7 @@ const vzl = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1
 /** Os tons da Vizzela que saíram da loja dela usam as fotos da Melinda, da Sunset e da Época Cosméticos. */
 const mel = (id: number) => (px: number) => `https://tdc0tj.vteximg.com.br/arquivos/ids/${id}-${px}-auto/vizzela.jpg`;
 const sun = (file: string) => (px: number) => `https://cdn.vnda.com.br/${px}x/sunsetcosmeticos/${file}`;
+const c1g = (file: string) => (px: number) => `https://contem1g.com.br/cdn/shop/${file}${file.includes("?") ? "&" : "?"}width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3457,4 +3458,22 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-zx-velvet": epo(689775, "vizzela.jpg"),
   "vzl-zx-yogurt": epo(689782, "vizzela.jpg"),
   "vzl-zx-vanilla": epo(689789, "vizzela.jpg"),
+  "c1g-mv-honey": c1g("files/honey_1.png?v=1775558501"),
+  "c1g-mv-merlot": c1g("files/3_merlot_1.png?v=1775558169"),
+  "c1g-mv-classico": c1g("products/batom_matte_classico_pack.jpg?v=1775558501"),
+  "c1g-mv-terracota": c1g("products/batom_matte_terracota_pack.jpg?v=1775558501"),
+  "c1g-mv-tulle": c1g("files/3_tulle_1.png?v=1775558169"),
+  "c1g-mv-brulee": c1g("files/3_brulee_1.png?v=1775558169"),
+  "c1g-mv-bionica": c1g("products/batom_matte_BIONICA_pack.jpg?v=1775558501"),
+  "c1g-mv-rebulico": c1g("products/batom_matte_rebulico_pack.jpg?v=1775558501"),
+  "c1g-mv-savana": c1g("files/savana_3.png?v=1775558501"),
+  "c1g-mv-furiosa": c1g("products/batom_matte_furiosa_pack.jpg?v=1775558501"),
+  "c1g-mv-havana": c1g("products/batom_matte_havana_pack.jpg"),
+  "c1g-mv-vampirona": c1g("products/batom_matte_vampirona_pack.jpg"),
+  "c1g-mv-implacavel": c1g("products/batom_matte_implacavel_pack.jpg"),
+  "c1g-mv-perigo": c1g("products/batom_matte_perigo_pack.jpg"),
+  "c1g-mv-grito": c1g("products/batom_matte_grito_pack.jpg"),
+  "c1g-mv-violet-kiss": c1g("files/violet_kiss_3.png"),
+  "c1g-mv-glam-orange": c1g("files/glam_orange_3.png"),
+  "c1g-mv-euforia": c1g("files/euforia_3.png"),
 };
