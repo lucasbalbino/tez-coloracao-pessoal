@@ -3329,6 +3329,13 @@ export const LINES = {
     desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
     bareNames: true,
   },
+  "rr-fduo": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Duo",
+    category: "BATOM LÍQUIDO · MATTE E METÁLICO",
+    desc: "Duo de batom líquido matte em uma ponta e metálico na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7805,6 +7812,30 @@ export const PRODUCTS: Product[] = [
     ["hb8606366", "366", "#cc5366", "rosa queimado"],
     ["hb8606367", "367", "#ec5d95", "rosa pink"],
     ["hb8606369", "369", "#e61a1f", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo, nas duas pontas.
+  // CONFERIR: Entram com duas cores os tons em que as pontas são visivelmente diferentes. A ponta 1 é a de
+  // cima na foto; a embalagem não numera as pontas. O lado metálico altera a leitura da cor.
+  ...shades("rr-fduo", "estimada", [
+    ["hb822524", "24", "#e58373", "nude rosado"],
+    ["hb8225357", "357", "#de82b4", "rosa claro"],
+    ["hb8225359", "359", "#cf1b68", "pink magenta", "#bc164c", "vermelho rosado"],
+    ["hb8225360", "360", "#d499a0", "rosa nude"],
+    ["hb8225362", "362", "#d15e78", "rosa pink", "#bf4b59", "rosa queimado"],
+    ["hb8225363", "363", "#c05083", "ameixa", "#b13765", "ameixa"],
+    ["hb8225364", "364", "#c31823", "vermelho"],
+    ["hb8225365", "365", "#ed7180", "rosa coral"],
+    ["hb8225366", "366", "#a53b4e", "vermelho rosado"],
+    ["hb8225367", "367", "#e72b78", "pink"],
+    ["hb8225368", "368", "#d7a5ae", "rosa claro"],
+    ["hb8225369", "369", "#c71620", "vermelho"],
+    ["hb8225370", "370", "#e388af", "rosa claro", "#e76495", "rosa pink"],
+    ["hb8225371", "371", "#cc4269", "pink magenta", "#dc5a88", "rosa pink"],
+    ["hb8225372", "372", "#d95b70", "rosa pink", "#eb80a1", "rosa claro"],
+    ["hb8225373", "373", "#e37459", "coral alaranjado", "#ec7e77", "rosa pêssego"],
+    ["hb8225374", "374", "#871b2b", "vermelho escuro"],
+    ["hb8225375", "375", "#ba436d", "ameixa"],
   ]),
 ];
 

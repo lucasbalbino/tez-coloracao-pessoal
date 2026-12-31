@@ -2657,6 +2657,24 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dm6-hb8606366": [{ code: "6295125041517", source: "marca" }], // 366
   "rr-dm6-hb8606367": [{ code: "6295125041531", source: "marca" }], // 367
   "rr-dm6-hb8606369": [{ code: "6295125041524", source: "marca" }], // 369
+  "rr-fduo-hb822524": [{ code: "6972858363184", source: "marca" }], // 24
+  "rr-fduo-hb8225357": [{ code: "6295125035769", source: "marca" }], // 357
+  "rr-fduo-hb8225359": [{ code: "6972858363269", source: "marca" }], // 359
+  "rr-fduo-hb8225360": [{ code: "6972858363238", source: "marca" }], // 360
+  "rr-fduo-hb8225362": [{ code: "6972858363245", source: "marca" }], // 362
+  "rr-fduo-hb8225363": [{ code: "6295125035721", source: "marca" }], // 363
+  "rr-fduo-hb8225364": [{ code: "6295125035714", source: "marca" }], // 364
+  "rr-fduo-hb8225365": [{ code: "6295125035653", source: "marca" }], // 365
+  "rr-fduo-hb8225366": [{ code: "6972858363276", source: "marca" }], // 366
+  "rr-fduo-hb8225367": [{ code: "6295125035707", source: "marca" }], // 367
+  "rr-fduo-hb8225368": [{ code: "6295125035677", source: "marca" }], // 368
+  "rr-fduo-hb8225369": [{ code: "6972858363283", source: "marca" }], // 369
+  "rr-fduo-hb8225370": [{ code: "6295125035691", source: "marca" }], // 370
+  "rr-fduo-hb8225371": [{ code: "6972858363160", source: "marca" }], // 371
+  "rr-fduo-hb8225372": [{ code: "6972858363177", source: "marca" }], // 372
+  "rr-fduo-hb8225373": [{ code: "6972858363191", source: "marca" }], // 373
+  "rr-fduo-hb8225374": [{ code: "6972858363207", source: "marca" }], // 374
+  "rr-fduo-hb8225375": [{ code: "6972858363252", source: "marca" }], // 375
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
