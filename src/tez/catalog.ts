@@ -3273,6 +3273,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-bm": {
+    brand: "Ruby Rose",
+    name: "Batom Matte HB8516",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bala, de acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7558,6 +7565,37 @@ export const PRODUCTS: Product[] = [
     ["hb821865", "65 Malva", "#99484d", "marrom avermelhado"],
     ["hb821866", "66 Glitter Rosa", "#c2335f", "pink magenta"],
     ["hb821867", "67 Laranja", "#db673b", "laranja queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: As fotos têm luz desigual, e os tons antigos (1, 38, 56, 200, 211, 273, 283 e 292) parecem mais
+  // escuros do que a marca descreve: conferir primeiro o 283 (Nude) e o 292 (Nude Acinzentado). Os tons 38, 56
+  // e 273 só têm foto com a tampa transparente. O nome da linha na loja é só Batom Matte. A marca cita mais de
+  // 36 cores; a loja mantém 23.
+  ...shades("rr-bm", "estimada", [
+    ["hb85161", "1", "#6c1d17", "vermelho escuro"],
+    ["hb851638", "38", "#7b3b64", "roxo"],
+    ["hb851656", "56", "#896960", "marrom taupe"],
+    ["hb8516200", "200", "#501817", "vinho escuro"],
+    ["hb8516211", "211", "#4c201d", "marrom escuro"],
+    ["hb8516273", "273", "#4b3f3d", "marrom escuro"],
+    ["hb8516283", "283", "#612c1f", "marrom avermelhado"],
+    ["hb8516292", "292", "#4c201e", "marrom escuro"],
+    ["hb8516301", "301", "#bb5b8d", "roxo"],
+    ["hb8516303", "303", "#ae2f59", "ameixa"],
+    ["hb8516304", "304", "#ac3c31", "vermelho queimado"],
+    ["hb8516305", "305", "#9b375f", "ameixa"],
+    ["hb8516306", "306", "#b75a4b", "nude terracota"],
+    ["hb8516307", "307", "#a7433f", "marrom avermelhado"],
+    ["hb8516308", "308", "#bd343c", "vermelho queimado"],
+    ["hb8516309", "309", "#bd4043", "vermelho queimado"],
+    ["hb8516310", "310", "#683346", "ameixa escuro"],
+    ["hb8516311", "311", "#c05067", "malva rosado"],
+    ["hb8516312", "312", "#a55173", "malva escuro"],
+    ["hb8516313", "313", "#9f5968", "malva rosado"],
+    ["hb8516314", "314", "#a54c66", "malva escuro"],
+    ["hb8516315", "315", "#ae1c3c", "vermelho cereja"],
+    ["hb8516316", "316", "#902c40", "vinho"],
   ]),
 ];
 

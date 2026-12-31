@@ -2508,6 +2508,29 @@ export const EANS: Record<string, Ean[]> = {
   "rr-gt-hb555": [{ code: "7898671421056", source: "marca" }], // Summer Coral
   "rr-gt-hb556": [{ code: "7898671421063", source: "marca" }], // Cranberry Juice
   "rr-gt-hb557": [{ code: "7898671421070", source: "marca" }], // Pitaya Pool
+  "rr-bm-hb85161": [{ code: "6972858364969", source: "marca" }], // 1
+  "rr-bm-hb851638": [{ code: "6972858365157", source: "marca" }], // 38
+  "rr-bm-hb851656": [{ code: "6295125008329", source: "marca" }], // 56
+  "rr-bm-hb8516200": [{ code: "6972858365041", source: "marca" }], // 200
+  "rr-bm-hb8516211": [{ code: "6295125012128", source: "marca" }], // 211
+  "rr-bm-hb8516273": [{ code: "6972858365188", source: "marca" }], // 273
+  "rr-bm-hb8516283": [{ code: "6972858365034", source: "marca" }], // 283
+  "rr-bm-hb8516292": [{ code: "6972858365133", source: "marca" }], // 292
+  "rr-bm-hb8516301": [{ code: "6295125040602", source: "marca" }], // 301
+  "rr-bm-hb8516303": [{ code: "6972858365027", source: "marca" }], // 303
+  "rr-bm-hb8516304": [{ code: "6972858364976", source: "marca" }], // 304
+  "rr-bm-hb8516305": [{ code: "6972858364990", source: "marca" }], // 305
+  "rr-bm-hb8516306": [{ code: "6295125040626", source: "marca" }], // 306
+  "rr-bm-hb8516307": [{ code: "6972858365164", source: "marca" }], // 307
+  "rr-bm-hb8516308": [{ code: "6972858365195", source: "marca" }], // 308
+  "rr-bm-hb8516309": [{ code: "6972858364983", source: "marca" }], // 309
+  "rr-bm-hb8516310": [{ code: "6972858365171", source: "marca" }], // 310
+  "rr-bm-hb8516311": [{ code: "6295125040565", source: "marca" }], // 311
+  "rr-bm-hb8516312": [{ code: "6295125040558", source: "marca" }], // 312
+  "rr-bm-hb8516313": [{ code: "6295125040589", source: "marca" }], // 313
+  "rr-bm-hb8516314": [{ code: "6972858365119", source: "marca" }], // 314
+  "rr-bm-hb8516315": [{ code: "6295125040596", source: "marca" }], // 315
+  "rr-bm-hb8516316": [{ code: "6972858365201", source: "marca" }], // 316
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
