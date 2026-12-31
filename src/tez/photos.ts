@@ -3168,4 +3168,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-icf-z90933": qdb("Z90933/46303120-ecac-42e9-a0ba-1ec2f9e7fb47-vu-03-26-vult-batom-liquido-iconic-comfort-306-vermelho-happy-hour-4ml-90933-1.jpg"),
   "vult-icf-z90928": qdb("Z90928/13b34506-984f-4f9a-9c10-2bd7e4b3b21a-vu-03-26-vult-batom-liquido-iconic-comfort-307-marrom-atitude-4ml-90928-1.jpg"),
   "vult-icf-z90926": qdb("Z90926/027a2699-b70a-4d31-93ee-6b485c504757-vu-03-26-vult-batom-liquido-iconic-comfort-308-vinho-balada-4ml-90926-1.jpg"),
+  "vult-is-z90978": qdb("Z90978/1245b4f0-ab76-451f-b397-251fad06be79-vu-03-26-vult-gloss-labial-iconic-shine-401-diamante-vai-com-tudo-4ml-90978-1.jpg"),
+  "vult-is-z90979": qdb("Z90979/793ebf65-9e55-411b-802f-5276e6bed338-vu-03-26-vult-gloss-labial-iconic-shine-402-safira-lunar-4ml-90979-1.jpg"),
+  "vult-is-z90917": qdb("Z90917/a4f122a7-2cf8-4035-ba4c-f9c2de1c7124-vu-03-26-vult-gloss-labial-iconic-shine-403-ametista-no-glow-4ml-90917-1.jpg"),
+  "vult-is-z90920": qdb("Z90920/bc8766e8-8123-4523-8aa1-bfc9ebb0f584-vu-03-26-vult-gloss-labial-iconic-shine-404-rubi-se-joga-4ml-90920-1.jpg"),
+  "vult-is-z90919": qdb("Z90919/d3725ab3-86a6-4f16-9f53-adc9e3dc2411-vu-03-26-vult-gloss-labial-iconic-shine-405-quartzo-surreal-4ml-90919-1.jpg"),
+  "vult-is-z90918": qdb("Z90918/9332aea7-b74e-4b50-9ab9-d2b33a155a04-vu-03-26-vult-gloss-labial-iconic-shine-406-golden-mocha-4ml-90918-1.jpg"),
 };

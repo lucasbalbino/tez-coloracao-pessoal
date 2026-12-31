@@ -2706,6 +2706,12 @@ export const EANS: Record<string, Ean[]> = {
   "vult-icf-z90933": [{ code: "7899852031859", source: "varejo" }], // Vermelho Happy Hour
   "vult-icf-z90928": [{ code: "7899852031804", source: "varejo" }], // Marrom Atitude
   "vult-icf-z90926": [{ code: "7899852031781", source: "varejo" }], // Vinho Balada
+  "vult-is-z90978": [{ code: "7899852032221", source: "varejo" }], // Diamante Vai com Tudo
+  "vult-is-z90979": [{ code: "7899852032238", source: "varejo" }], // Safira Lunar
+  "vult-is-z90917": [{ code: "7899852034126", source: "varejo" }], // Ametista No Glow
+  "vult-is-z90920": [{ code: "7899852031767", source: "varejo" }], // Rubi Se Joga com Brilho
+  "vult-is-z90919": [{ code: "7899852031750", source: "varejo" }], // Quartzo Surreal
+  "vult-is-z90918": [{ code: "7899852031743", source: "varejo" }], // Golden Mocha
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -3381,6 +3381,14 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "vult-is": {
+    brand: "Vult",
+    name: "Iconic Shine",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento espelhado.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7914,6 +7922,15 @@ export const PRODUCTS: Product[] = [
     ["z90933", "Vermelho Happy Hour", "#c12238", "vermelho cereja"],
     ["z90928", "Marrom Atitude", "#ad574a", "nude terracota"],
     ["z90926", "Vinho Balada", "#891c26", "vermelho escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-is", "estimada", [
+    ["z90979", "Safira Lunar", "#de978b", "nude pêssego"],
+    ["z90917", "Ametista No Glow", "#9d1e5b", "pink magenta"],
+    ["z90920", "Rubi Se Joga com Brilho", "#c52943", "vermelho rosado"],
+    ["z90919", "Quartzo Surreal", "#a33950", "vinho"],
+    ["z90918", "Golden Mocha", "#99564d", "marrom rosado"],
   ]),
 ];
 
