@@ -2224,6 +2224,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ssl-hbl6201-9": [{ code: "7897840304428", source: "marca" }], // SL09
   "rr-ssl-hbl6201-10": [{ code: "7897840304435", source: "marca" }], // SL10
   "rr-ssl-hbl6201-12": [{ code: "7897840304466", source: "marca" }], // SL12
+  "rr-rad-hbl6501-1": [{ code: "7900083012514", source: "marca" }], // RB10
+  "rr-rad-hbl6501-2": [{ code: "7900083012521", source: "marca" }], // RB20
+  "rr-rad-hbl6501-3": [{ code: "7900083012538", source: "marca" }], // RB30
+  "rr-rad-hbl6501-4": [{ code: "7900083012545", source: "marca" }], // RB40
+  "rr-rad-hbl6501-5": [{ code: "7900083012552", source: "marca" }], // RB50
+  "rr-rad-hbl6501-6": [{ code: "7900083012569", source: "marca" }], // RB60
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

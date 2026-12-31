@@ -2944,6 +2944,14 @@ export const LINES = {
     desc: "Batom líquido com aplicador.",
     bareNames: true,
   },
+  "rr-rad": {
+    brand: "Ruby Rose",
+    name: "Radiance Balm",
+    category: "BÁLSAMO LABIAL · EM CANETA",
+    desc: "Bálsamo labial em caneta.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

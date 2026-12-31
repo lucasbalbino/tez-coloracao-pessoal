@@ -571,6 +571,15 @@ export const UNRATED: Unrated[] = [
     ["hbl6201-4", "SL04"],
     ["hbl6201-12", "SL12"],
   ]),
+  // CONFERIR: Só há foto da ponta do bastão, e a loja não descreve a cobertura.
+  ...tones("rr-rad", "amostra", [
+    ["hbl6501-1", "RB10"],
+    ["hbl6501-2", "RB20"],
+    ["hbl6501-3", "RB30"],
+    ["hbl6501-4", "RB40"],
+    ["hbl6501-5", "RB50"],
+    ["hbl6501-6", "RB60"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
