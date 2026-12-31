@@ -2374,6 +2374,13 @@ export const LINES = {
     desc: "Batom cremoso em bastão, da coleção do Arraso.",
     bareNames: true,
   },
+  "bot-iam": {
+    brand: "O Boticário",
+    name: "Intense By Amor",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção By Amor.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5594,6 +5601,10 @@ export const PRODUCTS: Product[] = [
     ["b53343", "Pink Rose", "#a8494d", "marrom rosado"],
     ["b53849", "Pôr do Sol", "#e02629", "vermelho"],
     ["b53850", "Eu Sou Mais Eu", "#e40c4b", "rosa morango"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-iam", "estimada", [
+    ["b54678", "Vermelho", "#c42b3d", "vermelho"],
   ]),
 ];
 

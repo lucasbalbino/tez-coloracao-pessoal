@@ -1943,6 +1943,7 @@ export const EANS: Record<string, Ean[]> = {
   "bot-iar-b53343": [{ code: "7891033533435", source: "deduzido" }], // Pink Rose
   "bot-iar-b53849": [{ code: "7891033538492", source: "deduzido" }], // Pôr do Sol
   "bot-iar-b53850": [{ code: "7891033538508", source: "deduzido" }], // Eu Sou Mais Eu
+  "bot-iam-b54678": [{ code: "7891033546787", source: "marca" }], // Vermelho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

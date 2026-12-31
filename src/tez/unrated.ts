@@ -418,6 +418,8 @@ export const UNRATED: Unrated[] = [
     ["vinho-430", "Vinho 430"],
     ["tom-520", "520"],
   ]),
+  // Saiu do site, sem foto nem código da loja: o id é o nome.
+  ...tones("bot-iam", "amostra", [["marrom", "Marrom"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
