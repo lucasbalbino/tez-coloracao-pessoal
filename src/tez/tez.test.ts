@@ -13,7 +13,7 @@ import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
 import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
-import { drawTip, tipKindOf, TIPS, type TipKind } from "./tips";
+import { drawTip, duoUse, tipKindOf, TIPS, type TipKind } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
 import { firstPerson } from "./shareStory";
@@ -55,7 +55,7 @@ test("só a entrada e as páginas legais abrem sem conta", () => {
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("veil PESSEGO").map((p) => p.id), ["kiko-lmv-09"]);
   assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13", "kiko-3dx-11"]);
-  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787"]);
+  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787", "vult-cl-103773"]);
   assert.deepEqual(searchProducts("  "), []);
 });
 
@@ -63,7 +63,7 @@ test("você quis dizer: acha marca, linha e tom com erro de digitação, e só q
   for (const [typed, expected] of [
     ["quico", "Kiko Milano"], ["kiko milao", "Kiko Milano"], ["berinice", "Quem Disse, Berenice?"], ["quemdisseberenice", "Quem Disse, Berenice?"],
     ["velvt", "Velvet Passion"], ["velvetpassion", "Velvet Passion"], ["kiko velvt", "Velvet Passion"], ["instamate", "Instamatte"],
-    ["capuccino", "Cappuccino"], ["magneta", "Magenta"], ["pesego", "Pêssego"],
+    ["cappuccinno", "Cappuccino"], ["magneta", "Magenta"], ["pesego", "Pêssego"],
   ]) assert.equal(didYouMean(typed)[0], expected, typed);
   for (const typed of ["", "ki", "kiko", "Velvet Passion", "ruby woo mac", "maybelline", "xyz"]) assert.deepEqual(didYouMean(typed), [], typed);
   // Toda sugestão precisa levar a algum resultado.
@@ -441,7 +441,9 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   const maryKay = ["10250055", "10249012", "10249007"].map((c) => `mky-gu-${c}`);
   // N'O Boticário, dois tons da Intense Pop! saíram do site e não têm código em lugar nenhum.
   const boticario = ["vermelho", "magenta"].map((c) => `bot-ipp-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario]);
+  // Na Vult, um tom metálico que saiu das lojas.
+  const vult = ["vult-lr-37422"];
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
@@ -579,6 +581,27 @@ test("produto de duas cores tem duas notas, e a menor vale para ordenar e sugeri
     PRODUCTS.pop();
   }
   for (const p of PRODUCTS) assert.equal(!p.shade2, !p.color2, p.id);
+});
+
+test("produto de duas cores diz como usar cada uma, em toda cartela", () => {
+  const duos = PRODUCTS.filter((p) => p.shade2);
+  assert.ok(duos.length);
+  for (const p of duos) for (const { key } of SEASONS) {
+    const tip = duoUse(p, key), ends = endsOf(p);
+    // Cada cor aparece com o número da ponta, menos no metálico, em que só se sabe o acabamento.
+    if (!p.category.endsWith("MATTE E METÁLICO")) ends.forEach((e, i) => assert.ok(tip.includes(`ponta ${i + 1} (${e.color})`), `${p.id} ${key}`));
+    // Quando só uma combina, a dica diz qual é; quando não, não promete.
+    assert.equal(/combina mais com você/.test(tip), oneEndFits(p, key), `${p.id} ${key}`);
+  }
+  // Lápis: a mais escura contorna e a mais clara preenche, em qualquer ordem no catálogo.
+  const pencil = PRODUCT_BY_ID["kiko-mds-04"];
+  const swapped: Product = { ...pencil, shade: pencil.shade2!, color: pencil.color2!, shade2: pencil.shade, color2: pencil.color };
+  const neither = SEASONS.find((s) => !oneEndFits(pencil, s.key))!.key;
+  assert.match(duoUse(pencil, neither), /contorno com a ponta 1 \(vermelho escuro\).+preencha com a ponta 2 \(malva rosado\)/);
+  assert.match(duoUse(swapped, neither), /contorno com a ponta 2 \(vermelho escuro\).+preencha com a ponta 1 \(malva rosado\)/);
+  // Se só a mais escura combina, é ela que preenche.
+  const darkOnly = SEASONS.find((s) => oneEndFits(pencil, s.key) && scoreOf(endsOf(pencil)[0], s.key) >= GREAT)!.key;
+  assert.match(duoUse(pencil, darkOnly), /preencha a boca com a ponta 1/);
 });
 
 test("leitor: com nota baixa sugere a mesma linha, depois o catálogo, e nada quando a nota serve", () => {

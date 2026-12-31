@@ -58,6 +58,7 @@ export const BRAND_INFO: Record<string, string> = {
   "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
   Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
   "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
+  Vult: "Marca brasileira de maquiagem e cuidados pessoais do Grupo Boticário.",
 };
 
 export const LINES = {
@@ -3358,6 +3359,332 @@ export const LINES = {
     desc: "Bálsamo labial com FPS 15, sem cor.",
     bareNames: true,
     sheer: true,
+  },
+  "vult-im": {
+    brand: "Vult",
+    name: "Iconic Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
+  "vult-ic": {
+    brand: "Vult",
+    name: "Iconic Cream",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de alta pigmentação.",
+    bareNames: true,
+  },
+  "vult-icf": {
+    brand: "Vult",
+    name: "Iconic Comfort",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "vult-is": {
+    brand: "Vult",
+    name: "Iconic Shine",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento espelhado.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-il": {
+    brand: "Vult",
+    name: "Iconic Line",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil.",
+    bareNames: true,
+  },
+  "vult-ml": {
+    brand: "Vult",
+    name: "Matte Lips",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte aveludado.",
+    bareNames: true,
+  },
+  "vult-hl": {
+    brand: "Vult",
+    name: "Hidra Lips",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de alta pigmentação.",
+    bareNames: true,
+  },
+  "vult-nh": {
+    brand: "Vult",
+    name: "Nano HD",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado, em frasco de 5 ml.",
+    bareNames: true,
+  },
+  "vult-nh4": {
+    brand: "Vult",
+    name: "Nano HD 4 g",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, na embalagem anterior, de 4 g.",
+    bareNames: true,
+  },
+  "vult-sf": {
+    brand: "Vult",
+    name: "Super Fix",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração.",
+    bareNames: true,
+  },
+  "vult-cl": {
+    brand: "Vult",
+    name: "Velvet Camila Loures",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte aveludado, criado com Camila Loures.",
+    bareNames: true,
+  },
+  "vult-gl": {
+    brand: "Vult",
+    name: "Glossy Lips 24/7",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito molhado, com versões peroladas e incolor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-ss": {
+    brand: "Vult",
+    name: "Soleil Sunset",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss dourado com brilho, de edição limitada.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-cs": {
+    brand: "Vult",
+    name: "Colors Superbrilho",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido com brilho holográfico.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-bt": {
+    brand: "Vult",
+    name: "Vult & Baton Gloss Stick",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss em bastão de brilho espelhado, criado com a marca de chocolate Baton.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-ll": {
+    brand: "Vult",
+    name: "Vult Lapiseira Labial",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil de alta pigmentação.",
+    bareNames: true,
+  },
+  "vult-mb": {
+    brand: "Vult",
+    name: "Multi Balm 2 em 1",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo com cor para lábios e olhos, com efeito natural.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-hb": {
+    brand: "Vult",
+    name: "Hidra Balm Caldas",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Hidratante labial com cor e efeito gloss, em bisnaga.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-fb": {
+    brand: "Vult",
+    name: "Fruit-tella Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão de cor suave, criado com a marca de balas Fruit-tella.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-fh": {
+    brand: "Vult",
+    name: "Fruit-tella Hidratante",
+    category: "GLOSS · BRILHANTE",
+    desc: "Hidratante labial em bisnaga, de efeito gloss, criado com a marca de balas Fruit-tella.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-pl": {
+    brand: "Vult",
+    name: "Vult Protetor Labial",
+    category: "BÁLSAMO LABIAL · HIDRATANTE",
+    desc: "Protetor labial em bastão com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-sb": {
+    brand: "Vult",
+    name: "Soleil Balm Labial",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão com FPS 15 e cor suave.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-lo": {
+    brand: "Vult",
+    name: "Care Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-ag": {
+    brand: "Vult",
+    name: "Aquatint Gel",
+    category: "LIP TINT · NATURAL",
+    desc: "Tint em gel para lábios e bochechas, de cor natural.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-at": {
+    brand: "Vult",
+    name: "Aquatint",
+    category: "LIP TINT · NATURAL",
+    desc: "Tint líquido para lábios e bochechas, de efeito natural.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-vi": {
+    brand: "Vult",
+    name: "Visage",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido com tons separados em quentes e frios.",
+    bareNames: true,
+  },
+  "vult-pa": {
+    brand: "Vult",
+    name: "Paz e Amor 3 em 1",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis batom multiuso, da coleção Paz e Amor.",
+    bareNames: true,
+  },
+  "vult-lr": {
+    brand: "Vult",
+    name: "Let's Rock",
+    category: "BATOM · METÁLICO",
+    desc: "Batom em bastão de acabamento metálico.",
+    bareNames: true,
+  },
+  "vult-ms": {
+    brand: "Vult",
+    name: "Matte Stick",
+    category: "BATOM · MATTE",
+    desc: "Batom em formato de lápis, de acabamento matte.",
+    bareNames: true,
+  },
+  "vult-hg": {
+    brand: "Vult",
+    name: "Hidragloss 24/7",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss hidratante, na embalagem anterior à Glossy Lips.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-mc": {
+    brand: "Vult",
+    name: "Make Up Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de acabamento cremoso.",
+    bareNames: true,
+  },
+  "vult-mm": {
+    brand: "Vult",
+    name: "Make Up Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
+  "vult-ma": {
+    brand: "Vult",
+    name: "Make Up Acetinado",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão de acabamento acetinado.",
+    bareNames: true,
+  },
+  "vult-bs": {
+    brand: "Vult",
+    name: "Vult Basic",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão da linha Basic.",
+    bareNames: true,
+  },
+  "vult-lm": {
+    brand: "Vult",
+    name: "Vult Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta cobertura e acabamento matte.",
+    bareNames: true,
+  },
+  "vult-su": {
+    brand: "Vult",
+    name: "Surprise",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "vult-lg": {
+    brand: "Vult",
+    name: "Vult Líquido Glitter",
+    category: "BATOM LÍQUIDO · GLITTER",
+    desc: "Batom líquido com glitter.",
+    bareNames: true,
+  },
+  "vult-lb": {
+    brand: "Vult",
+    name: "Vult Lip Butter",
+    category: "BATOM · HIDRATANTE",
+    desc: "Batom em bastão, macio e de cor leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-l3": {
+    brand: "Vult",
+    name: "Lip 3",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis batom multiuso.",
+    bareNames: true,
+  },
+  "vult-rm": {
+    brand: "Vult",
+    name: "Rica de Marré",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte, criado com Rica de Marré.",
+    bareNames: true,
+  },
+  "vult-wt": {
+    brand: "Vult",
+    name: "We Love Tint",
+    category: "LIP TINT · MATTE",
+    desc: "Tint labial de longa duração.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-bl": {
+    brand: "Vult",
+    name: "Blur Disney",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido multiuso da coleção com princesas e vilãs da Disney.",
+    bareNames: true,
+  },
+  "vult-gv": {
+    brand: "Vult",
+    name: "Vult Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss labial de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vult-lp": {
+    brand: "Vult",
+    name: "Lapiseira Retrátil",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -7859,6 +8186,371 @@ export const PRODUCTS: Product[] = [
     ["hb8225373", "373", "#e37459", "coral alaranjado", "#ec7e77", "rosa pêssego"],
     ["hb8225374", "374", "#871b2b", "vermelho escuro"],
     ["hb8225375", "375", "#ba436d", "ameixa"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-im", "estimada", [
+    ["z90946", "Nude Correria", "#b55b53", "nude terracota"],
+    ["z90944", "Nude Despojado", "#9e4935", "marrom avermelhado"],
+    ["z90951", "Rosa da Bolsa", "#b9515c", "rosa queimado"],
+    ["z90949", "Rosa Tudo Dá Certo", "#a94746", "marrom avermelhado"],
+    ["z90950", "Vinho Sextou", "#6c1d20", "vinho escuro"],
+    ["z90948", "Vermelho Se Joga", "#c32735", "vermelho"],
+    ["z90945", "Marrom Vapt Vult", "#904530", "marrom avermelhado"],
+    ["z90947", "Marrom Chegou e Ficou", "#662b23", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-ic", "estimada", [
+    ["z90935", "Nude Tô de Boa", "#a35146", "nude terracota"],
+    ["z90934", "Rosa Quase Nude", "#b34c4f", "rosa queimado"],
+    ["z90936", "Rosa Vou de Vult", "#ac4352", "vermelho rosado"],
+    ["z90942", "Vinho Juro Por Tudo", "#4f202a", "vinho escuro"],
+    ["z90939", "Coral A Gente Se Fala", "#b7403a", "vermelho queimado"],
+    ["z90943", "Vermelho Sem Filtro", "#a02827", "vermelho queimado"],
+    ["z90938", "Marrom É Sobre Isso", "#874628", "marrom avermelhado"],
+    ["z90940", "Marrom Pausa Pro Café", "#95593d", "nude terracota"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-icf", "estimada", [
+    ["z90932", "Nude Não Tem Erro", "#b67468", "nude terracota"],
+    ["z90931", "Nude Esconde o Jogo", "#9d4851", "malva escuro"],
+    ["z90930", "Rosa Paquera", "#aa4b62", "malva rosado"],
+    ["z90929", "Rosa Entrega Tudo", "#b53c54", "vermelho rosado"],
+    ["z90925", "Coral Ousadia", "#a53c3d", "vermelho queimado"],
+    ["z90933", "Vermelho Happy Hour", "#c12238", "vermelho cereja"],
+    ["z90928", "Marrom Atitude", "#ad574a", "nude terracota"],
+    ["z90926", "Vinho Balada", "#891c26", "vermelho escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-is", "estimada", [
+    ["z90979", "Safira Lunar", "#de978b", "nude pêssego"],
+    ["z90917", "Ametista No Glow", "#9d1e5b", "pink magenta"],
+    ["z90920", "Rubi Se Joga com Brilho", "#c52943", "vermelho rosado"],
+    ["z90919", "Quartzo Surreal", "#a33950", "vinho"],
+    ["z90918", "Golden Mocha", "#99564d", "marrom rosado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: O acabamento matte foi deduzido da textura da amostra; o site da marca não o informa.
+  ...shades("vult-il", "estimada", [
+    ["z95079", "Castanho Claro", "#895043", "marrom"],
+    ["z95080", "Rosé", "#925b56", "marrom rosado"],
+    ["z95104", "Vermelho Rubi", "#ba2d2c", "vermelho"],
+    ["z95106", "Malva", "#a2354c", "vinho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: "Marsala Isso É Mais Que Um Batom" é uma edição de campanha. A bala parece mais rosada que a do Marsala da linha e não há amostra oficial, então entra sem nota. A Beleza na Web escreve "Isso Não é Só Um Batom".
+  ...shades("vult-ml", "estimada", [
+    ["102659", "Rosé", "#ae555a", "malva rosado"],
+    ["102663", "Caramelo", "#b7594f", "nude terracota"],
+    ["102665", "Castanho", "#b55e5d", "rosa queimado"],
+    ["102660", "Canela", "#ba514c", "nude terracota"],
+    ["102661", "Avelã", "#ba5c4c", "nude terracota"],
+    ["102662", "Terracota", "#c2514c", "nude terracota"],
+    ["102664", "Rosa Fucsia", "#d1255e", "pink magenta"],
+    ["102666", "Rosa Magenta", "#ba365e", "pink magenta"],
+    ["102667", "Marsala", "#80262d", "vermelho escuro"],
+    ["102668", "Uva", "#5e2032", "vinho escuro"],
+    ["102626", "Vermelho Real", "#cc1220", "vermelho"],
+    ["102623", "Vermelho Carmim", "#b32c2d", "vermelho"],
+    ["z54854", "Rosa Paixão", "#ad423c", "vermelho queimado"],
+    ["z54853", "Marrom Chocolate", "#6b3125", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Ameixa: a amostra oficial é marrom avermelhada e a bala parece mais arroxeada. Conferir no produto.
+  // CONFERIR: Rose Gold: está no mapa do site da Vult, mas aparece esgotado na Beleza na Web.
+  ...shades("vult-hl", "estimada", [
+    ["102669", "Quartzo Rosa", "#ab4446", "vermelho queimado"],
+    ["102670", "Macadâmia", "#b2483c", "vermelho queimado"],
+    ["102671", "Rose Gold", "#953539", "marrom avermelhado"],
+    ["102672", "Terracota Âmbar", "#b42f2a", "vermelho"],
+    ["102673", "Rosa Pétala", "#aa3c55", "rosa queimado"],
+    ["102674", "Vinho Rosado", "#9e2c40", "vinho"],
+    ["102675", "Rosa Pink", "#a32644", "vermelho rosado"],
+    ["102676", "Rosa Intenso", "#90023e", "vinho"],
+    ["102624", "Vermelho Puro", "#a80e0c", "vermelho"],
+    ["102625", "Marrom Mascavo", "#aa3834", "vermelho queimado"],
+    ["102627", "Capuccino", "#8a302c", "vermelho escuro"],
+    ["102631", "Ameixa", "#7b1816", "vermelho escuro"],
+    ["z54856", "Vinho Intenso", "#5a0719", "vinho escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Marrom Amêndoa: o código 7899852022468 foi deduzido. Os outros sete tons do lançamento usam os números seguidos de 7899852022444 a 7899852022512, e só falta a posição 2246. Conferir no Verified by GS1 (gs1br.org/consulta-gtin) ou na caixa.
+  // CONFERIR: Vermelho Rubi: a amostra oficial é mais clara e rosada que o frasco. Conferir no produto.
+  // CONFERIR: Código de barras deduzido, a confirmar no Verified by GS1: Marrom Amêndoa.
+  ...shades("vult-nh", "estimada", [
+    ["z51041", "Rosa Rosé", "#ae5f5a", "marrom rosado"],
+    ["z51044", "Castanho Escuro", "#7a403a", "marrom avermelhado"],
+    ["z51043", "Marrom Amêndoa", "#a5423c", "marrom avermelhado"],
+    ["z51042", "Marrom Castanho Claro", "#a55c4c", "nude terracota"],
+    ["z51047", "Vermelho Rubi", "#e7384c", "vermelho rosado"],
+    ["z51046", "Malva", "#a1365c", "malva escuro"],
+    ["z51045", "Rosa Vintage", "#873c50", "malva escuro"],
+    ["z51048", "Bordô", "#702e36", "vinho escuro"],
+    ["z54062", "Caramelo", "#b1543e", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Versão antiga da Nano HD, com outro volume e outros códigos de barras. As cores foram lidas das amostras da própria embalagem antiga e diferem um pouco das atuais.
+  ...shades("vult-nh4", "estimada", [
+    ["amendoa", "Amêndoa", "#9f4d53", "malva escuro"],
+    ["bordo", "Bordô", "#7f2332", "vermelho escuro"],
+    ["castanho-claro", "Castanho Claro", "#8f5446", "marrom"],
+    ["castanho-escuro", "Castanho Escuro", "#6e3635", "marrom avermelhado"],
+    ["malva", "Malva", "#903b58", "malva escuro"],
+    ["rosa-cha", "Rosa Chá", "#9e5568", "malva rosado"],
+    ["rosa-vintage", "Rosa Vintage", "#833646", "malva escuro"],
+    ["vermelho-rubi", "Vermelho Rubi", "#cb2730", "vermelho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-sf", "estimada", [
+    ["z55597", "Rosa Queimado", "#9f4d63", "malva escuro"],
+    ["z55598", "Vermelho Profundo", "#b41e2a", "vermelho cereja"],
+    ["z55599", "Castanho Natural", "#b44b36", "laranja queimado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-cl", "estimada", [
+    ["103772", "Rosê Orlando", "#965553", "marrom rosado"],
+    ["103773", "Malva Madrid", "#8f3448", "vinho"],
+    ["z50786", "Avelã Punta Cana", "#7d3c3a", "marrom avermelhado"],
+    ["z53278", "Marrom Vegas", "#7a443a", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Amora não está no site da marca, só no varejo. A amostra da loja é marrom-escura e o aplicador é rosa, então entra sem nota.
+  // CONFERIR: Vermelho Rubi: a amostra oficial é bem mais clara que a textura. Conferir no produto.
+  // CONFERIR: Pérola Cintilante: gloss perolado, com pouca cor nos lábios. Se ficar quase transparente, passa para `transparente`.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-gl", "estimada", [
+    ["z54898", "Pérola Cintilante", "#feb684", "pêssego"],
+    ["z53489", "Pêssego Cintilante", "#cd736b", "nude rosado"],
+    ["z50670", "Rosa", "#ba5d65", "malva rosado"],
+    ["z50671", "Vermelho Rubi", "#f74e53", "coral"],
+    ["z50672", "Bronze", "#7b2c32", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-ss", "estimada", [
+    ["z53265", "Bronzeada", "#e56c37", "coral alaranjado"],
+    ["z53266", "Praiana", "#e48265", "nude pêssego"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A amostra oficial mostra a cor cheia; em uma camada, o tom é mais leve.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-bt", "estimada", [
+    ["z90148", "Rosa", "#ec4176", "pink"],
+    ["z90149", "Malva Frutas Vermelhas", "#9c1f31", "vermelho escuro"],
+    ["z90147", "Marrom", "#592510", "marrom escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-ll", "estimada", [
+    ["z50709", "Castanho Claro", "#956c66", "marrom taupe"],
+    ["z50710", "Rosé", "#a0514c", "marrom rosado"],
+    ["z50712", "Malva", "#a3365f", "malva escuro"],
+    ["z50711", "Vermelho Rubi", "#cf202d", "vermelho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A marca descreve a cor como suave, e a amostra oficial mostra a massa. Conferir nos lábios: a nota pode superestimar a profundidade.
+  ...shades("vult-mb", "estimada", [
+    ["z59508", "Vermelho Bala de Morango", "#981c26", "vermelho escuro"],
+    ["z59509", "Marrom Brigadeiro", "#552420", "marrom escuro"],
+    ["z59510", "Bordô Beijinho", "#6c1a31", "vinho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A amostra oficial mostra a cor cheia; nos lábios, o tom é mais leve.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-hb", "estimada", [
+    ["z86139", "Calda de Cereja", "#db172b", "vermelho"],
+    ["z86140", "Calda de Amora", "#81103e", "vinho"],
+    ["z86141", "Calda de Chocolate", "#632824", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-fh", "estimada", [
+    ["z58291", "Morango com Creme", "#eb3e36", "vermelho alaranjado"],
+    ["z58290", "Caramelo", "#a75230", "laranja queimado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Melancia e Morango têm dois códigos de barras cada, os dois publicados por uma farmácia. Podem ser de versões diferentes.
+  ...shades("vult-pl", "estimada", [
+    ["z54899", "Amora", "#800030", "vinho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Violet: a amostra oficial é quase preta porque mostra o líquido; a marca descreve o resultado como rosado. Por isso, sem nota.
+  ...shades("vult-ag", "estimada", [
+    ["z53679", "Red", "#c2001b", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Violet: a amostra mostra o líquido, quase preto, e não a cor nos lábios. Por isso, sem nota.
+  ...shades("vult-at", "estimada", [
+    ["68430", "Aqua Red", "#c20e27", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: "Quente" e "Frio" são nomes da marca e não entraram na leitura da cor.
+  // CONFERIR: O acabamento matte precisa ser conferido: as fontes não o informam com clareza.
+  ...shades("vult-vi", "estimada", [
+    ["laranja-quente", "Laranja Quente", "#a34400", "laranja queimado"],
+    ["marrom-quente", "Marrom Quente", "#672b2d", "marrom avermelhado"],
+    ["nude-quente", "Nude Quente", "#935639", "caramelo"],
+    ["rosa-frio", "Rosa Frio", "#9f5459", "marrom rosado"],
+    ["vermelho-frio", "Vermelho Frio", "#ad1f37", "vermelho cereja"],
+    ["violeta-frio", "Violeta Frio", "#743045", "ameixa escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Marrom Boêmio: a amostra da Vult (#804444) e a da Época (#7a1d15) divergem. Usei a da marca, mais próxima da ponta do lápis.
+  // CONFERIR: Vermelho Hippie: a amostra no site da Vult é, pelo nome do arquivo, de um batom Make B., então usei a da Época.
+  ...shades("vult-pa", "estimada", [
+    ["102680", "Vermelho Hippie", "#ec372c", "vermelho alaranjado"],
+    ["102682", "Marrom Boêmio", "#804444", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A coleção tinha mais tons; só estes dois ainda aparecem nas lojas do grupo.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-lr", "estimada", [
+    ["37422", "Purple Rock", "#833ea9", "roxo"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Linha antiga e incompleta: a numeração vai pelo menos até 79, e só estes tons ainda têm registro nas lojas consultadas.
+  ...shades("vult-mc", "estimada", [
+    ["01", "Cor 01", "#b25158", "malva rosado"],
+    ["02", "Cor 02", "#78555c", "malva escuro"],
+    ["05", "Cor 05", "#e88d72", "nude pêssego"],
+    ["19", "Cor 19", "#a34442", "marrom avermelhado"],
+    ["24", "Cor 24", "#962223", "vermelho escuro"],
+    ["40", "Cor 40", "#d78683", "rosa nude"],
+    ["42", "Cor 42", "#9e4b69", "malva escuro"],
+    ["45", "Cor 45", "#d0a49b", "nude"],
+    ["60", "Cor 60", "#b68483", "nude rosado"],
+    ["77", "Cor 77", "#885c51", "marrom taupe"],
+    ["78", "Cor 78", "#caa7a3", "nude"],
+    ["79", "Cor 79", "#9a837b", "marrom taupe"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Faltam os tons 09, 10, 11, 18 e 19, que não aparecem nas lojas consultadas.
+  ...shades("vult-mm", "estimada", [
+    ["01", "Cor 01", "#cf9379", "nude pêssego"],
+    ["02", "Cor 02", "#ad8178", "nude rosado"],
+    ["04", "Cor 04", "#c1736f", "marrom rosado"],
+    ["05", "Cor 05", "#e7a0a8", "rosa nude"],
+    ["06", "Cor 06", "#c7698e", "malva rosa"],
+    ["07", "Cor 07", "#da4666", "vermelho rosado"],
+    ["08", "Cor 08", "#c76671", "malva rosado"],
+    ["12", "Cor 12", "#ce4f5a", "rosa queimado"],
+    ["13", "Cor 13", "#b56461", "marrom rosado"],
+    ["14", "Cor 14", "#9f6774", "malva rosado"],
+    ["15", "Cor 15", "#a25960", "malva escuro"],
+    ["16", "Cor 16", "#a16a8a", "malva"],
+    ["20", "Cor 20", "#93675c", "marrom taupe"],
+    ["21", "Cor 21", "#b06d5a", "nude terracota"],
+    ["22", "Cor 22", "#9f504b", "marrom rosado"],
+    ["23", "Cor 23", "#854f80", "roxo"],
+    ["24", "Cor 24", "#533f4a", "roxo escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Linha incompleta: só estes dois tons ainda têm registro.
+  ...shades("vult-ma", "estimada", [
+    ["55", "Cor 55", "#c86b7e", "malva rosado"],
+    ["73", "Cor 73", "#8a6b8b", "malva"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Falta o tom 09.
+  // CONFERIR: O acabamento cremoso precisa ser conferido: a loja não o informa com clareza.
+  ...shades("vult-bs", "estimada", [
+    ["01", "Cor 01", "#a16a6f", "nude rosado"],
+    ["02", "Cor 02", "#682425", "marrom avermelhado"],
+    ["03", "Cor 03", "#965050", "marrom avermelhado"],
+    ["04", "Cor 04", "#7e020a", "vermelho escuro"],
+    ["05", "Cor 05", "#b66d66", "marrom rosado"],
+    ["06", "Cor 06", "#774431", "marrom"],
+    ["07", "Cor 07", "#7e3435", "marrom avermelhado"],
+    ["08", "Cor 08", "#ad6858", "nude terracota"],
+    ["10", "Cor 10", "#b37671", "nude rosado"],
+    ["11", "Cor 11", "#680102", "vermelho escuro"],
+    ["12", "Cor 12", "#ba664c", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-lm", "estimada", [
+    ["01", "Cor 01", "#ac837d", "nude"],
+    ["02", "Cor 02", "#b89790", "nude"],
+    ["03", "Cor 03", "#b98b8d", "nude rosado"],
+    ["04", "Cor 04", "#a85174", "malva escuro"],
+    ["05", "Cor 05", "#973536", "vermelho queimado"],
+    ["06", "Cor 06", "#7e2827", "vermelho escuro"],
+    ["07", "Cor 07", "#884a4b", "marrom avermelhado"],
+    ["08", "Cor 08", "#663c40", "marrom escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-su", "estimada", [
+    ["fantastic-pink", "Fantastic Pink", "#cf3c66", "pink magenta"],
+    ["illusion-red", "Illusion Red", "#b73130", "vermelho"],
+    ["magic-wine", "Magic Wine", "#57232f", "vinho escuro"],
+    ["surprise-nude", "Surprise Nude", "#ad7155", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-lg", "estimada", [
+    ["eclipse", "Eclipse", "#572820", "marrom escuro"],
+    ["energy", "Energy", "#7c332d", "marrom avermelhado"],
+    ["moon-rock", "Moon Rock", "#63364a", "ameixa escuro"],
+    ["shock", "Shock", "#c3589e", "pink magenta"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-lb", "estimada", [
+    ["dream", "Dream", "#d09597", "rosa nude"],
+    ["fun", "Fun", "#c46b7d", "malva rosado"],
+    ["happy", "Happy", "#db6e59", "coral"],
+    ["like", "Like", "#be8da3", "lilás"],
+    ["love", "Love", "#ce635d", "coral"],
+    ["up", "Up", "#512c33", "vinho escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Pode haver mais tons: a sequência dos códigos de barras tem um intervalo entre Fazer e Causar.
+  ...shades("vult-l3", "estimada", [
+    ["arrasar", "Arrasar", "#68374a", "ameixa escuro"],
+    ["causar", "Causar", "#b66852", "nude terracota"],
+    ["fazer", "Fazer", "#a17375", "nude rosado"],
+    ["lutar", "Lutar", "#82353d", "marrom avermelhado"],
+    ["surpreender", "Surpreender", "#b99392", "nude rosado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-rm", "estimada", [
+    ["cor-4", "Cor 4", "#6f1318", "vermelho escuro"],
+    ["nude-brulee", "Nude Brûlée", "#b66961", "marrom rosado"],
+    ["nude-macaron", "Nude Macaron", "#7b3334", "marrom avermelhado"],
+    ["vermelho-bisou", "Vermelho Bisou", "#b2413d", "vermelho queimado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: As cores vêm da amostra da loja; em um tint, o resultado varia com o número de camadas.
+  ...shades("vult-wt", "estimada", [
+    ["chuvas-de-likes", "Chuvas de Likes", "#a2797d", "malva rosado"],
+    ["contatinho", "Contatinho", "#997d72", "marrom taupe"],
+    ["deu-match", "Deu Match", "#713a51", "ameixa escuro"],
+    ["mozao", "Mozão", "#851e31", "vinho"],
+    ["oi-sumidx", "Oi Sumidx", "#a05538", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: O acabamento matte precisa ser conferido: a loja fala em efeito blur.
+  ...shades("vult-bl", "estimada", [
+    ["ariel", "Ariel", "#d14f4d", "rosa coral"],
+    ["cinderela", "Cinderela", "#e4477e", "pink"],
+    ["cruella", "Cruella", "#890b17", "vermelho escuro"],
+    ["jasmine", "Jasmine", "#b04e41", "nude terracota"],
+    ["malevola", "Malévola", "#540636", "ameixa escuro"],
+    ["rainha-ma", "Rainha Má", "#a41819", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-gv", "estimada", [
+    ["01", "Cor 01", "#b76a62", "marrom rosado"],
+    ["02", "Cor 02", "#db6798", "rosa pink"],
+    ["03", "Cor 03", "#ba3d65", "pink magenta"],
+    ["04", "Cor 04", "#94122a", "vermelho escuro"],
+    ["05", "Cor 05", "#4e0c16", "vinho escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: O acabamento matte precisa ser conferido: a loja não o informa.
+  ...shades("vult-lp", "estimada", [
+    ["natural", "Natural", "#9c7361", "marrom taupe"],
+    ["avela", "Avelã", "#ab715b", "nude terracota"],
+    ["rose", "Rose", "#a7524f", "marrom rosado"],
+    ["carmin", "Carmin", "#bd0d21", "vermelho"],
   ]),
 ];
 

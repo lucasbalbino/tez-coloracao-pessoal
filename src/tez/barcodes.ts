@@ -2682,6 +2682,237 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dlb-hb8528ki": [{ code: "6972858367083", source: "marca" }], // Kiwi Party
   "rr-dlb-hb8528str": [{ code: "6972858367069", source: "marca" }], // Strawberry Week
   "rr-fps-hb558": [{ code: "7898671421629", source: "marca" }], // FPS 15
+  "vult-im-z90946": [{ code: "7899852031972", source: "varejo" }], // Nude Correria
+  "vult-im-z90944": [{ code: "7899852031958", source: "varejo" }], // Nude Despojado
+  "vult-im-z90951": [{ code: "7899852032023", source: "varejo" }], // Rosa da Bolsa
+  "vult-im-z90949": [{ code: "7899852032009", source: "varejo" }], // Rosa Tudo Dá Certo
+  "vult-im-z90950": [{ code: "7899852032016", source: "varejo" }], // Vinho Sextou
+  "vult-im-z90948": [{ code: "7899852031996", source: "varejo" }], // Vermelho Se Joga
+  "vult-im-z90945": [{ code: "7899852031965", source: "varejo" }], // Marrom Vapt Vult
+  "vult-im-z90947": [{ code: "7899852031989", source: "varejo" }], // Marrom Chegou e Ficou
+  "vult-ic-z90935": [{ code: "7899852031873", source: "varejo" }], // Nude Tô de Boa
+  "vult-ic-z90934": [{ code: "7899852031866", source: "varejo" }], // Rosa Quase Nude
+  "vult-ic-z90936": [{ code: "7899852031880", source: "varejo" }], // Rosa Vou de Vult
+  "vult-ic-z90942": [{ code: "7899852031934", source: "varejo" }], // Vinho Juro Por Tudo
+  "vult-ic-z90939": [{ code: "7899852031903", source: "varejo" }], // Coral A Gente Se Fala
+  "vult-ic-z90943": [{ code: "7899852031941", source: "varejo" }], // Vermelho Sem Filtro
+  "vult-ic-z90938": [{ code: "7899852031897", source: "varejo" }], // Marrom É Sobre Isso
+  "vult-ic-z90940": [{ code: "7899852031910", source: "varejo" }], // Marrom Pausa Pro Café
+  "vult-icf-z90932": [{ code: "7899852031842", source: "varejo" }], // Nude Não Tem Erro
+  "vult-icf-z90931": [{ code: "7899852031835", source: "varejo" }], // Nude Esconde o Jogo
+  "vult-icf-z90930": [{ code: "7899852031828", source: "varejo" }], // Rosa Paquera
+  "vult-icf-z90929": [{ code: "7899852031811", source: "varejo" }], // Rosa Entrega Tudo
+  "vult-icf-z90925": [{ code: "7899852031774", source: "varejo" }], // Coral Ousadia
+  "vult-icf-z90933": [{ code: "7899852031859", source: "varejo" }], // Vermelho Happy Hour
+  "vult-icf-z90928": [{ code: "7899852031804", source: "varejo" }], // Marrom Atitude
+  "vult-icf-z90926": [{ code: "7899852031781", source: "varejo" }], // Vinho Balada
+  "vult-is-z90978": [{ code: "7899852032221", source: "varejo" }], // Diamante Vai com Tudo
+  "vult-is-z90979": [{ code: "7899852032238", source: "varejo" }], // Safira Lunar
+  "vult-is-z90917": [{ code: "7899852034126", source: "varejo" }], // Ametista No Glow
+  "vult-is-z90920": [{ code: "7899852031767", source: "varejo" }], // Rubi Se Joga com Brilho
+  "vult-is-z90919": [{ code: "7899852031750", source: "varejo" }], // Quartzo Surreal
+  "vult-is-z90918": [{ code: "7899852031743", source: "varejo" }], // Golden Mocha
+  "vult-il-z95079": [{ code: "7899852032566", source: "varejo" }], // Castanho Claro
+  "vult-il-z95080": [{ code: "7899852032573", source: "varejo" }], // Rosé
+  "vult-il-z95104": [{ code: "7899852032672", source: "varejo" }], // Vermelho Rubi
+  "vult-il-z95106": [{ code: "7899852032689", source: "varejo" }], // Malva
+  "vult-ml-102659": [{ code: "7899852018102", source: "varejo" }], // Rosé
+  "vult-ml-102663": [{ code: "7899852018119", source: "varejo" }], // Caramelo
+  "vult-ml-102665": [{ code: "7899852018126", source: "varejo" }], // Castanho
+  "vult-ml-102660": [{ code: "7899852018133", source: "varejo" }], // Canela
+  "vult-ml-102661": [{ code: "7899852018140", source: "varejo" }], // Avelã
+  "vult-ml-102662": [{ code: "7899852018157", source: "varejo" }], // Terracota
+  "vult-ml-102664": [{ code: "7899852018164", source: "varejo" }], // Rosa Fucsia
+  "vult-ml-102666": [{ code: "7899852018171", source: "varejo" }], // Rosa Magenta
+  "vult-ml-102667": [{ code: "7899852018188", source: "varejo" }], // Marsala
+  "vult-ml-102668": [{ code: "7899852018195", source: "varejo" }], // Uva
+  "vult-ml-102626": [{ code: "7899852018782", source: "varejo" }], // Vermelho Real
+  "vult-ml-102623": [{ code: "7899852018799", source: "varejo" }], // Vermelho Carmim
+  "vult-ml-z54854": [{ code: "7899852026930", source: "varejo" }], // Rosa Paixão
+  "vult-ml-z54853": [{ code: "7899852025704", source: "marca" }], // Marrom Chocolate
+  "vult-ml-z59795": [{ code: "7899852028132", source: "varejo" }], // Marsala Isso É Mais Que Um Batom
+  "vult-hl-102669": [{ code: "7899852018201", source: "varejo" }], // Quartzo Rosa
+  "vult-hl-102670": [{ code: "7899852018218", source: "varejo" }], // Macadâmia
+  "vult-hl-102671": [{ code: "7899852018225", source: "varejo" }], // Rose Gold
+  "vult-hl-102672": [{ code: "7899852018232", source: "varejo" }], // Terracota Âmbar
+  "vult-hl-102673": [{ code: "7899852018249", source: "varejo" }], // Rosa Pétala
+  "vult-hl-102674": [{ code: "7899852018256", source: "varejo" }], // Vinho Rosado
+  "vult-hl-102675": [{ code: "7899852018263", source: "varejo" }], // Rosa Pink
+  "vult-hl-102676": [{ code: "7899852018270", source: "varejo" }], // Rosa Intenso
+  "vult-hl-102624": [{ code: "7899852018287", source: "varejo" }], // Vermelho Puro
+  "vult-hl-102625": [{ code: "7899852018294", source: "varejo" }], // Marrom Mascavo
+  "vult-hl-102627": [{ code: "7899852018300", source: "varejo" }], // Capuccino
+  "vult-hl-102631": [{ code: "7899852018317", source: "varejo" }], // Ameixa
+  "vult-hl-z54856": [{ code: "7899852025711", source: "varejo" }], // Vinho Intenso
+  "vult-nh-z51041": [{ code: "7899852022444", source: "varejo" }], // Rosa Rosé
+  "vult-nh-z51044": [{ code: "7899852022451", source: "varejo" }], // Castanho Escuro
+  "vult-nh-z51043": [{ code: "7899852022468", source: "deduzido" }], // Marrom Amêndoa
+  "vult-nh-z51042": [{ code: "7899852022475", source: "varejo" }], // Marrom Castanho Claro
+  "vult-nh-z51047": [{ code: "7899852022482", source: "varejo" }], // Vermelho Rubi
+  "vult-nh-z51046": [{ code: "7899852022499", source: "varejo" }], // Malva
+  "vult-nh-z51045": [{ code: "7899852022505", source: "varejo" }], // Rosa Vintage
+  "vult-nh-z51048": [{ code: "7899852022512", source: "varejo" }], // Bordô
+  "vult-nh-z54062": [{ code: "7899852024974", source: "varejo" }], // Caramelo
+  "vult-nh4-amendoa": [{ code: "7899852020785", source: "varejo" }], // Amêndoa
+  "vult-nh4-bordo": [{ code: "7899852020815", source: "varejo" }], // Bordô
+  "vult-nh4-castanho-claro": [{ code: "7899852020761", source: "varejo" }], // Castanho Claro
+  "vult-nh4-castanho-escuro": [{ code: "7899852020808", source: "varejo" }], // Castanho Escuro
+  "vult-nh4-malva": [{ code: "7899852018409", source: "varejo" }], // Malva
+  "vult-nh4-rosa-cha": [{ code: "7899852020754", source: "varejo" }], // Rosa Chá
+  "vult-nh4-rosa-vintage": [{ code: "7899852020792", source: "varejo" }], // Rosa Vintage
+  "vult-nh4-vermelho-rubi": [{ code: "7899852020778", source: "varejo" }], // Vermelho Rubi
+  "vult-sf-z55597": [{ code: "7899852025926", source: "marca" }], // Rosa Queimado
+  "vult-sf-z55598": [{ code: "7899852025933", source: "marca" }], // Vermelho Profundo
+  "vult-sf-z55599": [{ code: "7899852025940", source: "marca" }], // Castanho Natural
+  "vult-cl-103772": [{ code: "7899852021171", source: "varejo" }], // Rosê Orlando
+  "vult-cl-103773": [{ code: "7899852024196", source: "varejo" }], // Malva Madrid
+  "vult-cl-z50786": [{ code: "7899852021195", source: "varejo" }], // Avelã Punta Cana
+  "vult-cl-z53278": [{ code: "7899852024738", source: "varejo" }], // Marrom Vegas
+  "vult-gl-z54421": [{ code: "7899852025001", source: "varejo" }], // Incolor
+  "vult-gl-z54898": [{ code: "7899852025827", source: "marca" }], // Pérola Cintilante
+  "vult-gl-z53489": [{ code: "7899852024837", source: "varejo" }], // Pêssego Cintilante
+  "vult-gl-z50670": [{ code: "7899852021331", source: "varejo" }], // Rosa
+  "vult-gl-z50671": [{ code: "7899852021324", source: "varejo" }], // Vermelho Rubi
+  "vult-gl-z50672": [{ code: "7899852024202", source: "varejo" }], // Bronze
+  "vult-gl-amora": [{ code: "7899852025803", source: "varejo" }], // Amora
+  "vult-ss-z53265": [{ code: "7899852024745", source: "varejo" }], // Bronzeada
+  "vult-ss-z53266": [{ code: "7899852024752", source: "varejo" }], // Praiana
+  "vult-cs-z54357": [{ code: "7899852025223", source: "varejo" }], // Rosa Translúcido
+  "vult-bt-z90148": [{ code: "7899852031415", source: "varejo" }], // Rosa
+  "vult-bt-z90149": [{ code: "7899852031422", source: "varejo" }], // Malva Frutas Vermelhas
+  "vult-bt-z90147": [{ code: "7899852031460", source: "varejo" }], // Marrom
+  "vult-bt-z94739": [{ code: "7899852031736", source: "varejo" }], // Translúcido com Glitter
+  "vult-ll-z50709": [{ code: "7899852021300", source: "varejo" }], // Castanho Claro
+  "vult-ll-z50710": [{ code: "7899852021287", source: "varejo" }], // Rosé
+  "vult-ll-z50712": [{ code: "7899852021317", source: "varejo" }], // Malva
+  "vult-ll-z50711": [{ code: "7899852021294", source: "varejo" }], // Vermelho Rubi
+  "vult-mb-z59508": [{ code: "7899852027814", source: "varejo" }], // Vermelho Bala de Morango
+  "vult-mb-z59509": [{ code: "7899852027821", source: "varejo" }], // Marrom Brigadeiro
+  "vult-mb-z59510": [{ code: "7899852027838", source: "varejo" }], // Bordô Beijinho
+  "vult-hb-z86139": [{ code: "7899852029535", source: "varejo" }], // Calda de Cereja
+  "vult-hb-z86140": [{ code: "7899852029542", source: "varejo" }], // Calda de Amora
+  "vult-hb-z86141": [{ code: "7899852029559", source: "varejo" }], // Calda de Chocolate
+  "vult-fb-z56826": [{ code: "7899852026473", source: "varejo" }], // Fruit Mix
+  "vult-fb-z56825": [{ code: "7899852026480", source: "marca" }], // Morango com Creme
+  "vult-fb-z56824": [{ code: "7899852026497", source: "marca" }], // Caramelo
+  "vult-fh-z59185": [{ code: "7899852027678", source: "varejo" }], // Fruit Mix
+  "vult-fh-z58291": [{ code: "7899852027128", source: "marca" }], // Morango com Creme
+  "vult-fh-z58290": [{ code: "7899852027111", source: "marca" }], // Caramelo
+  "vult-pl-96314": [{ code: "7899852020068", source: "varejo" }], // Menta
+  "vult-pl-96315": [{ code: "7899852020051", source: "varejo" }, { code: "7899852021669", source: "varejo" }], // Melancia
+  "vult-pl-96316": [{ code: "7899852020075", source: "varejo" }, { code: "7899852020280", source: "varejo" }], // Morango
+  "vult-pl-z54899": [{ code: "7899852025780", source: "marca" }], // Amora
+  "vult-sb-102687": [{ code: "7899852020952", source: "varejo" }], // Cranberry
+  "vult-ag-z53679": [{ code: "7899852024967", source: "varejo" }], // Red
+  "vult-at-68430": [{ code: "7899852012735", source: "varejo" }], // Aqua Red
+  "vult-at-68431": [{ code: "7899852012797", source: "varejo" }], // Aqua Violet
+  "vult-vi-laranja-quente": [{ code: "7899852016627", source: "varejo" }], // Laranja Quente
+  "vult-vi-marrom-quente": [{ code: "7899852016634", source: "varejo" }], // Marrom Quente
+  "vult-vi-nude-quente": [{ code: "7899852016641", source: "varejo" }], // Nude Quente
+  "vult-vi-rosa-frio": [{ code: "7899852016672", source: "varejo" }], // Rosa Frio
+  "vult-vi-vermelho-frio": [{ code: "7899852016658", source: "varejo" }], // Vermelho Frio
+  "vult-vi-violeta-frio": [{ code: "7899852016665", source: "varejo" }], // Violeta Frio
+  "vult-pa-102680": [{ code: "7899852021676", source: "varejo" }], // Vermelho Hippie
+  "vult-pa-102682": [{ code: "7899852021683", source: "varejo" }], // Marrom Boêmio
+  "vult-ms-09": [{ code: "7899852000176", source: "varejo" }], // Cor 09
+  "vult-hg-96332": [{ code: "7899852020334", source: "varejo" }], // Rosado
+  "vult-hg-rubi": [{ code: "7899852020327", source: "varejo" }], // Rubi
+  "vult-mc-01": [{ code: "7898417961013", source: "varejo" }], // Cor 01
+  "vult-mc-02": [{ code: "7898417961020", source: "varejo" }], // Cor 02
+  "vult-mc-05": [{ code: "7898417961051", source: "varejo" }], // Cor 05
+  "vult-mc-19": [{ code: "7898417961198", source: "varejo" }], // Cor 19
+  "vult-mc-24": [{ code: "7898417961242", source: "varejo" }], // Cor 24
+  "vult-mc-40": [{ code: "7898417961402", source: "varejo" }], // Cor 40
+  "vult-mc-42": [{ code: "7898417961426", source: "varejo" }], // Cor 42
+  "vult-mc-45": [{ code: "7898417961457", source: "varejo" }], // Cor 45
+  "vult-mc-60": [{ code: "7898417965264", source: "varejo" }], // Cor 60
+  "vult-mc-77": [{ code: "7899852001357", source: "varejo" }], // Cor 77
+  "vult-mc-78": [{ code: "7899852001654", source: "varejo" }], // Cor 78
+  "vult-mc-79": [{ code: "7899852001661", source: "varejo" }], // Cor 79
+  "vult-mm-01": [{ code: "7899852001494", source: "varejo" }], // Cor 01
+  "vult-mm-02": [{ code: "7899852001500", source: "varejo" }], // Cor 02
+  "vult-mm-03": [{ code: "7899852001517", source: "varejo" }], // Cor 03
+  "vult-mm-04": [{ code: "7899852001524", source: "varejo" }], // Cor 04
+  "vult-mm-05": [{ code: "7899852001531", source: "varejo" }], // Cor 05
+  "vult-mm-06": [{ code: "7899852001548", source: "varejo" }], // Cor 06
+  "vult-mm-07": [{ code: "7899852001555", source: "varejo" }], // Cor 07
+  "vult-mm-08": [{ code: "7899852001562", source: "varejo" }], // Cor 08
+  "vult-mm-12": [{ code: "7899852001609", source: "varejo" }], // Cor 12
+  "vult-mm-13": [{ code: "7899852001616", source: "varejo" }], // Cor 13
+  "vult-mm-14": [{ code: "7899852001623", source: "varejo" }], // Cor 14
+  "vult-mm-15": [{ code: "7899852001630", source: "varejo" }], // Cor 15
+  "vult-mm-16": [{ code: "7899852001647", source: "varejo" }], // Cor 16
+  "vult-mm-17": [{ code: "7899852002408", source: "varejo" }], // Cor 17
+  "vult-mm-20": [{ code: "7899852002439", source: "varejo" }], // Cor 20
+  "vult-mm-21": [{ code: "7899852002446", source: "varejo" }], // Cor 21
+  "vult-mm-22": [{ code: "7899852002453", source: "varejo" }], // Cor 22
+  "vult-mm-23": [{ code: "7899852002460", source: "varejo" }], // Cor 23
+  "vult-mm-24": [{ code: "7899852002477", source: "varejo" }], // Cor 24
+  "vult-ma-55": [{ code: "7898417961556", source: "varejo" }], // Cor 55
+  "vult-ma-73": [{ code: "7899852000442", source: "varejo" }], // Cor 73
+  "vult-bs-01": [{ code: "7899852013466", source: "varejo" }], // Cor 01
+  "vult-bs-02": [{ code: "7899852013473", source: "varejo" }], // Cor 02
+  "vult-bs-03": [{ code: "7899852013480", source: "varejo" }], // Cor 03
+  "vult-bs-04": [{ code: "7899852013497", source: "varejo" }], // Cor 04
+  "vult-bs-05": [{ code: "7899852013503", source: "varejo" }], // Cor 05
+  "vult-bs-06": [{ code: "7899852013510", source: "varejo" }], // Cor 06
+  "vult-bs-07": [{ code: "7899852013800", source: "varejo" }], // Cor 07
+  "vult-bs-08": [{ code: "7899852013817", source: "varejo" }], // Cor 08
+  "vult-bs-10": [{ code: "7899852013831", source: "varejo" }], // Cor 10
+  "vult-bs-11": [{ code: "7899852013848", source: "varejo" }], // Cor 11
+  "vult-bs-12": [{ code: "7899852013855", source: "varejo" }], // Cor 12
+  "vult-lm-01": [{ code: "7899852003658", source: "varejo" }], // Cor 01
+  "vult-lm-02": [{ code: "7899852003665", source: "varejo" }], // Cor 02
+  "vult-lm-03": [{ code: "7899852003672", source: "varejo" }], // Cor 03
+  "vult-lm-04": [{ code: "7899852003689", source: "varejo" }], // Cor 04
+  "vult-lm-05": [{ code: "7899852003696", source: "varejo" }], // Cor 05
+  "vult-lm-06": [{ code: "7899852003702", source: "varejo" }], // Cor 06
+  "vult-lm-07": [{ code: "7899852003719", source: "varejo" }], // Cor 07
+  "vult-lm-08": [{ code: "7899852003726", source: "varejo" }], // Cor 08
+  "vult-su-fantastic-pink": [{ code: "7899852014401", source: "varejo" }], // Fantastic Pink
+  "vult-su-illusion-red": [{ code: "7899852014418", source: "varejo" }], // Illusion Red
+  "vult-su-magic-wine": [{ code: "7899852014425", source: "varejo" }], // Magic Wine
+  "vult-su-surprise-nude": [{ code: "7899852014395", source: "varejo" }], // Surprise Nude
+  "vult-lg-eclipse": [{ code: "7899852003894", source: "varejo" }], // Eclipse
+  "vult-lg-energy": [{ code: "7899852003887", source: "varejo" }], // Energy
+  "vult-lg-moon-rock": [{ code: "7899852003900", source: "varejo" }], // Moon Rock
+  "vult-lg-shock": [{ code: "7899852003870", source: "varejo" }], // Shock
+  "vult-lb-dream": [{ code: "7899852002989", source: "varejo" }], // Dream
+  "vult-lb-fun": [{ code: "7899852002965", source: "varejo" }], // Fun
+  "vult-lb-happy": [{ code: "7899852003016", source: "varejo" }], // Happy
+  "vult-lb-like": [{ code: "7899852002996", source: "varejo" }], // Like
+  "vult-lb-love": [{ code: "7899852002972", source: "varejo" }], // Love
+  "vult-lb-up": [{ code: "7899852003009", source: "varejo" }], // Up
+  "vult-l3-arrasar": [{ code: "7899852009292", source: "varejo" }], // Arrasar
+  "vult-l3-causar": [{ code: "7899852009278", source: "varejo" }], // Causar
+  "vult-l3-fazer": [{ code: "7899852009254", source: "varejo" }], // Fazer
+  "vult-l3-lutar": [{ code: "7899852009285", source: "varejo" }], // Lutar
+  "vult-l3-surpreender": [{ code: "7899852009247", source: "varejo" }], // Surpreender
+  "vult-rm-cor-4": [{ code: "7899852017549", source: "varejo" }], // Cor 4
+  "vult-rm-nude-brulee": [{ code: "7899852017532", source: "varejo" }], // Nude Brûlée
+  "vult-rm-nude-macaron": [{ code: "7899852017525", source: "varejo" }], // Nude Macaron
+  "vult-rm-vermelho-bisou": [{ code: "7899852017518", source: "varejo" }], // Vermelho Bisou
+  "vult-wt-chuvas-de-likes": [{ code: "7899852013312", source: "varejo" }], // Chuvas de Likes
+  "vult-wt-contatinho": [{ code: "7899852013305", source: "varejo" }], // Contatinho
+  "vult-wt-deu-match": [{ code: "7899852013336", source: "varejo" }], // Deu Match
+  "vult-wt-mozao": [{ code: "7899852013329", source: "varejo" }], // Mozão
+  "vult-wt-oi-sumidx": [{ code: "7899852013411", source: "varejo" }], // Oi Sumidx
+  "vult-bl-ariel": [{ code: "7899852016689", source: "varejo" }], // Ariel
+  "vult-bl-cinderela": [{ code: "7899852016726", source: "varejo" }], // Cinderela
+  "vult-bl-cruella": [{ code: "7899852016733", source: "varejo" }], // Cruella
+  "vult-bl-jasmine": [{ code: "7899852016696", source: "varejo" }], // Jasmine
+  "vult-bl-malevola": [{ code: "7899852016740", source: "varejo" }], // Malévola
+  "vult-bl-rainha-ma": [{ code: "7899852016757", source: "varejo" }], // Rainha Má
+  "vult-gv-01": [{ code: "7899852003740", source: "varejo" }], // Cor 01
+  "vult-gv-02": [{ code: "7899852003757", source: "varejo" }], // Cor 02
+  "vult-gv-03": [{ code: "7899852003764", source: "varejo" }], // Cor 03
+  "vult-gv-04": [{ code: "7899852003825", source: "varejo" }], // Cor 04
+  "vult-gv-05": [{ code: "7899852003832", source: "varejo" }], // Cor 05
+  "vult-gv-incolor": [{ code: "7899852003733", source: "varejo" }], // Incolor
+  "vult-lp-natural": [{ code: "7898417966315", source: "varejo" }], // Natural
+  "vult-lp-avela": [{ code: "7898417966322", source: "varejo" }], // Avelã
+  "vult-lp-rose": [{ code: "7898417966339", source: "varejo" }], // Rose
+  "vult-lp-carmin": [{ code: "7898417966353", source: "varejo" }], // Carmin
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

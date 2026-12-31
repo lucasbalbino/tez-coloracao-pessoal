@@ -1,11 +1,12 @@
-// Tez - as partes da nota que só alguns produtos têm: as duas pontas e o aviso de
+// Tez - as partes da nota que só alguns produtos têm: as duas pontas, com a dica de uso, e o aviso de
 // cor translúcida. Comum ao celular e ao desktop (`wide`).
 import React from "react";
 import type { Product } from "./catalog";
 import { FONT_MONO } from "./data";
-import { endsOf, oneEndFits, scoreOf, verdictOf, type Theme } from "./logic";
+import { endsOf, scoreOf, verdictOf, type Theme } from "./logic";
+import { duoUse } from "./tips";
 
-/** Produto de duas cores: um bloco por ponta, com nota, veredito e barra. */
+/** Produto de duas cores: um bloco por ponta, com nota, veredito e barra, e como usar as duas. */
 export function EndScores({ product, season, T, accent, wide = false }: {
   product: Product; season: string; T: Theme; accent: string; wide?: boolean;
 }) {
@@ -30,11 +31,10 @@ export function EndScores({ product, season, T, accent, wide = false }: {
           </div>
         );
       })}
-      {oneEndFits(product, season) && (
-        <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, margin: `${wide ? 24 : 20}px 0 0`, textWrap: "pretty" }}>
-          Uma das pontas combina mais com você: comece por ela.
-        </p>
-      )}
+      <div style={{ marginTop: wide ? 28 : 22, paddingTop: wide ? 26 : 20, borderTop: `1px solid ${T.line}` }}>
+        <div style={label}>como usar as duas cores</div>
+        <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, color: T.ink, margin: "12px 0 0", textWrap: "pretty" }}>{duoUse(product, season)}</p>
+      </div>
     </>
   );
 }
