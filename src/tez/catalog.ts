@@ -2737,6 +2737,14 @@ export const LINES = {
     desc: "Tinta labial em gel, de acabamento matte suave.",
     bareNames: true,
   },
+  "rr-gtg": {
+    brand: "Ruby Rose",
+    name: "Classic Get to Glow",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante e cor translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

@@ -2057,6 +2057,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-tbl-hbl6605-2": [{ code: "7900083024753", source: "marca" }], // Graceful
   "rr-tbl-hbl6605-3": [{ code: "7900083024760", source: "marca" }], // Pretty
   "rr-tbl-hbl6605-4": [{ code: "7900083024777", source: "marca" }], // Gorgeous
+  "rr-gtg-hbl6412-1": [{ code: "7900083029161", source: "marca" }], // Romantic Glow
+  "rr-gtg-hbl6412-2": [{ code: "7900083029178", source: "marca" }], // Red Bouquet
+  "rr-gtg-hbl6412-3": [{ code: "7900083029185", source: "marca" }], // Petal Kiss
+  "rr-gtg-hbl6412-4": [{ code: "7900083029192", source: "marca" }], // Sweet Vows
+  "rr-gtg-hbl6412-5": [{ code: "7900083029208", source: "marca" }], // Classy Wine
+  "rr-gtg-hbl6412-6": [{ code: "7900083029215", source: "marca" }], // Champagne Cheers
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

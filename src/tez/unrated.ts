@@ -482,6 +482,16 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("rr-bold", "amostra", [["hbl6207-7", "Crema Touche"]]),
   ...tones("rr-cute", "transparente", [["hbl6527-1", "Sunny"]]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra.
+  ...tones("rr-gtg", "amostra", [
+    ["hbl6412-1", "Romantic Glow"],
+    ["hbl6412-2", "Red Bouquet"],
+    ["hbl6412-3", "Petal Kiss"],
+    ["hbl6412-4", "Sweet Vows"],
+    ["hbl6412-5", "Classy Wine"],
+    ["hbl6412-6", "Champagne Cheers"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
