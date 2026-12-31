@@ -3116,6 +3116,13 @@ export const LINES = {
     desc: "Batom líquido de efeito blur.",
     bareNames: true,
   },
+  "rr-gcm": {
+    brand: "Ruby Rose",
+    name: "Glass Creamy Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala, de acabamento matte suave.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7219,6 +7226,17 @@ export const PRODUCTS: Product[] = [
     ["hbf71006", "Splendor", "#743035", "marrom avermelhado"],
     ["hbf71007", "Elegance", "#845449", "marrom"],
     ["hbf71008", "Radiant", "#af3f51", "vermelho rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  ...shades("rr-gcm", "estimada", [
+    ["hbf5672", "GL02", "#8a3d36", "marrom avermelhado"],
+    ["hbf5673", "GL03", "#955341", "marrom avermelhado"],
+    ["hbf5674", "GL04", "#5e3127", "marrom escuro"],
+    ["hbf5675", "GL05", "#b51519", "vermelho"],
+    ["hbf5676", "GL06", "#8c3031", "marrom avermelhado"],
+    ["hbf5677", "GL07", "#af1115", "vermelho"],
+    ["hbf5678", "GL08", "#60191f", "vinho escuro"],
   ]),
 ];
 
