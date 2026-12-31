@@ -1976,6 +1976,20 @@ export const EANS: Record<string, Ean[]> = {
   "bot-icb-b55064": [{ code: "7891033550647", source: "deduzido" }], // Banana
   "bot-img-b83884": [{ code: "7891033838844", source: "deduzido" }], // Uma Hidratadinha
   "bot-sph-b88508": [{ code: "7891033885084", source: "marca" }], // Laçada Brilhante
+  "avon-psl-135559": [{ code: "7909189306596", source: "varejo" }], // Rosa Magenta
+  "avon-psl-135560": [{ code: "7909189306602", source: "varejo" }, { code: "7909189196609", source: "varejo" }], // Nude Malva
+  "avon-psl-135562": [{ code: "7909189306619", source: "varejo" }, { code: "7909189159055", source: "varejo" }], // Uva Rosada
+  "avon-psl-135563": [{ code: "7909189306626", source: "varejo" }, { code: "7909189158928", source: "varejo" }], // Vermelhaço
+  "avon-psl-135565": [{ code: "7909189306664", source: "varejo" }], // Vermelho Mais Quente
+  "avon-psl-135566": [{ code: "7909189306688", source: "varejo" }], // Rosê Avermelhado
+  "avon-psl-135567": [{ code: "7909189306497", source: "varejo" }, { code: "7909189158942", source: "varejo" }], // Nude Caramelito
+  "avon-psl-135568": [{ code: "7909189158959", source: "varejo" }], // Tô de Vinho Marsala
+  "avon-psl-135570": [{ code: "7909189306565", source: "varejo" }], // Nude Queimado
+  "avon-psl-152751": [{ code: "7909189318094", source: "varejo" }], // Vermelho Terra
+  "avon-psl-152752": [{ code: "7909189318100", source: "varejo" }], // Vermelho Escarlate
+  "avon-psl-152753": [{ code: "7909189318117", source: "varejo" }], // Nude Coral
+  "avon-psl-216712": [{ code: "7909189380978", source: "varejo" }], // Vermelho Radiante
+  "avon-psl-216714": [{ code: "7909189380992", source: "varejo" }], // Quase Vermelho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

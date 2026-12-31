@@ -45,6 +45,8 @@ npm run deploy
       depende de quem licencia O Diabo Veste Prada.
 - [ ] Autorização d'O Boticário para as fotos (`src/tez/photos.ts`), ou trocá-las. Confirmar se as linhas com
       Bubbaloo, Melissa, Toy Story, Track & Field, Narcisa Tamborindeguy e Manu Gavassi dependem de mais alguém.
+- [ ] Autorização da Avon (Natura) para as fotos (`src/tez/photos.ts`), ou trocá-las. Confirmar se as linhas com
+      Disney, Alice, Moranguinho e Ana Castela (A Boiadeira) dependem de mais alguém.
 - [ ] Autorização das catorze marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.

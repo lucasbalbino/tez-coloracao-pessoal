@@ -56,6 +56,7 @@ export const BRAND_INFO: Record<string, string> = {
   Payot: "Marca de maquiagem e cuidados com a pele, de origem francesa, no Brasil desde 1953.",
   Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
   "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
+  Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
 };
 
 export const LINES = {
@@ -2470,6 +2471,13 @@ export const LINES = {
     desc: "Bálsamo labial infantil, de cor suave que reage ao pH.",
     bareNames: true,
     sheer: true,
+  },
+  "avon-psl": {
+    brand: "Avon",
+    name: "Power Stay Líquido 16h",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, de longa duração.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -5748,6 +5756,35 @@ export const PRODUCTS: Product[] = [
     ["b50446", "Pessegura", "#e98354", "pêssego"],
     ["b50448", "Deleite", "#c56056", "nude terracota"],
     ["b50449", "Cereja Livre", "#a11e2a", "vermelho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Nude Caramelito e Roxo Orquídea, textura do produto na foto oficial.
+  // CONFERIR: Nude Caramelito e Roxo Orquídea. A amostra do site é bem mais clara e rosada que o frasco, a
+  // textura e a boca, então valeu a textura.
+  // CONFERIR: Quase Vermelho. A amostra é rosada, mas a foto em boca mostra um tom mais escuro e avermelhado.
+  ...shades("avon-psl", "estimada", [
+    ["135558", "Marrom Rubi", "#8b2b36", "vermelho escuro"],
+    ["135559", "Rosa Magenta", "#d1346b", "pink magenta"],
+    ["135560", "Nude Malva", "#9f4350", "malva escuro"], // antes, Marrom Luxo
+    ["135562", "Uva Rosada", "#be2c50", "vermelho rosado"],
+    ["135563", "Vermelhaço", "#cd2644", "vermelho rosado"],
+    ["135564", "Vinho Escuro", "#592a3e", "vinho escuro"], // antes, Cereja Marcante
+    ["135565", "Vermelho Mais Quente", "#c51a3a", "vermelho cereja"],
+    ["135566", "Rosê Avermelhado", "#b82e3d", "vermelho queimado"],
+    ["135567", "Nude Caramelito", "#c37569", "marrom rosado"],
+    ["135568", "Tô de Vinho Marsala", "#8b262e", "vermelho escuro"], // antes, Tô de Vinho
+    ["135569", "Toda Nude Cobre", "#aa6957", "nude terracota"], // antes, Toda Nude
+    ["135570", "Nude Queimado", "#bc6456", "nude terracota"], // antes, Nude Retrô
+    ["135571", "Rosa Toque Rosé", "#d36570", "rosa coral"], // antes, Toque Rosé
+    ["135572", "Rosa Super Malva", "#f05a77", "rosa morango"], // antes, Super Malva
+    ["152714", "Nude Blush", "#d6775e", "nude terracota"],
+    ["152751", "Vermelho Terra", "#9b213a", "vinho"],
+    ["152752", "Vermelho Escarlate", "#bb3140", "vermelho queimado"],
+    ["152753", "Nude Coral", "#b7604c", "nude terracota"],
+    ["152754", "Roxo Orquídea", "#a04280", "roxo"], // antes, Fúcsia Marcante
+    ["216712", "Vermelho Radiante", "#860b3a", "vinho"],
+    ["216713", "Vermelho Canela", "#89252d", "vermelho escuro"],
+    ["216714", "Quase Vermelho", "#d2657a", "rosa pink"],
   ]),
 ];
 

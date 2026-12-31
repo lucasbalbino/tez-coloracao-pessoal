@@ -2,8 +2,8 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora e d'O Boticário: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada
-// marca (ver "Antes de divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
+// Eudora, d'O Boticário e da Avon: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de
+// cada marca (ver "Antes de divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -35,6 +35,8 @@ const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arqu
 const payot = (id: number, file: string) => (px: number) => `https://payottatix.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Os tons da Eudora que saíram da loja dela usam as fotos do Consulta Remédios. O tamanho é um só. */
 const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/product_variation_images/full/${file}`;
+/** A Avon usa o servidor de imagens da Natura. */
+const avon = (file: string) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/${file}?sw=${px}&q=80`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -2237,4 +2239,26 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-icb-b55064": qdb("B55064/160266b3-d492-43eb-ac69-0b9942f37988-bot-55064-intense-cuide-se-bem-feira-balm-labial-banana-frontal-01.jpg"),
   "bot-img-b83884": qdbs("B83884/B83884---FOTO-01.png"),
   "bot-sph-b88508": qdb("B88508/8ef88eda-5305-4122-a553-70293db1cd90-bt-14-26-sophie-balm-labial-toy-story-lacada-brilhante-3g-88508-1.jpg"),
+  "avon-psl-135558": avon("produtos/135558.jpg"),
+  "avon-psl-135559": avon("produtos/135559.jpg"),
+  "avon-psl-135560": avon("produtos/135560.jpg"),
+  "avon-psl-135562": avon("produtos/135562.jpg"),
+  "avon-psl-135563": avon("produtos/135563.jpg"),
+  "avon-psl-135564": avon("produtos/135564.jpg"),
+  "avon-psl-135565": avon("produtos/135565.jpg"),
+  "avon-psl-135566": avon("produtos/135566.jpg"),
+  "avon-psl-135567": avon("produtos/135567.jpg"),
+  "avon-psl-135568": avon("produtos/135568.jpg"),
+  "avon-psl-135569": avon("produtos/135569.jpg"),
+  "avon-psl-135570": avon("produtos/AVNBRA-135570_1%20%281%29.jpg"),
+  "avon-psl-135571": avon("produtos/135571.jpg"),
+  "avon-psl-135572": avon("produtos/135572.jpg"),
+  "avon-psl-152714": avon("produtos/152714.jpg"),
+  "avon-psl-152751": avon("produtos/800/152751.jpg"),
+  "avon-psl-152752": avon("produtos/800/152752.jpg"),
+  "avon-psl-152753": avon("produtos/152753.jpg"),
+  "avon-psl-152754": avon("produtos/800/152754.jpg"),
+  "avon-psl-216712": avon("produtos/AVNBRA-216712.jpg"),
+  "avon-psl-216713": avon("produtos/AVNBRA-216713.jpg"),
+  "avon-psl-216714": avon("produtos/AVNBRA-216714.jpg"),
 };

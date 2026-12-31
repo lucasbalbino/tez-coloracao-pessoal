@@ -379,10 +379,10 @@ test("um código com hífen não muda a linha do produto", () => {
   assert.equal(scanSuggestion(p, "out-pur")?.product.id, "br-hc-caramelo");
 });
 
-test("todo tom com nota tem código de barras, menos os da Natura, válido e só dele", () => {
+test("todo tom com nota tem código de barras, menos os da Natura e da Avon, válido e só dele", () => {
   // As lojas da Kiko não mostram o código da Stabilo: só esses cinco podem faltar.
   const stabilo = ["01", "02", "03", "04", "05"].map((n) => `kiko-stb-${n}`);
-  // A loja da Natura também não mostra: só entram os que o varejo publica.
+  // As lojas da Natura e da Avon também não mostram: só entram os que o varejo publica.
   // Na Maybelline, faltam os que os sites da marca trocam entre si ou não mostram.
   const maybelline = ["mny-mi-510", "mny-vs-195", "mny-vs-200", "mny-vs-205", "mny-vs-210", "mny-mc-115"];
   // O trio Hidra Choco, da Boca Rosa, só tem o código da caixa, que não diz qual é o tom.
@@ -400,7 +400,7 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   const maryKay = ["10250055", "10249012", "10249007"].map((c) => `mky-gu-${c}`);
   // N'O Boticário, dois tons da Intense Pop! saíram do site e não têm código em lugar nenhum.
   const boticario = ["vermelho", "magenta"].map((c) => `bot-ipp-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario]);
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
