@@ -2783,6 +2783,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-iris": {
+    brand: "Ruby Rose",
+    name: "Wonder Glossy Balm Iris",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em bisnaga, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6516,6 +6524,14 @@ export const PRODUCTS: Product[] = [
     ["hbl6701-3", "Everlasting", "#961b3d", "vinho"],
     ["hbl6701-4", "Boundless", "#c3201c", "vermelho"],
     ["hbl6701-5", "Always", "#463334", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: textura do produto no aplicador.
+  // CONFERIR: Burgundy Brown e Copatonic foram lidos em camada grossa, quase pretos: nos lábios devem ficar
+  // bem mais leves. War Chief é quase preto na textura; ficou em estudo. Superstition (preto) e Dusky
+  // Challenger (azul-lilás) são cores de efeito.
+  ...shades("rr-iris", "estimada", [
+    ["hbl6413-3", "Burgundy Brown", "#3e0d10", "vinho escuro"],
+    ["hbl6413-4", "Copatonic", "#361417", "vinho escuro"],
   ]),
 ];
 

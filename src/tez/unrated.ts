@@ -506,6 +506,12 @@ export const UNRATED: Unrated[] = [
     ["hbl6530-3", "Polaris"],
     ["hbl6530-4", "Capella"],
   ]),
+  ...tones("rr-iris", "transparente", [["hbl6413-1", "Immortality"]]),
+  ...tones("rr-iris", "fantasia", [
+    ["hbl6413-2", "Dusky Challenger"],
+    ["hbl6413-6", "Superstition"],
+  ]),
+  ...tones("rr-iris", "amostra", [["hbl6413-5", "War Chief"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

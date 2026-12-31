@@ -2102,6 +2102,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-star-hbl6530-2": [{ code: "7900083021752", source: "marca" }], // Alya
   "rr-star-hbl6530-3": [{ code: "7900083021769", source: "marca" }], // Polaris
   "rr-star-hbl6530-4": [{ code: "7900083021776", source: "marca" }], // Capella
+  "rr-iris-hbl6413-1": [{ code: "7900083022025", source: "marca" }], // Immortality
+  "rr-iris-hbl6413-2": [{ code: "7900083022032", source: "marca" }], // Dusky Challenger
+  "rr-iris-hbl6413-3": [{ code: "7900083022049", source: "marca" }], // Burgundy Brown
+  "rr-iris-hbl6413-4": [{ code: "7900083022056", source: "marca" }], // Copatonic
+  "rr-iris-hbl6413-5": [{ code: "7900083022063", source: "marca" }], // War Chief
+  "rr-iris-hbl6413-6": [{ code: "7900083022070", source: "marca" }], // Superstition
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
