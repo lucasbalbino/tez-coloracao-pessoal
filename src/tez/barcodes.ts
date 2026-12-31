@@ -2731,6 +2731,19 @@ export const EANS: Record<string, Ean[]> = {
   "vult-ml-z54854": [{ code: "7899852026930", source: "varejo" }], // Rosa Paixão
   "vult-ml-z54853": [{ code: "7899852025704", source: "marca" }], // Marrom Chocolate
   "vult-ml-z59795": [{ code: "7899852028132", source: "varejo" }], // Marsala Isso É Mais Que Um Batom
+  "vult-hl-102669": [{ code: "7899852018201", source: "varejo" }], // Quartzo Rosa
+  "vult-hl-102670": [{ code: "7899852018218", source: "varejo" }], // Macadâmia
+  "vult-hl-102671": [{ code: "7899852018225", source: "varejo" }], // Rose Gold
+  "vult-hl-102672": [{ code: "7899852018232", source: "varejo" }], // Terracota Âmbar
+  "vult-hl-102673": [{ code: "7899852018249", source: "varejo" }], // Rosa Pétala
+  "vult-hl-102674": [{ code: "7899852018256", source: "varejo" }], // Vinho Rosado
+  "vult-hl-102675": [{ code: "7899852018263", source: "varejo" }], // Rosa Pink
+  "vult-hl-102676": [{ code: "7899852018270", source: "varejo" }], // Rosa Intenso
+  "vult-hl-102624": [{ code: "7899852018287", source: "varejo" }], // Vermelho Puro
+  "vult-hl-102625": [{ code: "7899852018294", source: "varejo" }], // Marrom Mascavo
+  "vult-hl-102627": [{ code: "7899852018300", source: "varejo" }], // Capuccino
+  "vult-hl-102631": [{ code: "7899852018317", source: "varejo" }], // Ameixa
+  "vult-hl-z54856": [{ code: "7899852025711", source: "varejo" }], // Vinho Intenso
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -3403,6 +3403,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte aveludado.",
     bareNames: true,
   },
+  "vult-hl": {
+    brand: "Vult",
+    name: "Hidra Lips",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de alta pigmentação.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7971,6 +7978,24 @@ export const PRODUCTS: Product[] = [
     ["102623", "Vermelho Carmim", "#b32c2d", "vermelho"],
     ["z54854", "Rosa Paixão", "#ad423c", "vermelho queimado"],
     ["z54853", "Marrom Chocolate", "#6b3125", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Ameixa: a amostra oficial é marrom avermelhada e a bala parece mais arroxeada. Conferir no produto.
+  // CONFERIR: Rose Gold: está no mapa do site da Vult, mas aparece esgotado na Beleza na Web.
+  ...shades("vult-hl", "estimada", [
+    ["102669", "Quartzo Rosa", "#ab4446", "vermelho queimado"],
+    ["102670", "Macadâmia", "#b2483c", "vermelho queimado"],
+    ["102671", "Rose Gold", "#953539", "marrom avermelhado"],
+    ["102672", "Terracota Âmbar", "#b42f2a", "vermelho"],
+    ["102673", "Rosa Pétala", "#aa3c55", "rosa queimado"],
+    ["102674", "Vinho Rosado", "#9e2c40", "vinho"],
+    ["102675", "Rosa Pink", "#a32644", "vermelho rosado"],
+    ["102676", "Rosa Intenso", "#90023e", "vinho"],
+    ["102624", "Vermelho Puro", "#a80e0c", "vermelho"],
+    ["102625", "Marrom Mascavo", "#aa3834", "vermelho queimado"],
+    ["102627", "Capuccino", "#8a302c", "vermelho escuro"],
+    ["102631", "Ameixa", "#7b1816", "vermelho escuro"],
+    ["z54856", "Vinho Intenso", "#5a0719", "vinho escuro"],
   ]),
 ];
 
