@@ -1901,6 +1901,9 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mhp-b55983": [{ code: "7891033559831", source: "deduzido" }], // Rose Blush
   "bot-mhp-b55984": [{ code: "7891033559848", source: "deduzido" }], // Candy Tofee
   "bot-mhp-b56051": [{ code: "7891033560516", source: "marca" }], // Balm Sem Cor
+  "bot-mrt-b59051": [{ code: "7891033590513", source: "deduzido" }], // Red Velvet
+  "bot-mrt-b59052": [{ code: "7891033590520", source: "deduzido" }], // Pink Hibiscus
+  "bot-mrt-b59053": [{ code: "7891033590537", source: "deduzido" }], // Caramel Classic
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

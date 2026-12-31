@@ -2166,4 +2166,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mhp-b55983": qdb("B55983/07c932a3-cf04-4b16-a441-495c21d3fa81-bot-55983-make-b-hyaluronic-batom-rose-blush-frontal-01.jpg"),
   "bot-mhp-b55984": qdb("B55984/85d90622-135c-4e29-91ed-580d4ed376bd-bot-55984-make-b-hyaluronic-batom-candy-tofee-01.jpg"),
   "bot-mhp-b56051": qdb("B56051/0b40f614-b02b-4ee5-bf1d-ac28a4c36634-bot-56051-make-b-hyaluronic-preenchedor-sem-cor-01.jpg"),
+  "bot-mrt-b59051": qdb("B59051/acdb1dc2-0b9b-490b-bb38-ca8fafd9715b-bot-59051-make-b-retinol-red-01.jpg"),
+  "bot-mrt-b59052": qdb("B59052/96a725bc-623f-486c-b340-ada6d7251c9e-bot-59052-make-b-retinol-batom-liquido-pink-01.jpg"),
+  "bot-mrt-b59053": qdb("B59053/801b453c-eb47-4df2-bd2a-b4451ad54c1a-bot-59053-make-b-retinol-batom-liquido-caramel-01.jpg"),
 };
