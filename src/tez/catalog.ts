@@ -3664,6 +3664,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-bl": {
+    brand: "Vult",
+    name: "Blur Disney",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido multiuso da coleção com princesas e vilãs da Disney.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8502,6 +8509,16 @@ export const PRODUCTS: Product[] = [
     ["deu-match", "Deu Match", "#713a51", "ameixa escuro"],
     ["mozao", "Mozão", "#851e31", "vinho"],
     ["oi-sumidx", "Oi Sumidx", "#a05538", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: O acabamento matte precisa ser conferido: a loja fala em efeito blur.
+  ...shades("vult-bl", "estimada", [
+    ["ariel", "Ariel", "#d14f4d", "rosa coral"],
+    ["cinderela", "Cinderela", "#e4477e", "pink"],
+    ["cruella", "Cruella", "#890b17", "vermelho escuro"],
+    ["jasmine", "Jasmine", "#b04e41", "nude terracota"],
+    ["malevola", "Malévola", "#540636", "ameixa escuro"],
+    ["rainha-ma", "Rainha Má", "#a41819", "vermelho"],
   ]),
 ];
 

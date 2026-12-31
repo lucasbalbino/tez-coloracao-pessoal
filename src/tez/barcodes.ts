@@ -2897,6 +2897,12 @@ export const EANS: Record<string, Ean[]> = {
   "vult-wt-deu-match": [{ code: "7899852013336", source: "varejo" }], // Deu Match
   "vult-wt-mozao": [{ code: "7899852013329", source: "varejo" }], // Mozão
   "vult-wt-oi-sumidx": [{ code: "7899852013411", source: "varejo" }], // Oi Sumidx
+  "vult-bl-ariel": [{ code: "7899852016689", source: "varejo" }], // Ariel
+  "vult-bl-cinderela": [{ code: "7899852016726", source: "varejo" }], // Cinderela
+  "vult-bl-cruella": [{ code: "7899852016733", source: "varejo" }], // Cruella
+  "vult-bl-jasmine": [{ code: "7899852016696", source: "varejo" }], // Jasmine
+  "vult-bl-malevola": [{ code: "7899852016740", source: "varejo" }], // Malévola
+  "vult-bl-rainha-ma": [{ code: "7899852016757", source: "varejo" }], // Rainha Má
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

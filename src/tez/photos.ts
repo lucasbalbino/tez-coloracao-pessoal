@@ -3363,4 +3363,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-wt-deu-match": epo(351261, "3336-3.jpg"),
   "vult-wt-mozao": epo(351257, "3329-3.jpg"),
   "vult-wt-oi-sumidx": epo(351258, "3411.jpg"),
+  "vult-bl-ariel": epo(407138, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-ariel.jpg"),
+  "vult-bl-cinderela": epo(407144, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-cinderela.jpg"),
+  "vult-bl-cruella": epo(407147, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-cruella.jpg"),
+  "vult-bl-jasmine": epo(407141, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-jasmine.jpg"),
+  "vult-bl-malevola": epo(407150, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-malevola.jpg"),
+  "vult-bl-rainha-ma": epo(410600, "batom-blur-vult-multiefeitos-disney-princesas-e-vilas-rainha-ma.jpg"),
 };
