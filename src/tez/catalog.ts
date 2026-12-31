@@ -3064,6 +3064,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-lgl": {
+    brand: "Ruby Rose",
+    name: "Lápis Labial Glass",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7095,6 +7102,19 @@ export const PRODUCTS: Product[] = [
   // mais claro.
   ...shades("rr-bling", "estimada", [
     ["hbl6507-1", "Liquor", "#fc002d", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: base colorida do lápis, que indica o tom.
+  // CONFERIR: A cor foi lida na base do lápis, não no traço: conferir todos. A loja não informa o acabamento;
+  // a categoria cremoso é suposição.
+  ...shades("rr-lgl", "estimada", [
+    ["hb549-1", "LL01", "#814741", "marrom avermelhado"],
+    ["hb549-2", "LL02", "#83484d", "malva escuro"],
+    ["hb549-3", "LL03", "#9d334c", "vinho"],
+    ["hb549-4", "LL04", "#91232e", "vermelho escuro"],
+    ["hb549-5", "LL05", "#791e31", "vinho"],
+    ["hb549-6", "LL06", "#a23f3d", "marrom avermelhado"],
+    ["hb549-7", "LL07", "#860139", "vinho"],
+    ["hb549-8", "LL08", "#72132b", "vinho"],
   ]),
 ];
 

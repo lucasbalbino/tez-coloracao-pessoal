@@ -2320,6 +2320,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-slg-sb60": [{ code: "7900083017397", source: "marca" }], // Loud Shine
   "rr-bling-hbl6507-1": [{ code: "7900083015720", source: "marca" }], // Liquor
   "rr-bling-hbl6507-2": [{ code: "7900083015737", source: "marca" }], // Plush
+  "rr-lgl-hb549-1": [{ code: "7900083003116", source: "marca" }], // LL01
+  "rr-lgl-hb549-2": [{ code: "7900083003123", source: "marca" }], // LL02
+  "rr-lgl-hb549-3": [{ code: "7900083003130", source: "marca" }], // LL03
+  "rr-lgl-hb549-4": [{ code: "7900083003147", source: "marca" }], // LL04
+  "rr-lgl-hb549-5": [{ code: "7900083003154", source: "marca" }], // LL05
+  "rr-lgl-hb549-6": [{ code: "7900083003161", source: "marca" }], // LL06
+  "rr-lgl-hb549-7": [{ code: "7900083003178", source: "marca" }], // LL07
+  "rr-lgl-hb549-8": [{ code: "7900083003185", source: "marca" }], // LL08
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
