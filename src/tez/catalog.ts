@@ -3094,6 +3094,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-usl": {
+    brand: "Ruby Rose",
+    name: "Mood Ultra Slick",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala, de cobertura intensa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7164,6 +7171,17 @@ export const PRODUCTS: Product[] = [
     ["hb70004", "OCS04", "#973228", "vermelho queimado"],
     ["hb70005", "OCS05", "#bb6c4f", "nude terracota"],
     ["hb70006", "OCS06", "#922625", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: A loja não informa o acabamento; cremoso é suposição.
+  ...shades("rr-usl", "estimada", [
+    ["hb70011", "Antique", "#932b1a", "vermelho queimado"],
+    ["hb70012", "Mean", "#bf221f", "vermelho"],
+    ["hb70013", "Chic", "#b34437", "vermelho queimado"],
+    ["hb70014", "Showy", "#a60804", "vermelho"],
+    ["hb70015", "Mysterious", "#843a36", "marrom avermelhado"],
+    ["hb70016", "Girly", "#8a0114", "vermelho escuro"],
   ]),
 ];
 

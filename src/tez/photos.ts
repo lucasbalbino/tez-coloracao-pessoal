@@ -2808,4 +2808,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-ogl-hb72002": rr("produto/17226028045307_zoom.jpg"),
   "rr-ogl-hb72003": rr("produto/17226028065121_zoom.jpg"),
   "rr-ogl-hb72004": rr("produto/17226028073559_zoom.jpg"),
+  "rr-usl-hb70011": rr("produto/17228837448978_zoom.jpg"),
+  "rr-usl-hb70012": rr("produto/17225398234464_zoom.jpg"),
+  "rr-usl-hb70013": rr("produto/17225400325561_zoom.jpg"),
+  "rr-usl-hb70014": rr("produto/17225400576623_zoom.jpg"),
+  "rr-usl-hb70015": rr("produto/17225400616617_zoom.jpg"),
+  "rr-usl-hb70016": rr("produto/17225426286831_zoom.jpg"),
 };
