@@ -3160,6 +3160,13 @@ export const LINES = {
     desc: "Batom líquido de alta cobertura e acabamento aveludado.",
     bareNames: true,
   },
+  "rr-sfb": {
+    brand: "Ruby Rose",
+    name: "Glass Soft Blur",
+    category: "BATOM LÍQUIDO · AVELUDADO",
+    desc: "Batom líquido de efeito blur.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7323,6 +7330,18 @@ export const PRODUCTS: Product[] = [
     ["hb5786", "BG06", "#a85d50", "nude terracota"],
     ["hb5787", "BG07", "#a32246", "vinho"],
     ["hb5788", "BG08", "#881b1d", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-sfb", "estimada", [
+    ["hb5791", "BG01", "#a27c74", "nude terracota"],
+    ["hb5792", "BG02", "#705152", "marrom"],
+    ["hb5793", "BG03", "#8e686a", "marrom taupe"],
+    ["hb5794", "BG04", "#702927", "marrom avermelhado"],
+    ["hb5795", "BG05", "#6f3c40", "marrom avermelhado"],
+    ["hb5796", "BG06", "#a26a66", "marrom rosado"],
+    ["hb5797", "BG07", "#863940", "marrom avermelhado"],
+    ["hb5798", "BG08", "#6d1f1c", "vermelho escuro"],
   ]),
 ];
 

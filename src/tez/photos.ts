@@ -2871,4 +2871,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-vlq-hb5786": rr("unidade/17303211292262_zoom.jpg"),
   "rr-vlq-hb5787": rr("unidade/17303211305867_zoom.jpg"),
   "rr-vlq-hb5788": rr("unidade/17303211316884_zoom.jpg"),
+  "rr-sfb-hb5791": rr("unidade/17303175272346_zoom.jpg"),
+  "rr-sfb-hb5792": rr("produto/17303175274506_zoom.jpg"),
+  "rr-sfb-hb5793": rr("unidade/17303175296529_zoom.jpg"),
+  "rr-sfb-hb5794": rr("unidade/17303175297879_zoom.jpg"),
+  "rr-sfb-hb5795": rr("unidade/17303175307775_zoom.jpg"),
+  "rr-sfb-hb5796": rr("unidade/17303175311065_zoom.jpg"),
+  "rr-sfb-hb5797": rr("produto/17525187867340_zoom.jpg"),
+  "rr-sfb-hb5798": rr("unidade/17303175338500_zoom.jpg"),
 };
