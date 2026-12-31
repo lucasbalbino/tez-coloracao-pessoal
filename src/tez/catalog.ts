@@ -3563,6 +3563,13 @@ export const LINES = {
     desc: "Lápis batom multiuso, da coleção Paz e Amor.",
     bareNames: true,
   },
+  "vult-lr": {
+    brand: "Vult",
+    name: "Let's Rock",
+    category: "BATOM · METÁLICO",
+    desc: "Batom em bastão de acabamento metálico.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8276,6 +8283,12 @@ export const PRODUCTS: Product[] = [
   ...shades("vult-pa", "estimada", [
     ["102680", "Vermelho Hippie", "#ec372c", "vermelho alaranjado"],
     ["102682", "Marrom Boêmio", "#804444", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A coleção tinha mais tons; só estes dois ainda aparecem nas lojas do grupo.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-lr", "estimada", [
+    ["37422", "Purple Rock", "#833ea9", "roxo"],
   ]),
 ];
 

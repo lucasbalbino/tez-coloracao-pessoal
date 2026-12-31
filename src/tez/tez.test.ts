@@ -441,7 +441,9 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   const maryKay = ["10250055", "10249012", "10249007"].map((c) => `mky-gu-${c}`);
   // N'O Boticário, dois tons da Intense Pop! saíram do site e não têm código em lugar nenhum.
   const boticario = ["vermelho", "magenta"].map((c) => `bot-ipp-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario]);
+  // Na Vult, um tom metálico que saiu das lojas.
+  const vult = ["vult-lr-37422"];
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
