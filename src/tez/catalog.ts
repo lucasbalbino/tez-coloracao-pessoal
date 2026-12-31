@@ -3056,6 +3056,14 @@ export const LINES = {
     desc: "Gloss com micropartículas de brilho.",
     sheer: true,
   },
+  "rr-bling": {
+    brand: "Ruby Rose",
+    name: "Popstar Gimme Bling",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de acabamento luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7080,6 +7088,13 @@ export const PRODUCTS: Product[] = [
     ["SB20", "Talking Shine", "#f37f78", "rosa coral"],
     ["SB40", "Shy Shine", "#f92922", "vermelho"],
     ["SB50", "Funny Shine", "#b74e45", "vermelho queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: Liquor: a amostra é uma gota grossa, e a marca fala em cor delicada. Nos lábios deve ficar bem
+  // mais claro.
+  ...shades("rr-bling", "estimada", [
+    ["hbl6507-1", "Liquor", "#fc002d", "vermelho"],
   ]),
 ];
 

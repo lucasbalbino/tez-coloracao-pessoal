@@ -2318,6 +2318,8 @@ export const EANS: Record<string, Ean[]> = {
   "rr-slg-sb40": [{ code: "7900083017373", source: "marca" }], // Shy Shine
   "rr-slg-sb50": [{ code: "7900083017380", source: "marca" }], // Funny Shine
   "rr-slg-sb60": [{ code: "7900083017397", source: "marca" }], // Loud Shine
+  "rr-bling-hbl6507-1": [{ code: "7900083015720", source: "marca" }], // Liquor
+  "rr-bling-hbl6507-2": [{ code: "7900083015737", source: "marca" }], // Plush
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

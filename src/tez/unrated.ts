@@ -619,6 +619,7 @@ export const UNRATED: Unrated[] = [
   // nela não é a que fica nos lábios. Os tons ficam em estudo até haver uma amostra.
   ...tones("rr-mpl", "amostra", [["hb573", "Gloss Plump"]]),
   ...tones("rr-slg", "amostra", [["sb60", "SB60 Loud Shine"]]),
+  ...tones("rr-bling", "transparente", [["hbl6507-2", "Plush"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
