@@ -2357,6 +2357,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ssd-hbf72003": [{ code: "7900083008524", source: "marca" }], // Ginnamin Glow
   "rr-ssd-hbf72004": [{ code: "7900083008531", source: "marca" }], // Sparkle Kiss
   "rr-ssd-hbf72005": [{ code: "7900083008548", source: "marca" }], // Sunset Vibe
+  "rr-smb-hbf71001": [{ code: "7900083008821", source: "marca" }], // Timeless
+  "rr-smb-hbf71002": [{ code: "7900083008838", source: "marca" }], // Glamour
+  "rr-smb-hbf71003": [{ code: "7900083008845", source: "marca" }], // Natural
+  "rr-smb-hbf71004": [{ code: "7900083008869", source: "marca" }], // Divine
+  "rr-smb-hbf71005": [{ code: "7900083008890", source: "marca" }], // Serene
+  "rr-smb-hbf71006": [{ code: "7900083008852", source: "marca" }], // Splendor
+  "rr-smb-hbf71007": [{ code: "7900083008876", source: "marca" }], // Elegance
+  "rr-smb-hbf71008": [{ code: "7900083008883", source: "marca" }], // Radiant
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

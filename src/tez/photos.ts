@@ -2819,4 +2819,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-ssd-hbf72003": rr("produto/17226281119906_zoom.jpg"),
   "rr-ssd-hbf72004": rr("produto/17231220505051_zoom.jpg"),
   "rr-ssd-hbf72005": rr("produto/17229564908493_zoom.jpg"),
+  "rr-smb-hbf71001": rr("produto/17418735571338_zoom.jpg"),
+  "rr-smb-hbf71002": rr("produto/17418735587130_zoom.jpg"),
+  "rr-smb-hbf71003": rr("produto/17418735582797_zoom.jpg"),
+  "rr-smb-hbf71004": rr("produto/17418735597932_zoom.jpg"),
+  "rr-smb-hbf71005": rr("produto/17307279415415_zoom.jpg"),
+  "rr-smb-hbf71006": rr("produto/17307279422098_zoom.jpg"),
+  "rr-smb-hbf71007": rr("produto/17307279438025_zoom.jpg"),
+  "rr-smb-hbf71008": rr("produto/17307279445671_zoom.jpg"),
 };

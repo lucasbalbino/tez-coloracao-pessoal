@@ -3109,6 +3109,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-smb": {
+    brand: "Ruby Rose",
+    name: "Silk Skin Smooth Blur",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de efeito blur.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7200,6 +7207,18 @@ export const PRODUCTS: Product[] = [
     ["hbf72003", "Ginnamin Glow", "#453029", "marrom escuro"],
     ["hbf72004", "Sparkle Kiss", "#76272c", "marrom avermelhado"],
     ["hbf72005", "Sunset Vibe", "#9e3e2b", "vermelho queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-smb", "estimada", [
+    ["hbf71001", "Timeless", "#944645", "marrom avermelhado"],
+    ["hbf71002", "Glamour", "#891e25", "vermelho escuro"],
+    ["hbf71003", "Natural", "#814046", "marrom avermelhado"],
+    ["hbf71004", "Divine", "#b53949", "vermelho queimado"],
+    ["hbf71005", "Serene", "#884544", "marrom avermelhado"],
+    ["hbf71006", "Splendor", "#743035", "marrom avermelhado"],
+    ["hbf71007", "Elegance", "#845449", "marrom"],
+    ["hbf71008", "Radiant", "#af3f51", "vermelho rosado"],
   ]),
 ];
 
