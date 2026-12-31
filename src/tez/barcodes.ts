@@ -2636,6 +2636,27 @@ export const EANS: Record<string, Ean[]> = {
   "rr-fdm-hb8608364": [{ code: "6972858364839", source: "marca" }], // 364
   "rr-fdm-hb8608366": [{ code: "6972858364853", source: "marca" }], // 366
   "rr-fdm-hb8608369": [{ code: "6972858364921", source: "marca" }], // 369
+  "rr-dm6-hb860624": [{ code: "6295125025296", source: "marca" }], // 24
+  "rr-dm6-hb860665": [{ code: "6295125026903", source: "marca" }], // 65
+  "rr-dm6-hb8606211": [{ code: "6295125013033", source: "marca" }], // 211
+  "rr-dm6-hb8606253": [{ code: "6972858364655", source: "marca" }], // 253
+  "rr-dm6-hb8606303": [{ code: "6972858364624", source: "marca" }], // 303
+  "rr-dm6-hb8606310": [{ code: "6972858364587", source: "marca" }], // 310
+  "rr-dm6-hb8606313": [{ code: "6972858364563", source: "marca" }], // 313
+  "rr-dm6-hb8606353": [{ code: "6295125041555", source: "marca" }], // 353
+  "rr-dm6-hb8606355": [{ code: "6295125041579", source: "marca" }], // 355
+  "rr-dm6-hb8606356": [{ code: "6295125041562", source: "marca" }], // 356
+  "rr-dm6-hb8606357": [{ code: "6295125041456", source: "marca" }], // 357
+  "rr-dm6-hb8606358": [{ code: "6295125041463", source: "marca" }], // 358
+  "rr-dm6-hb8606359": [{ code: "6295125041500", source: "marca" }], // 359
+  "rr-dm6-hb8606360": [{ code: "6295125041470", source: "marca" }], // 360
+  "rr-dm6-hb8606361": [{ code: "6295125041494", source: "marca" }], // 361
+  "rr-dm6-hb8606362": [{ code: "6295125041487", source: "marca" }], // 362
+  "rr-dm6-hb8606363": [{ code: "6295125041548", source: "marca" }], // 363
+  "rr-dm6-hb8606364": [{ code: "6295125041449", source: "marca" }], // 364
+  "rr-dm6-hb8606366": [{ code: "6295125041517", source: "marca" }], // 366
+  "rr-dm6-hb8606367": [{ code: "6295125041531", source: "marca" }], // 367
+  "rr-dm6-hb8606369": [{ code: "6295125041524", source: "marca" }], // 369
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
