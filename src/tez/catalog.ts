@@ -59,6 +59,7 @@ export const BRAND_INFO: Record<string, string> = {
   Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
   "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
   Vult: "Marca brasileira de maquiagem e cuidados pessoais do Grupo Boticário.",
+  Vizzela: "Marca brasileira de maquiagem e cuidados com a pele.",
 };
 
 export const LINES = {
@@ -3685,6 +3686,117 @@ export const LINES = {
     category: "LÁPIS LABIAL · AUTOMÁTICO",
     desc: "Lapiseira labial retrátil.",
     bareNames: true,
+  },
+  "vzl-dl": {
+    brand: "Vizzela",
+    name: "Dog Lovers",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, com tons que levam nomes de raças de cachorro.",
+  },
+  "vzl-eb": {
+    brand: "Vizzela",
+    name: "Batom Bala Ela É",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte suave.",
+  },
+  "vzl-el": {
+    brand: "Vizzela",
+    name: "Lipliner Ela É",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira labial retrátil, de ponta fina.",
+  },
+  "vzl-il": {
+    brand: "Vizzela",
+    name: "In Love",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, em versões com e sem partículas de brilho.",
+    sheer: true,
+  },
+  "vzl-hl": {
+    brand: "Vizzela",
+    name: "Hot Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com sensação de aquecimento.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-pl": {
+    brand: "Vizzela",
+    name: "Power Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, para usar sozinho ou por cima do batom.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-lo": {
+    brand: "Vizzela",
+    name: "Lip Oil Vizzela",
+    category: "ÓLEO LABIAL · BRILHO",
+    desc: "Óleo labial de brilho espelhado, em versões sem cor ou com cor muito leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-xo": {
+    brand: "Vizzela",
+    name: "Balm Labial Xoxo",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Bálsamo labial em bastão com FPS 20, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-ct": {
+    brand: "Vizzela",
+    name: "Color Tint",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Produto cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
+  "vzl-lb": {
+    brand: "Vizzela",
+    name: "Lápis de Boca Vizzela",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira, de acabamento matte cremoso.",
+    bareNames: true,
+  },
+  "vzl-bi": {
+    brand: "Vizzela",
+    name: "Batom Balão",
+    category: "BATOM · COR SUAVE",
+    desc: "Batom infantil em bastão, de pigmentação leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-gi": {
+    brand: "Vizzela",
+    name: "Brilha Brilha",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss infantil com partículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-ll": {
+    brand: "Vizzela",
+    name: "Cream Tint Lollipop",
+    category: "LÁBIOS · COR SUAVE",
+    desc: "Tint cremoso para lábios e bochechas, no frasco de 3 ml.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-cg": {
+    brand: "Vizzela",
+    name: "Cherry Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido em tom de cereja, vendido com chaveiro.",
+    bareNames: true,
+    sheer: true,
+  },
+  "vzl-zx": {
+    brand: "Vizzela",
+    name: "Lip Sugar Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial líquido de acabamento brilhante, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
   },
 } satisfies Record<string, Line>;
 
@@ -8551,6 +8663,103 @@ export const PRODUCTS: Product[] = [
     ["avela", "Avelã", "#ab715b", "nude terracota"],
     ["rose", "Rose", "#a7524f", "marrom rosado"],
     ["carmin", "Carmin", "#bd0d21", "vermelho"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto do frasco de frente, recorte no centro do produto.
+  // CONFERIR: O 13 tem partículas de brilho, que alteram a leitura da cor.
+  ...shades("vzl-dl", "estimada", [
+    ["01", "Spitz Alemão", "#9d6d65", "nude rosado"],
+    ["02", "Shih Tzu", "#a1737b", "malva rosado"],
+    ["03", "Poodle", "#a96c70", "rosa queimado"],
+    ["04", "Vira Lata", "#9c5762", "rosa queimado"],
+    ["05", "Yorkshire", "#ad5c72", "malva rosa"],
+    ["06", "Golden", "#a3494c", "marrom avermelhado"],
+    ["07", "Beagle", "#7b464b", "marrom rosado"],
+    ["08", "Cavalier", "#bf2e30", "vermelho"],
+    ["09", "Bulldog", "#8a3045", "vinho"],
+    ["10", "Pug", "#7c3438", "marrom avermelhado"],
+    ["11", "Pinscher", "#643b4d", "ameixa"],
+    ["12", "Basset", "#4f2f2e", "marrom escuro"],
+    ["13", "Labrador", "#b66660", "rosa queimado"],
+    ["14", "Pastor Alemão", "#975d4f", "nude terracota"],
+    ["15", "Husky", "#b51b5d", "pink magenta"],
+    ["16", "Maltês", "#ab525c", "rosa queimado"],
+    ["17", "Chow Chow", "#8f4659", "malva escuro"],
+    ["18", "Chihuahua", "#ad7d71", "nude"],
+    ["19", "Border Collie", "#945551", "marrom avermelhado"],
+    ["20", "Caramelo", "#74200e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br e melinda.com.br em 31/12/2026: foto da bala do batom, recorte na faixa central, sem o reflexo.
+  // CONFERIR: Os tons 04 a 07 vêm de fotos mais antigas, publicadas pela Melinda, em que a cor sai mais escura.
+  ...shades("vzl-eb", "estimada", [
+    ["01", "Delicada", "#af6657", "nude terracota"],
+    ["02", "Corajosa", "#7a343c", "vinho"],
+    ["03", "Sonhadora", "#cc5557", "rosa coral"],
+    ["04", "Guerreira", "#9a0e1b", "vermelho escuro"],
+    ["05", "Livre", "#cb416b", "rosa pink"],
+    ["06", "Intensa", "#be7474", "nude rosado"],
+    ["07", "Maravilhosa", "#bb6f65", "nude pêssego"],
+    ["08", "Determinada", "#76403e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br e melinda.com.br em 31/12/2026: foto da ponta da lapiseira, recorte no centro.
+  // CONFERIR: A ponta ocupa poucos pixels na foto. A mais incerta é a 06, que varia de #914945 a #aa6766.
+  ...shades("vzl-el", "estimada", [
+    ["01", "Delicada", "#a86552", "nude terracota"],
+    ["02", "Corajosa", "#773940", "vinho"],
+    ["03", "Sonhadora", "#cc5257", "rosa coral"],
+    ["05", "Livre", "#8f2e4a", "vinho"],
+    ["06", "Intensa", "#9e5755", "rosa queimado"],
+    ["07", "Maravilhosa", "#924e42", "marrom avermelhado"],
+    ["08", "Determinada", "#6b3c37", "marrom escuro"],
+  ]),
+  // Cores lidas em vizzela.com.br, epocacosmeticos.com.br e sunsetcosmeticos.com.br em 31/12/2026: foto do frasco de frente, recorte na parte baixa, sem letras.
+  // CONFERIR: O brilho altera a leitura da cor. 02, 04, 05 e 06 são da embalagem antiga; a mais incerta é a do 10.
+  // No 06, a foto de um revendedor mostra um coral claro (#e3757e).
+  ...shades("vzl-il", "estimada", [
+    ["01", "Mozão", "#ba6074", "rosa queimado"],
+    ["02", "Vida", "#ae7b6f", "nude"],
+    ["04", "Coração", "#942226", "vermelho escuro"],
+    ["05", "Bebê", "#8b4c5b", "malva escuro"],
+    ["06", "Xuxu", "#af6062", "rosa queimado"],
+    ["07", "Anjo", "#d7879d", "rosa claro"],
+    ["08", "Docinho", "#c6857c", "nude pêssego"],
+    ["09", "Amor", "#ad5e5c", "rosa queimado"],
+    ["10", "Baby", "#c63e73", "rosa pink"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto do frasco de frente, recorte entre as letras.
+  // CONFERIR: Nos lábios das fotos, o marrom aparece mais claro e avermelhado.
+  ...shades("vzl-hl", "estimada", [
+    ["1342", "Brown", "#673625", "marrom"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: textura do produto, recorte na área sem reflexo.
+  // CONFERIR: Espalhada, a cor fica mais leve do que na amostra cheia, que foi a lida.
+  ...shades("vzl-ct", "estimada", [
+    ["3837", "Red Mocha", "#95413d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto da ponta do lápis, recorte no centro.
+  ...shades("vzl-lb", "estimada", [
+    ["3836", "Red Mocha", "#763636", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto da bala do batom, recorte na faixa central, sem o reflexo.
+  // CONFERIR: A pigmentação é leve: nos lábios, a cor aparece mais suave.
+  ...shades("vzl-bi", "estimada", [
+    ["1337", "Voa Voa", "#e55670", "rosa coral"],
+    ["1338", "Flutua", "#a82626", "vermelho escuro"],
+    ["1339", "Fantástico", "#cd354e", "vermelho rosado"],
+    ["1340", "Catavento", "#ca5c42", "laranja queimado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: gota do produto, em uma foto com os quatro tons.
+  // CONFERIR: A iluminação da foto é intensa e deixa as cores vivas. A ligação de cada gota ao tom segue a descrição das lojas.
+  ...shades("vzl-ll", "estimada", [
+    ["sugar", "Pop Sugar", "#fa6c41", "coral alaranjado"],
+    ["pink", "Pop Pink", "#ee0374", "pink magenta"],
+    ["kiss", "Pop Kiss", "#f4353b", "vermelho"],
+    ["berry", "Pop Berry", "#a20425", "vermelho escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: textura do produto, recorte na área sem reflexo.
+  // CONFERIR: O brilho altera a leitura da cor. Nos lábios das fotos, os dois tons aparecem mais rosados.
+  ...shades("vzl-zx", "estimada", [
+    ["velvet", "Red Velvet", "#8e0118", "vermelho escuro"],
+    ["yogurt", "Frozen Yogurt", "#ff344d", "vermelho rosado"],
   ]),
 ];
 

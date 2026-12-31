@@ -2,9 +2,9 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário, da Avon, da Ruby Rose e da Vult: para avaliação, com acesso restrito. Divulgar o site
-// com elas depende da autorização de cada marca (ver "Antes de divulgar" no README). Parte das fotos da
-// Océane, da Eudora e da Vult vem de lojas.
+// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult e da Vizzela: para avaliação, com acesso
+// restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
+// README). Parte das fotos da Océane, da Eudora, da Vult e da Vizzela vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -44,6 +44,10 @@ const amo = (id: number, file: string) => (px: number) => `https://amobeleza.vte
 const pgm = (id: number, file: string) => (px: number) => `https://paguemenos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Um tamanho só: o maior que a loja da Ruby Rose publica. */
 const rr = (file: string) => () => `https://static.cdnlive.com.br/uploads/724/${file}`;
+const vzl = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0744/9201/8941/files/${file}&width=${px}`;
+/** Os tons da Vizzela que saíram da loja dela usam as fotos da Melinda, da Sunset e da Época Cosméticos. */
+const mel = (id: number) => (px: number) => `https://tdc0tj.vteximg.com.br/arquivos/ids/${id}-${px}-auto/vizzela.jpg`;
+const sun = (file: string) => (px: number) => `https://cdn.vnda.com.br/${px}x/sunsetcosmeticos/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3379,4 +3383,78 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-lp-avela": epo(335423, "6322.jpg"),
   "vult-lp-rose": epo(335428, "6339.jpg"),
   "vult-lp-carmin": epo(207928, "lapiseira-retratil-para-labios-vult-lapis-carmin.jpg"),
+  "vzl-dl-01": vzl("1020-1.jpg?v=1748376328"),
+  "vzl-dl-02": vzl("1021-1.jpg?v=1748376327"),
+  "vzl-dl-03": vzl("1022-1.jpg?v=1748376325"),
+  "vzl-dl-04": vzl("1023-1.jpg?v=1748376324"),
+  "vzl-dl-05": vzl("1024-1.jpg?v=1748376322"),
+  "vzl-dl-06": vzl("1025-1.jpg?v=1748376321"),
+  "vzl-dl-07": vzl("1026-1.jpg?v=1748376320"),
+  "vzl-dl-08": vzl("1027-1.jpg?v=1748376318"),
+  "vzl-dl-09": vzl("1028-1.jpg?v=1748376317"),
+  "vzl-dl-10": vzl("1029-1.jpg?v=1748376316"),
+  "vzl-dl-11": vzl("1030-1.jpg?v=1748376314"),
+  "vzl-dl-12": vzl("1031-1.jpg?v=1748376313"),
+  "vzl-dl-13": vzl("1032-1.jpg?v=1748376311"),
+  "vzl-dl-14": vzl("1033-1.jpg?v=1748376310"),
+  "vzl-dl-15": vzl("1034-1.jpg?v=1748376308"),
+  "vzl-dl-16": vzl("Vizzela_Liquid_Lipstick_Cor_16_Maltes.jpg?v=1752763285"),
+  "vzl-dl-17": vzl("1036-1.jpg?v=1748376306"),
+  "vzl-dl-18": vzl("1037-1.jpg?v=1748376304"),
+  "vzl-dl-19": vzl("1038-1.jpg?v=1748376303"),
+  "vzl-dl-20": vzl("1039-1.jpg?v=1748376301"),
+  "vzl-eb-01": vzl("Lipstick_Delicada_aberto_311261f5-ea8c-4c88-b3d2-414667c617e8.jpg?v=1775563319"),
+  "vzl-eb-02": vzl("Lipstick_Corajosa_aberto_946e46be-e43b-4b32-bf54-3bd87582019d.jpg?v=1776269086"),
+  "vzl-eb-03": vzl("Lipstick_Sonhadora_aberto_18c8dfa7-383b-48fa-b112-c41d51976b01.jpg?v=1776269086"),
+  "vzl-eb-04": mel(350066),
+  "vzl-eb-05": mel(350002),
+  "vzl-eb-06": mel(350012),
+  "vzl-eb-07": mel(349959),
+  "vzl-eb-08": vzl("Lipstick_Determinada_aberto_44a62016-0476-4afa-8f13-3c3b9520b48b.jpg?v=1776269086"),
+  "vzl-el-01": vzl("Lipliner_Delicada_aberto_1cd1ae47-e42f-44c2-8f93-5066c740e586.jpg?v=1776257458"),
+  "vzl-el-02": vzl("Lipliner_Corajosa_aberto_8113444c-a798-4a17-81c7-0a7afbbc17b4.jpg?v=1776257432"),
+  "vzl-el-03": vzl("Lipliner_Sonhadora_aberto_b974bd4d-c600-4a53-9eac-69ec24045016.jpg?v=1776257432"),
+  "vzl-el-05": mel(349686),
+  "vzl-el-06": mel(349725),
+  "vzl-el-07": mel(349718),
+  "vzl-el-08": vzl("Lipliner_Determinada_aberto_73d72886-4f77-4400-9118-17b8f8655fe9.jpg?v=1776257432"),
+  "vzl-il-01": vzl("71-1.jpg?v=1753982484"),
+  "vzl-il-02": sun("2024/05/03/15_31_30_987_d6d63766b10f58d96e25dc806609093c.jpg"),
+  "vzl-il-03": vzl("72-1.jpg?v=1753982502"),
+  "vzl-il-04": epo(436284, "vizzela.jpg"),
+  "vzl-il-05": sun("2024/05/03/15_31_25_484_495d4a571c803c0b041dcc2de9c65348.jpg"),
+  "vzl-il-06": sun("2024/05/03/15_31_23_757_71a9ac7b4b35e9822c2db9b983149dc6.jpg"),
+  "vzl-il-07": vzl("73-1.jpg?v=1753982519"),
+  "vzl-il-08": vzl("74-1.jpg?v=1753982535"),
+  "vzl-il-09": vzl("75-1.jpg?v=1753982551"),
+  "vzl-il-10": vzl("76-1.jpg?v=1753982566"),
+  "vzl-hl-1342": vzl("1342-1.jpg?v=1754076320"),
+  "vzl-hl-1343": vzl("1343-1.jpg?v=1754076334"),
+  "vzl-pl-79": vzl("79-1.jpg?v=1754419866"),
+  "vzl-pl-80": vzl("80-1.jpg?v=1754419877"),
+  "vzl-lo-1309": vzl("1309-1.jpg?v=1755547574"),
+  "vzl-lo-1411": vzl("LipOilLimoncello_aberto_1.jpg?v=1771938375"),
+  "vzl-lo-3632": vzl("9daf9141c154e8232cac1810b8eef7d3.jpg?v=1784203718"),
+  "vzl-lo-3832": vzl("LipOil_BerryTogether_caixa_b4492fe5-14e4-48e8-8da1-8b7fb7fcf591.jpg?v=1794483677"),
+  "vzl-xo-196": vzl("196-1.jpg?v=1754324199"),
+  "vzl-xo-197": vzl("197-1.jpg?v=1754324214"),
+  "vzl-xo-198": vzl("198-1.jpg?v=1754324229"),
+  "vzl-xo-199": vzl("199-1.jpg?v=1754324244"),
+  "vzl-ct-3837": vzl("ColorTint_RedMocha_8cbf4d56-ed45-4b0d-8ba5-a231e778c424.jpg?v=1795439868"),
+  "vzl-lb-3836": vzl("LapisdeBoca_RedMocha_e048b38f-a280-484c-8d7d-ee276a19e5d0.jpg?v=1795440215"),
+  "vzl-bi-1337": vzl("1337-1.jpg?v=1754401830"),
+  "vzl-bi-1338": vzl("1338-1.jpg?v=1754401841"),
+  "vzl-bi-1339": vzl("1339-1.jpg?v=1754401851"),
+  "vzl-bi-1340": vzl("1340-1.jpg?v=1754401861"),
+  "vzl-gi-1332": vzl("1332-1.jpg?v=1754403918"),
+  "vzl-gi-1333": vzl("1333-1.jpg?v=1754403940"),
+  "vzl-gi-1334": vzl("1334-1.jpg?v=1754403958"),
+  "vzl-gi-1335": vzl("1335-1.jpg?v=1754403977"),
+  "vzl-ll-sugar": epo(1255858, "vizzela.jpg"),
+  "vzl-ll-pink": epo(437772, "vizzela.jpg"),
+  "vzl-cg-cherry": mel(346689),
+  "vzl-zx-peach": epo(689770, "vizzela.jpg"),
+  "vzl-zx-velvet": epo(689775, "vizzela.jpg"),
+  "vzl-zx-yogurt": epo(689782, "vizzela.jpg"),
+  "vzl-zx-vanilla": epo(689789, "vizzela.jpg"),
 };

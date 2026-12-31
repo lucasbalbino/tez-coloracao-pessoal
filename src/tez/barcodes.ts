@@ -2913,6 +2913,81 @@ export const EANS: Record<string, Ean[]> = {
   "vult-lp-avela": [{ code: "7898417966322", source: "varejo" }], // Avelã
   "vult-lp-rose": [{ code: "7898417966339", source: "varejo" }], // Rose
   "vult-lp-carmin": [{ code: "7898417966353", source: "varejo" }], // Carmin
+  "vzl-dl-01": [{ code: "7898640654959", source: "marca" }], // Spitz Alemão
+  "vzl-dl-02": [{ code: "7898640654966", source: "marca" }], // Shih Tzu
+  "vzl-dl-03": [{ code: "7898640654973", source: "marca" }], // Poodle
+  "vzl-dl-04": [{ code: "7898640654980", source: "marca" }], // Vira Lata
+  "vzl-dl-05": [{ code: "7898640654997", source: "marca" }], // Yorkshire
+  "vzl-dl-06": [{ code: "7898640655000", source: "marca" }], // Golden
+  "vzl-dl-07": [{ code: "7898640655017", source: "marca" }], // Beagle
+  "vzl-dl-08": [{ code: "7898640655024", source: "marca" }], // Cavalier
+  "vzl-dl-09": [{ code: "7898640655031", source: "marca" }], // Bulldog
+  "vzl-dl-10": [{ code: "7898640655048", source: "marca" }], // Pug
+  "vzl-dl-11": [{ code: "7898640655055", source: "deduzido" }], // Pinscher
+  "vzl-dl-12": [{ code: "7898640655062", source: "varejo" }], // Basset
+  "vzl-dl-13": [{ code: "7898640658421", source: "marca" }], // Labrador
+  "vzl-dl-14": [{ code: "7898640658438", source: "marca" }], // Pastor Alemão
+  "vzl-dl-15": [{ code: "7898640658445", source: "marca" }], // Husky
+  "vzl-dl-16": [{ code: "7898640658452", source: "marca" }], // Maltês
+  "vzl-dl-17": [{ code: "7898640658469", source: "marca" }], // Chow Chow
+  "vzl-dl-18": [{ code: "7898640658476", source: "marca" }], // Chihuahua
+  "vzl-dl-19": [{ code: "7908517902080", source: "marca" }], // Border Collie
+  "vzl-dl-20": [{ code: "7908517902097", source: "marca" }], // Caramelo
+  "vzl-eb-01": [{ code: "7908517900772", source: "marca" }], // Delicada
+  "vzl-eb-02": [{ code: "7908517900789", source: "marca" }], // Corajosa
+  "vzl-eb-03": [{ code: "7908517900796", source: "marca" }], // Sonhadora
+  "vzl-eb-04": [{ code: "7908517900802", source: "varejo" }], // Guerreira
+  "vzl-eb-05": [{ code: "7908517900901", source: "varejo" }], // Livre
+  "vzl-eb-06": [{ code: "7908517900918", source: "varejo" }], // Intensa
+  "vzl-eb-07": [{ code: "7908517900925", source: "varejo" }], // Maravilhosa
+  "vzl-eb-08": [{ code: "7908517900932", source: "marca" }], // Determinada
+  "vzl-el-01": [{ code: "7908517900475", source: "marca" }], // Delicada
+  "vzl-el-02": [{ code: "7908517900482", source: "marca" }], // Corajosa
+  "vzl-el-03": [{ code: "7908517900499", source: "marca" }], // Sonhadora
+  "vzl-el-04": [{ code: "7908517900505", source: "varejo" }], // Guerreira
+  "vzl-el-05": [{ code: "7908517901076", source: "varejo" }], // Livre
+  "vzl-el-06": [{ code: "7908517901083", source: "varejo" }], // Intensa
+  "vzl-el-07": [{ code: "7908517901090", source: "varejo" }], // Maravilhosa
+  "vzl-el-08": [{ code: "7908517901106", source: "marca" }], // Determinada
+  "vzl-il-01": [{ code: "7898640655512", source: "marca" }], // Mozão
+  "vzl-il-02": [{ code: "7898640655529", source: "varejo" }], // Vida
+  "vzl-il-03": [{ code: "7898640655536", source: "marca" }], // Crush
+  "vzl-il-04": [{ code: "7898640655543", source: "varejo" }], // Coração
+  "vzl-il-05": [{ code: "7898640655550", source: "varejo" }], // Bebê
+  "vzl-il-06": [{ code: "7898640655567", source: "varejo" }], // Xuxu
+  "vzl-il-07": [{ code: "7908517905258", source: "marca" }], // Anjo
+  "vzl-il-08": [{ code: "7908517905265", source: "marca" }], // Docinho
+  "vzl-il-09": [{ code: "7908517905272", source: "marca" }], // Amor
+  "vzl-il-10": [{ code: "7908517905289", source: "marca" }], // Baby
+  "vzl-hl-1342": [{ code: "7908517901946", source: "marca" }], // Brown
+  "vzl-hl-1343": [{ code: "7908517901953", source: "marca" }], // Crystal
+  "vzl-pl-79": [{ code: "7898640655499", source: "marca" }], // Incolor
+  "vzl-pl-80": [{ code: "7898640656380", source: "marca" }], // Tint
+  "vzl-lo-1309": [{ code: "7908517907153", source: "marca" }], // Gummy Panda
+  "vzl-lo-1411": [{ code: "7908517907917", source: "marca" }], // Limoncello
+  "vzl-lo-3632": [{ code: "7908517908501", source: "marca" }], // As Brabas Corinthians
+  "vzl-lo-3832": [{ code: "7908517908990", source: "marca" }], // Berry Together
+  "vzl-xo-196": [{ code: "7898640657776", source: "marca" }], // Beijão
+  "vzl-xo-197": [{ code: "7898640657790", source: "marca" }], // Bitoquinha
+  "vzl-xo-198": [{ code: "7898640657783", source: "marca" }], // Apaixonado
+  "vzl-xo-199": [{ code: "7898640657806", source: "marca" }], // Selinho
+  "vzl-ct-3837": [{ code: "7908517908822", source: "marca" }], // Red Mocha
+  "vzl-lb-3836": [{ code: "7908517908839", source: "marca" }], // Red Mocha
+  "vzl-bi-1337": [{ code: "7908517905470", source: "marca" }], // Voa Voa
+  "vzl-bi-1340": [{ code: "7908517905500", source: "marca" }], // Catavento
+  "vzl-gi-1332": [{ code: "7908517905517", source: "marca" }], // Aurora
+  "vzl-gi-1333": [{ code: "7908517905524", source: "marca" }], // Vagalume
+  "vzl-gi-1334": [{ code: "7908517905531", source: "marca" }], // Cometa
+  "vzl-gi-1335": [{ code: "7908517905548", source: "marca" }], // Estrelinha
+  "vzl-ll-sugar": [{ code: "7898640657400", source: "varejo" }], // Pop Sugar
+  "vzl-ll-pink": [{ code: "7898640657417", source: "varejo" }], // Pop Pink
+  "vzl-ll-kiss": [{ code: "7898640657424", source: "varejo" }], // Pop Kiss
+  "vzl-ll-berry": [{ code: "7898640657431", source: "varejo" }], // Pop Berry
+  "vzl-cg-cherry": [{ code: "7908517907184", source: "varejo" }], // Cherry
+  "vzl-zx-peach": [{ code: "7908517905340", source: "varejo" }], // Peach Pie
+  "vzl-zx-velvet": [{ code: "7908517905357", source: "varejo" }], // Red Velvet
+  "vzl-zx-yogurt": [{ code: "7908517905364", source: "varejo" }], // Frozen Yogurt
+  "vzl-zx-vanilla": [{ code: "7908517905371", source: "varejo" }], // Vanilla Cake
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

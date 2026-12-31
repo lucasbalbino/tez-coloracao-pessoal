@@ -765,6 +765,34 @@ export const UNRATED: Unrated[] = [
   ...tones("vult-gv", "transparente", [
     ["incolor", "Incolor"],
   ]),
+  ...tones("vzl-el", "amostra", [["04", "04 Guerreira"]]),
+  ...tones("vzl-il", "transparente", [["03", "03 Crush"]]),
+  ...tones("vzl-hl", "transparente", [["1343", "Crystal"]]),
+  ...tones("vzl-pl", "transparente", [["79", "Incolor"]]),
+  ...tones("vzl-pl", "amostra", [["80", "Tint"]]),
+  ...tones("vzl-lo", "muda", [["1309", "Gummy Panda"]]),
+  ...tones("vzl-lo", "transparente", [
+    ["1411", "Limoncello"],
+    ["3632", "As Brabas Corinthians"],
+    ["3832", "Berry Together"],
+  ]),
+  ...tones("vzl-xo", "amostra", [
+    ["196", "Beijão"],
+    ["198", "Apaixonado"],
+    ["199", "Selinho"],
+  ]),
+  ...tones("vzl-xo", "transparente", [["197", "Bitoquinha"]]),
+  ...tones("vzl-gi", "transparente", [
+    ["1332", "Aurora"],
+    ["1333", "Vagalume"],
+    ["1334", "Cometa"],
+    ["1335", "Estrelinha"],
+  ]),
+  ...tones("vzl-cg", "amostra", [["cherry", "Cherry"]]),
+  ...tones("vzl-zx", "transparente", [
+    ["peach", "Peach Pie"],
+    ["vanilla", "Vanilla Cake"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
