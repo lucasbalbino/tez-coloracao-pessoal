@@ -2292,6 +2292,7 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ct-hb823310": [{ code: "6932159610813", source: "marca" }], // Cold
   "rr-ct-hb823311": [{ code: "6932159610820", source: "marca" }], // Heartbreaker
   "rr-ct-hb823312": [{ code: "6932159610837", source: "marca" }], // Intentions
+  "rr-mpl-hb573": [{ code: "7898671428994", source: "marca" }], // Gloss Plump
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

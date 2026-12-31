@@ -615,6 +615,9 @@ export const UNRATED: Unrated[] = [
     ["hb74003", "Jasper"],
     ["hb74004", "Tiger Eye"],
   ]),
+  // CONFERIR: Tom único. A loja escreve Plum no título e Plump na descrição. Só há foto da embalagem, e a cor
+  // nela não é a que fica nos lábios. Os tons ficam em estudo até haver uma amostra.
+  ...tones("rr-mpl", "amostra", [["hb573", "Gloss Plump"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -3027,6 +3027,14 @@ export const LINES = {
     desc: "Tinta cremosa para lábios, olhos e bochechas.",
     bareNames: true,
   },
+  "rr-mpl": {
+    brand: "Ruby Rose",
+    name: "Mood Gloss Plump",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com efeito de volume.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
