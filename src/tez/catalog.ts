@@ -2486,6 +2486,13 @@ export const LINES = {
     desc: "Batom líquido matte com partículas de brilho.",
     bareNames: true,
   },
+  "avon-psv": {
+    brand: "Avon",
+    name: "Power Stay Creamy Vinyl",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido cremoso de acabamento vinílico.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5802,6 +5809,20 @@ export const PRODUCTS: Product[] = [
     ["148363", "Magenta Reluzente", "#912952", "ameixa"],
     ["148372", "Púrpura Deslumbrante", "#671a5b", "roxo"],
     ["148390", "Nude Pérola", "#7b3d40", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: textura do produto na foto oficial de cada tom, a parte de cor
+  // cheia.
+  ...shades("avon-psv", "estimada", [
+    ["204678", "Vermelho Rosé", "#a12b2d", "vermelho queimado"],
+    ["204679", "Nude Musa", "#9c4e49", "marrom avermelhado"],
+    ["204680", "Malva Magnético", "#9e595a", "marrom rosado"],
+    ["204681", "Magenta Fascinante", "#8b2246", "vinho"],
+    ["204682", "Tô de Vinho", "#4e0115", "vinho escuro"],
+    ["204683", "Vermelhaço", "#bd202a", "vermelho"],
+    ["204684", "Uva Rosada", "#6c253d", "ameixa escuro"],
+    ["204685", "Marrom Coral", "#85583c", "marrom"],
+    ["204686", "Rosa Castanho", "#964744", "marrom avermelhado"],
+    ["204687", "Vermelho Rosado", "#ba363f", "vermelho queimado"],
   ]),
 ];
 
