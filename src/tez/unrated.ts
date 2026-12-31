@@ -580,6 +580,10 @@ export const UNRATED: Unrated[] = [
     ["hbl6501-5", "RB50"],
     ["hbl6501-6", "RB60"],
   ]),
+  ...tones("rr-dkiss", "amostra", [
+    ["hbl6203-4", "DK04"],
+    ["hbl6203-11", "DK11"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

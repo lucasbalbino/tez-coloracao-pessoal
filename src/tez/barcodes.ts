@@ -2234,6 +2234,18 @@ export const EANS: Record<string, Ean[]> = {
   "rr-lux-hbl6000-2": [{ code: "7900083010992", source: "marca" }], // LL20
   "rr-lux-hbl6000-3": [{ code: "7900083011005", source: "marca" }], // LL30
   "rr-lux-hbl6000-5": [{ code: "7900083011029", source: "marca" }], // LL50
+  "rr-dkiss-hbl6203-1": [{ code: "7900083013047", source: "marca" }], // DK01
+  "rr-dkiss-hbl6203-2": [{ code: "7900083013054", source: "marca" }], // DK02
+  "rr-dkiss-hbl6203-3": [{ code: "7900083013061", source: "marca" }], // DK03
+  "rr-dkiss-hbl6203-4": [{ code: "7900083013078", source: "marca" }], // DK04
+  "rr-dkiss-hbl6203-5": [{ code: "7900083013085", source: "marca" }], // DK05
+  "rr-dkiss-hbl6203-6": [{ code: "7900083013092", source: "marca" }], // DK06
+  "rr-dkiss-hbl6203-7": [{ code: "7900083013108", source: "marca" }], // DK07
+  "rr-dkiss-hbl6203-8": [{ code: "7900083013115", source: "marca" }], // DK08
+  "rr-dkiss-hbl6203-9": [{ code: "7900083013122", source: "marca" }], // DK09
+  "rr-dkiss-hbl6203-10": [{ code: "7900083013139", source: "marca" }], // DK10
+  "rr-dkiss-hbl6203-11": [{ code: "7900083013146", source: "marca" }], // DK11
+  "rr-dkiss-hbl6203-12": [{ code: "7900083013153", source: "marca" }], // DK12
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

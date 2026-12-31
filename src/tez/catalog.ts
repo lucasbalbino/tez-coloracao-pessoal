@@ -2959,6 +2959,13 @@ export const LINES = {
     desc: "Batom em bala, de acabamento acetinado.",
     bareNames: true,
   },
+  "rr-dkiss": {
+    brand: "Ruby Rose",
+    name: "Duo Kiss",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom matte em uma ponta e gloss na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6874,6 +6881,22 @@ export const PRODUCTS: Product[] = [
     ["hbl6000-2", "LL20", "#702b34", "marrom avermelhado"],
     ["hbl6000-3", "LL30", "#8b3244", "vinho"],
     ["hbl6000-5", "LL50", "#4e2124", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A nota vale para o batom. DK04 usa a amostra do DK02, e DK11, a do DK01. No DK04 a embalagem
+  // aberta mostra um magenta. Os dois ficaram em estudo.
+  ...shades("rr-dkiss", "estimada", [
+    ["hbl6203-1", "DK01", "#f43834", "vermelho"],
+    ["hbl6203-2", "DK02", "#ef7a7b", "rosa coral"],
+    ["hbl6203-3", "DK03", "#d20058", "pink magenta"],
+    ["hbl6203-5", "DK05", "#d51f39", "vermelho"],
+    ["hbl6203-6", "DK06", "#e18979", "nude pêssego"],
+    ["hbl6203-7", "DK07", "#9c1a38", "vinho"],
+    ["hbl6203-8", "DK08", "#e0726a", "rosa pêssego"],
+    ["hbl6203-9", "DK09", "#d53751", "vermelho rosado"],
+    ["hbl6203-10", "DK10", "#88463e", "marrom avermelhado"],
+    ["hbl6203-12", "DK12", "#e11e41", "vermelho rosado"],
   ]),
 ];
 
