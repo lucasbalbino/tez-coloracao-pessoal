@@ -2682,6 +2682,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-sweets": {
+    brand: "Avon",
+    name: "Sweets Balm Multifuncional",
+    category: "BÁLSAMO · MULTIFUNCIONAL",
+    desc: "Bálsamo em pote para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6317,6 +6325,11 @@ export const PRODUCTS: Product[] = [
   ...shades("avon-alice", "estimada", [
     ["244327", "Elixir Sereno", "#9c584d", "marrom rosado"],
     ["244338", "Elixir Escarlate", "#942d3b", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: produto no pote aberto, na foto oficial.
+  ...shades("avon-sweets", "estimada", [
+    ["256544", "K-Jelly", "#f35064", "rosa morango"],
+    ["256545", "K-Pudim", "#7d3d3d", "marrom avermelhado"],
   ]),
 ];
 
