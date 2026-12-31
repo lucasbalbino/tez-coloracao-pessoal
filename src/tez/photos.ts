@@ -43,6 +43,7 @@ const rr = (file: string) => () => `https://static.cdnlive.com.br/uploads/724/${
 const vzl = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0744/9201/8941/files/${file}&width=${px}`;
 /** Os tons da Vizzela que saíram da loja dela usam as fotos da Melinda, da Sunset e da Época Cosméticos. */
 const mel = (id: number) => (px: number) => `https://tdc0tj.vteximg.com.br/arquivos/ids/${id}-${px}-auto/vizzela.jpg`;
+const sun = (file: string) => (px: number) => `https://cdn.vnda.com.br/${px}x/sunsetcosmeticos/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3182,4 +3183,14 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-el-06": mel(349725),
   "vzl-el-07": mel(349718),
   "vzl-el-08": vzl("Lipliner_Determinada_aberto_73d72886-4f77-4400-9118-17b8f8655fe9.jpg?v=1776257432"),
+  "vzl-il-01": vzl("71-1.jpg?v=1753982484"),
+  "vzl-il-02": sun("2024/05/03/15_31_30_987_d6d63766b10f58d96e25dc806609093c.jpg"),
+  "vzl-il-03": vzl("72-1.jpg?v=1753982502"),
+  "vzl-il-04": epo(436284, "vizzela.jpg"),
+  "vzl-il-05": sun("2024/05/03/15_31_25_484_495d4a571c803c0b041dcc2de9c65348.jpg"),
+  "vzl-il-06": sun("2024/05/03/15_31_23_757_71a9ac7b4b35e9822c2db9b983149dc6.jpg"),
+  "vzl-il-07": vzl("73-1.jpg?v=1753982519"),
+  "vzl-il-08": vzl("74-1.jpg?v=1753982535"),
+  "vzl-il-09": vzl("75-1.jpg?v=1753982551"),
+  "vzl-il-10": vzl("76-1.jpg?v=1753982566"),
 };

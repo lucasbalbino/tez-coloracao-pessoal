@@ -2718,6 +2718,16 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-el-06": [{ code: "7908517901083", source: "varejo" }], // Intensa
   "vzl-el-07": [{ code: "7908517901090", source: "varejo" }], // Maravilhosa
   "vzl-el-08": [{ code: "7908517901106", source: "marca" }], // Determinada
+  "vzl-il-01": [{ code: "7898640655512", source: "marca" }], // Mozão
+  "vzl-il-02": [{ code: "7898640655529", source: "varejo" }], // Vida
+  "vzl-il-03": [{ code: "7898640655536", source: "marca" }], // Crush
+  "vzl-il-04": [{ code: "7898640655543", source: "varejo" }], // Coração
+  "vzl-il-05": [{ code: "7898640655550", source: "varejo" }], // Bebê
+  "vzl-il-06": [{ code: "7898640655567", source: "varejo" }], // Xuxu
+  "vzl-il-07": [{ code: "7908517905258", source: "marca" }], // Anjo
+  "vzl-il-08": [{ code: "7908517905265", source: "marca" }], // Docinho
+  "vzl-il-09": [{ code: "7908517905272", source: "marca" }], // Amor
+  "vzl-il-10": [{ code: "7908517905289", source: "marca" }], // Baby
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

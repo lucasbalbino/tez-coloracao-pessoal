@@ -3378,6 +3378,13 @@ export const LINES = {
     category: "LÁPIS LABIAL · MATTE",
     desc: "Lapiseira labial retrátil, de ponta fina.",
   },
+  "vzl-il": {
+    brand: "Vizzela",
+    name: "In Love",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, em versões com e sem partículas de brilho.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7925,6 +7932,20 @@ export const PRODUCTS: Product[] = [
     ["06", "Intensa", "#9e5755", "rosa queimado"],
     ["07", "Maravilhosa", "#924e42", "marrom avermelhado"],
     ["08", "Determinada", "#6b3c37", "marrom escuro"],
+  ]),
+  // Cores lidas em vizzela.com.br, epocacosmeticos.com.br e sunsetcosmeticos.com.br em 31/12/2026: foto do frasco de frente, recorte na parte baixa, sem letras.
+  // CONFERIR: O brilho altera a leitura da cor. 02, 04, 05 e 06 são da embalagem antiga; a mais incerta é a do 10.
+  // No 06, a foto de um revendedor mostra um coral claro (#e3757e).
+  ...shades("vzl-il", "estimada", [
+    ["01", "Mozão", "#ba6074", "rosa queimado"],
+    ["02", "Vida", "#ae7b6f", "nude"],
+    ["04", "Coração", "#942226", "vermelho escuro"],
+    ["05", "Bebê", "#8b4c5b", "malva escuro"],
+    ["06", "Xuxu", "#af6062", "rosa queimado"],
+    ["07", "Anjo", "#d7879d", "rosa claro"],
+    ["08", "Docinho", "#c6857c", "nude pêssego"],
+    ["09", "Amor", "#ad5e5c", "rosa queimado"],
+    ["10", "Baby", "#c63e73", "rosa pink"],
   ]),
 ];
 

@@ -687,6 +687,7 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("rr-fps", "transparente", [["hb558", "FPS 15"]]),
   ...tones("vzl-el", "amostra", [["04", "04 Guerreira"]]),
+  ...tones("vzl-il", "transparente", [["03", "03 Crush"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
