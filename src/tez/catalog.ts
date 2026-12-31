@@ -2791,6 +2791,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-lum": {
+    brand: "Ruby Rose",
+    name: "Wonder Gloss Labial Lumen",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito vinílico, com micropartículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6532,6 +6540,15 @@ export const PRODUCTS: Product[] = [
   ...shades("rr-iris", "estimada", [
     ["hbl6413-3", "Burgundy Brown", "#3e0d10", "vinho escuro"],
     ["hbl6413-4", "Copatonic", "#361417", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O brilho altera a leitura da cor. Noctiluca e Shining são cinza e Star é preto: entraram como
+  // cor de efeito. Lux, Splendid, Sparkle, Constelattion, Clear, Burning e Sunlight são claros demais na
+  // textura e entraram como quase sem cor. Conferir Clear e Sunlight, que são rosados. A grafia Constelattion
+  // é a da loja.
+  ...shades("rr-lum", "estimada", [
+    ["hbl6414-5", "Glorious", "#954d46", "marrom avermelhado"],
+    ["hbl6414-6", "Bright", "#e0938c", "rosa nude"],
   ]),
 ];
 

@@ -2108,6 +2108,18 @@ export const EANS: Record<string, Ean[]> = {
   "rr-iris-hbl6413-4": [{ code: "7900083022056", source: "marca" }], // Copatonic
   "rr-iris-hbl6413-5": [{ code: "7900083022063", source: "marca" }], // War Chief
   "rr-iris-hbl6413-6": [{ code: "7900083022070", source: "marca" }], // Superstition
+  "rr-lum-hbl6414-1": [{ code: "7900083021790", source: "marca" }], // Lux
+  "rr-lum-hbl6414-2": [{ code: "7900083021806", source: "marca" }], // Splendid
+  "rr-lum-hbl6414-3": [{ code: "7900083021813", source: "marca" }], // Shining
+  "rr-lum-hbl6414-4": [{ code: "7900083021820", source: "marca" }], // Star
+  "rr-lum-hbl6414-5": [{ code: "7900083021837", source: "marca" }], // Glorious
+  "rr-lum-hbl6414-6": [{ code: "7900083021844", source: "marca" }], // Bright
+  "rr-lum-hbl6414-7": [{ code: "7900083021851", source: "marca" }], // Sparkle
+  "rr-lum-hbl6414-8": [{ code: "7900083021868", source: "marca" }], // Sunlight
+  "rr-lum-hbl6414-9": [{ code: "7900083021875", source: "marca" }], // Burning
+  "rr-lum-hbl6414-10": [{ code: "7900083021882", source: "marca" }], // Clear
+  "rr-lum-hbl6414-11": [{ code: "7900083023015", source: "marca" }], // Noctiluca
+  "rr-lum-hbl6414-12": [{ code: "7900083023022", source: "marca" }], // Constelattion
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -512,6 +512,20 @@ export const UNRATED: Unrated[] = [
     ["hbl6413-6", "Superstition"],
   ]),
   ...tones("rr-iris", "amostra", [["hbl6413-5", "War Chief"]]),
+  ...tones("rr-lum", "transparente", [
+    ["hbl6414-1", "Lux"],
+    ["hbl6414-2", "Splendid"],
+    ["hbl6414-7", "Sparkle"],
+    ["hbl6414-8", "Sunlight"],
+    ["hbl6414-9", "Burning"],
+    ["hbl6414-10", "Clear"],
+    ["hbl6414-12", "Constelattion"],
+  ]),
+  ...tones("rr-lum", "fantasia", [
+    ["hbl6414-3", "Shining"],
+    ["hbl6414-4", "Star"],
+    ["hbl6414-11", "Noctiluca"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
