@@ -3533,6 +3533,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-ag": {
+    brand: "Vult",
+    name: "Aquatint Gel",
+    category: "LIP TINT · NATURAL",
+    desc: "Tint em gel para lábios e bochechas, de cor natural.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8218,6 +8226,11 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: Melancia e Morango têm dois códigos de barras cada, os dois publicados por uma farmácia. Podem ser de versões diferentes.
   ...shades("vult-pl", "estimada", [
     ["z54899", "Amora", "#800030", "vinho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Violet: a amostra oficial é quase preta porque mostra o líquido; a marca descreve o resultado como rosado. Por isso, sem nota.
+  ...shades("vult-ag", "estimada", [
+    ["z53679", "Red", "#c2001b", "vermelho"],
   ]),
 ];
 
