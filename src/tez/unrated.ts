@@ -402,6 +402,8 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("bot-mgl", "transparente", [["b51180", "Crystal Icon"]]),
   ...tones("bot-mld", "fantasia", [["b51185", "Furta-Cor Glow"]]),
+  // O frasco é opaco, e só há foto do aplicador.
+  ...tones("bot-muu", "amostra", [["b81951", "Nude"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

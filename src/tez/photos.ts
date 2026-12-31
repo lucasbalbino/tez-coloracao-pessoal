@@ -2190,4 +2190,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mlp-b71497": qdbs("B71497/Slide1.JPG"),
   "bot-mlp-b71498": qdbs("B71498/Slide2.JPG"),
   "bot-mlp-b71496": qdb("B71496/333e2762-8457-4133-a4e3-eefd1cbef0b4-lapis-labial-red-supreme-make-b.png"),
+  "bot-muu-b81951": qdbs("B81951/81951-01.png"),
 };

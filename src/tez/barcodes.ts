@@ -1927,6 +1927,7 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mlp-b71497": [{ code: "7891033714971", source: "deduzido" }], // Brown
   "bot-mlp-b71498": [{ code: "7891033714988", source: "deduzido" }], // Nude Malva
   "bot-mlp-b71496": [{ code: "7891033714964", source: "deduzido" }], // Red Supreme
+  "bot-muu-b81951": [{ code: "7891033819515", source: "deduzido" }], // Nude
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
