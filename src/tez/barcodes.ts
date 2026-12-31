@@ -3049,6 +3049,7 @@ export const EANS: Record<string, Ean[]> = {
   "detoni-iv-203": [{ code: "7898750181109", source: "marca" }], // Dusty Rose
   "detoni-iv-204": [{ code: "7898750181116", source: "marca" }], // Satin Rose
   "detoni-iv-305": [{ code: "7898750180157", source: "marca" }], // Paparazzi
+  "detoni-lv-lv005db": [{ code: "7898750180119", source: "marca" }], // Barbados Cherry
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

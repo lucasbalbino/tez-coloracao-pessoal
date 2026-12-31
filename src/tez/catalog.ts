@@ -3866,6 +3866,13 @@ export const LINES = {
     category: "BATOM · AVELUDADO",
     desc: "Batom em bastão, cremoso e de acabamento aveludado.",
   },
+  "detoni-lv": {
+    brand: "Detoni Beauty",
+    name: "Liquid Velvet",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado e textura leve.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8931,6 +8938,14 @@ export const PRODUCTS: Product[] = [
     ["203", "Dusty Rose", "#92494c", "marrom avermelhado"],
     ["204", "Satin Rose", "#a74c4e", "marrom rosado"],
     ["305", "Paparazzi", "#ac0025", "vermelho cereja"],
+  ]),
+  // Cores lidas em detonibeauty.com.br e loja da Detoni Beauty no Rappi em 31/12/2026: foto de frente do frasco, recorte no centro do produto.
+  // CONFERIR: Só o Barbados Cherry continua no site da marca. Os códigos dos outros são nossos.
+  ...shades("detoni-lv", "estimada", [
+    ["lv005db", "Barbados Cherry", "#9c0b1c", "vermelho"],
+    ["amberbrown", "Amber Brown", "#bb8775", "nude terracota"],
+    ["fadedrose", "Faded Rose", "#b96962", "marrom rosado"],
+    ["tandoorispice", "Tandoori Spice", "#c05451", "rosa queimado"],
   ]),
 ];
 

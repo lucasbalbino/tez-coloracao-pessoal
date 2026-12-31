@@ -3525,4 +3525,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "detoni-iv-203": dto("BATOM_ICONIC_VELVET_203_DUSTY_ROSE.png?v=1793828124"),
   "detoni-iv-204": dto("BATOM_ICONIC_VELVET_204_SATIN_ROSE.png?v=1793828101"),
   "detoni-iv-305": dto("1_6ba10985-8388-4195-bd7e-5b9d0df95b5f.png?v=1760884790"),
+  "detoni-lv-lv005db": dto("19_8d1b300f-9c51-40e9-b4ba-78ddfb58673a.png?v=1760884761"),
+  "detoni-lv-amberbrown": rap("1724452452562_00f3cb37-6654-4c55-ba62-86aaa5bd101d_1.png"),
+  "detoni-lv-fadedrose": rap("1724452492474_0086c957-6b9f-40d2-ad23-7f81f6638c99_9.png"),
+  "detoni-lv-tandoorispice": rap("1724452468619_f5bdd2bb-891a-41e4-9952-99c6a0a7895b_15.png"),
 };
