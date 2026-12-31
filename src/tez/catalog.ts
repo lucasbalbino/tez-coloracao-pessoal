@@ -2479,6 +2479,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte, de longa duração.",
     bareNames: true,
   },
+  "avon-psg": {
+    brand: "Avon",
+    name: "Power Stay Glitter Effect",
+    category: "BATOM LÍQUIDO · GLITTER",
+    desc: "Batom líquido matte com partículas de brilho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5785,6 +5792,16 @@ export const PRODUCTS: Product[] = [
     ["216712", "Vermelho Radiante", "#860b3a", "vinho"],
     ["216713", "Vermelho Canela", "#89252d", "vermelho escuro"],
     ["216714", "Quase Vermelho", "#d2657a", "rosa pink"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca, com a mediana da área, por causa do glitter.
+  ...shades("avon-psg", "estimada", [
+    ["135573", "Malva Luminoso", "#b20750", "pink magenta"],
+    ["135574", "Nude Iluminado", "#7c3b3f", "marrom avermelhado"],
+    ["135575", "Cereja Brilhante", "#a72725", "vermelho"],
+    ["148363", "Magenta Reluzente", "#912952", "ameixa"],
+    ["148372", "Púrpura Deslumbrante", "#671a5b", "roxo"],
+    ["148390", "Nude Pérola", "#7b3d40", "marrom avermelhado"],
   ]),
 ];
 

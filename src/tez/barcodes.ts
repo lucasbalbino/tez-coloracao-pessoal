@@ -1990,6 +1990,9 @@ export const EANS: Record<string, Ean[]> = {
   "avon-psl-152753": [{ code: "7909189318117", source: "varejo" }], // Nude Coral
   "avon-psl-216712": [{ code: "7909189380978", source: "varejo" }], // Vermelho Radiante
   "avon-psl-216714": [{ code: "7909189380992", source: "varejo" }], // Quase Vermelho
+  "avon-psg-135574": [{ code: "7909189259557", source: "varejo" }], // Nude Iluminado
+  "avon-psg-148363": [{ code: "7909189318001", source: "varejo" }], // Magenta Reluzente
+  "avon-psg-148390": [{ code: "7909189318025", source: "varejo" }], // Nude Pérola
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
