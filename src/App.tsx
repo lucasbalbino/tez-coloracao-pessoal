@@ -30,6 +30,7 @@ import { BrandFilter } from "./tez/BrandFilter";
 import { daily } from "./tez/daily";
 import { ProductCard } from "./tez/ProductCard";
 import { ProductRow } from "./tez/ProductRow";
+import { AxisCards } from "./tez/AxisCards";
 import { LineTones, TryOn } from "./tez/BuyingGuide";
 import { ProductPhoto } from "./tez/ProductPhoto";
 import { ScoreGuide } from "./tez/ScoreGuide";
@@ -448,22 +449,14 @@ function ProductDetail({ st, T, fd, fm, ct, resAcc, seasonLabel, actions }: any)
                 <div style={{ height: 9, width: "100%", background: T.line, marginTop: 20 }}><div style={{ height: 9, width: sc + "%", background: resAcc }} /></div>
                 {p.sheer && <SheerNote T={T} />}
                 <div style={{ fontFamily: fm, fontSize: 15, lineHeight: 1.55, color: T.ink, marginTop: 20 }}>{analysis!.prose}</div>
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(88px, 1fr))", gap: 5, marginTop: 20 }}>
-                  {analysis!.axes.map((a) => (
-                    <div key={a.k} style={{ minWidth: 0, border: `1px solid ${T.line}`, padding: "12px clamp(4px, 10vw - 32px, 8px)" }}>
-                      <div style={{ fontFamily: fm, fontSize: 13, color: T.muted }}>{a.k}</div>
-                      <div style={{ fontFamily: fd, fontSize: 18, marginTop: 7, lineHeight: 1 }}>{a.v}</div>
-                      <div style={{ fontFamily: fm, fontSize: 13, marginTop: 7, color: a.ok ? T.seasonAccentText : T.muted }}>{a.ok ? "✓ alinha" : "✕ destoa"}</div>
-                    </div>
-                  ))}
-                </div>
+                <AxisCards key={p.id} axes={analysis!.axes} shade={p.shade} T={T} />
               </>
             )}
             {ends.length > 1 && p.sheer && <SheerNote T={T} />}
           </div>
         )}
 
-        <TryOn key={`tip-${p.id}`} T={T} />
+        <TryOn key={`tip-${p.id}`} category={p.category} T={T} />
         {rated && (
           <>
             <SeasonRanking key={p.id} product={rated} season={st.season} T={T} />

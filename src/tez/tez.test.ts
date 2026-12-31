@@ -4,16 +4,16 @@ import { existsSync, readFileSync } from "node:fs";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
 import { failureOf } from "./camera";
 import { BRAND_INFO, lineDesc, LINES, PRODUCTS, PRODUCT_BY_ID, type Line, type Product } from "./catalog";
-import { distance } from "./color";
+import { axesOf, distance, gapsOf } from "./color";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
-import { compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ranking, GREAT, scoreOf, USABLE } from "./logic";
+import { ALIGNED, analyze, compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ranking, GREAT, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
 import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
-import { drawTip, LIP_TIPS } from "./tips";
+import { drawTip, tipKindOf, TIPS, type TipKind } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
 import { firstPerson } from "./shareStory";
@@ -283,14 +283,55 @@ test("os outros tons da linha combinam com a cartela, do melhor ao pior, sem o p
   assert.ok(shown > 0);
 });
 
-test("são 20 dicas diferentes, e o sorteio passa por todas sem repetir a anterior", () => {
-  assert.equal(LIP_TIPS.length, 20);
-  assert.equal(new Set(LIP_TIPS).size, 20);
-  for (const t of LIP_TIPS) assert.ok(!/[—–]/.test(t), t);
-  // Mil sorteios: faltar uma das 20 é praticamente impossível.
-  const draws = Array.from({ length: 1000 }, drawTip);
-  assert.deepEqual(new Set(draws), new Set(LIP_TIPS));
-  draws.forEach((t, i) => assert.ok(i === 0 || t !== draws[i - 1]));
+test("cada tipo de produto tem as suas dicas, sem nenhuma repetida entre eles", () => {
+  const all = Object.values(TIPS).flat();
+  assert.equal(new Set(all).size, all.length);
+  for (const [kind, list] of Object.entries(TIPS)) assert.ok(list.length >= 5, kind);
+  for (const t of all) assert.ok(!/[—–]/.test(t), t);
+});
+
+test("toda categoria do catálogo tem um tipo de dica, e nenhum tipo sobra", () => {
+  const kinds = new Set<TipKind>();
+  for (const { category } of Object.values(LINES)) {
+    const kind = tipKindOf(category);
+    assert.ok(kind, category);
+    kinds.add(kind);
+  }
+  assert.deepEqual([...kinds].sort(), Object.keys(TIPS).sort());
+  for (const [category, kind] of [
+    ["BATOM · CREMOSO", "cremoso"], ["BATOM · SEMI-MATTE", "matte"], ["BATOM EM LÁPIS · MATTE", "matte"], ["BATOM LÍQUIDO · MATTE", "liquidoMatte"],
+    ["BATOM LÍQUIDO · VINÍLICO", "liquidoBrilho"], ["LÁPIS LABIAL · CREMOSO", "lapis"], ["LÁPIS LABIAL · INCOLOR", "incolor"],
+    ["BÁLSAMO LABIAL · MUDA DE COR", "muda"], ["BATOM LÍQUIDO · MATTE E GLOSS", "duo"], ["BATOM LÍQUIDO · METÁLICO", "efeito"],
+  ]) assert.equal(tipKindOf(category), kind, category);
+});
+
+test("o sorteio passa por todas as dicas do tipo, só por elas, sem repetir a anterior", () => {
+  for (const [category, kind] of [["BATOM · CREMOSO", "cremoso"], ["BATOM LÍQUIDO · MATTE", "liquidoMatte"], ["LÁPIS LABIAL · CREMOSO", "lapis"]] as const) {
+    // Mil sorteios: faltar uma é praticamente impossível.
+    const draws = Array.from({ length: 1000 }, () => drawTip(category));
+    assert.deepEqual(new Set(draws), new Set(TIPS[kind]));
+    draws.forEach((t, i) => assert.ok(i === 0 || t !== draws[i - 1]));
+  }
+});
+
+test("o termômetro de cada dimensão concorda com o alinha ou destoa e com a escala", () => {
+  for (const p of PRODUCTS.flatMap(endsOf)) for (const { key } of SEASONS) {
+    const gaps = gapsOf(axesOf(p.shade), key);
+    for (const a of analyze(p, key).axes) {
+      const at = `${p.id} ${key} ${a.key}`;
+      const [lo, hi] = a.range;
+      assert.ok(lo >= 0 && lo < hi && hi <= 100 && a.at >= 0 && a.at <= 100, at);
+      assert.equal(a.ok, a.at >= lo && a.at <= hi, at);
+      assert.equal(a.ok, a.level > ALIGNED, at);
+      assert.ok(Math.abs(a.level - Math.max(0, 1 - gaps[a.key])) < 1e-9, at);
+      // O motivo diz para que lado a cor escapa.
+      if (!a.ok) assert.ok(a.why.includes(`mais ${a.ends[a.at > hi ? 1 : 0]}`), at);
+    }
+  }
+  // Cada dimensão tem escala e explicação próprias.
+  const axes = analyze(PRODUCTS[0], "inv-bri").axes;
+  for (const f of ["basis", "ends", "colors"] as const) assert.equal(new Set(axes.map((a) => String(a[f]))).size, 3, f);
+  for (const c of axes.flatMap((a) => a.colors)) assert.match(c, /^#[0-9a-f]{6}$/);
 });
 
 const GROUPS = Object.keys(COLOR_GROUPS) as ColorGroup[];

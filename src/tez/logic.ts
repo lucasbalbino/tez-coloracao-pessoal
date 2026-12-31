@@ -1,7 +1,7 @@
 // Tez - color, theme and scoring helpers, ported from Tez.dc.html.
 import { INST, SEASON_BY_KEY, SEASONS, MAIN_LABEL, META, type Season } from "./data";
 import { lineDesc, type Product } from "./catalog";
-import { axesOf, gapsOf, scoreAxes, targetOf, type AxisKey } from "./color";
+import { axesOf, gapsOf, rangeOf, scoreAxes, spectrumOf, targetOf, toScale, type AxisKey } from "./color";
 
 // --- color helpers ---
 function rgb(h: string): [number, number, number] {
@@ -150,12 +150,66 @@ export function analyze(p: Product, season: string) {
   const prose =
     gaps[worst] < OFF
       ? "Temperatura, profundidade e intensidade conversam com a sua cartela - a cor acende a pele em vez de apagá-la."
-      : {
-          temp: `A cor é mais ${above ? "quente" : "fria"} do que a sua cartela pede e tende a competir com a sua pele em vez de iluminá-la.`,
-          light: `A cor é mais ${above ? "clara" : "escura"} do que a sua cartela pede e pode ${above ? "sumir no rosto" : "pesar no rosto"}.`,
-          chroma: `A cor é mais ${above ? "viva" : "suave"} do que a sua cartela pede e pode ${above ? "aparecer antes de você" : "deixar o rosto apagado"}.`,
-        }[worst];
-  return { prose, axes: keys.map((k) => ({ k: AXIS_LABEL[k], v: words[k], ok: gaps[k] < OFF })) };
+      : offProse(worst, above);
+  return {
+    prose,
+    axes: keys.map((k): AxisReading => {
+      const ok = gaps[k] < OFF, above = c[k] > targetOf(season)[k];
+      const [lo, hi] = rangeOf(k, season, OFF).map(Math.round);
+      // Na borda da faixa, o arredondamento não pode contradizer o "alinha" ou o "destoa".
+      const near = Math.round(toScale(k, c[k]));
+      const at = ok ? Math.max(lo, Math.min(hi, near)) : above ? Math.max(hi + 1, near) : Math.min(lo - 1, near);
+      const [low, high] = AXIS_ENDS[k];
+      const why = !ok ? offProse(k, above)
+        : gaps[k] > 0 ? `A cor é um pouco mais ${above ? high : low} do que o ideal da sua cartela, mas a diferença é pequena e quase não se nota no rosto.`
+        : ON_PROSE[k];
+      return { key: k, k: AXIS_LABEL[k], v: words[k], ok, level: Math.max(0, 1 - gaps[k]), at, range: [lo, hi], above, ends: AXIS_ENDS[k], colors: spectrumOf(k, c), why, basis: AXIS_BASIS[k] };
+    }),
+  };
+}
+
+/** O que a página conta de cada dimensão da cor (AxisCards.tsx). */
+export interface AxisReading {
+  key: AxisKey;
+  /** O nome da dimensão e a cor do produto nela, em palavras. */
+  k: string;
+  v: string;
+  ok: boolean;
+  /** De 0, destoa por completo, a 1, dentro da faixa da cartela. "Alinha" começa em ALIGNED. */
+  level: number;
+  /** A cor e a faixa em que ela alinha com a cartela, na escala de 0 a 100. */
+  at: number;
+  range: [number, number];
+  /** A cor passa do centro da faixa: mais quente, mais clara ou mais viva. */
+  above: boolean;
+  /** Os nomes das pontas da escala e as cores dela, de 0 a 100. */
+  ends: [string, string];
+  colors: string[];
+  why: string;
+  basis: string;
+}
+/** O ponto do termômetro em que "destoa" vira "alinha". */
+export const ALIGNED = 1 - OFF;
+
+const AXIS_ENDS: Record<AxisKey, [string, string]> = { temp: ["fria", "quente"], light: ["escura", "clara"], chroma: ["suave", "viva"] };
+const ON_PROSE: Record<AxisKey, string> = {
+  temp: "A cor tem a temperatura que a sua cartela pede: conversa com o fundo da sua pele em vez de competir com ele.",
+  light: "A cor tem a profundidade que a sua cartela pede: aparece no rosto sem pesar nem sumir.",
+  chroma: "A cor tem a intensidade que a sua cartela pede: acompanha o seu rosto sem apagá-lo nem aparecer antes de você.",
+};
+const AXIS_BASIS: Record<AxisKey, string> = {
+  temp: "A escala vai da cor mais fria, puxada para o rosa e o roxo, à mais quente, puxada para o laranja. O cálculo usa o matiz do batom.",
+  light: "A escala vai do preto, em 0, ao branco, em 100. O cálculo usa a claridade do batom.",
+  chroma: "A escala vai da cor mais acinzentada à mais pura. O cálculo usa a saturação do batom.",
+};
+
+/** Por que a cor destoa, numa dimensão. */
+function offProse(k: AxisKey, above: boolean): string {
+  return {
+    temp: `A cor é mais ${above ? "quente" : "fria"} do que a sua cartela pede e tende a competir com a sua pele em vez de iluminá-la.`,
+    light: `A cor é mais ${above ? "clara" : "escura"} do que a sua cartela pede e pode ${above ? "sumir no rosto" : "pesar no rosto"}.`,
+    chroma: `A cor é mais ${above ? "viva" : "suave"} do que a sua cartela pede e pode ${above ? "aparecer antes de você" : "deixar o rosto apagado"}.`,
+  }[k];
 }
 
 // Result-accent: the selected cartela's own color dresses user-content results.

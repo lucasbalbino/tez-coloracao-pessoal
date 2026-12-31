@@ -18,9 +18,9 @@ function Block({ title, T, wide = false, children }: { title: string; T: Theme; 
   );
 }
 
-/** Uma dica sorteada (tips.ts). Use com key do produto, para mudar a cada um. */
-export function TryOn({ T }: { T: Theme }) {
-  const [tip] = useState(drawTip);
+/** Uma dica sorteada para o tipo do produto (tips.ts). Use com key do produto, para mudar a cada um. */
+export function TryOn({ category, T }: { category: string; T: Theme }) {
+  const [tip] = useState(() => drawTip(category));
   return (
     <Block title="NA HORA DE TESTAR" T={T}>
       <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.55, textWrap: "pretty", color: T.ink, margin: 0, border: `1px solid ${T.line}`, padding: 20 }}>
