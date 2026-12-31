@@ -691,6 +691,12 @@ export const UNRATED: Unrated[] = [
   ...tones("vzl-hl", "transparente", [["1343", "Crystal"]]),
   ...tones("vzl-pl", "transparente", [["79", "Incolor"]]),
   ...tones("vzl-pl", "amostra", [["80", "Tint"]]),
+  ...tones("vzl-lo", "muda", [["1309", "Gummy Panda"]]),
+  ...tones("vzl-lo", "transparente", [
+    ["1411", "Limoncello"],
+    ["3632", "As Brabas Corinthians"],
+    ["3832", "Berry Together"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

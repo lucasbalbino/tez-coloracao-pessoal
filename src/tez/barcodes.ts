@@ -2732,6 +2732,10 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-hl-1343": [{ code: "7908517901953", source: "marca" }], // Crystal
   "vzl-pl-79": [{ code: "7898640655499", source: "marca" }], // Incolor
   "vzl-pl-80": [{ code: "7898640656380", source: "marca" }], // Tint
+  "vzl-lo-1309": [{ code: "7908517907153", source: "marca" }], // Gummy Panda
+  "vzl-lo-1411": [{ code: "7908517907917", source: "marca" }], // Limoncello
+  "vzl-lo-3632": [{ code: "7908517908501", source: "marca" }], // As Brabas Corinthians
+  "vzl-lo-3832": [{ code: "7908517908990", source: "marca" }], // Berry Together
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

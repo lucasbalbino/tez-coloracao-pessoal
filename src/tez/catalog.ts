@@ -3401,6 +3401,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vzl-lo": {
+    brand: "Vizzela",
+    name: "Lip Oil Vizzela",
+    category: "ÓLEO LABIAL · BRILHO",
+    desc: "Óleo labial de brilho espelhado, em versões sem cor ou com cor muito leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
