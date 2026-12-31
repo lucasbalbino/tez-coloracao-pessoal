@@ -551,6 +551,12 @@ export const UNRATED: Unrated[] = [
     ["hbl6526-3", "3"],
     ["hbl6526-5", "5"],
   ]),
+  // CONFERIR: Cada frasco mistura duas cores que se juntam na aplicação: falta ver o resultado misturado.
+  ...tones("rr-pty", "amostra", [
+    ["hbl6406-2", "Bye Bye"],
+    ["hbl6406-4", "Just Dance"],
+    ["hbl6406-6", "One More Time"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

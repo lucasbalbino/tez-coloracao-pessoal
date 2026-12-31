@@ -2894,6 +2894,14 @@ export const LINES = {
     desc: "Gloss com fundo de cor e acabamento luminoso.",
     sheer: true,
   },
+  "rr-pty": {
+    brand: "Ruby Rose",
+    name: "Popstar Party Time",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de duas cores no mesmo frasco e acabamento luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
