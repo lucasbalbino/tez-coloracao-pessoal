@@ -2440,6 +2440,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-iil": {
+    brand: "O Boticário",
+    name: "Intense Instalip Mate",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis batom para contorno e preenchimento, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5701,6 +5708,15 @@ export const PRODUCTS: Product[] = [
   ...shades("bot-igl", "estimada", [
     ["b52281", "Nude 115", "#82373c", "marrom avermelhado"],
     ["b52282", "Rosa 215", "#c57284", "malva rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Vinho, que não tem essa
+  // amostra, a ponta do lápis.
+  ...shades("bot-iil", "estimada", [
+    ["b76597", "Nude Rosado", "#b17d81", "malva rosado"],
+    ["b76598", "Nude", "#d2938c", "nude pêssego"],
+    ["b76599", "Vermelho", "#ba4647", "vermelho queimado"],
+    ["b76601", "Vinho", "#965352", "marrom rosado"],
+    ["b82065", "Rosa", "#a84b56", "malva rosado"],
   ]),
 ];
 

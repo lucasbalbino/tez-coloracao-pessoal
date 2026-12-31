@@ -2225,4 +2225,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-ibb-b50615": qdbs("B50615/INTENSE_GLOSS_BUBBALOO_MORANGO_B50615.jpg"),
   "bot-iml-b51460": qdb("B51460/9c641c29-3418-49f2-ac2f-c20b9bc80559-bot-51460-intense-melissa-gloss-labial-transparente-frontal-01.jpg"),
   "bot-iml-b51458": qdb("B51458/93c3c397-b433-4a12-bb74-8ad376368b63-bot-51458-intense-melissa-gloss-labial-vermelho-frontal-01.jpg"),
+  "bot-iil-b76597": qdbs("B76597/Slide1.JPG"),
+  "bot-iil-b76598": qdbs("B76598/Slide3.JPG"),
+  "bot-iil-b76599": qdbs("B76599/Slide4.JPG"),
+  "bot-iil-b76601": qdbs("B76601/Slide6.JPG"),
+  "bot-iil-b82065": qdbs("B82065/82065.jpg"),
 };
