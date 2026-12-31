@@ -2331,6 +2331,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-msc": {
+    brand: "O Boticário",
+    name: "Make B. Scandal Lip & Cheek Tint",
+    category: "TINTA LABIAL · COR LEVE",
+    desc: "Tinta líquida para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5515,6 +5523,11 @@ export const PRODUCTS: Product[] = [
   ...shades("bot-mlc", "estimada", [
     ["b87102", "Color Repair Vermelho", "#c5141c", "vermelho"],
     ["b87103", "Color Repair Rosa", "#d01b4e", "vermelho rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto da textura, recorte no centro da amostra.
+  // CONFERIR: a leitura é de uma gota; espalhado, o produto fica mais leve.
+  ...shades("bot-msc", "estimada", [
+    ["b87824", "Vermelho", "#9f1822", "vermelho"],
   ]),
 ];
 

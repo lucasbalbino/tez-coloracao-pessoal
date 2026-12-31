@@ -2186,4 +2186,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mmt-b88585": qdb("B88585/eb5867a8-9f85-4315-8e62-f29488fead50-bot-51191-make-b-balm-grapewine-frontal-01.jpg"),
   "bot-mlc-b87102": qdb("B87102/cbbfc4ab-9bd7-44a5-928f-e2946dec9e9f-bot-87102-make-b-color-repair-vermelho-01.jpg"),
   "bot-mlc-b87103": qdb("B87103/59037776-e81f-4be5-832a-c2c4a31eb5cc-bot-87103-make-b-color-repair-pink-01.jpg"),
+  "bot-msc-b87824": qdb("B87824/fec69faf-1b5a-4ebe-9c14-76192b14ca5e-bt-15-26-makeb-lip-tint-vermelho-7ml-87824-1.jpg"),
 };
