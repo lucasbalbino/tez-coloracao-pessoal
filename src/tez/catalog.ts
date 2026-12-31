@@ -3374,6 +3374,13 @@ export const LINES = {
     desc: "Batom em bastão, cremoso e de alta pigmentação.",
     bareNames: true,
   },
+  "vult-icf": {
+    brand: "Vult",
+    name: "Iconic Comfort",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7896,6 +7903,17 @@ export const PRODUCTS: Product[] = [
     ["z90943", "Vermelho Sem Filtro", "#a02827", "vermelho queimado"],
     ["z90938", "Marrom É Sobre Isso", "#874628", "marrom avermelhado"],
     ["z90940", "Marrom Pausa Pro Café", "#95593d", "nude terracota"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-icf", "estimada", [
+    ["z90932", "Nude Não Tem Erro", "#b67468", "nude terracota"],
+    ["z90931", "Nude Esconde o Jogo", "#9d4851", "malva escuro"],
+    ["z90930", "Rosa Paquera", "#aa4b62", "malva rosado"],
+    ["z90929", "Rosa Entrega Tudo", "#b53c54", "vermelho rosado"],
+    ["z90925", "Coral Ousadia", "#a53c3d", "vermelho queimado"],
+    ["z90933", "Vermelho Happy Hour", "#c12238", "vermelho cereja"],
+    ["z90928", "Marrom Atitude", "#ad574a", "nude terracota"],
+    ["z90926", "Vinho Balada", "#891c26", "vermelho escuro"],
   ]),
 ];
 

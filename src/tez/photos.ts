@@ -3160,4 +3160,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-ic-z90943": qdb("Z90943/52570a49-8a49-4e00-b171-07be0026cf1d-vult-03-26-batom-iconic-cream-206-vermelho-90943-1.jpg"),
   "vult-ic-z90938": qdb("Z90938/2f8f1cc4-f32f-4ac2-9807-d00278af923b-vult-03-26-batom-iconic-cream-207-marrom-90938-1.jpg"),
   "vult-ic-z90940": qdb("Z90940/2de91d6c-a35c-40f1-8c37-8b37d4e40e73-vult-03-26-batom-iconic-cream-208-marrom-cafe-90940-1.jpg"),
+  "vult-icf-z90932": qdb("Z90932/ceb3ae4c-3adc-451f-a35c-fee8be7b954d-vu-03-26-vult-batom-liquido-iconic-comfort-301-nude-nao-tem-erro-4ml-90932-1.jpg"),
+  "vult-icf-z90931": qdb("Z90931/9ea7f2fb-ee9c-4ccd-88b4-398662639c86-vu-03-26-vult-batom-liquido-iconic-comfort-302-nude-esconde-o-jogo-4ml-90931-1.jpg"),
+  "vult-icf-z90930": qdb("Z90930/672be820-3434-4b2e-b065-6b6f84b2f238-vu-03-26-vult-batom-liquido-iconic-comfort-303-rosa-paquera-4ml-90930-1.jpg"),
+  "vult-icf-z90929": qdb("Z90929/626dffdd-1d01-4c80-b919-39d006de0379-vu-03-26-vult-batom-liquido-iconic-comfort-304-rosa-entrega-tudo-4ml-90929-1.jpg"),
+  "vult-icf-z90925": qdb("Z90925/fd99ef57-94f3-4c55-a546-49098202a1a2-vu-03-26-vult-batom-liquido-iconic-comfort-305-coral-ousadia-4ml-90925-1.jpg"),
+  "vult-icf-z90933": qdb("Z90933/46303120-ecac-42e9-a0ba-1ec2f9e7fb47-vu-03-26-vult-batom-liquido-iconic-comfort-306-vermelho-happy-hour-4ml-90933-1.jpg"),
+  "vult-icf-z90928": qdb("Z90928/13b34506-984f-4f9a-9c10-2bd7e4b3b21a-vu-03-26-vult-batom-liquido-iconic-comfort-307-marrom-atitude-4ml-90928-1.jpg"),
+  "vult-icf-z90926": qdb("Z90926/027a2699-b70a-4d31-93ee-6b485c504757-vu-03-26-vult-batom-liquido-iconic-comfort-308-vinho-balada-4ml-90926-1.jpg"),
 };
