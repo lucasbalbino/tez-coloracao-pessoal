@@ -2550,6 +2550,13 @@ export const LINES = {
     desc: "Batom em bala de acabamento matte, com FPS 15.",
     bareNames: true,
   },
+  "avon-ucr": {
+    brand: "Avon",
+    name: "Ultracremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala de acabamento cremoso, com FPS 15.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6004,6 +6011,19 @@ export const PRODUCTS: Product[] = [
     ["173066", "Vermelho Tendência", "#9a2230", "vermelho escuro"],
     ["173068", "Nude Marsala", "#a05454", "marrom rosado"],
     ["173069", "Goiaba", "#ae1649", "vermelho rosado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Marrom Puro, bala do batom.
+  // CONFERIR: Canela. A amostra e a bala são de um vinho rosado, e o Rosa Queimado usa exatamente a mesma foto.
+  // É possível que a imagem seja do Rosa Queimado.
+  ...shades("avon-ucr", "estimada", [
+    ["135520", "Canela", "#771830", "vinho"],
+    ["135523", "Marrom Puro", "#621d21", "marrom avermelhado"],
+    ["135524", "Nude Cappuccino", "#bb5f54", "nude terracota"],
+    ["135525", "Nude Caramelo", "#6e302a", "marrom avermelhado"],
+    ["135526", "Vermelho Puro", "#cf2a37", "vermelho"],
+    ["135531", "Vermelho Maçã", "#ac1d3b", "vermelho rosado"],
+    ["135533", "Vinho Fino", "#8d2226", "vermelho escuro"],
   ]),
 ];
 

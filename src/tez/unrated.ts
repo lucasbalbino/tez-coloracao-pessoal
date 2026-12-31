@@ -451,6 +451,7 @@ export const UNRATED: Unrated[] = [
     ["135549", "Holo Shine"],
     ["169801", "Glow Fantasy"],
   ]),
+  ...tones("avon-ucr", "amostra", [["135521", "Rosa Queimado"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
