@@ -230,6 +230,6 @@ body {
 /* As dimensões da cor, no quadro de compatibilidade (AxisCards.tsx). */
 .tez-axis-arrow { transition: transform .2s ease; }
 .tez-axis-panel { animation: tezUp .25s ease; }
-@keyframes tezAxisLevel { from { left: 0; } }
-.tez-axis-level { animation: tezAxisLevel .6s ease-out; }
+@keyframes tezAxisLevel { from { left: 17px; } }
+.tez-axis-level { animation: tezAxisLevel .9s ease-out .15s backwards; }
 @media (prefers-reduced-motion: reduce) { .tez-axis-arrow { transition: none; } .tez-axis-panel, .tez-axis-level { animation: none; } }

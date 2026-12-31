@@ -47,6 +47,10 @@ export function AxisCards({ axes, shade, T, wide = false }: { axes: AxisReading[
 }
 
 const percent = (v: number) => `${v * 100}%`;
+/** O tamanho do símbolo que percorre o termômetro. */
+const BULB = 34;
+/** Um ponto do termômetro, de 0 a 1, com folga nas pontas para o símbolo não sair dele. */
+const along = (v: number) => `calc(${BULB / 2}px + (100% - ${BULB}px) * ${v})`;
 
 function AxisPanel({ a, shade, T, wide }: { a: AxisReading; shade: string; T: Theme; wide: boolean }) {
   const small: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 13, lineHeight: 1.4, color: T.muted };
@@ -59,20 +63,21 @@ function AxisPanel({ a, shade, T, wide }: { a: AxisReading; shade: string; T: Th
   return (
     <div className="tez-axis-panel" style={{ marginTop: wide ? 12 : 5, border: `1px solid ${T.ink}`, padding: wide ? "22px 20px" : "18px 14px" }}>
       <div style={{ display: "flex", justifyContent: "space-between", gap: 10, ...small }}>
-        <span style={{ paddingLeft: 38, color: a.ok ? T.muted : T.ink, fontWeight: a.ok ? 400 : 600 }}>Destoa</span>
+        <span style={{ color: a.ok ? T.muted : T.ink, fontWeight: a.ok ? 400 : 600 }}>Destoa</span>
         <span style={{ color: a.ok ? T.seasonAccentText : T.muted, fontWeight: a.ok ? 600 : 400 }}>Alinha</span>
       </div>
       <div
         role="img"
         aria-label={`Termômetro de ${a.k.toLowerCase()}: ${Math.round(a.level * 100)} de 100, de destoa a alinha. A partir de ${Math.round(ALIGNED * 100)}, alinha.`}
-        style={{ display: "flex", alignItems: "center", marginTop: 6 }}
+        style={{ position: "relative", height: BULB, marginTop: 6 }}
       >
-        <span style={{ width: 34, height: 34, borderRadius: "50%", flexShrink: 0, display: "grid", placeItems: "center", background: T.bg, border: `1px solid ${T.ink}`, color: T.ink, zIndex: 1 }}>
-          <Bulb axis={a.key} />
+        <span style={{ position: "absolute", left: 0, right: 0, top: (BULB - 16) / 2, height: 16, border: `1px solid ${T.ink}`, borderRadius: 8, overflow: "hidden", background: `linear-gradient(90deg, ${heat.join(", ")})` }}>
+          <span className="tez-axis-level" style={{ position: "absolute", inset: 0, left: along(a.level), background: T.bg }} />
+          <span style={{ position: "absolute", top: 0, bottom: 0, left: along(ALIGNED), borderLeft: `1px dashed ${T.ink}` }} />
         </span>
-        <span style={{ position: "relative", flex: 1, height: 16, marginLeft: -1, border: `1px solid ${T.ink}`, borderLeft: 0, borderRadius: "0 8px 8px 0", overflow: "hidden", background: `linear-gradient(90deg, ${heat.join(", ")})` }}>
-          <span className="tez-axis-level" style={{ position: "absolute", inset: 0, left: percent(Math.max(0.03, a.level)), background: T.bg }} />
-          <span style={{ position: "absolute", top: 0, bottom: 0, left: percent(ALIGNED), borderLeft: `1px dashed ${T.ink}` }} />
+        {/* O símbolo sai de "destoa" e para onde o tom está. */}
+        <span className="tez-axis-level" style={{ position: "absolute", top: 0, left: along(a.level), width: BULB, height: BULB, marginLeft: -BULB / 2, borderRadius: "50%", display: "grid", placeItems: "center", background: T.bg, border: `1px solid ${T.ink}`, color: T.ink }}>
+          <Bulb axis={a.key} />
         </span>
       </div>
 
@@ -107,7 +112,7 @@ function AxisPanel({ a, shade, T, wide }: { a: AxisReading; shade: string; T: Th
   );
 }
 
-/** O bulbo de cada termômetro: sol e floco, meia-lua e gota. */
+/** O símbolo de cada termômetro: sol e floco, meia-lua e gota. */
 function Bulb({ axis }: { axis: AxisKey }) {
   return (
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" aria-hidden="true">
