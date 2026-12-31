@@ -2455,6 +2455,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-img": {
+    brand: "O Boticário",
+    name: "Intense by Manu Gavassi",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em potinho, da coleção com Manu Gavassi.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

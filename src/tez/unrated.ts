@@ -443,6 +443,8 @@ export const UNRATED: Unrated[] = [
   ...tones("bot-iml", "transparente", [["b51460", "Holográfico"]]),
   ...tones("bot-icb", "transparente", [["b50447", "Leite e Mel"]]),
   ...tones("bot-icb", "muda", [["b55064", "Banana"]]),
+  // Só há foto do pote, que em bálsamo não mostra a cor nos lábios.
+  ...tones("bot-img", "amostra", [["b83884", "Uma Hidratadinha"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
