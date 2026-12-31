@@ -530,6 +530,7 @@ export const UNRATED: Unrated[] = [
     ["hbl6523-1", "Feel Ethereal"],
     ["hbl6523-2", "Prophecy Essence"],
   ]),
+  ...tones("rr-soul", "fantasia", [["hbl6209-1", "Spirit"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

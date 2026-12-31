@@ -2122,6 +2122,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-lum-hbl6414-12": [{ code: "7900083023022", source: "marca" }], // Constelattion
   "rr-aura-hbl6523-1": [{ code: "7900083021684", source: "marca" }], // Feel Ethereal
   "rr-aura-hbl6523-2": [{ code: "7900083021691", source: "marca" }], // Prophecy Essence
+  "rr-soul-hbl6209-1": [{ code: "7900083023251", source: "marca" }], // Spirit
+  "rr-soul-hbl6209-2": [{ code: "7900083023268", source: "marca" }], // Ego
+  "rr-soul-hbl6209-3": [{ code: "7900083023275", source: "marca" }], // Conscience
+  "rr-soul-hbl6209-4": [{ code: "7900083023282", source: "marca" }], // Courage
+  "rr-soul-hbl6209-5": [{ code: "7900083023299", source: "marca" }], // Vitality
+  "rr-soul-hbl6209-6": [{ code: "7900083023305", source: "marca" }], // Mind
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

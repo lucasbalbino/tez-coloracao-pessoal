@@ -2806,6 +2806,13 @@ export const LINES = {
     desc: "Bálsamo labial que muda de cor em contato com os lábios.",
     bareNames: true,
   },
+  "rr-soul": {
+    brand: "Ruby Rose",
+    name: "Wonder Soul",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6556,6 +6563,16 @@ export const PRODUCTS: Product[] = [
   ...shades("rr-lum", "estimada", [
     ["hbl6414-5", "Glorious", "#954d46", "marrom avermelhado"],
     ["hbl6414-6", "Bright", "#e0938c", "rosa nude"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: Conscience: a ponta do aplicador é vermelha e a foto em boca é um malva escuro. Conferir
+  // primeiro. Spirit é preto e entrou sem nota.
+  ...shades("rr-soul", "estimada", [
+    ["hbl6209-2", "Ego", "#7d040d", "vermelho escuro"],
+    ["hbl6209-3", "Conscience", "#911519", "vermelho escuro"],
+    ["hbl6209-4", "Courage", "#8a412e", "marrom avermelhado"],
+    ["hbl6209-5", "Vitality", "#a81728", "vermelho cereja"],
+    ["hbl6209-6", "Mind", "#b46b64", "marrom rosado"],
   ]),
 ];
 

@@ -2584,4 +2584,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-lum-hbl6414-12": rr("produto/17853455596491_zoom.jpeg"),
   "rr-aura-hbl6523-1": rr("produto/17853384391141_zoom.jpeg"),
   "rr-aura-hbl6523-2": rr("produto/17854257687656_zoom.jpeg"),
+  "rr-soul-hbl6209-1": rr("produto/17853371686173_zoom.jpeg"),
+  "rr-soul-hbl6209-2": rr("produto/17853373098218_zoom.jpeg"),
+  "rr-soul-hbl6209-3": rr("produto/17853373834026_zoom.jpeg"),
+  "rr-soul-hbl6209-4": rr("produto/17853375116343_zoom.jpeg"),
+  "rr-soul-hbl6209-5": rr("produto/17853375589209_zoom.jpeg"),
+  "rr-soul-hbl6209-6": rr("produto/17853340284406_zoom.jpeg"),
 };
