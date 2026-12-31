@@ -2171,4 +2171,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mrt-b59053": qdb("B59053/801b453c-eb47-4df2-bd2a-b4451ad54c1a-bot-59053-make-b-retinol-batom-liquido-caramel-01.jpg"),
   "bot-mov-b57444": qdb("B57444/ae10944e-a357-4745-a498-2d5c817b07a2-bot-57444-make-b-one-frontal-01.jpg"),
   "bot-mov-b57445": qdb("B57445/6aba87d7-5511-45d5-b10a-ef56675dacd3-bot-57445-make-b-bat-liq-velvsblm-one-frenros-frontal-aberto.jpg"),
+  "bot-mub-b85164": qdb("B85164/91d6dac9-c21e-475c-863b-963c9478329a-bot-85164-make-b-urban-ballet-batom-lace-wine-01.jpg"),
+  "bot-mub-b86340": qdb("B86340/e2ea744a-0ebf-40a8-8fad-a011961d0cc5-bot-86340-make-b-urban-ballet-batom-lace-red-01.jpg"),
 };

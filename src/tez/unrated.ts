@@ -395,6 +395,11 @@ export const UNRATED: Unrated[] = [
     ["b87820", "Warm Clay"],
   ]),
   ...tones("bot-mhp", "transparente", [["b56051", "Balm Sem Cor"]]),
+  // Saíram do site: só restou uma foto na pele. Os códigos vêm dos nomes das imagens oficiais.
+  ...tones("bot-mub", "amostra", [
+    ["b86339", "Lace Ballet"],
+    ["b87271", "Lace Rose"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
