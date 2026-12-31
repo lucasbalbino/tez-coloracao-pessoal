@@ -1928,6 +1928,17 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mlp-b71498": [{ code: "7891033714988", source: "deduzido" }], // Nude Malva
   "bot-mlp-b71496": [{ code: "7891033714964", source: "deduzido" }], // Red Supreme
   "bot-muu-b81951": [{ code: "7891033819515", source: "deduzido" }], // Nude
+  "bot-itc-b52155": [{ code: "7891033521555", source: "deduzido" }], // Nude 120
+  "bot-itc-b52934": [{ code: "7891033529346", source: "deduzido" }], // Rosa 227
+  "bot-itc-b52163": [{ code: "7891033521630", source: "deduzido" }], // Rosa 250
+  "bot-itc-b52161": [{ code: "7891033521616", source: "deduzido" }], // Rosa 270
+  "bot-itc-b52146": [{ code: "7891033521463", source: "deduzido" }], // Vinho 260
+  "bot-itc-b53341": [{ code: "7891033533411", source: "deduzido" }], // Vermelho 310
+  "bot-itc-b52145": [{ code: "7891033521456", source: "deduzido" }], // Vermelho 340
+  "bot-itc-b53339": [{ code: "7891033533398", source: "deduzido" }], // Vermelho 350
+  "bot-itc-b52148": [{ code: "7891033521487", source: "deduzido" }], // Vinho 420
+  "bot-itc-b52153": [{ code: "7891033521531", source: "deduzido" }], // Malva 540
+  "bot-itc-b53338": [{ code: "7891033533381", source: "deduzido" }], // Rosa 223
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

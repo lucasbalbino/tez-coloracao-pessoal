@@ -2353,6 +2353,13 @@ export const LINES = {
     desc: "Batom líquido da coleção com a Track & Field.",
     bareNames: true,
   },
+  "bot-itc": {
+    brand: "O Boticário",
+    name: "Intense Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5549,6 +5556,20 @@ export const PRODUCTS: Product[] = [
     ["b71497", "Brown", "#874338", "marrom avermelhado"],
     ["b71498", "Nude Malva", "#994d4a", "marrom avermelhado"],
     ["b71496", "Red Supreme", "#7a2225", "vermelho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: no Rosa 270, a amostra e a textura são bem mais escuras que a bala.
+  ...shades("bot-itc", "estimada", [
+    ["b52155", "Nude 120", "#ab5b5e", "marrom rosado"],
+    ["b52934", "Rosa 227", "#aa413e", "marrom avermelhado"],
+    ["b52163", "Rosa 250", "#a45461", "malva escuro"],
+    ["b52161", "Rosa 270", "#69042e", "ameixa escuro"],
+    ["b52146", "Vinho 260", "#6d283b", "vinho escuro"],
+    ["b53341", "Vermelho 310", "#a11820", "vermelho"],
+    ["b52145", "Vermelho 340", "#9e3436", "vermelho queimado"],
+    ["b53339", "Vermelho 350", "#b31b28", "vermelho cereja"],
+    ["b52148", "Vinho 420", "#6a2230", "vinho escuro"],
+    ["b52153", "Malva 540", "#5c263d", "ameixa escuro"],
   ]),
 ];
 

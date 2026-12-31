@@ -404,6 +404,12 @@ export const UNRATED: Unrated[] = [
   ...tones("bot-mld", "fantasia", [["b51185", "Furta-Cor Glow"]]),
   // O frasco é opaco, e só há foto do aplicador.
   ...tones("bot-muu", "amostra", [["b81951", "Nude"]]),
+  // Saíram do site, sem foto. Os dois últimos não têm código da loja: o id é o nome.
+  ...tones("bot-itc", "amostra", [
+    ["b53338", "Rosa 223"],
+    ["rosa-260", "Rosa 260"],
+    ["rosa-280", "Rosa 280"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
