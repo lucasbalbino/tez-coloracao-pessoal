@@ -3205,4 +3205,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-xo-197": vzl("197-1.jpg?v=1754324214"),
   "vzl-xo-198": vzl("198-1.jpg?v=1754324229"),
   "vzl-xo-199": vzl("199-1.jpg?v=1754324244"),
+  "vzl-ct-3837": vzl("ColorTint_RedMocha_8cbf4d56-ed45-4b0d-8ba5-a231e778c424.jpg?v=1795439868"),
 };

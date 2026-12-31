@@ -2740,6 +2740,7 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-xo-197": [{ code: "7898640657790", source: "marca" }], // Bitoquinha
   "vzl-xo-198": [{ code: "7898640657783", source: "marca" }], // Apaixonado
   "vzl-xo-199": [{ code: "7898640657806", source: "marca" }], // Selinho
+  "vzl-ct-3837": [{ code: "7908517908822", source: "marca" }], // Red Mocha
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

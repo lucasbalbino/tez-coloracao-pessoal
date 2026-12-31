@@ -3417,6 +3417,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vzl-ct": {
+    brand: "Vizzela",
+    name: "Color Tint",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Produto cremoso para lábios, bochechas e olhos.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7983,6 +7990,11 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: Nos lábios das fotos, o marrom aparece mais claro e avermelhado.
   ...shades("vzl-hl", "estimada", [
     ["1342", "Brown", "#673625", "marrom"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: textura do produto, recorte na área sem reflexo.
+  // CONFERIR: Espalhada, a cor fica mais leve do que na amostra cheia, que foi a lida.
+  ...shades("vzl-ct", "estimada", [
+    ["3837", "Red Mocha", "#95413d", "marrom avermelhado"],
   ]),
 ];
 
