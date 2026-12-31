@@ -58,6 +58,7 @@ const SECTIONS: LegalSection[] = [
       ["Mary Kay", "As fotos dos batons desta marca são carregadas dos sites dela, no Brasil e nos Estados Unidos, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Payot", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["O Boticário", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
+      ["Avon (Natura)", "As fotos dos batons desta marca são carregadas do servidor de imagens da Natura, usado pelo site da Avon, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Eudora (Grupo Boticário)", "As fotos dos batons desta marca são carregadas do site dela e do Consulta Remédios, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
     ],
     after: "Essas empresas atuam em vários países, por isso parte dos dados pode ser tratada fora do Brasil. Também podemos entregar dados quando a lei ou uma ordem judicial exigir.",

@@ -56,6 +56,7 @@ export const BRAND_INFO: Record<string, string> = {
   Payot: "Marca de maquiagem e cuidados com a pele, de origem francesa, no Brasil desde 1953.",
   Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
   "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
+  Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
 };
 
 export const LINES = {
@@ -2468,6 +2469,240 @@ export const LINES = {
     name: "Sophie Toy Story",
     category: "BÁLSAMO LABIAL · MUDA DE COR",
     desc: "Bálsamo labial infantil, de cor suave que reage ao pH.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-psl": {
+    brand: "Avon",
+    name: "Power Stay Líquido 16h",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, de longa duração.",
+    bareNames: true,
+  },
+  "avon-psg": {
+    brand: "Avon",
+    name: "Power Stay Glitter Effect",
+    category: "BATOM LÍQUIDO · GLITTER",
+    desc: "Batom líquido matte com partículas de brilho.",
+    bareNames: true,
+  },
+  "avon-psv": {
+    brand: "Avon",
+    name: "Power Stay Creamy Vinyl",
+    category: "BATOM LÍQUIDO · VINÍLICO",
+    desc: "Batom líquido cremoso de acabamento vinílico.",
+    bareNames: true,
+  },
+  "avon-psp": {
+    brand: "Avon",
+    name: "Power Stay Preciso 10h",
+    category: "BATOM EM CANETA · MATTE",
+    desc: "Batom retrátil de ponta fina e acabamento matte.",
+    bareNames: true,
+  },
+  "avon-psd": {
+    brand: "Avon",
+    name: "Power Stay Delineador Labial",
+    category: "DELINEADOR LABIAL · MATTE",
+    desc: "Delineador labial retrátil de acabamento matte.",
+    bareNames: true,
+  },
+  "avon-ucc": {
+    brand: "Avon",
+    name: "Ultra Color Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala de acabamento cremoso, com FPS 50.",
+    bareNames: true,
+  },
+  "avon-ucm": {
+    brand: "Avon",
+    name: "Ultra Color Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala de acabamento matte, com FPS 30.",
+    bareNames: true,
+  },
+  "avon-ucb": {
+    brand: "Avon",
+    name: "Ultra Color Brilhante",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bala cremoso com pigmentos perolados.",
+    bareNames: true,
+  },
+  "avon-ucg": {
+    brand: "Avon",
+    name: "Ultra Color Lip Gloss",
+    category: "GLOSS LABIAL · BRILHANTE",
+    desc: "Gloss líquido de acabamento espelhado, com FPS 10.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-ucl": {
+    brand: "Avon",
+    name: "Ultra Color Lip Paint",
+    category: "BATOM LÍQUIDO · SEMIMATTE",
+    desc: "Batom líquido cremoso de acabamento semimatte.",
+    bareNames: true,
+  },
+  "avon-um": {
+    brand: "Avon",
+    name: "Ultramatte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala de acabamento matte, com FPS 15.",
+    bareNames: true,
+  },
+  "avon-ucr": {
+    brand: "Avon",
+    name: "Ultracremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala de acabamento cremoso, com FPS 15.",
+    bareNames: true,
+  },
+  "avon-hm": {
+    brand: "Avon",
+    name: "Hydramatic Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala matte com núcleo hidratante.",
+    bareNames: true,
+  },
+  "avon-hr": {
+    brand: "Avon",
+    name: "Hydramatic Radiante",
+    category: "BATOM · RADIANTE",
+    desc: "Batom em bala de acabamento luminoso com núcleo hidratante.",
+    bareNames: true,
+  },
+  "avon-lg": {
+    brand: "Avon",
+    name: "Make Up + Care Sérum Lip Gloss",
+    category: "GLOSS LABIAL · BRILHANTE",
+    desc: "Gloss com sérum, de cor translúcida e brilho espelhado, com FPS 20.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-ltm": {
+    brand: "Avon",
+    name: "Lip Tint Marker",
+    category: "LIP TINT · CANETA",
+    desc: "Caneta de tinta labial com ponta para contornar e preencher.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-ctm": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala de acabamento matte, com FPS 15.",
+    bareNames: true,
+  },
+  "avon-ctmm": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte Moranguinho",
+    category: "BATOM · MATTE",
+    desc: "Batom matte da coleção Moranguinho.",
+    bareNames: true,
+  },
+  "avon-ctmc": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte Coffee Date",
+    category: "BATOM · MATTE",
+    desc: "Batom matte da coleção Coffee Date.",
+    bareNames: true,
+  },
+  "avon-ctmd": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte Disney",
+    category: "BATOM · MATTE",
+    desc: "Batom matte da coleção Disney.",
+    bareNames: true,
+  },
+  "avon-ctma": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte Astral",
+    category: "BATOM · MATTE",
+    desc: "Batom matte da coleção Astral.",
+    bareNames: true,
+  },
+  "avon-cth": {
+    brand: "Avon",
+    name: "Color Trend Kiss Hidra",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala cremoso e hidratante.",
+    bareNames: true,
+  },
+  "avon-cthc": {
+    brand: "Avon",
+    name: "Color Trend Kiss Hidra Chocolate",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso da coleção Chocolate.",
+    bareNames: true,
+  },
+  "avon-ctd": {
+    brand: "Avon",
+    name: "Color Trend Creamy D'licious",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido cremoso de acabamento matte.",
+    bareNames: true,
+  },
+  "avon-ctl": {
+    brand: "Avon",
+    name: "Color Trend Lápis Kiss Olhos e Boca",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis de madeira para contornar olhos e boca.",
+    bareNames: true,
+  },
+  "avon-ctr": {
+    brand: "Avon",
+    name: "Color Trend Brilho Rollette",
+    category: "BRILHO LABIAL · ROLL-ON",
+    desc: "Brilho labial em roll-on, de cor muito leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-cthl": {
+    brand: "Avon",
+    name: "Color Trend Hidratante Labial",
+    category: "HIDRATANTE LABIAL",
+    desc: "Bálsamo em bastão para os lábios, com proteção solar.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-ctbm": {
+    brand: "Avon",
+    name: "Color Trend Brilho Moranguinho",
+    category: "BRILHO LABIAL · DUAS CORES",
+    desc: "Brilho labial compacto com uma parte perolada e outra cremosa.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-alice": {
+    brand: "Avon",
+    name: "Alice Gloss Labial",
+    category: "GLOSS LABIAL · BRILHANTE",
+    desc: "Gloss cremoso da coleção Alice no País das Maravilhas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-sweets": {
+    brand: "Avon",
+    name: "Sweets Balm Multifuncional",
+    category: "BÁLSAMO · MULTIFUNCIONAL",
+    desc: "Bálsamo em pote para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-boiadeira": {
+    brand: "Avon",
+    name: "A Boiadeira Gloss Labial",
+    category: "GLOSS LABIAL · HOLOGRÁFICO",
+    desc: "Gloss incolor com brilho holográfico, da coleção de Ana Castela.",
+    bareNames: true,
+    sheer: true,
+  },
+  "avon-fresh": {
+    brand: "Avon",
+    name: "Fresh Summer Brilho Labial",
+    category: "BRILHO LABIAL · REFRESCANTE",
+    desc: "Brilho labial com aroma e efeito refrescante.",
     bareNames: true,
     sheer: true,
   },
@@ -5748,6 +5983,369 @@ export const PRODUCTS: Product[] = [
     ["b50446", "Pessegura", "#e98354", "pêssego"],
     ["b50448", "Deleite", "#c56056", "nude terracota"],
     ["b50449", "Cereja Livre", "#a11e2a", "vermelho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Nude Caramelito e Roxo Orquídea, textura do produto na foto oficial.
+  // CONFERIR: Nude Caramelito e Roxo Orquídea. A amostra do site é bem mais clara e rosada que o frasco, a
+  // textura e a boca, então valeu a textura.
+  // CONFERIR: Quase Vermelho. A amostra é rosada, mas a foto em boca mostra um tom mais escuro e avermelhado.
+  ...shades("avon-psl", "estimada", [
+    ["135558", "Marrom Rubi", "#8b2b36", "vermelho escuro"],
+    ["135559", "Rosa Magenta", "#d1346b", "pink magenta"],
+    ["135560", "Nude Malva", "#9f4350", "malva escuro"], // antes, Marrom Luxo
+    ["135562", "Uva Rosada", "#be2c50", "vermelho rosado"],
+    ["135563", "Vermelhaço", "#cd2644", "vermelho rosado"],
+    ["135564", "Vinho Escuro", "#592a3e", "vinho escuro"], // antes, Cereja Marcante
+    ["135565", "Vermelho Mais Quente", "#c51a3a", "vermelho cereja"],
+    ["135566", "Rosê Avermelhado", "#b82e3d", "vermelho queimado"],
+    ["135567", "Nude Caramelito", "#c37569", "marrom rosado"],
+    ["135568", "Tô de Vinho Marsala", "#8b262e", "vermelho escuro"], // antes, Tô de Vinho
+    ["135569", "Toda Nude Cobre", "#aa6957", "nude terracota"], // antes, Toda Nude
+    ["135570", "Nude Queimado", "#bc6456", "nude terracota"], // antes, Nude Retrô
+    ["135571", "Rosa Toque Rosé", "#d36570", "rosa coral"], // antes, Toque Rosé
+    ["135572", "Rosa Super Malva", "#f05a77", "rosa morango"], // antes, Super Malva
+    ["152714", "Nude Blush", "#d6775e", "nude terracota"],
+    ["152751", "Vermelho Terra", "#9b213a", "vinho"],
+    ["152752", "Vermelho Escarlate", "#bb3140", "vermelho queimado"],
+    ["152753", "Nude Coral", "#b7604c", "nude terracota"],
+    ["152754", "Roxo Orquídea", "#a04280", "roxo"], // antes, Fúcsia Marcante
+    ["216712", "Vermelho Radiante", "#860b3a", "vinho"],
+    ["216713", "Vermelho Canela", "#89252d", "vermelho escuro"],
+    ["216714", "Quase Vermelho", "#d2657a", "rosa pink"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca, com a mediana da área, por causa do glitter.
+  ...shades("avon-psg", "estimada", [
+    ["135573", "Malva Luminoso", "#b20750", "pink magenta"],
+    ["135574", "Nude Iluminado", "#7c3b3f", "marrom avermelhado"],
+    ["135575", "Cereja Brilhante", "#a72725", "vermelho"],
+    ["148363", "Magenta Reluzente", "#912952", "ameixa"],
+    ["148372", "Púrpura Deslumbrante", "#671a5b", "roxo"],
+    ["148390", "Nude Pérola", "#7b3d40", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: textura do produto na foto oficial de cada tom, a parte de cor
+  // cheia.
+  ...shades("avon-psv", "estimada", [
+    ["204678", "Vermelho Rosé", "#a12b2d", "vermelho queimado"],
+    ["204679", "Nude Musa", "#9c4e49", "marrom avermelhado"],
+    ["204680", "Malva Magnético", "#9e595a", "marrom rosado"],
+    ["204681", "Magenta Fascinante", "#8b2246", "vinho"],
+    ["204682", "Tô de Vinho", "#4e0115", "vinho escuro"],
+    ["204683", "Vermelhaço", "#bd202a", "vermelho"],
+    ["204684", "Uva Rosada", "#6c253d", "ameixa escuro"],
+    ["204685", "Marrom Coral", "#85583c", "marrom"],
+    ["204686", "Rosa Castanho", "#964744", "marrom avermelhado"],
+    ["204687", "Vermelho Rosado", "#ba363f", "vermelho queimado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-psp", "estimada", [
+    ["159442", "Coral Sutil", "#b55650", "rosa queimado"],
+    ["159443", "Nude Elegante", "#914547", "marrom avermelhado"],
+    ["159444", "Vinho Profundo", "#4d1a2b", "vinho escuro"],
+    ["159445", "Nude Imponente", "#773537", "marrom avermelhado"],
+    ["159446", "Nude Glamour", "#a24f41", "marrom avermelhado"],
+    ["159447", "Rosê Delicado", "#be6561", "marrom rosado"],
+    ["159448", "Rosa Poderoso", "#9b304a", "vinho"],
+    ["159449", "Vinho Intenso", "#7a142c", "vermelho escuro"],
+    ["159450", "Vermelho Vivo", "#a92e33", "vermelho queimado"],
+    ["159451", "Vermelho Impacto", "#d10135", "vermelho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: ponta do delineador na foto oficial, em alta resolução.
+  // CONFERIR: a linha inteira. A ponta ocupa poucos pixels na foto.
+  ...shades("avon-psd", "estimada", [
+    ["245289", "Vinho Marsala", "#78152d", "vermelho escuro"],
+    ["245290", "Vermelhaço", "#e1322b", "vermelho"],
+    ["245291", "Rosa Magenta", "#ef4c97", "pink fúcsia"],
+    ["245292", "Marrom Rubi", "#904147", "marrom avermelhado"],
+    ["245293", "Vermelho Mais Quente", "#ff3c43", "vermelho"],
+    ["245294", "Uva Rosada", "#972b42", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ucc", "estimada", [
+    ["177741", "Vermelho Puro", "#c90e2b", "vermelho"],
+    ["177743", "Nude Puro", "#843c29", "marrom avermelhado"],
+    ["177745", "Marrom Puro", "#7c2721", "vermelho escuro"],
+    ["177753", "Vermelho Glamour", "#982029", "vermelho escuro"],
+    ["177758", "Nude Chic", "#9c5e47", "nude terracota"],
+    ["177762", "Vermelho Supremo", "#a40442", "vinho"],
+    ["177765", "Malva Rosado", "#a52644", "vermelho rosado"],
+    ["177766", "Rosa Queimado", "#c9646a", "malva rosado"],
+    ["177769", "Nude Terracota", "#b04e35", "laranja queimado"],
+    ["177770", "Rosa Canela", "#9b272e", "vermelho escuro"],
+    ["177780", "Rose Malva", "#bb3443", "vermelho queimado"],
+    ["177790", "Malva Belo", "#740e36", "vinho"],
+    ["177801", "Marrom Glam", "#75332d", "marrom avermelhado"],
+    ["177806", "Nude Cappuccino", "#a64840", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ucm", "estimada", [
+    ["177747", "Nude Terracota", "#b35138", "laranja queimado"],
+    ["177759", "Amora Paixão", "#6c1f31", "vinho"],
+    ["177763", "Rosa Carmim", "#b80a3d", "vermelho rosado"],
+    ["177767", "Rosa Chic", "#893739", "marrom avermelhado"],
+    ["177771", "Nude Sereno", "#ad5d52", "nude terracota"],
+    ["177774", "Nude Bronze", "#965446", "marrom rosado"],
+    ["177775", "Roxo Orquídea", "#801656", "roxo"],
+    ["177781", "Nude Diva", "#572820", "marrom escuro"],
+    ["177782", "Rosa Pink", "#cf1256", "pink magenta"],
+    ["177785", "Rosa Goiaba", "#a0013c", "vinho"],
+    ["177786", "Vermelho Rubi", "#b40723", "vermelho cereja"],
+    ["177788", "Nude Rose", "#ad564d", "nude terracota"],
+    ["177789", "Vermelho Alaranjado", "#ab2524", "vermelho"],
+    ["177791", "Vermelho Supremo", "#97162c", "vermelho escuro"],
+    ["177794", "Vinho Bordô", "#6f1828", "vinho escuro"],
+    ["177799", "Malva Rosado", "#a83c4b", "vermelho rosado"],
+    ["177811", "Nude Marrom", "#703330", "marrom avermelhado"],
+    ["177812", "Nude Marsala", "#92353d", "marrom avermelhado"],
+    ["177813", "Vermelho Malva", "#901727", "vermelho escuro"],
+    ["177814", "Vermelho Terracota", "#841f23", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca, com a mediana da área, por causa do brilho.
+  ...shades("avon-ucb", "estimada", [
+    ["177746", "Vermelho Glitz", "#ae332a", "vermelho"],
+    ["177748", "Rosa Vibrante", "#fa89af", "rosa claro"],
+    ["177777", "Nude Terracota Glow", "#b65c4a", "nude terracota"],
+    ["177803", "Marrom Cobre", "#a24534", "marrom avermelhado"],
+    ["177808", "Malva Luz", "#912736", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Rosa Impacto, líquido no frasco da foto oficial.
+  // CONFERIR: Rosa Impacto. A amostra do site é coral, mas o frasco é magenta. Nos outros tons da linha, frasco
+  // e amostra coincidem, então valeu o frasco.
+  ...shades("avon-ucg", "estimada", [
+    ["135085", "Rosa Wow", "#cb3261", "pink magenta"],
+    ["135086", "Nude Glow", "#be535d", "rosa queimado"],
+    ["135087", "Marrom Must Have", "#8f4538", "marrom avermelhado"],
+    ["135548", "Nude Rubi", "#854a50", "malva escuro"],
+    ["169802", "Rosa Impacto", "#ab2658", "pink magenta"],
+    ["169803", "Vermelho Conquista", "#a02e44", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Framboesa Intenso, Malva Marcante e Vinho Que Quero Ser, frasco de frente.
+  // CONFERIR: Vinho Que Quero Ser. A amostra do site é roxa e o frasco é vinho. Nos outros tons, frasco e
+  // amostra coincidem, então valeu o frasco.
+  ...shades("avon-ucl", "estimada", [
+    ["135088", "Framboesa Intenso", "#881f2c", "vermelho escuro"],
+    ["135089", "Marsala Profundo", "#742b27", "marrom avermelhado"],
+    ["135090", "Rosa Independência", "#ba2e70", "pink magenta"],
+    ["135092", "Vinho Que Quero Ser", "#5f2335", "vinho escuro"],
+    ["135550", "Atitude Nude", "#7b4e43", "marrom"],
+    ["135551", "Doce Rosa", "#b65b5a", "rosa queimado"],
+    ["135552", "Nude Delicado", "#9f6456", "nude terracota"],
+    ["135553", "Rosé Destemido", "#a30c4d", "vinho"],
+    ["135554", "Rose Singular", "#a44653", "malva rosado"],
+    ["156977", "Malva Marcante", "#7d2236", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Rosê Frio, Vermelho Riqueza e Vermelho Tendência, bala do batom.
+  // CONFERIR: Vermelho Tendência. O site mostra nele a mesma amostra do Nude Marsala, então a cor veio da bala.
+  // O código antigo (135083), esgotado, tem bala mais amarronzada (#8d3434).
+  ...shades("avon-um", "estimada", [
+    ["135534", "Amora", "#6d2338", "vinho"],
+    ["135536", "Nude Marrom", "#632023", "marrom avermelhado"],
+    ["135538", "Orquídea", "#81235d", "roxo"],
+    ["135539", "Nude Rose", "#a0484a", "marrom rosado"],
+    ["135540", "Nude Terracota", "#8c2a0f", "marrom avermelhado"],
+    ["135541", "Malva", "#ae3744", "vermelho queimado"],
+    ["135546", "Cereja", "#762039", "vinho"],
+    ["135547", "Vinho", "#743140", "vinho"],
+    ["136178", "Nude Bege", "#b16250", "nude terracota"],
+    ["136179", "Rosê Frio", "#9b4741", "marrom avermelhado"],
+    ["136181", "Vinho Bordô", "#5f232e", "vinho escuro"],
+    ["169182", "Vermelho Riqueza", "#791e23", "vermelho escuro"],
+    ["173066", "Vermelho Tendência", "#9a2230", "vermelho escuro"],
+    ["173068", "Nude Marsala", "#a05454", "marrom rosado"],
+    ["173069", "Goiaba", "#ae1649", "vermelho rosado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Marrom Puro, bala do batom.
+  // CONFERIR: Canela. A amostra e a bala são de um vinho rosado, e o Rosa Queimado usa exatamente a mesma foto.
+  // É possível que a imagem seja do Rosa Queimado.
+  ...shades("avon-ucr", "estimada", [
+    ["135520", "Canela", "#771830", "vinho"],
+    ["135523", "Marrom Puro", "#621d21", "marrom avermelhado"],
+    ["135524", "Nude Cappuccino", "#bb5f54", "nude terracota"],
+    ["135525", "Nude Caramelo", "#6e302a", "marrom avermelhado"],
+    ["135526", "Vermelho Puro", "#cf2a37", "vermelho"],
+    ["135531", "Vermelho Maçã", "#ac1d3b", "vermelho rosado"],
+    ["135533", "Vinho Fino", "#8d2226", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-hm", "estimada", [
+    ["135076", "Malva Marsala", "#682639", "ameixa escuro"],
+    ["135077", "Nude Irresistível", "#8a494a", "marrom avermelhado"],
+    ["135078", "Vermelho Obsessão", "#bd061e", "vermelho"],
+    ["135510", "Nude Bordô", "#510622", "vinho escuro"],
+    ["135511", "Nude Intenso", "#5f181a", "marrom avermelhado"],
+    ["135512", "Nude Suave", "#a5604e", "nude terracota"],
+    ["135514", "Vermelho Icônico", "#962629", "vermelho escuro"],
+    ["135517", "Vinho Autoral", "#551126", "vinho escuro"],
+    ["148279", "Rosa Blush", "#ca556f", "malva rosado"],
+    ["148280", "Rosa Rosê", "#862a3b", "vinho"],
+    ["148281", "Vermelho Cereja", "#5d1027", "vinho escuro"],
+    ["152748", "Malva Queimado", "#852f3a", "vinho"],
+    ["152749", "Magenta Suave", "#88064c", "ameixa"],
+    ["200630", "Marrom Intenso", "#421824", "vinho escuro"],
+    ["200631", "Rosa Framboesa", "#77193e", "vinho"],
+    ["200632", "Rose Sutil", "#852f48", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Malva Suave e Nude Coral, bala do batom.
+  // CONFERIR: Malva Suave. O site mostra nele a mesma amostra do Marrom Bronze, então a cor veio da bala. Nos
+  // outros tons da linha, bala e amostra são quase idênticas.
+  ...shades("avon-hr", "estimada", [
+    ["152720", "Cor-de-Rosa Carmim", "#e71949", "vermelho rosado"],
+    ["152734", "Coral Sutil", "#ff5546", "coral"],
+    ["152735", "Fúcsia Profundo", "#d53365", "pink magenta"],
+    ["152736", "Malva Marrom", "#c05a67", "malva rosado"],
+    ["152737", "Malva Suave", "#c66f5f", "nude terracota"],
+    ["152738", "Marrom Bronze", "#a65c51", "nude terracota"],
+    ["152739", "Vinho Borgonha", "#952440", "vinho"],
+    ["152740", "Nude Coral", "#e8825d", "coral alaranjado"],
+    ["152741", "Rosê Escuro", "#ff7e78", "rosa coral"],
+    ["152742", "Rosa Quente", "#ff3b4c", "vermelho rosado"],
+    ["152743", "Rosado Coral", "#e97d59", "coral alaranjado"],
+    ["152744", "Marsala Rosê", "#cf5e60", "rosa queimado"],
+    ["152746", "Vermelho Vinho", "#9c1f2f", "vermelho queimado"],
+    ["152747", "Rosado Frio", "#de4a6e", "rosa pink"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: a linha inteira. O site troca imagens entre os tons.
+  ...shades("avon-lg", "estimada", [
+    ["244434", "Cereja Cristal", "#ad3836", "vermelho queimado"],
+    ["244435", "Rosa Encanto", "#b14859", "malva rosado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: Nude Rosado. A amostra é um vermelho escuro, distante do nome. A tinta constrói cor em camadas, e
+  // o resultado pode ser mais leve.
+  ...shades("avon-ltm", "estimada", [
+    ["238379", "Vinho", "#4a101e", "vinho escuro"],
+    ["238380", "Vermelho", "#c32f2f", "vermelho"],
+    ["238381", "Marrom", "#6c4933", "marrom"],
+    ["238382", "Nude Rosado", "#851a20", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ctm", "estimada", [
+    ["135592", "Batida de Vinho", "#7e1e26", "vermelho escuro"],
+    ["135593", "Drink Rosé", "#9b3e59", "vinho"],
+    ["135596", "Gelado de Chocolate", "#6e3c2f", "marrom"],
+    ["135598", "Rosa Bikini", "#b9397e", "pink magenta"],
+    ["135600", "Se Joga no Rosa", "#a24648", "marrom avermelhado"],
+    ["136114", "Nude Plenitude", "#a34b4e", "marrom rosado"],
+    ["198697", "Essência de Cranberry", "#711d2c", "vermelho escuro"],
+    ["198698", "Rose in Love", "#a4555b", "marrom rosado"],
+    ["198699", "Marrom Intenso", "#53201f", "marrom escuro"],
+    ["198700", "Rosa Rústico", "#9d464f", "malva escuro"],
+    ["198701", "Canela", "#713326", "marrom avermelhado"],
+    ["198702", "Spray de Pimenta", "#af1e1b", "vermelho"],
+    ["198703", "Classic Mocca", "#663227", "marrom avermelhado"],
+    ["198704", "Vinho Tinto", "#851d36", "vinho"],
+    ["198705", "Frapê de Groselha", "#85233a", "vinho"],
+    ["198706", "Atitude Rosa", "#b55266", "malva rosado"],
+    ["198707", "Rosa Fantasia", "#9f193e", "vinho"],
+    ["198708", "Nude Mousse", "#9f524c", "marrom rosado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ctmm", "estimada", [
+    ["188005", "Batida de Vinho", "#961826", "vermelho escuro"],
+    ["188006", "Nude Plenitude", "#a94c54", "malva rosado"],
+    ["188007", "Pink Dopamina", "#bf0048", "vermelho rosado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ctmc", "estimada", [
+    ["244986", "Latte", "#a06054", "marrom rosado"],
+    ["244987", "Expresso Duplo", "#472b3a", "ameixa escuro"],
+    ["244988", "Cappuccino", "#653c44", "malva escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: Amor Profundo e Rosa Romântico. No site, a foto de um mostra a cor da amostra do outro. Aqui as
+  // fotos foram trocadas para combinar com a amostra e com o nome.
+  ...shades("avon-ctmd", "estimada", [
+    ["178071", "Nude Neutro", "#913e38", "marrom avermelhado"],
+    ["178072", "Amor Profundo", "#5f2730", "vinho escuro"],
+    ["178073", "Rosa Romântico", "#8e2d4e", "ameixa"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: bala do batom na foto oficial, em um ponto sem reflexo.
+  // CONFERIR: a coleção inteira. Não há amostra no site, e a bala tem luz forte de um lado e sombra do outro.
+  // Rose Vênus pode ser mais claro.
+  ...shades("avon-ctma", "estimada", [
+    ["163472", "Laranja Astral", "#fd4835", "vermelho alaranjado"],
+    ["163473", "Vermelho", "#fc0c27", "vermelho"],
+    ["163474", "Rose Vênus", "#8d315a", "ameixa"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-cth", "estimada", [
+    ["135580", "Carmim", "#541029", "vinho escuro"],
+    ["135581", "Vermelho Café", "#7e212c", "vermelho escuro"],
+    ["135582", "Goiaba", "#c23f4d", "vermelho rosado"],
+    ["135583", "Bombom", "#85362f", "marrom avermelhado"],
+    ["135584", "Grape", "#ba3054", "vermelho rosado"],
+    ["135585", "Vermelho Pop", "#ab0b25", "vermelho cereja"],
+    ["135586", "Pipoca Doce", "#8e2826", "vermelho escuro"],
+    ["135587", "Flamingo", "#c56245", "nude terracota"],
+    ["135588", "Rosa Chiclete", "#db346c", "pink"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-cthc", "estimada", [
+    ["156971", "Chocolate ao Leite", "#a24443", "marrom avermelhado"],
+    ["156972", "Chocolate Belga", "#8d4145", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ctd", "estimada", [
+    ["136168", "Docinho de Leite", "#814430", "marrom"],
+    ["136169", "Geladinho de Caramelo", "#822c35", "vermelho escuro"],
+    ["136170", "Brownie Trufado", "#7f392e", "marrom avermelhado"],
+    ["136171", "Merengue", "#db6e73", "rosa nude"],
+    ["136172", "Beijinho Doce", "#ff0164", "rosa morango"],
+    ["136173", "Rosé Suspiro", "#b0647e", "malva rosado"],
+    ["136174", "Cereja do Bolo", "#941444", "ameixa"],
+    ["136175", "Maçã do Amor", "#eb173c", "vermelho"],
+    ["136176", "Red Velvet", "#bb193d", "vermelho rosado"],
+    ["136177", "Cupcake", "#56142f", "vinho escuro"],
+    ["169809", "Pavê de Morango", "#b5796f", "nude rosado"],
+    ["169810", "Picolé de Uva", "#5d0f36", "ameixa escuro"],
+    ["169811", "Raspadinha de Groselha", "#9f0446", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: Batida de Vinho. A amostra é bem mais clara que o batom de mesmo nome, embora combine com a tampa
+  // e a ponta do lápis.
+  ...shades("avon-ctl", "estimada", [
+    ["136117", "Batida de Vinho", "#c92f45", "vermelho rosado"],
+    ["153972", "Nude Plenitude", "#b66e6d", "nude rosado"],
+    ["153973", "Paixão por Roxão", "#732c52", "ameixa escuro"],
+    ["153974", "Pink Dopamina", "#da4e74", "pink magenta"],
+    ["159439", "Ao Leite", "#914238", "marrom avermelhado"],
+    ["159440", "Amargo", "#2e2523", "marrom escuro"],
+    ["159441", "Belga", "#692b2a", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: produto aberto na foto oficial, uma leitura para cada metade.
+  ...shades("avon-ctbm", "estimada", [
+    ["174928", "Moranguinho", "#dd6a6b", "rosa coral", "#c5443f", "vermelho queimado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: textura do produto na foto oficial, a parte de cor cheia.
+  ...shades("avon-alice", "estimada", [
+    ["244327", "Elixir Sereno", "#9c584d", "marrom rosado"],
+    ["244338", "Elixir Escarlate", "#942d3b", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: produto no pote aberto, na foto oficial.
+  ...shades("avon-sweets", "estimada", [
+    ["256544", "K-Jelly", "#f35064", "rosa morango"],
+    ["256545", "K-Pudim", "#7d3d3d", "marrom avermelhado"],
   ]),
 ];
 

@@ -446,6 +446,40 @@ export const UNRATED: Unrated[] = [
   // Só há foto do pote, que em bálsamo não mostra a cor nos lábios.
   ...tones("bot-img", "amostra", [["b83884", "Uma Hidratadinha"]]),
   ...tones("bot-sph", "muda", [["b88508", "Laçada Brilhante"]]),
+  ...tones("avon-ucb", "transparente", [["177807", "Glow Crystal"]]),
+  ...tones("avon-ucg", "fantasia", [
+    ["135549", "Holo Shine"],
+    ["169801", "Glow Fantasy"],
+  ]),
+  ...tones("avon-ucr", "amostra", [["135521", "Rosa Queimado"]]),
+  ...tones("avon-lg", "amostra", [
+    ["244433", "Nude Rosado"],
+    ["244436", "Nude Castanho"],
+  ]),
+  ...tones("avon-lg", "transparente", [["244438", "Natural"]]),
+  ...tones("avon-ctr", "transparente", [
+    ["135103", "Drink de Amora"],
+    ["135104", "Menta Queridinha"],
+    ["135107", "Morango Vibes"],
+    ["135602", "Uva Lovers"],
+    ["146982", "Chiclete de Tutti Frutti"],
+    ["146983", "Cobertura de Chocolate"],
+    ["152792", "Glow de Baunilha"],
+  ]),
+  ...tones("avon-cthl", "transparente", [
+    ["135577", "Amora FPS 15"],
+    ["146981", "Manteiga de Cacau"],
+    ["182390", "Amora"],
+    ["182391", "Coco"],
+    ["182392", "Morango"],
+  ]),
+  ...tones("avon-boiadeira", "transparente", [["222051", "Incolor"]]),
+  ...tones("avon-fresh", "amostra", [
+    ["280630", "Melancia Sugar"],
+    ["280633", "Uva"],
+    ["280634", "Pêssego"],
+    ["280636", "Summer Beats Pink Lemonade"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

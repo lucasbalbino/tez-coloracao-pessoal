@@ -1976,6 +1976,64 @@ export const EANS: Record<string, Ean[]> = {
   "bot-icb-b55064": [{ code: "7891033550647", source: "deduzido" }], // Banana
   "bot-img-b83884": [{ code: "7891033838844", source: "deduzido" }], // Uma Hidratadinha
   "bot-sph-b88508": [{ code: "7891033885084", source: "marca" }], // Laçada Brilhante
+  "avon-psl-135559": [{ code: "7909189306596", source: "varejo" }], // Rosa Magenta
+  "avon-psl-135560": [{ code: "7909189306602", source: "varejo" }, { code: "7909189196609", source: "varejo" }], // Nude Malva
+  "avon-psl-135562": [{ code: "7909189306619", source: "varejo" }, { code: "7909189159055", source: "varejo" }], // Uva Rosada
+  "avon-psl-135563": [{ code: "7909189306626", source: "varejo" }, { code: "7909189158928", source: "varejo" }], // Vermelhaço
+  "avon-psl-135565": [{ code: "7909189306664", source: "varejo" }], // Vermelho Mais Quente
+  "avon-psl-135566": [{ code: "7909189306688", source: "varejo" }], // Rosê Avermelhado
+  "avon-psl-135567": [{ code: "7909189306497", source: "varejo" }, { code: "7909189158942", source: "varejo" }], // Nude Caramelito
+  "avon-psl-135568": [{ code: "7909189158959", source: "varejo" }], // Tô de Vinho Marsala
+  "avon-psl-135570": [{ code: "7909189306565", source: "varejo" }], // Nude Queimado
+  "avon-psl-152751": [{ code: "7909189318094", source: "varejo" }], // Vermelho Terra
+  "avon-psl-152752": [{ code: "7909189318100", source: "varejo" }], // Vermelho Escarlate
+  "avon-psl-152753": [{ code: "7909189318117", source: "varejo" }], // Nude Coral
+  "avon-psl-216712": [{ code: "7909189380978", source: "varejo" }], // Vermelho Radiante
+  "avon-psl-216714": [{ code: "7909189380992", source: "varejo" }], // Quase Vermelho
+  "avon-psg-135574": [{ code: "7909189259557", source: "varejo" }], // Nude Iluminado
+  "avon-psg-148363": [{ code: "7909189318001", source: "varejo" }], // Magenta Reluzente
+  "avon-psg-148390": [{ code: "7909189318025", source: "varejo" }], // Nude Pérola
+  "avon-psp-159444": [{ code: "7909189337743", source: "varejo" }], // Vinho Profundo
+  "avon-ucl-135089": [{ code: "7909189211982", source: "varejo" }], // Marsala Profundo
+  "avon-um-135539": [{ code: "7909189263523", source: "varejo" }], // Nude Rose
+  "avon-um-135540": [{ code: "7909189263530", source: "varejo" }], // Nude Terracota
+  "avon-ucr-135531": [{ code: "7909189246069", source: "varejo" }], // Vermelho Maçã
+  "avon-hm-135076": [{ code: "7909189267224", source: "varejo" }], // Malva Marsala
+  "avon-hm-135077": [{ code: "7909189267217", source: "varejo" }], // Nude Irresistível
+  "avon-hm-135512": [{ code: "7909189267163", source: "varejo" }], // Nude Suave
+  "avon-hm-135514": [{ code: "7909189267262", source: "varejo" }], // Vermelho Icônico
+  "avon-hm-148280": [{ code: "7909189318667", source: "varejo" }], // Rosa Rosê
+  "avon-hm-152749": [{ code: "7909189318070", source: "varejo" }], // Magenta Suave
+  "avon-hr-152735": [{ code: "7909189312030", source: "varejo" }], // Fúcsia Profundo
+  "avon-hr-152736": [{ code: "7909189312016", source: "varejo" }], // Malva Marrom
+  "avon-hr-152737": [{ code: "7909189311958", source: "varejo" }], // Malva Suave
+  "avon-hr-152741": [{ code: "7909189311989", source: "varejo" }], // Rosê Escuro
+  "avon-hr-152744": [{ code: "7909189312009", source: "varejo" }], // Marsala Rosê
+  "avon-hr-152747": [{ code: "7909189312023", source: "varejo" }], // Rosado Frio
+  "avon-ctm-135592": [{ code: "7909189276318", source: "varejo" }], // Batida de Vinho
+  "avon-ctm-135593": [{ code: "7909189276264", source: "varejo" }], // Drink Rosé
+  "avon-ctm-135596": [{ code: "7909189276233", source: "varejo" }], // Gelado de Chocolate
+  "avon-ctm-198697": [{ code: "7909189276325", source: "varejo" }], // Essência de Cranberry
+  "avon-ctm-198698": [{ code: "7909189276257", source: "varejo" }], // Rose in Love
+  "avon-ctmm-188005": [{ code: "7909189365104", source: "varejo" }], // Batida de Vinho
+  "avon-ctmm-188006": [{ code: "7909189365111", source: "varejo" }], // Nude Plenitude
+  "avon-ctmm-188007": [{ code: "7909189364978", source: "varejo" }], // Pink Dopamina
+  "avon-cth-135581": [{ code: "7909189239368", source: "varejo" }], // Vermelho Café
+  "avon-cth-135582": [{ code: "7909189239313", source: "varejo" }], // Goiaba
+  "avon-cth-135583": [{ code: "7909189239399", source: "varejo" }], // Bombom
+  "avon-cth-135584": [{ code: "7909189239382", source: "varejo" }], // Grape
+  "avon-cth-135585": [{ code: "7909189239337", source: "varejo" }], // Vermelho Pop
+  "avon-cth-135586": [{ code: "7909189239320", source: "varejo" }], // Pipoca Doce
+  "avon-cth-135588": [{ code: "7909189239306", source: "varejo" }], // Rosa Chiclete
+  "avon-ctd-136171": [{ code: "7909189130160", source: "varejo" }], // Merengue
+  "avon-ctd-136175": [{ code: "7909189130245", source: "varejo" }], // Maçã do Amor
+  "avon-ctl-136117": [{ code: "7909189329793", source: "varejo" }], // Batida de Vinho
+  "avon-ctl-153972": [{ code: "7909189329809", source: "varejo" }], // Nude Plenitude
+  "avon-ctl-153973": [{ code: "7909189329816", source: "varejo" }], // Paixão por Roxão
+  "avon-ctl-153974": [{ code: "7909189329823", source: "varejo" }], // Pink Dopamina
+  "avon-ctr-146983": [{ code: "7909189303328", source: "varejo" }], // Cobertura de Chocolate
+  "avon-ctbm-174928": [{ code: "7909189351220", source: "varejo" }], // Moranguinho
+  "avon-boiadeira-222051": [{ code: "7909189382712", source: "varejo" }], // Incolor
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

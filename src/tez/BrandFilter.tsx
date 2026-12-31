@@ -12,7 +12,7 @@ import { BRAND_COUNT, brandPicks, normalize } from "./search";
  * Os logos oficiais, em vetor, lidos nos sites das marcas em 27/12/2026 (os da
  * Bruna Tavares, da Natura e da Boca Rosa, só com o nome, e os da Maybelline,
  * da MAC e da Mascavo, em 28/12/2026; os da Mary Kay e da Eudora, em 30/12/2026;
- * o d'O Boticário, em 31/12/2026).
+ * o d'O Boticário e o da Avon, em 31/12/2026).
  * Os da Vic Beauté, da Océane e da Payot foram traçados da imagem do site delas, que não tem vetor.
  * A altura equilibra o peso de cada desenho. Marca sem logo aqui aparece pelo nome.
  */
@@ -78,20 +78,26 @@ const LOGOS: Record<string, { box: string; width: number; height: number; d: str
     box: "0 0 436 57", width: 130, height: 17,
     d: "M94.035 27.15c4.59-2.422 7.942-6.57 7.942-12.078C101.977 5.49 94.577 0 81.686 0H57.309v56.504h26.314c12.643 0 20.502-6.119 20.502-15.954.01-6.644-4.388-11.055-10.09-13.4zm-12.138-2.14H66.74V4.692h14.286c8.043 0 11.468 3.107 11.468 10.38 0 7.02-3.168 9.938-10.596 9.938zm-15.15 26.802v-22.11H81.76c4.747 0 12.717 1.426 12.717 10.98 0 7.808-3.453 11.13-11.55 11.13h-16.18zm-66.73-19.5c0-13.468 10.273-24.4 22.953-24.4 12.652 0 22.953 10.932 22.953 24.4 0 13.466-10.31 24.399-22.953 24.399C10.327 56.71.016 45.778.016 32.31zm8.896 0c0 12.33 5.252 19.706 14.057 19.706V52c8.768 0 14.002-7.358 14.002-19.689S31.775 12.604 22.97 12.604 8.913 19.98 8.913 32.31zm103.172 0c0-13.468 10.274-24.4 22.954-24.4 12.652 0 22.954 10.932 22.954 24.4 0 13.466-10.311 24.399-22.954 24.399s-22.954-10.933-22.954-24.4zm8.897 0c0 12.33 5.252 19.706 14.057 19.706V52c8.768 0 14.002-7.358 14.002-19.689s-5.197-19.707-14.002-19.707-14.057 7.376-14.057 19.707zm55.769-19.145h-16.802V8.53h42.134v4.636h-16.876v42.859h-8.456v-42.86zm42.372-4.636h-8.511v47.495h8.511V8.53zm32.375 43.365c3.773 0 10.531-1.192 13.414-9.16l.818-2.308 4.121 2.055-.671 1.877c-2.855 7.79-9.428 12.266-18.04 12.266-12.938 0-22.696-10.455-22.696-24.306 0-13.673 9.969-24.4 22.696-24.4 8.565 0 15.093 4.514 17.922 12.397l.66 1.877-4.122 2.102-.818-2.327c-2.084-5.884-6.922-9.263-13.284-9.263-8.843 0-14.123 7.31-14.123 19.586 0 12.275 5.28 19.604 14.123 19.604zm107.698-4.466-2.47-7.208a12.21 12.21 0 0 0-5.279-6.315c4.425-1.98 8.263-5.697 8.263-11.646 0-8.587-6.859-13.711-18.362-13.711h-17.299v47.495h8.521V35.83h7.428c5.444 0 7.198 2.178 8.705 6.485l2.395 6.85a23.349 23.349 0 0 0 2.68 5.913l.644.938h11.449l-4.049-3.81a11.573 11.573 0 0 1-2.626-4.776zM332.57 13.158h8.207c7.153 0 10.212 2.73 10.212 9.13 0 6.147-3.131 8.888-10.146 8.888h-8.264l-.009-18.018zm39.563-4.627h8.511v47.495h-8.511V8.53zm40.821-.62c-12.671 0-22.955 10.933-22.955 24.4 0 13.467 10.321 24.4 22.955 24.4 12.634 0 22.952-10.933 22.952-24.4 0-13.467-10.3-24.4-22.952-24.4zm0 4.636c8.768 0 14 7.377 14 19.708s-5.232 19.707-14 19.707c-8.769 0-14.094-7.348-14.094-19.689 0-12.34 5.298-19.726 14.094-19.726zM295.622.986h4.996l-3.865 9.206 20.346 45.862h-9.054l-7.171-16.132h-16.783l-6.951 16.104h-4.985L295.622.986zm-3.36 19.566-6.224 14.678h12.743l-6.519-14.678z",
   },
+  Avon: {
+    box: "0 0 171 54", width: 76, height: 24,
+    d: "M138.583 52.4431H131.355V1.40088H141.266L163.759 41.1993V1.40088H171V52.4431H161.827L138.641 11.6713L138.583 52.4431ZM102.323 53.8413C88.3959 53.8413 77.6187 42.5504 77.6187 26.9207C77.6187 11.2909 88.3959 0 102.323 0C116.25 0 127.099 11.2909 127.099 26.9207C127.099 42.5504 116.322 53.8413 102.323 53.8413ZM102.323 46.5884C112.264 46.5884 119.262 37.9874 119.262 26.9207C119.262 15.8539 112.264 7.25298 102.323 7.25298C92.3821 7.25298 85.4559 15.851 85.4559 26.9207C85.4559 37.9904 92.4539 46.5884 102.323 46.5884ZM17.916 1.39795L0 52.4402H7.69368L22.8767 9.18184L38.0598 52.4402H45.7535L27.8375 1.39795H17.9132H17.916ZM52.583 52.4431L34.667 1.40088H42.3607L57.5437 44.6592L72.7268 1.40088H80.4205L62.5045 52.4431H52.5803H52.583Z",
+  },
 };
 
 const STEP = 5;
 /** Quantas marcas estão abertas. Fica fora da tela para valer na volta de um produto, como o sorteio. */
 let opened = STEP;
 
-/** No celular, em colunas iguais: duas ou mais por linha, com os logos menores. */
-export function BrandFilter({ query, T, wide = false }: { query: string; T: Theme; wide?: boolean }) {
+/** Os logos ficam um pouco menores que o desenho, para caber em colunas estreitas. */
+const SCALE = 0.8;
+
+/** Em colunas iguais, no celular e no desktop: duas ou mais por linha. */
+export function BrandFilter({ query, T }: { query: string; T: Theme }) {
   const [count, setCount] = useState(opened);
-  const scale = wide ? 1 : 0.8;
   return (
     <section style={{ marginTop: 32 }}>
       <h2 id="explorar-por-marca" style={{ fontFamily: FONT_MONO, fontWeight: "inherit", fontSize: 13, lineHeight: 1.4, letterSpacing: ".14em", color: T.muted, margin: "0 0 14px" }}>EXPLORAR POR MARCA</h2>
-      <div role="group" aria-labelledby="explorar-por-marca" style={wide ? { display: "flex", flexWrap: "wrap", gap: 10 } : { display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(130px, 1fr))", gap: 10 }}>
+      <div role="group" aria-labelledby="explorar-por-marca" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(130px, 1fr))", gap: 10 }}>
         {brandPicks(query, count).map((brand) => {
           const on = normalize(query) === normalize(brand);
           const logo = LOGOS[brand];
@@ -103,12 +109,12 @@ export function BrandFilter({ query, T, wide = false }: { query: string; T: Them
               aria-pressed={on}
               onClick={() => navigate(PATHS.search(on ? "" : brand), { toResult: !on })}
               style={{
-                display: "inline-flex", alignItems: "center", justifyContent: "center", minWidth: 0, minHeight: wide ? 54 : 48, padding: wide ? "0 24px" : "0 12px", border: `1px solid ${on ? T.accent : T.field}`, borderRadius: 30, cursor: "pointer",
+                display: "inline-flex", alignItems: "center", justifyContent: "center", minWidth: 0, minHeight: 48, padding: "0 12px", border: `1px solid ${on ? T.accent : T.field}`, borderRadius: 30, cursor: "pointer",
                 background: on ? T.btnBg : T.bg, color: on ? T.btnFg : T.ink, fontFamily: FONT_MONO, fontSize: 15,
               }}
             >
               {logo ? (
-                <svg aria-hidden="true" viewBox={logo.box} width={logo.width * scale} height={logo.height * scale} style={{ display: "block", maxWidth: "100%" }}>
+                <svg aria-hidden="true" viewBox={logo.box} width={logo.width * SCALE} height={logo.height * SCALE} style={{ display: "block", maxWidth: "100%" }}>
                   <path fill="currentColor" fillRule="evenodd" clipRule="evenodd" d={logo.d} />
                 </svg>
               ) : brand}
@@ -116,7 +122,7 @@ export function BrandFilter({ query, T, wide = false }: { query: string; T: Them
           );
         })}
         {count < BRAND_COUNT && (
-          <Button variant="text" size="sm" aria-label="Mostrar mais marcas" onClick={() => setCount(opened = count + STEP)} style={{ minHeight: wide ? 54 : 48, padding: wide ? "0 24px" : "0 4px" }}>Mostrar mais</Button>
+          <Button variant="text" size="sm" aria-label="Mostrar mais marcas" onClick={() => setCount(opened = count + STEP)} style={{ minHeight: 48, padding: "0 4px" }}>Mostrar mais</Button>
         )}
       </div>
     </section>
