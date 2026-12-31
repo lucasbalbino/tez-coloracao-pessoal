@@ -2367,6 +2367,13 @@ export const LINES = {
     desc: "Batom em bastão, de alta cobertura e acabamento matte.",
     bareNames: true,
   },
+  "bot-iar": {
+    brand: "O Boticário",
+    name: "Intense Batom do Arraso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção do Arraso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5581,6 +5588,12 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em boticario.com.br em 30/12/2026: foto da textura, recorte no centro da amostra.
   ...shades("bot-itm", "estimada", [
     ["b87925", "Vermelho 330", "#c64a4f", "rosa queimado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-iar", "estimada", [
+    ["b53343", "Pink Rose", "#a8494d", "marrom rosado"],
+    ["b53849", "Pôr do Sol", "#e02629", "vermelho"],
+    ["b53850", "Eu Sou Mais Eu", "#e40c4b", "rosa morango"],
   ]),
 ];
 
