@@ -3656,6 +3656,14 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte, criado com Rica de Marré.",
     bareNames: true,
   },
+  "vult-wt": {
+    brand: "Vult",
+    name: "We Love Tint",
+    category: "LIP TINT · MATTE",
+    desc: "Tint labial de longa duração.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8485,6 +8493,15 @@ export const PRODUCTS: Product[] = [
     ["nude-brulee", "Nude Brûlée", "#b66961", "marrom rosado"],
     ["nude-macaron", "Nude Macaron", "#7b3334", "marrom avermelhado"],
     ["vermelho-bisou", "Vermelho Bisou", "#b2413d", "vermelho queimado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: As cores vêm da amostra da loja; em um tint, o resultado varia com o número de camadas.
+  ...shades("vult-wt", "estimada", [
+    ["chuvas-de-likes", "Chuvas de Likes", "#a2797d", "malva rosado"],
+    ["contatinho", "Contatinho", "#997d72", "marrom taupe"],
+    ["deu-match", "Deu Match", "#713a51", "ameixa escuro"],
+    ["mozao", "Mozão", "#851e31", "vinho"],
+    ["oi-sumidx", "Oi Sumidx", "#a05538", "nude terracota"],
   ]),
 ];
 
