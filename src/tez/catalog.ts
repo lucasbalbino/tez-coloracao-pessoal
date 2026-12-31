@@ -2244,6 +2244,13 @@ export const LINES = {
     desc: "Batom em bastão, de cor com brilho.",
     bareNames: true,
   },
+  "bot-mem": {
+    brand: "O Boticário",
+    name: "Make B. Easy Mate",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de acabamento semimatte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5358,6 +5365,11 @@ export const PRODUCTS: Product[] = [
     ["b88519", "Nude", "#911220", "vermelho escuro"],
     ["b88521", "Rose", "#d25963", "rosa queimado"],
     ["b88527", "Wine", "#a81b29", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mem", "estimada", [
+    ["b87818", "Whisper Beige", "#9b4d41", "marrom avermelhado"],
+    ["b95419", "Rosa Rose", "#cd695a", "nude terracota"],
   ]),
 ];
 

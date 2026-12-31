@@ -2153,4 +2153,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mbg-b88519": qdb("B88519/ca3dbce9-2635-42ff-ac72-6ce7a6d40508-b88519-make-b-bat-glossy-c-ac-pol-nude-v2-36g-1.jpg"),
   "bot-mbg-b88521": qdb("B88521/6ea08232-7586-4031-b706-fd070bfb3341-bot-88521-make-b-glossy-rose-01.jpg"),
   "bot-mbg-b88527": qdb("B88527/c583cd41-57c9-447f-ad06-06d5d6e9670a-b88527-batom-glossy-vinho-wine-makeb-36g-1.jpg"),
+  "bot-mem-b87818": qdb("B87818/1e393d13-924b-446c-9881-134d0f3a23da-bt-07-26-87818-make-b-batom-easy-mate-whisper-beige-3-9g-1.jpg"),
+  "bot-mem-b95419": qdb("B95419/3ea9df7c-718a-4a98-b6bb-d478144a1c4a-bt-07-26-95419-make-b-batom-easy-mate-bare-rose-3-9g-1.jpg"),
+  "bot-mem-b87819": qdb("B87819/4a6173fb-c475-4910-8d79-95b62ae6fe5b-bt-87819-make-b-batom-easy-mate-true-plum-3-9g-1.jpg"),
+  "bot-mem-b87820": qdb("B87820/f286938d-cd49-4cad-9cbb-899c8d9a59e1-bt-07-26-87820-make-b-batom-easy-mate-warm-clay-3-9g-1.jpg"),
 };

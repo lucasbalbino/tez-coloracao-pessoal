@@ -1888,6 +1888,10 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mbg-b88519": [{ code: "7891033885190", source: "deduzido" }, { code: "7891033816286", source: "deduzido" }], // Nude
   "bot-mbg-b88521": [{ code: "7891033885213", source: "marca" }, { code: "7891033816293", source: "deduzido" }], // Rose
   "bot-mbg-b88527": [{ code: "7891033885275", source: "marca" }, { code: "7891033816316", source: "deduzido" }], // Wine
+  "bot-mem-b87818": [{ code: "7891033878185", source: "deduzido" }], // Whisper Beige
+  "bot-mem-b95419": [{ code: "7891033954193", source: "deduzido" }], // Rosa Rose
+  "bot-mem-b87819": [{ code: "7891033878192", source: "deduzido" }], // True Plum
+  "bot-mem-b87820": [{ code: "7891033878208", source: "deduzido" }], // Warm Clay
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

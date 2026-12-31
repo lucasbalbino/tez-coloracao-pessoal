@@ -389,6 +389,11 @@ export const UNRATED: Unrated[] = [
   ...tones("eud-mig", "transparente", [["e89095", "Pink Extreme"]]),
   ...tones("eud-dc", "transparente", [["e55961", "Balm Preenchedor"]]),
   ...tones("eud-ngc", "transparente", [["e52585", "Moon Stone"]]),
+  // As fotos do site se contradizem: a boca de um combina com a bala do outro. Parece troca de fotos.
+  ...tones("bot-mem", "amostra", [
+    ["b87819", "True Plum"],
+    ["b87820", "Warm Clay"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
