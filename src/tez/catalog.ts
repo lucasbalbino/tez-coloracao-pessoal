@@ -2658,6 +2658,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-cthl": {
+    brand: "Avon",
+    name: "Color Trend Hidratante Labial",
+    category: "HIDRATANTE LABIAL",
+    desc: "Bálsamo em bastão para os lábios, com proteção solar.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

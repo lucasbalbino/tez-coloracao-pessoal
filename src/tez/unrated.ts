@@ -466,6 +466,13 @@ export const UNRATED: Unrated[] = [
     ["146983", "Cobertura de Chocolate"],
     ["152792", "Glow de Baunilha"],
   ]),
+  ...tones("avon-cthl", "transparente", [
+    ["135577", "Amora FPS 15"],
+    ["146981", "Manteiga de Cacau"],
+    ["182390", "Amora"],
+    ["182391", "Coco"],
+    ["182392", "Morango"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
