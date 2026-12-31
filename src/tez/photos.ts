@@ -3207,4 +3207,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-xo-199": vzl("199-1.jpg?v=1754324244"),
   "vzl-ct-3837": vzl("ColorTint_RedMocha_8cbf4d56-ed45-4b0d-8ba5-a231e778c424.jpg?v=1795439868"),
   "vzl-lb-3836": vzl("LapisdeBoca_RedMocha_e048b38f-a280-484c-8d7d-ee276a19e5d0.jpg?v=1795440215"),
+  "vzl-bi-1337": vzl("1337-1.jpg?v=1754401830"),
+  "vzl-bi-1338": vzl("1338-1.jpg?v=1754401841"),
+  "vzl-bi-1339": vzl("1339-1.jpg?v=1754401851"),
+  "vzl-bi-1340": vzl("1340-1.jpg?v=1754401861"),
 };

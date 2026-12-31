@@ -3431,6 +3431,14 @@ export const LINES = {
     desc: "Lápis labial de madeira, de acabamento matte cremoso.",
     bareNames: true,
   },
+  "vzl-bi": {
+    brand: "Vizzela",
+    name: "Batom Balão",
+    category: "BATOM · COR SUAVE",
+    desc: "Batom infantil em bastão, de pigmentação leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8006,6 +8014,14 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em vizzela.com.br em 31/12/2026: foto da ponta do lápis, recorte no centro.
   ...shades("vzl-lb", "estimada", [
     ["3836", "Red Mocha", "#763636", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto da bala do batom, recorte na faixa central, sem o reflexo.
+  // CONFERIR: A pigmentação é leve: nos lábios, a cor aparece mais suave.
+  ...shades("vzl-bi", "estimada", [
+    ["1337", "Voa Voa", "#e55670", "rosa coral"],
+    ["1338", "Flutua", "#a82626", "vermelho escuro"],
+    ["1339", "Fantástico", "#cd354e", "vermelho rosado"],
+    ["1340", "Catavento", "#ca5c42", "laranja queimado"],
   ]),
 ];
 
