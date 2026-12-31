@@ -704,6 +704,13 @@ export const UNRATED: Unrated[] = [
   ...tones("vult-bt", "transparente", [
     ["z94739", "Translúcido com Glitter"],
   ]),
+  ...tones("vult-fb", "transparente", [
+    ["z56826", "Fruit Mix"],
+  ]),
+  ...tones("vult-fb", "amostra", [
+    ["z56825", "Morango com Creme"],
+    ["z56824", "Caramelo"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

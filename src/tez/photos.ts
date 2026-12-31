@@ -3256,4 +3256,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-hb-z86139": qdb("Z86139/14f39abe-218b-42a1-bb80-ea1cf8601555-vult-z86139-hydrabalm-cereja-1.jpg"),
   "vult-hb-z86140": qdb("Z86140/aaaeed1e-1c40-4d39-8bb1-e8cf658a5f2f-vult-86140-hydrabalm-amora-1.jpg"),
   "vult-hb-z86141": qdb("Z86141/2dd962c6-387a-4c98-8738-c3ec619397ee-vult-86141-hydrabalm-chocolate-1.jpg"),
+  "vult-fb-z56826": qdb("Z56826/40ae7c63-8767-4ba7-a445-73462883c2db-56826-vult-colecao-fruittella-balm-labial-fruit-mix-3-5g-1.jpg"),
+  "vult-fb-z56825": qdb("Z56825/f14728c6-e6db-47cd-9a4c-5d11180773b9-7899852026480-vult-colecao-fruittella-balm-labial-morango-com-creme-3-5g-aberto.jpg"),
+  "vult-fb-z56824": qdb("Z56824/39d6c725-2b14-41b4-9a35-adec5e9a85b7-7899852026497-vult-colecao-fruittella-balm-labial-caramelo-3-5g-sem-tampa-1600x1855.jpg"),
 };

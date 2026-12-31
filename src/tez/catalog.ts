@@ -3493,6 +3493,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-fb": {
+    brand: "Vult",
+    name: "Fruit-tella Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão de cor suave, criado com a marca de balas Fruit-tella.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
