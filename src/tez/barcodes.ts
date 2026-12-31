@@ -1919,6 +1919,8 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mld-b88556": [{ code: "7891033885565", source: "deduzido" }, { code: "7891033511761", source: "deduzido" }], // Dourado Luxury
   "bot-mld-b88554": [{ code: "7891033885541", source: "deduzido" }, { code: "7891033511846", source: "deduzido" }], // Rosa Platinum
   "bot-mld-b51185": [{ code: "7891033511853", source: "deduzido" }], // Furta-Cor Glow
+  "bot-mmt-b51190": [{ code: "7891033511907", source: "deduzido" }], // Rosewater
+  "bot-mmt-b88585": [{ code: "7891033885855", source: "deduzido" }, { code: "7891033511914", source: "deduzido" }], // Grape Wine
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

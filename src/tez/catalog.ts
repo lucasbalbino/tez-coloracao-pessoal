@@ -2315,6 +2315,14 @@ export const LINES = {
     desc: "Batom líquido com brilho metalizado.",
     bareNames: true,
   },
+  "bot-mmt": {
+    brand: "O Boticário",
+    name: "Make B. Micro Tint",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, de cor suave.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5487,6 +5495,12 @@ export const PRODUCTS: Product[] = [
   ...shades("bot-mld", "estimada", [
     ["b88556", "Dourado Luxury", "#c87861", "nude pêssego"],
     ["b88554", "Rosa Platinum", "#984851", "malva escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve que a amostra.
+  ...shades("bot-mmt", "estimada", [
+    ["b51190", "Rosewater", "#f37298", "rosa pink"],
+    ["b88585", "Grape Wine", "#541122", "vinho escuro"],
   ]),
 ];
 

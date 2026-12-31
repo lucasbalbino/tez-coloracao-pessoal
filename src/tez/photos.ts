@@ -2182,4 +2182,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mld-b88556": qdb("B88556/68740400-100d-4593-90b5-e90f87ed83c1-b88556-1.jpg"),
   "bot-mld-b88554": qdb("B88554/0fcaf11f-1d5f-4823-a1a0-aace47c75908-make-b-batom-liquido-diamond-platinum-b51184.jpg"),
   "bot-mld-b51185": qdbs("B51185/MAKE_B_BATOM_LIQUIDO_DIAMOND_Glow_B51185.jpg"),
+  "bot-mmt-b51190": qdb("B51190/c857f32b-4b5b-4aa2-8593-7c91266d4bc8-bot-51190-make-b-balm-rosewater-frontal-01.jpg"),
+  "bot-mmt-b88585": qdb("B88585/eb5867a8-9f85-4315-8e62-f29488fead50-bot-51191-make-b-balm-grapewine-frontal-01.jpg"),
 };
