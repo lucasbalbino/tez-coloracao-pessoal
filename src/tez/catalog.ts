@@ -2745,6 +2745,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-charm": {
+    brand: "Ruby Rose",
+    name: "Charm Lips",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de acabamento semimatte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6431,6 +6438,33 @@ export const PRODUCTS: Product[] = [
     ["hbl6605-2", "Graceful", "#592c29", "marrom escuro"],
     ["hbl6605-3", "Pretty", "#8e391a", "marrom"],
     ["hbl6605-4", "Gorgeous", "#6c0321", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: A bala tem uma faixa de reflexo; o recorte ficou fora dela.
+  ...shades("rr-charm", "estimada", [
+    ["hbl6001-1", "CL01", "#9e4745", "marrom avermelhado"],
+    ["hbl6001-2", "CL02", "#b9282f", "vermelho"],
+    ["hbl6001-3", "CL03", "#844949", "marrom avermelhado"],
+    ["hbl6001-4", "CL04", "#bf4c29", "laranja queimado"],
+    ["hbl6001-5", "CL05", "#8b3868", "roxo"],
+    ["hbl6001-6", "CL06", "#991921", "vermelho escuro"],
+    ["hbl6001-7", "CL07", "#ad2701", "vermelho"],
+    ["hbl6001-8", "CL08", "#612635", "vinho escuro"],
+    ["hbl6001-9", "CL09", "#cd2240", "vermelho rosado"],
+    ["hbl6001-10", "CL10", "#92302d", "vermelho queimado"],
+    ["hbl6001-11", "CL11", "#7e2c28", "marrom avermelhado"],
+    ["hbl6001-12", "CL12", "#6d2c20", "marrom avermelhado"],
+    ["hbl6001-13", "CL13", "#d6505a", "rosa queimado"],
+    ["hbl6001-14", "CL14", "#dc0004", "vermelho"],
+    ["hbl6001-15", "CL15", "#db4554", "vermelho rosado"],
+    ["hbl6001-18", "CL18", "#c90036", "vermelho rosado"],
+    ["hbl6001-19", "CL19", "#c02b2d", "vermelho"],
+    ["hbl6001-20", "CL20", "#e10f3d", "vermelho rosado"],
+    ["hbl6001-21", "CL21", "#bd0900", "vermelho"],
+    ["hbl6001-22", "CL22", "#be222b", "vermelho"],
+    ["hbl6001-23", "CL23", "#ac182f", "vermelho cereja"],
+    ["hbl6001-24", "CL24", "#a82b2f", "vermelho queimado"],
   ]),
 ];
 

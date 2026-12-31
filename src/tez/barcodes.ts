@@ -2063,6 +2063,28 @@ export const EANS: Record<string, Ean[]> = {
   "rr-gtg-hbl6412-4": [{ code: "7900083029192", source: "marca" }], // Sweet Vows
   "rr-gtg-hbl6412-5": [{ code: "7900083029208", source: "marca" }], // Classy Wine
   "rr-gtg-hbl6412-6": [{ code: "7900083029215", source: "marca" }], // Champagne Cheers
+  "rr-charm-hbl6001-1": [{ code: "7900083020885", source: "marca" }], // CL01
+  "rr-charm-hbl6001-2": [{ code: "7900083020892", source: "marca" }], // CL02
+  "rr-charm-hbl6001-3": [{ code: "7900083020908", source: "marca" }], // CL03
+  "rr-charm-hbl6001-4": [{ code: "7900083020915", source: "marca" }], // CL04
+  "rr-charm-hbl6001-5": [{ code: "7900083020922", source: "marca" }], // CL05
+  "rr-charm-hbl6001-6": [{ code: "7900083020939", source: "marca" }], // CL06
+  "rr-charm-hbl6001-7": [{ code: "7900083020946", source: "marca" }], // CL07
+  "rr-charm-hbl6001-8": [{ code: "7900083020953", source: "marca" }], // CL08
+  "rr-charm-hbl6001-9": [{ code: "7900083020960", source: "marca" }], // CL09
+  "rr-charm-hbl6001-10": [{ code: "7900083020977", source: "marca" }], // CL10
+  "rr-charm-hbl6001-11": [{ code: "7900083020984", source: "marca" }], // CL11
+  "rr-charm-hbl6001-12": [{ code: "7900083020991", source: "marca" }], // CL12
+  "rr-charm-hbl6001-13": [{ code: "7900083021004", source: "marca" }], // CL13
+  "rr-charm-hbl6001-14": [{ code: "7900083021011", source: "marca" }], // CL14
+  "rr-charm-hbl6001-15": [{ code: "7900083021028", source: "marca" }], // CL15
+  "rr-charm-hbl6001-18": [{ code: "7900083021059", source: "marca" }], // CL18
+  "rr-charm-hbl6001-19": [{ code: "7900083021066", source: "marca" }], // CL19
+  "rr-charm-hbl6001-20": [{ code: "7900083021073", source: "marca" }], // CL20
+  "rr-charm-hbl6001-21": [{ code: "7900083021080", source: "marca" }], // CL21
+  "rr-charm-hbl6001-22": [{ code: "7900083021097", source: "marca" }], // CL22
+  "rr-charm-hbl6001-23": [{ code: "7900083021103", source: "marca" }], // CL23
+  "rr-charm-hbl6001-24": [{ code: "7900083021110", source: "marca" }], // CL24
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
