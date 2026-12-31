@@ -3490,4 +3490,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "c1g-uv-retro": c1g("files/Retro_3.png?v=1716929113"),
   "c1g-uv-nostalgia": c1g("files/Nostalgia_3.png?v=1716929113"),
   "c1g-uv-misterio": c1g("files/Misterio_3.png?v=1761933377"),
+  "c1g-ug-rubi": c1g("files/1_26_41df36db-b64d-40cd-86be-432365a53ea4.png?v=1772454436"),
+  "c1g-ug-toffee": c1g("files/1_26_0f6355dc-38dc-4670-9f5d-5dfc8f7fd662.png?v=1772454436"),
+  "c1g-ug-moody": c1g("files/1_26_186cdb4e-bd6d-4ce2-b598-cf7f46d47ef2.png?v=1772454436"),
+  "c1g-ug-honey": c1g("files/1_26.png?v=1772454436"),
 };

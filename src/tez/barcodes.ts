@@ -3018,6 +3018,10 @@ export const EANS: Record<string, Ean[]> = {
   "c1g-uv-retro": [{ code: "7908335406487", source: "marca" }], // Retrô
   "c1g-uv-nostalgia": [{ code: "7908335406494", source: "marca" }], // Nostalgia
   "c1g-uv-misterio": [{ code: "7908335406524", source: "marca" }], // Mistério
+  "c1g-ug-rubi": [{ code: "7908335407996", source: "marca" }], // Rubi
+  "c1g-ug-toffee": [{ code: "7908335407989", source: "marca" }], // Toffee
+  "c1g-ug-moody": [{ code: "7908335407972", source: "marca" }], // Moody
+  "c1g-ug-honey": [{ code: "7908335407965", source: "marca" }], // Honey
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

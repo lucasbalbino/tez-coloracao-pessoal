@@ -3821,6 +3821,13 @@ export const LINES = {
     desc: "Batom líquido leve, de textura cremosa e acabamento matte.",
     bareNames: true,
   },
+  "c1g-ug": {
+    brand: "Contém 1g",
+    name: "Batom Ultra Glossy",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom cremoso em bastão fino, de cor intensa e acabamento brilhante.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8829,6 +8836,14 @@ export const PRODUCTS: Product[] = [
     ["retro", "Retrô", "#a05d66", "malva rosado"],
     ["nostalgia", "Nostalgia", "#ae7173", "marrom rosado"],
     ["misterio", "Mistério", "#733257", "ameixa"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra chapada oficial com os quatro tons, recorte fora das letras e do brilho.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("c1g-ug", "estimada", [
+    ["rubi", "Rubi", "#c41605", "vermelho"],
+    ["toffee", "Toffee", "#953918", "marrom avermelhado"],
+    ["moody", "Moody", "#ca425a", "rosa pink"],
+    ["honey", "Honey", "#ce7a7a", "rosa nude"],
   ]),
 ];
 
