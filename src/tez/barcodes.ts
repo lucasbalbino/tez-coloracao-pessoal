@@ -1969,6 +1969,11 @@ export const EANS: Record<string, Ean[]> = {
   "bot-iil-b76599": [{ code: "7891033765997", source: "deduzido" }], // Vermelho
   "bot-iil-b76601": [{ code: "7891033766017", source: "marca" }], // Vinho
   "bot-iil-b82065": [{ code: "7891033820658", source: "deduzido" }], // Rosa
+  "bot-icb-b50446": [{ code: "7891033504466", source: "deduzido" }], // Pessegura
+  "bot-icb-b50448": [{ code: "7891033504480", source: "deduzido" }], // Deleite
+  "bot-icb-b50449": [{ code: "7891033504497", source: "deduzido" }], // Cereja Livre
+  "bot-icb-b50447": [{ code: "7891033504473", source: "deduzido" }], // Leite e Mel
+  "bot-icb-b55064": [{ code: "7891033550647", source: "deduzido" }], // Banana
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

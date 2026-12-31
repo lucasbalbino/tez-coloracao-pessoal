@@ -2230,4 +2230,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-iil-b76599": qdbs("B76599/Slide4.JPG"),
   "bot-iil-b76601": qdbs("B76601/Slide6.JPG"),
   "bot-iil-b82065": qdbs("B82065/82065.jpg"),
+  "bot-icb-b50446": qdbs("B50446/BOT_CUIDE-SE-BEM_INTENSE_BALM_PESSEGURA_50446_ABERTO_2.jpg"),
+  "bot-icb-b50448": qdbs("B50448/BOT_CUIDE-SE-BEM_INTENSE_BALM_DE-LEITE_50448_ABERTO_2.jpg"),
+  "bot-icb-b50449": qdbs("B50449/BOT_CUIDE-SE-BEM_BALM_CEREJA-LIVRE_50449_FRONTAL_ABERTO_2.jpg"),
+  "bot-icb-b50447": qdbs("B50447/BOT_CUIDE-SE-BEM_INTENSE_BALM_LEITE-MEL_50447_ABERTO_2.jpg"),
+  "bot-icb-b55064": qdb("B55064/160266b3-d492-43eb-ac69-0b9942f37988-bot-55064-intense-cuide-se-bem-feira-balm-labial-banana-frontal-01.jpg"),
 };

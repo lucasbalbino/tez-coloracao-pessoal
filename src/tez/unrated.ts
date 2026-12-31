@@ -441,6 +441,8 @@ export const UNRATED: Unrated[] = [
   // Só há foto do frasco, que em gloss não mostra a cor nos lábios.
   ...tones("bot-iml", "amostra", [["b51458", "Vermelho"]]),
   ...tones("bot-iml", "transparente", [["b51460", "Holográfico"]]),
+  ...tones("bot-icb", "transparente", [["b50447", "Leite e Mel"]]),
+  ...tones("bot-icb", "muda", [["b55064", "Banana"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

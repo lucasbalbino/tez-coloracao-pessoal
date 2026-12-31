@@ -2447,6 +2447,14 @@ export const LINES = {
     desc: "Lápis batom para contorno e preenchimento, de acabamento matte.",
     bareNames: true,
   },
+  "bot-icb": {
+    brand: "O Boticário",
+    name: "Intense & Cuide-se Bem",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Hidratante labial em potinho, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5717,6 +5725,13 @@ export const PRODUCTS: Product[] = [
     ["b76599", "Vermelho", "#ba4647", "vermelho queimado"],
     ["b76601", "Vinho", "#965352", "marrom rosado"],
     ["b82065", "Rosa", "#a84b56", "malva rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve que a amostra.
+  ...shades("bot-icb", "estimada", [
+    ["b50446", "Pessegura", "#e98354", "pêssego"],
+    ["b50448", "Deleite", "#c56056", "nude terracota"],
+    ["b50449", "Cereja Livre", "#a11e2a", "vermelho"],
   ]),
 ];
 
