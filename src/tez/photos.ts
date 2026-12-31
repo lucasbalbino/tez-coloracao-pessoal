@@ -2887,4 +2887,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-vel-hb5486": rr("unidade/17307243441794_zoom.jpg"),
   "rr-vel-hb5487": rr("unidade/17307243438981_zoom.jpg"),
   "rr-vel-hb5488": rr("unidade/17307243417510_zoom.jpg"),
+  "rr-glq-hb5771": rr("unidade/17307243318222_zoom.jpg"),
+  "rr-glq-hb5772": rr("unidade/17307243329004_zoom.jpg"),
+  "rr-glq-hb5773": rr("unidade/17307243333583_zoom.jpg"),
+  "rr-glq-hb5774": rr("unidade/17307243349346_zoom.jpg"),
+  "rr-glq-hb5775": rr("unidade/17307243347685_zoom.jpg"),
+  "rr-glq-hb5776": rr("unidade/17307243352541_zoom.jpg"),
 };

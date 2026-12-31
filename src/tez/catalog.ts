@@ -3174,6 +3174,14 @@ export const LINES = {
     desc: "Batom em bala, de cobertura média e acabamento aveludado.",
     bareNames: true,
   },
+  "rr-glq": {
+    brand: "Ruby Rose",
+    name: "Glass Gloss Laqueado",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de alta pigmentação e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7361,6 +7369,18 @@ export const PRODUCTS: Product[] = [
     ["hb5486", "BG06", "#c36045", "nude terracota"],
     ["hb5487", "BG07", "#a91935", "vermelho cereja"],
     ["hb5488", "BG08", "#98020b", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: O brilho altera a leitura da cor. Só há foto do frasco. A marca informa alta pigmentação, por
+  // isso os tons têm nota: conferir.
+  ...shades("rr-glq", "estimada", [
+    ["hb5771", "BG01", "#b97f6f", "nude terracota"],
+    ["hb5772", "BG02", "#a0635b", "marrom rosado"],
+    ["hb5773", "BG03", "#b76967", "nude rosado"],
+    ["hb5774", "BG04", "#901712", "vermelho escuro"],
+    ["hb5775", "BG05", "#781a35", "vinho"],
+    ["hb5776", "BG06", "#bc665c", "nude terracota"],
   ]),
 ];
 
