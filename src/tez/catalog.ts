@@ -3167,6 +3167,13 @@ export const LINES = {
     desc: "Batom líquido de efeito blur.",
     bareNames: true,
   },
+  "rr-vel": {
+    brand: "Ruby Rose",
+    name: "Glass Velvety",
+    category: "BATOM · AVELUDADO",
+    desc: "Batom em bala, de cobertura média e acabamento aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7342,6 +7349,18 @@ export const PRODUCTS: Product[] = [
     ["hb5796", "BG06", "#a26a66", "marrom rosado"],
     ["hb5797", "BG07", "#863940", "marrom avermelhado"],
     ["hb5798", "BG08", "#6d1f1c", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  ...shades("rr-vel", "estimada", [
+    ["hb5481", "BG01", "#bb714d", "nude terracota"],
+    ["hb5482", "BG02", "#935247", "marrom rosado"],
+    ["hb5483", "BG03", "#be6058", "nude terracota"],
+    ["hb5484", "BG04", "#810102", "vermelho escuro"],
+    ["hb5485", "BG05", "#6e0f1c", "vermelho escuro"],
+    ["hb5486", "BG06", "#c36045", "nude terracota"],
+    ["hb5487", "BG07", "#a91935", "vermelho cereja"],
+    ["hb5488", "BG08", "#98020b", "vermelho"],
   ]),
 ];
 
