@@ -60,6 +60,9 @@ export const BRAND_INFO: Record<string, string> = {
   "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
   Vult: "Marca brasileira de maquiagem e cuidados pessoais do Grupo Boticário.",
   Vizzela: "Marca brasileira de maquiagem e cuidados com a pele.",
+  "Contém 1g": "Marca brasileira de maquiagem.",
+  "Detoni Beauty": "Marca brasileira de maquiagem vegana.",
+  "Nina Makeup": "Marca brasileira de maquiagem criada em Balsas, no Maranhão.",
 };
 
 export const LINES = {
@@ -3795,6 +3798,202 @@ export const LINES = {
     name: "Lip Sugar Balm",
     category: "BÁLSAMO LABIAL · BRILHANTE",
     desc: "Bálsamo labial líquido de acabamento brilhante, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "c1g-mv": {
+    brand: "Contém 1g",
+    name: "Batom Matte Velvet",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de textura aveludada e acabamento matte.",
+    bareNames: true,
+  },
+  "c1g-lm": {
+    brand: "Contém 1g",
+    name: "Lip Mousse",
+    category: "MOUSSE LABIAL · MATTE",
+    desc: "Mousse para lábios, bochechas e pálpebras, de acabamento matte difuso.",
+    bareNames: true,
+    genericName: true,
+  },
+  "c1g-uv": {
+    brand: "Contém 1g",
+    name: "Batom Líquido Ultra Velvet",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido leve, de textura cremosa e acabamento matte.",
+    bareNames: true,
+  },
+  "c1g-ug": {
+    brand: "Contém 1g",
+    name: "Batom Ultra Glossy",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom cremoso em bastão fino, de cor intensa e acabamento brilhante.",
+    bareNames: true,
+  },
+  "c1g-lg": {
+    brand: "Contém 1g",
+    name: "Lip Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de cor translúcida e acabamento brilhante.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
+  "c1g-ll": {
+    brand: "Contém 1g",
+    name: "Lapiseira Retrátil para Lábios",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lapiseira retrátil em gel, para contornar ou preencher os lábios.",
+    bareNames: true,
+  },
+  "c1g-tl": {
+    brand: "Contém 1g",
+    name: "Caneta Tint Liner",
+    category: "LIP TINT · CANETA",
+    desc: "Caneta de tinta labial para contornar, preencher ou esfumar.",
+    bareNames: true,
+    sheer: true,
+  },
+  "c1g-tb": {
+    brand: "Contém 1g",
+    name: "Batom Tubby",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em formato de lápis grosso, cremoso e de acabamento semimatte.",
+    bareNames: true,
+  },
+  "detoni-iv": {
+    brand: "Detoni Beauty",
+    name: "Iconic Velvet",
+    category: "BATOM · AVELUDADO",
+    desc: "Batom em bastão, cremoso e de acabamento aveludado.",
+  },
+  "detoni-lv": {
+    brand: "Detoni Beauty",
+    name: "Liquid Velvet",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado e textura leve.",
+    bareNames: true,
+  },
+  "detoni-lp": {
+    brand: "Detoni Beauty",
+    name: "Lip Pencil",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial em gel, de textura cremosa e cor intensa.",
+    genericName: true,
+  },
+  "detoni-pen": {
+    brand: "Detoni Beauty",
+    name: "Precision Lip Pen",
+    category: "CANETA LABIAL · TINT",
+    desc: "Caneta labial à base de água, de ponta fina e cor leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "detoni-rb": {
+    brand: "Detoni Beauty",
+    name: "Rich Balm",
+    category: "BÁLSAMO LABIAL · LUMINOSO",
+    desc: "Bálsamo labial em bastão, de textura cremosa e acabamento luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "detoni-pbb": {
+    brand: "Detoni Beauty",
+    name: "Plumping Butter Balm",
+    category: "BÁLSAMO LABIAL · EFEITO VOLUME",
+    desc: "Bálsamo labial em bisnaga, de sensação refrescante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "detoni-lg": {
+    brand: "Detoni Beauty",
+    name: "Intense Shine Lip Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso, com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
+  "detoni-oil": {
+    brand: "Detoni Beauty",
+    name: "Fresh Comfort Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho molhado e cor muito leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nina-il": {
+    brand: "Nina Makeup",
+    name: "Instant Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e secagem rápida.",
+    bareNames: true,
+  },
+  "nina-ll": {
+    brand: "Nina Makeup",
+    name: "Instant Lips Lápis",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis de contorno labial, de textura cremosa.",
+    bareNames: true,
+  },
+  "nina-duo": {
+    brand: "Nina Makeup",
+    name: "Lápis para Olhos e Lábios",
+    category: "LÁPIS · OLHOS E LÁBIOS",
+    desc: "Lápis multifuncional para olhos e lábios.",
+    bareNames: true,
+  },
+  "nina-ik": {
+    brand: "Nina Makeup",
+    name: "Instant Kiss",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de alta cobertura e acabamento matte.",
+    bareNames: true,
+  },
+  "nina-ig": {
+    brand: "Nina Makeup",
+    name: "Instant Glow",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, com versões cremosas e cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nina-cm": {
+    brand: "Nina Makeup",
+    name: "Coffee Make",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado em tons de café, de edição limitada.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nina-lm": {
+    brand: "Nina Makeup",
+    name: "Lip Maximizer",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss de brilho espelhado e sensação refrescante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nina-sc": {
+    brand: "Nina Makeup",
+    name: "Sweet Caramel Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial marmorizado, de cor suave e translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nina-bg": {
+    brand: "Nina Makeup",
+    name: "Balm Glow Western",
+    category: "BÁLSAMO LABIAL · CINTILANTE",
+    desc: "Bálsamo multifuncional em bastão, com cor e brilho cintilante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "nina-gx": {
+    brand: "Nina Makeup",
+    name: "Lip Gloss Galaxy",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss translúcido com partículas de brilho, de edição limitada.",
     bareNames: true,
     sheer: true,
   },
@@ -8760,6 +8959,236 @@ export const PRODUCTS: Product[] = [
   ...shades("vzl-zx", "estimada", [
     ["velvet", "Red Velvet", "#8e0118", "vermelho escuro"],
     ["yogurt", "Frozen Yogurt", "#ff344d", "vermelho rosado"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra chapada oficial, recorte no centro, com conversão para sRGB.
+  // CONFERIR: Oito tons saíram da loja (Havana em diante), e as fotos deles podem sair do ar.
+  ...shades("c1g-mv", "estimada", [
+    ["honey", "Honey", "#d26f5d", "coral"],
+    ["merlot", "Merlot", "#8b2b3f", "vinho"],
+    ["classico", "Clássico", "#ac4d50", "rosa queimado"],
+    ["terracota", "Terracota", "#903b34", "marrom avermelhado"],
+    ["tulle", "Tulle", "#b66373", "malva rosado"],
+    ["brulee", "Brulée", "#b26056", "nude terracota"],
+    ["bionica", "Biônica", "#c97b85", "malva rosado"],
+    ["rebulico", "Rebuliço", "#af746a", "marrom rosado"],
+    ["savana", "Savana", "#7b2b32", "vinho"],
+    ["furiosa", "Furiosa", "#bf3c42", "vermelho rosado"],
+    ["havana", "Havana", "#733e2c", "marrom"],
+    ["vampirona", "Vampirona", "#643d3c", "marrom escuro"],
+    ["implacavel", "Implacável", "#f12443", "vermelho rosado"],
+    ["perigo", "Perigo", "#cd282c", "vermelho"],
+    ["grito", "Grito", "#bb49a1", "roxo"],
+    ["violet-kiss", "Violet Kiss", "#913677", "roxo"],
+    ["glam-orange", "Glam Orange", "#b8572d", "laranja queimado"],
+    ["euforia", "Euforia", "#852c50", "ameixa"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial da textura, recorte no centro, com o brilho do relevo suavizado.
+  // CONFERIR: Flamenco: a amostra vai do vermelho rosado ao pink; a leitura é da parte cheia.
+  // No servidor da marca, os arquivos de Baile, Flamenco e Profética têm os nomes trocados. Não corrija a foto pelo nome.
+  ...shades("c1g-lm", "estimada", [
+    ["atemporal", "Atemporal", "#852528", "vermelho queimado"],
+    ["baile", "Baile", "#d33a58", "rosa pink"],
+    ["vintage", "Vintage", "#501b0d", "marrom escuro"],
+    ["chiffon", "Chiffon", "#bf767b", "malva rosado"],
+    ["toast", "Toast", "#904b3b", "marrom avermelhado"],
+    ["red-velvet", "Red Velvet", "#a61110", "vermelho"],
+    ["medusa", "Medusa", "#d2231b", "vermelho alaranjado"],
+    ["flamenco", "Flamenco", "#ea3147", "vermelho rosado"],
+    ["profetica", "Profética", "#6a1c35", "vinho escuro"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial da textura, recorte no centro, com o brilho do relevo suavizado.
+  // CONFERIR: As amostras têm relevo e brilho. O mais incerto é o Alvoroço, que pode ser mais vermelho e intenso.
+  // A leitura do Mistério não considera o glitter.
+  ...shades("c1g-uv", "estimada", [
+    ["alvoroco", "Alvoroço", "#c03b4f", "vermelho rosado"],
+    ["sublime", "Sublime", "#ad6585", "malva"],
+    ["retro", "Retrô", "#a05d66", "malva rosado"],
+    ["nostalgia", "Nostalgia", "#ae7173", "marrom rosado"],
+    ["misterio", "Mistério", "#733257", "ameixa"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra chapada oficial com os quatro tons, recorte fora das letras e do brilho.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("c1g-ug", "estimada", [
+    ["rubi", "Rubi", "#c41605", "vermelho"],
+    ["toffee", "Toffee", "#953918", "marrom avermelhado"],
+    ["moody", "Moody", "#ca425a", "rosa pink"],
+    ["honey", "Honey", "#ce7a7a", "rosa nude"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial com os cinco tons, recorte na parte de cor cheia, fora das letras e do brilho.
+  // CONFERIR: A leitura é da camada cheia: nos lábios, a cor fica mais leve.
+  ...shades("c1g-lg", "estimada", [
+    ["golden-hour", "Golden Hour", "#e35f51", "coral"],
+    ["feitico", "Feitiço", "#bf223f", "vermelho cereja"],
+    ["sobrenatural", "Sobrenatural", "#802911", "marrom avermelhado"],
+    ["alteza", "Alteza", "#ff4f29", "laranja"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: traço chapado oficial ao lado do produto, na foto da embalagem.
+  // CONFERIR: Malva e Camurça: as imagens da marca não concordam entre si. No traço, usado aqui, a Malva é marrom rosado; na embalagem, mais arroxeada.
+  ...shades("c1g-ll", "estimada", [
+    ["vermelho", "Vermelho", "#c12626", "vermelho"],
+    ["honey", "Honey", "#c06e6e", "rosa nude"],
+    ["terracota", "Terracota", "#9b3f34", "marrom avermelhado"],
+    ["malva", "Malva", "#9f5f55", "marrom rosado"],
+    ["camurca", "Camurça", "#6d503e", "marrom"],
+    ["cafe", "Café", "#56413c", "marrom escuro"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial da cor em quadro cheio.
+  // CONFERIR: A cor muda com o número de camadas e com o tom dos lábios.
+  ...shades("c1g-tl", "estimada", [
+    ["buque", "Buquê", "#cb8284", "rosa nude"],
+    ["sepia", "Sépia", "#a4574d", "nude terracota"],
+    ["cherry", "Cherry", "#ca4e55", "vermelho rosado"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra chapada oficial, recorte no centro, com conversão para sRGB.
+  // CONFERIR: A linha saiu da loja, e as fotos podem sair do ar.
+  // Ameixa Preta: a amostra vai do cinza arroxeado ao vinho escuro; a leitura é a média do centro.
+  // Wild Berry: as lojas falam em roxo rosado, mas a amostra e a bala são vermelho rosado.
+  ...shades("c1g-tb", "estimada", [
+    ["fortuna", "Fortuna", "#aa4162", "malva rosa"],
+    ["electra", "Electra", "#f33554", "vermelho rosado"],
+    ["frenetica", "Frenética", "#ab5091", "roxo"],
+    ["ameixa-preta", "Ameixa Preta", "#432831", "ameixa escuro"],
+    ["eterno", "Eterno", "#ab6564", "marrom rosado"],
+    ["wild-berry", "Wild Berry", "#b03b4d", "vermelho rosado"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: foto oficial do batom de frente, recorte no centro da bala.
+  // CONFERIR: O 202 é mais claro e rosado na amostra espalhada (#b35a53) do que na bala, usada aqui.
+  ...shades("detoni-iv", "estimada", [
+    ["100", "Neutral Nude", "#ac604e", "nude terracota"],
+    ["101", "Cashmere Nude", "#a15e52", "marrom rosado"],
+    ["200", "Natural Rose", "#c6816c", "nude"],
+    ["201", "Medium Rose", "#8e534e", "marrom avermelhado"],
+    ["202", "Rosy Nude", "#944b46", "marrom avermelhado"],
+    ["203", "Dusty Rose", "#92494c", "marrom avermelhado"],
+    ["204", "Satin Rose", "#a74c4e", "marrom rosado"],
+    ["305", "Paparazzi", "#ac0025", "vermelho cereja"],
+  ]),
+  // Cores lidas em detonibeauty.com.br e loja da Detoni Beauty no Rappi em 31/12/2026: foto de frente do frasco, recorte no centro do produto.
+  // CONFERIR: Só o Barbados Cherry continua no site da marca. Os códigos dos outros são nossos.
+  ...shades("detoni-lv", "estimada", [
+    ["lv005db", "Barbados Cherry", "#9c0b1c", "vermelho"],
+    ["amberbrown", "Amber Brown", "#bb8775", "nude terracota"],
+    ["fadedrose", "Faded Rose", "#b96962", "marrom rosado"],
+    ["tandoorispice", "Tandoori Spice", "#c05451", "rosa queimado"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: traço do lápis na foto oficial.
+  // CONFERIR: 203 Rich Mauve aparece terroso e 205 Pop Rose, marrom: o nome não combina com o traço da foto.
+  ...shades("detoni-lp", "estimada", [
+    ["100", "Neutral Nude", "#965959", "marrom rosado"],
+    ["101", "Camel Nude", "#9e5e4b", "nude terracota"],
+    ["102", "Toasted Bread", "#7b3824", "marrom avermelhado"],
+    ["103", "Deep Brown", "#6b4131", "marrom"],
+    ["200", "Natural Rose", "#b26b60", "nude terracota"],
+    ["201", "Medium Rose", "#8a4a4e", "marrom avermelhado"],
+    ["202", "Fair Rose", "#d4766e", "nude rosado"],
+    ["203", "Rich Mauve", "#ab4d40", "marrom avermelhado"],
+    ["204", "Soft Terracota", "#c6554e", "rosa queimado"],
+    ["205", "Pop Rose", "#8c4230", "marrom avermelhado"],
+    ["305", "Paparazzi", "#aa0e39", "vermelho cereja"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: traço da caneta na foto oficial, uma camada.
+  // CONFERIR: É a cor de uma camada; com duas ou três, a caneta escurece bastante.
+  ...shades("detoni-pen", "estimada", [
+    ["plp001db", "Slipper", "#ef7e9b", "rosa claro"],
+    ["plp002db", "Almond", "#d8878b", "rosa nude"],
+    ["plp003db", "Caramel", "#e09995", "rosa nude"],
+    ["plp005db", "Espresso", "#9d4642", "marrom avermelhado"],
+    ["plp006db", "Marsala", "#db8691", "rosa nude"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: foto oficial do bálsamo de frente, recorte no centro da bala.
+  // CONFERIR: Nos lábios, o bálsamo fica mais leve do que na bala, sobretudo o Pink e o Cherry.
+  ...shades("detoni-rb", "estimada", [
+    ["bl001db", "Cherry", "#c60039", "vermelho rosado"],
+    ["bl002db", "Pink", "#ff6e71", "coral"],
+    ["bl004db", "Toffee", "#985748", "marrom rosado"],
+    ["bl005db", "Petal", "#89403d", "marrom avermelhado"],
+    ["bl006db", "Mocha", "#714232", "marrom"],
+    ["bl007db", "Rosewood", "#903b34", "marrom avermelhado"],
+    ["rb009db", "Guava Pink", "#99403f", "marrom avermelhado"],
+    ["rb010db", "Blackberry", "#612d32", "vinho escuro"],
+  ]),
+  // Cores lidas em detonibeauty.com.br e loja da Detoni Beauty no Rappi em 31/12/2026: foto de frente do frasco, recorte no centro do produto.
+  // CONFERIR: Rich Brown: na foto da textura é mais avermelhado (#a32d1b) do que no frasco, usado aqui.
+  // O código do Rose Nude é nosso: ele saiu do site da marca.
+  ...shades("detoni-lg", "estimada", [
+    ["lg002db", "Charming Pink", "#fb7e94", "rosa pink"],
+    ["rosenude", "Rose Nude", "#cf726b", "nude rosado"],
+    ["lg004db", "Rich Brown", "#a24e38", "marrom avermelhado"],
+    ["lg005db", "Ruby Lips", "#d04348", "vermelho rosado"],
+  ]),
+  // Cores lidas em ninamakeup.com.br e Lily Makeup Store em 31/12/2026: textura do produto na foto oficial; o Bride foi lido no frasco.
+  // CONFERIR: Bride foi lido no frasco e é a cor menos segura da linha; o código dele é nosso.
+  // Infinito é mais avermelhado na textura, usada aqui, do que no frasco (#be2f4e).
+  ...shades("nina-il", "estimada", [
+    ["10000", "Rubi", "#bf1111", "vermelho"],
+    ["10001", "Princípio", "#a16661", "marrom rosado"],
+    ["10002", "Infinito", "#cd1c35", "vermelho rosado"],
+    ["bride", "Bride", "#d38b91", "rosa nude"],
+    ["10004", "Essência", "#bc685f", "marrom rosado"],
+    ["10005", "Doce Desejo", "#ad6647", "nude terracota"],
+    ["10006", "Magia", "#c55253", "rosa queimado"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: traço do lápis na foto oficial.
+  // CONFERIR: O traço é mais escuro do que o resultado nos lábios, sobretudo no Princípio.
+  ...shades("nina-ll", "estimada", [
+    ["10007", "Rubi", "#931210", "vermelho escuro"],
+    ["10008", "Essência", "#8f4546", "marrom avermelhado"],
+    ["10009", "Princípio", "#693e37", "marrom escuro"],
+    ["10010", "Infinito", "#b8204e", "vermelho rosado"],
+    ["10011", "Doce Desejo", "#884c4f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: amostra riscada na foto oficial.
+  ...shades("nina-duo", "estimada", [
+    ["30009", "Vinho", "#710625", "vinho"],
+    ["30019", "Marrom", "#622f20", "marrom escuro"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: textura do produto na foto oficial.
+  // CONFERIR: Mood e Lady Di: o texto do site não combina com as fotos, e valeram as fotos.
+  // Maria Antonieta é malva na textura, usada aqui, e coral na foto da bala.
+  ...shades("nina-ik", "estimada", [
+    ["10012", "Blessed", "#ca584b", "nude terracota"],
+    ["10013", "Cozy", "#a24e40", "marrom avermelhado"],
+    ["10014", "Maria Antonieta", "#a9494f", "marrom rosado"],
+    ["10015", "Mood", "#812c2e", "marrom avermelhado"],
+    ["10016", "Lady Di", "#bc4e51", "rosa queimado"],
+    ["10017", "Maria Thereza", "#872b2e", "vermelho escuro"],
+    ["10018", "Wu Zetian", "#8c2d36", "vinho"],
+  ]),
+  // Cores lidas em ninamakeup.com.br e Sunset Cosméticos em 31/12/2026: textura do produto na foto oficial, recorte na área de cor cheia.
+  // CONFERIR: As partículas espalham a leitura dos cintilantes: Sun Stone, Diamond, Elza Soares, Crystal, Ametista, Turmalina, Quartzo Rosa e Morango do Amor.
+  // O site descreve Crystal, Angel e Diamond como translúcidos, mas as fotos mostram cor cheia.
+  ...shades("nina-ig", "estimada", [
+    ["10022", "Sun Stone", "#fc9497", "rosa nude"],
+    ["10023", "Angel", "#d26562", "rosa coral"],
+    ["10024", "Diamond", "#f16e86", "rosa pink"],
+    ["10026", "Rubi", "#fe5b5b", "coral"],
+    ["10027", "Blessed", "#fa8b7b", "pêssego"],
+    ["10028", "Elza Soares", "#cd6a4c", "nude terracota"],
+    ["10038", "Crystal", "#c46a5c", "nude terracota"],
+    ["10039", "Ametista", "#e46399", "rosa pink"],
+    ["10040", "Turmalina", "#c4564a", "nude terracota"],
+    ["10041", "Quartzo Rosa", "#df818f", "rosa nude"],
+    ["10296", "Morango do Amor", "#fd2435", "vermelho"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: gota do produto na foto oficial.
+  // CONFERIR: Só são vendidos em um kit com copo. Nos lábios, os dois ficam mais claros do que a gota.
+  ...shades("nina-cm", "estimada", [
+    ["10330", "Latte", "#5e2c25", "marrom escuro"],
+    ["10331", "Coffee", "#4d1e05", "marrom escuro"],
+  ]),
+  // Cores lidas em ninamakeup.com.br e Sunset Cosméticos em 31/12/2026: textura do produto na foto oficial.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("nina-sc", "estimada", [
+    ["10035", "Pink", "#ffa2a1", "rosa nude"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: textura do produto na foto oficial, com as partículas suavizadas.
+  // CONFERIR: O brilho cintilante altera a leitura da cor. A ficha do Cowgirl diz Forrozeira por engano.
+  ...shades("nina-bg", "estimada", [
+    ["10258", "Forrozeira", "#873f35", "marrom avermelhado"],
+    ["10260", "Cowgirl", "#e42937", "vermelho"],
+    ["10261", "Rainha da Vaquejada", "#dc238e", "pink magenta"],
+    ["10262", "Céu Estrelado", "#8d4350", "malva escuro"],
+    ["10263", "Musa do Rodeio", "#ca4a58", "rosa queimado"],
   ]),
 ];
 

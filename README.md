@@ -56,7 +56,13 @@ npm run deploy
 - [ ] Autorização da Vizzela para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons fora de linha vêm da
       Melinda, da Época Cosméticos e da Sunset Cosméticos: confirmar também com essas lojas. Confirmar se os produtos
       com Corinthians, Haskell, La's e Zaxy dependem de mais alguém.
-- [ ] Autorização das dezoito marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
+- [ ] Autorização da Contém 1g para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons fora de linha ainda
+      estão no servidor da marca e podem sair do ar.
+- [ ] Autorização da Detoni Beauty para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons que saíram do site
+      vêm da loja dela no Rappi: confirmar também com ele.
+- [ ] Autorização da Nina Makeup para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons que saíram do site
+      vêm da Sunset Cosméticos e da Lily Makeup Store: confirmar também com essas lojas.
+- [ ] Autorização das vinte e uma marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Revisão jurídica dos termos de uso e da política de privacidade.
@@ -163,6 +169,7 @@ sempre que uma cor do catálogo mudar ou um produto sair dele.
   navegador, a quem entra sem cartela; o registro fica em `storage.ts`. Sair da conta o apaga.
 - `src/tez/ColorScene.tsx` - a cena do passo 1 da apresentação: a pessoa e as cores.
 - `src/tez/Unveil.tsx` - a passagem para o site, quando a pessoa escolhe a cartela pela primeira vez.
+- `src/tez/PhotoCrop.tsx` - o enquadramento da foto do perfil, em "editar dados"; o recorte é feito em `photo.ts`.
 - `src/tez/Wheel.tsx` e `src/tez/PickSeason.tsx` - a roda e a tela de escolha da cartela.
 - `src/tez/data.ts` - as estações e as cores da marca (`INST`).
 - `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.

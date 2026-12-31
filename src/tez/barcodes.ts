@@ -2988,6 +2988,151 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-zx-velvet": [{ code: "7908517905357", source: "varejo" }], // Red Velvet
   "vzl-zx-yogurt": [{ code: "7908517905364", source: "varejo" }], // Frozen Yogurt
   "vzl-zx-vanilla": [{ code: "7908517905371", source: "varejo" }], // Vanilla Cake
+  "c1g-mv-honey": [{ code: "7908335404551", source: "marca" }], // Honey
+  "c1g-mv-merlot": [{ code: "7908335409754", source: "marca" }], // Merlot
+  "c1g-mv-classico": [{ code: "7908335403554", source: "marca" }], // Clássico
+  "c1g-mv-terracota": [{ code: "7908335403547", source: "marca" }], // Terracota
+  "c1g-mv-tulle": [{ code: "7908335409747", source: "marca" }], // Tulle
+  "c1g-mv-brulee": [{ code: "7908335409730", source: "marca" }], // Brulée
+  "c1g-mv-bionica": [{ code: "7908335403639", source: "marca" }], // Biônica
+  "c1g-mv-rebulico": [{ code: "7908335403622", source: "marca" }], // Rebuliço
+  "c1g-mv-savana": [{ code: "7908335404568", source: "marca" }], // Savana
+  "c1g-mv-furiosa": [{ code: "7908335403585", source: "marca" }], // Furiosa
+  "c1g-mv-havana": [{ code: "7908335403561", source: "varejo" }], // Havana
+  "c1g-mv-vampirona": [{ code: "7908335403615", source: "varejo" }], // Vampirona
+  "c1g-mv-implacavel": [{ code: "7908335403578", source: "varejo" }], // Implacável
+  "c1g-mv-perigo": [{ code: "7908335403592", source: "varejo" }], // Perigo
+  "c1g-mv-grito": [{ code: "7908335403608", source: "varejo" }], // Grito
+  "c1g-mv-violet-kiss": [{ code: "7908335404537", source: "varejo" }], // Violet Kiss
+  "c1g-lm-atemporal": [{ code: "7908335403530", source: "marca" }], // Atemporal
+  "c1g-lm-baile": [{ code: "7908335403479", source: "marca" }], // Baile
+  "c1g-lm-vintage": [{ code: "7908335403516", source: "marca" }], // Vintage
+  "c1g-lm-chiffon": [{ code: "7908335410309", source: "marca" }], // Chiffon
+  "c1g-lm-toast": [{ code: "7908335410316", source: "marca" }], // Toast
+  "c1g-lm-red-velvet": [{ code: "7908335410293", source: "marca" }], // Red Velvet
+  "c1g-lm-medusa": [{ code: "7908335403523", source: "varejo" }], // Medusa
+  "c1g-lm-flamenco": [{ code: "7908335403509", source: "varejo" }], // Flamenco
+  "c1g-lm-profetica": [{ code: "7908335403486", source: "varejo" }], // Profética
+  "c1g-uv-alvoroco": [{ code: "7908335406517", source: "marca" }], // Alvoroço
+  "c1g-uv-sublime": [{ code: "7908335406500", source: "marca" }], // Sublime
+  "c1g-uv-retro": [{ code: "7908335406487", source: "marca" }], // Retrô
+  "c1g-uv-nostalgia": [{ code: "7908335406494", source: "marca" }], // Nostalgia
+  "c1g-uv-misterio": [{ code: "7908335406524", source: "marca" }], // Mistério
+  "c1g-ug-rubi": [{ code: "7908335407996", source: "marca" }], // Rubi
+  "c1g-ug-toffee": [{ code: "7908335407989", source: "marca" }], // Toffee
+  "c1g-ug-moody": [{ code: "7908335407972", source: "marca" }], // Moody
+  "c1g-ug-honey": [{ code: "7908335407965", source: "marca" }], // Honey
+  "c1g-lg-golden-hour": [{ code: "7908335404131", source: "marca" }], // Golden Hour
+  "c1g-lg-sentinela": [{ code: "7908335404124", source: "marca" }], // Sentinela
+  "c1g-lg-feitico": [{ code: "7908335404117", source: "marca" }], // Feitiço
+  "c1g-lg-sobrenatural": [{ code: "7908335404148", source: "marca" }], // Sobrenatural
+  "c1g-lg-alteza": [{ code: "7908335404100", source: "varejo" }], // Alteza
+  "c1g-ll-vermelho": [{ code: "7908335404629", source: "marca" }], // Vermelho
+  "c1g-ll-honey": [{ code: "7908335409082", source: "marca" }], // Honey
+  "c1g-ll-terracota": [{ code: "7908335404599", source: "marca" }], // Terracota
+  "c1g-ll-malva": [{ code: "7908335404605", source: "marca" }], // Malva
+  "c1g-ll-camurca": [{ code: "7908335404612", source: "marca" }], // Camurça
+  "c1g-ll-cafe": [{ code: "7908335404636", source: "marca" }], // Café
+  "c1g-tl-buque": [{ code: "7908335409556", source: "marca" }], // Buquê
+  "c1g-tl-sepia": [{ code: "7908335409563", source: "marca" }], // Sépia
+  "c1g-tl-cherry": [{ code: "7908335409570", source: "marca" }], // Cherry
+  "c1g-tb-fortuna": [{ code: "7908335402540", source: "varejo" }], // Fortuna
+  "c1g-tb-frenetica": [{ code: "7908335402564", source: "varejo" }], // Frenética
+  "c1g-tb-ameixa-preta": [{ code: "7908335402571", source: "varejo" }], // Ameixa Preta
+  "c1g-tb-eterno": [{ code: "7908335402588", source: "varejo" }], // Eterno
+  "c1g-tb-wild-berry": [{ code: "7908335402595", source: "varejo" }], // Wild Berry
+  "detoni-iv-100": [{ code: "7898996173364", source: "marca" }], // Neutral Nude
+  "detoni-iv-101": [{ code: "7898750181086", source: "marca" }], // Cashmere Nude
+  "detoni-iv-200": [{ code: "7898996173371", source: "marca" }], // Natural Rose
+  "detoni-iv-201": [{ code: "7898996173388", source: "marca" }], // Medium Rose
+  "detoni-iv-202": [{ code: "7898750181093", source: "marca" }], // Rosy Nude
+  "detoni-iv-203": [{ code: "7898750181109", source: "marca" }], // Dusty Rose
+  "detoni-iv-204": [{ code: "7898750181116", source: "marca" }], // Satin Rose
+  "detoni-iv-305": [{ code: "7898750180157", source: "marca" }], // Paparazzi
+  "detoni-lv-lv005db": [{ code: "7898750180119", source: "marca" }], // Barbados Cherry
+  "detoni-lp-100": [{ code: "7898750180010", source: "marca" }], // Neutral Nude
+  "detoni-lp-101": [{ code: "7898750180904", source: "marca" }], // Camel Nude
+  "detoni-lp-102": [{ code: "7898750181000", source: "marca" }], // Toasted Bread
+  "detoni-lp-103": [{ code: "7898750180911", source: "marca" }], // Deep Brown
+  "detoni-lp-200": [{ code: "7898996173395", source: "marca" }], // Natural Rose
+  "detoni-lp-201": [{ code: "7898750180003", source: "marca" }], // Medium Rose
+  "detoni-lp-202": [{ code: "7898750180874", source: "marca" }], // Fair Rose
+  "detoni-lp-203": [{ code: "7898750180881", source: "marca" }], // Rich Mauve
+  "detoni-lp-204": [{ code: "7898750180898", source: "marca" }], // Soft Terracota
+  "detoni-lp-205": [{ code: "7898750181024", source: "marca" }], // Pop Rose
+  "detoni-lp-305": [{ code: "7898750180195", source: "marca" }], // Paparazzi
+  "detoni-pen-plp001db": [{ code: "7898750180935", source: "marca" }], // Slipper
+  "detoni-pen-plp002db": [{ code: "7898750180942", source: "marca" }], // Almond
+  "detoni-pen-plp003db": [{ code: "7898750180959", source: "marca" }], // Caramel
+  "detoni-pen-plp005db": [{ code: "7898750180966", source: "marca" }], // Espresso
+  "detoni-pen-plp006db": [{ code: "7898750180973", source: "marca" }], // Marsala
+  "detoni-rb-bl001db": [{ code: "7898750180188", source: "marca" }], // Cherry
+  "detoni-rb-bl002db": [{ code: "7898750180171", source: "marca" }], // Pink
+  "detoni-rb-bl003db": [{ code: "7898750180164", source: "marca" }], // Clear
+  "detoni-rb-bl004db": [{ code: "7898750180560", source: "marca" }], // Toffee
+  "detoni-rb-bl005db": [{ code: "7898750180591", source: "marca" }], // Petal
+  "detoni-rb-bl006db": [{ code: "7898750180584", source: "marca" }], // Mocha
+  "detoni-rb-bl007db": [{ code: "7898750180577", source: "marca" }], // Rosewood
+  "detoni-rb-rb008db": [{ code: "7898750181048", source: "marca" }], // Honey Glow
+  "detoni-rb-rb009db": [{ code: "7898750181055", source: "marca" }], // Guava Pink
+  "detoni-rb-rb010db": [{ code: "7898750181062", source: "marca" }], // Blackberry
+  "detoni-rb-rb011db": [{ code: "7898750181079", source: "marca" }], // Salted Butter
+  "detoni-rb-rb012db": [{ code: "7898750181178", source: "marca" }], // Lolly Balm
+  "detoni-pbb-pbb001db": [{ code: "7908417507378", source: "marca" }], // Pistacchio
+  "detoni-pbb-pbb002db": [{ code: "7908417507354", source: "marca" }], // Cioccolato Belga
+  "detoni-pbb-pbb003db": [{ code: "7908417507330", source: "marca" }], // Lampone
+  "detoni-pbb-pbb004db": [{ code: "7908417507361", source: "marca" }], // Fragola
+  "detoni-lg-lg005db": [{ code: "7898750180492", source: "marca" }], // Ruby Lips
+  "detoni-oil-lo001db": [{ code: "7908380706686", source: "marca" }], // Fresh Citrus
+  "detoni-oil-lo002db": [{ code: "7908380706693", source: "marca" }], // Ice Berry
+  "detoni-oil-lo003db": [{ code: "7908380706679", source: "marca" }], // Cold Breeze
+  "nina-il-10000": [{ code: "7898098473201", source: "varejo" }], // Rubi
+  "nina-il-10001": [{ code: "7898683970313", source: "varejo" }], // Princípio
+  "nina-il-10002": [{ code: "7898697024972", source: "varejo" }], // Infinito
+  "nina-il-bride": [{ code: "7898098475069", source: "varejo" }], // Bride
+  "nina-il-10004": [{ code: "7898683970337", source: "varejo" }], // Essência
+  "nina-il-10005": [{ code: "7898098474987", source: "varejo" }], // Doce Desejo
+  "nina-il-10006": [{ code: "7898697024989", source: "varejo" }], // Magia
+  "nina-ll-10007": [{ code: "7898259690263", source: "marca" }], // Rubi
+  "nina-ll-10008": [{ code: "7898259690256", source: "varejo" }], // Essência
+  "nina-ll-10009": [{ code: "7898259690249", source: "varejo" }], // Princípio
+  "nina-ll-10010": [{ code: "7898259690423", source: "varejo" }], // Infinito
+  "nina-ll-10011": [{ code: "7898259690416", source: "varejo" }], // Doce Desejo
+  "nina-duo-30009": [{ code: "7898259691161", source: "marca" }], // Vinho
+  "nina-duo-30019": [{ code: "7898259691178", source: "marca" }], // Marrom
+  "nina-ik-10012": [{ code: "7898697025894", source: "varejo" }], // Blessed
+  "nina-ik-10013": [{ code: "7898697025900", source: "varejo" }], // Cozy
+  "nina-ik-10014": [{ code: "7898098479807", source: "varejo" }], // Maria Antonieta
+  "nina-ik-10015": [{ code: "7898697025917", source: "varejo" }], // Mood
+  "nina-ik-10016": [{ code: "7898098479906", source: "varejo" }], // Lady Di
+  "nina-ik-10017": [{ code: "7898098479869", source: "varejo" }], // Maria Thereza
+  "nina-ik-10018": [{ code: "7898098479876", source: "varejo" }], // Wu Zetian
+  "nina-ig-10022": [{ code: "7898697025573", source: "marca" }], // Sun Stone
+  "nina-ig-10023": [{ code: "7898697025580", source: "marca" }], // Angel
+  "nina-ig-10024": [{ code: "7898697025597", source: "marca" }], // Diamond
+  "nina-ig-pink": [{ code: "7898697025603", source: "varejo" }], // Pink
+  "nina-ig-10026": [{ code: "7898697025610", source: "marca" }], // Rubi
+  "nina-ig-10027": [{ code: "7898697025870", source: "marca" }], // Blessed
+  "nina-ig-10028": [{ code: "7898697026563", source: "marca" }], // Elza Soares
+  "nina-ig-10038": [{ code: "7898697027751", source: "marca" }], // Crystal
+  "nina-ig-10039": [{ code: "7898697027768", source: "marca" }], // Ametista
+  "nina-ig-10040": [{ code: "7898697027737", source: "marca" }], // Turmalina
+  "nina-ig-10041": [{ code: "7898697027744", source: "marca" }], // Quartzo Rosa
+  "nina-ig-10296": [{ code: "7898763802961", source: "varejo" }], // Morango do Amor
+  "nina-lm-10021": [{ code: "7898590584764", source: "varejo" }], // Clear
+  "nina-lm-framboesa": [{ code: "7898590584740", source: "varejo" }], // Framboesa
+  "nina-lm-nude": [{ code: "7898590584757", source: "varejo" }], // Nude
+  "nina-sc-10035": [{ code: "7898590584818", source: "varejo" }], // Pink
+  "nina-sc-10036": [{ code: "7898590584832", source: "varejo" }], // Mauve
+  "nina-sc-10037": [{ code: "7898590584849", source: "varejo" }], // Night
+  "nina-bg-10258": [{ code: "7898763802589", source: "marca" }], // Forrozeira
+  "nina-bg-10260": [{ code: "7898763802602", source: "marca" }], // Cowgirl
+  "nina-bg-10261": [{ code: "7898763802619", source: "marca" }], // Rainha da Vaquejada
+  "nina-bg-10262": [{ code: "7898763802626", source: "marca" }], // Céu Estrelado
+  "nina-bg-10263": [{ code: "7898763802633", source: "marca" }], // Musa do Rodeio
+  "nina-gx-10044": [{ code: "7898667376421", source: "varejo" }], // Sedna
+  "nina-gx-10045": [{ code: "7898667376414", source: "varejo" }], // Saturno
+  "nina-gx-10046": [{ code: "7898667376407", source: "varejo" }], // Marte
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
