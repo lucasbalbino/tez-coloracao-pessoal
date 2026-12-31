@@ -1862,6 +1862,14 @@ export const EANS: Record<string, Ean[]> = {
   "eud-nhb-e52584": [{ code: "7891033525843", source: "deduzido" }], // Rosa
   "eud-nhb-e52583": [{ code: "7891033525836", source: "deduzido" }], // Vinho
   "eud-nbc-e54600": [{ code: "7891033546008", source: "deduzido" }], // Love You
+  "bot-mlm-b88009": [{ code: "7891033880096", source: "marca" }], // Ultimate Brown
+  "bot-mlm-b88010": [{ code: "7891033880102", source: "marca" }, { code: "7891033511723", source: "deduzido" }], // Dark Rouge
+  "bot-mlm-b88011": [{ code: "7891033880119", source: "marca" }, { code: "7891033511754", source: "deduzido" }], // Exotic Rose
+  "bot-mlm-b88012": [{ code: "7891033880126", source: "marca" }, { code: "7891033511778", source: "deduzido" }], // Gourmand Berry
+  "bot-mlm-b88015": [{ code: "7891033880157", source: "marca" }], // Deep Rose
+  "bot-mlm-b88016": [{ code: "7891033880164", source: "marca" }], // Brown Wine
+  "bot-mlm-b88017": [{ code: "7891033880171", source: "marca" }], // Red Boost
+  "bot-mlm-b88018": [{ code: "7891033880188", source: "marca" }, { code: "7891033511747", source: "deduzido" }], // Warm Cashmere
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

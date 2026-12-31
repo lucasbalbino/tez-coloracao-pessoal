@@ -1,15 +1,15 @@
 // Tez - fotos dos produtos.
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
-// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot e da
-// Eudora: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada
+// Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
+// Eudora e d'O Boticário: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada
 // marca (ver "Antes de divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
 const eva = (id: string) => (px: number) => `https://assets.joqhl8w6.on-eva.io/image/${px}/0/${id}.webp`;
 const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/shop/files/${file}&width=${px}`;
-/** Serve também à Eudora, do mesmo grupo. */
+/** Serve também à Eudora e a O Boticário, do mesmo grupo. */
 const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
 /** As fotos mais antigas da loja ficam em outra pasta. */
 const qdbs = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/products/${file}`;
@@ -2127,4 +2127,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "eud-nhb-e52584": qdb("E52584/a1bfaa7c-8196-48e6-a2d7-398fad183269-e52584-niina-secrets-hidra-balm-rosa.jpg"),
   "eud-nhb-e52583": qdb("E52583/e00a1d83-594e-46f1-b438-90e22a44c099-e52583-niina-secrets-hidra-balm-aberto-vinho.jpg"),
   "eud-nbc-e54600": qdb("E54600/9d6b150e-0d65-4fbc-8101-dcb9a2faa73d-e54600-niina-secrets-batom-bala-iconico-aberto-frontal-ang.jpg"),
+  "bot-mlm-b88009": qdb("B88009/41fae2fd-11c5-41db-9a8e-0c1988f9d34d-bot-88009-make-b-batom-liquido-mate-marrom-01.jpg"),
+  "bot-mlm-b88010": qdb("B88010/f9102a6e-b091-429d-8a4c-b16212abf7e7-bot-51172-make-b-batom-liquido-dark-rouge-01.jpg"),
+  "bot-mlm-b88011": qdb("B88011/19091195-6c8a-4bb3-8179-ccb3ed6eb795-make-b-batom-liquido-mate-exotic-rose-b51175.jpg"),
+  "bot-mlm-b88012": qdb("B88012/d3126ede-6df6-4bdc-8d9f-da3d7debc085-make-b-batom-liquido-mate-gourmand-berry-b51177.jpg"),
+  "bot-mlm-b88015": qdb("B88015/788a56fc-ba4b-40ac-86b2-af404be38497-bot-88015-make-b-batom-liquido-deep-rose-01.jpg"),
+  "bot-mlm-b88016": qdb("B88016/d77cda16-8c33-4483-847b-eede66b8f7f8-bot-88016-make-b-batom-liquido-brown-wine-01.jpg"),
+  "bot-mlm-b88017": qdb("B88017/9b0857a2-e31b-4b51-b870-9203e866192d-bot-88017-make-b-batom-liquido-red-01.jpg"),
+  "bot-mlm-b88018": qdb("B88018/ee52e7d9-8d71-4121-9d15-27971e4b021c-make-b-batom-liquido-mate-warm-cashmere-b51174.jpg"),
 };

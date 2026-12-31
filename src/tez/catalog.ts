@@ -55,6 +55,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
   Payot: "Marca de maquiagem e cuidados com a pele, de origem francesa, no Brasil desde 1953.",
   Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
+  "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
 };
 
 export const LINES = {
@@ -2213,6 +2214,13 @@ export const LINES = {
     name: "Niina Secrets Batom Cremoso",
     category: "BATOM · CREMOSO",
     desc: "Batom em bastão, de textura cremosa.",
+    bareNames: true,
+  },
+  "bot-mlm": {
+    brand: "O Boticário",
+    name: "Make B. Batom Líquido Mate",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -5287,6 +5295,17 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: só há fotos da bala, e a leitura é menos segura.
   ...shades("eud-nbc", "estimada", [
     ["e54600", "Love You", "#792a2d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto frontal do frasco, recorte no centro do produto.
+  ...shades("bot-mlm", "estimada", [
+    ["b88009", "Ultimate Brown", "#4f1e18", "marrom escuro"],
+    ["b88010", "Dark Rouge", "#811517", "vermelho escuro"],
+    ["b88011", "Exotic Rose", "#ab4e5b", "malva rosado"],
+    ["b88012", "Gourmand Berry", "#791230", "vinho"],
+    ["b88015", "Deep Rose", "#a95f5c", "marrom rosado"],
+    ["b88016", "Brown Wine", "#611315", "vinho escuro"],
+    ["b88017", "Red Boost", "#a51012", "vermelho"],
+    ["b88018", "Warm Cashmere", "#71322b", "marrom avermelhado"],
   ]),
 ];
 
