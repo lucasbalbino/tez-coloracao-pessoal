@@ -3634,6 +3634,14 @@ export const LINES = {
     desc: "Batom líquido com glitter.",
     bareNames: true,
   },
+  "vult-lb": {
+    brand: "Vult",
+    name: "Vult Lip Butter",
+    category: "BATOM · HIDRATANTE",
+    desc: "Batom em bastão, macio e de cor leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8438,6 +8446,15 @@ export const PRODUCTS: Product[] = [
     ["energy", "Energy", "#7c332d", "marrom avermelhado"],
     ["moon-rock", "Moon Rock", "#63364a", "ameixa escuro"],
     ["shock", "Shock", "#c3589e", "pink magenta"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-lb", "estimada", [
+    ["dream", "Dream", "#d09597", "rosa nude"],
+    ["fun", "Fun", "#c46b7d", "malva rosado"],
+    ["happy", "Happy", "#db6e59", "coral"],
+    ["like", "Like", "#be8da3", "lilás"],
+    ["love", "Love", "#ce635d", "coral"],
+    ["up", "Up", "#512c33", "vinho escuro"],
   ]),
 ];
 

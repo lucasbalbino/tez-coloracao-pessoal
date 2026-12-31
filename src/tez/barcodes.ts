@@ -2877,6 +2877,12 @@ export const EANS: Record<string, Ean[]> = {
   "vult-lg-energy": [{ code: "7899852003887", source: "varejo" }], // Energy
   "vult-lg-moon-rock": [{ code: "7899852003900", source: "varejo" }], // Moon Rock
   "vult-lg-shock": [{ code: "7899852003870", source: "varejo" }], // Shock
+  "vult-lb-dream": [{ code: "7899852002989", source: "varejo" }], // Dream
+  "vult-lb-fun": [{ code: "7899852002965", source: "varejo" }], // Fun
+  "vult-lb-happy": [{ code: "7899852003016", source: "varejo" }], // Happy
+  "vult-lb-like": [{ code: "7899852002996", source: "varejo" }], // Like
+  "vult-lb-love": [{ code: "7899852002972", source: "varejo" }], // Love
+  "vult-lb-up": [{ code: "7899852003009", source: "varejo" }], // Up
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
