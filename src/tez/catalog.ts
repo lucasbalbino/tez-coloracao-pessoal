@@ -3549,6 +3549,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-vi": {
+    brand: "Vult",
+    name: "Visage",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido com tons separados em quentes e frios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8244,6 +8251,17 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: Violet: a amostra mostra o líquido, quase preto, e não a cor nos lábios. Por isso, sem nota.
   ...shades("vult-at", "estimada", [
     ["68430", "Aqua Red", "#c20e27", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: "Quente" e "Frio" são nomes da marca e não entraram na leitura da cor.
+  // CONFERIR: O acabamento matte precisa ser conferido: as fontes não o informam com clareza.
+  ...shades("vult-vi", "estimada", [
+    ["laranja-quente", "Laranja Quente", "#a34400", "laranja queimado"],
+    ["marrom-quente", "Marrom Quente", "#672b2d", "marrom avermelhado"],
+    ["nude-quente", "Nude Quente", "#935639", "caramelo"],
+    ["rosa-frio", "Rosa Frio", "#9f5459", "marrom rosado"],
+    ["vermelho-frio", "Vermelho Frio", "#ad1f37", "vermelho cereja"],
+    ["violeta-frio", "Violeta Frio", "#743045", "ameixa escuro"],
   ]),
 ];
 
