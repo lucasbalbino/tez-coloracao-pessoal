@@ -2768,6 +2768,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-time": {
+    brand: "Ruby Rose",
+    name: "Wonder Timeless",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6492,6 +6499,15 @@ export const PRODUCTS: Product[] = [
     ["hbl6531-ll40", "LL40", "#c7284b", "vermelho rosado"],
     ["hbl6531-ll50", "LL50", "#ba122e", "vermelho cereja"],
     ["hbl6531-ll60", "LL60", "#450d09", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do lápis em close.
+  // CONFERIR: Always é um marrom quase preto: a leitura é pouco segura. Forever é preto e entrou sem nota.
+  ...shades("rr-time", "estimada", [
+    ["hbl6701-1", "Infinite", "#b55238", "laranja queimado"],
+    ["hbl6701-2", "Eternal", "#875c56", "marrom"],
+    ["hbl6701-3", "Everlasting", "#961b3d", "vinho"],
+    ["hbl6701-4", "Boundless", "#c3201c", "vermelho"],
+    ["hbl6701-5", "Always", "#463334", "marrom escuro"],
   ]),
 ];
 

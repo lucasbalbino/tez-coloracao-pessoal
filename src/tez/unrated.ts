@@ -498,6 +498,7 @@ export const UNRATED: Unrated[] = [
     ["hbl6525-1", "Night Bloom"],
     ["hbl6525-2", "Rise Flower"],
   ]),
+  ...tones("rr-time", "fantasia", [["hbl6701-6", "Forever"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
