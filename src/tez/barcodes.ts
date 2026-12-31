@@ -3098,6 +3098,8 @@ export const EANS: Record<string, Ean[]> = {
   "nina-ll-10009": [{ code: "7898259690249", source: "varejo" }], // Princípio
   "nina-ll-10010": [{ code: "7898259690423", source: "varejo" }], // Infinito
   "nina-ll-10011": [{ code: "7898259690416", source: "varejo" }], // Doce Desejo
+  "nina-duo-30009": [{ code: "7898259691161", source: "marca" }], // Vinho
+  "nina-duo-30019": [{ code: "7898259691178", source: "marca" }], // Marrom
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

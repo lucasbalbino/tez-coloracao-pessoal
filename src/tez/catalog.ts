@@ -3935,6 +3935,13 @@ export const LINES = {
     desc: "Lápis de contorno labial, de textura cremosa.",
     bareNames: true,
   },
+  "nina-duo": {
+    brand: "Nina Makeup",
+    name: "Lápis para Olhos e Lábios",
+    category: "LÁPIS · OLHOS E LÁBIOS",
+    desc: "Lápis multifuncional para olhos e lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9074,6 +9081,11 @@ export const PRODUCTS: Product[] = [
     ["10009", "Princípio", "#693e37", "marrom escuro"],
     ["10010", "Infinito", "#b8204e", "vermelho rosado"],
     ["10011", "Doce Desejo", "#884c4f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: amostra riscada na foto oficial.
+  ...shades("nina-duo", "estimada", [
+    ["30009", "Vinho", "#710625", "vinho"],
+    ["30019", "Marrom", "#622f20", "marrom escuro"],
   ]),
 ];
 
