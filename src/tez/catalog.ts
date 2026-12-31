@@ -3627,6 +3627,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "vult-lg": {
+    brand: "Vult",
+    name: "Vult Líquido Glitter",
+    category: "BATOM LÍQUIDO · GLITTER",
+    desc: "Batom líquido com glitter.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8423,6 +8430,14 @@ export const PRODUCTS: Product[] = [
     ["illusion-red", "Illusion Red", "#b73130", "vermelho"],
     ["magic-wine", "Magic Wine", "#57232f", "vinho escuro"],
     ["surprise-nude", "Surprise Nude", "#ad7155", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-lg", "estimada", [
+    ["eclipse", "Eclipse", "#572820", "marrom escuro"],
+    ["energy", "Energy", "#7c332d", "marrom avermelhado"],
+    ["moon-rock", "Moon Rock", "#63364a", "ameixa escuro"],
+    ["shock", "Shock", "#c3589e", "pink magenta"],
   ]),
 ];
 
