@@ -2463,6 +2463,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-sph": {
+    brand: "O Boticário",
+    name: "Sophie Toy Story",
+    category: "BÁLSAMO LABIAL · MUDA DE COR",
+    desc: "Bálsamo labial infantil, de cor suave que reage ao pH.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

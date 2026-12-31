@@ -2236,4 +2236,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-icb-b50447": qdbs("B50447/BOT_CUIDE-SE-BEM_INTENSE_BALM_LEITE-MEL_50447_ABERTO_2.jpg"),
   "bot-icb-b55064": qdb("B55064/160266b3-d492-43eb-ac69-0b9942f37988-bot-55064-intense-cuide-se-bem-feira-balm-labial-banana-frontal-01.jpg"),
   "bot-img-b83884": qdbs("B83884/B83884---FOTO-01.png"),
+  "bot-sph-b88508": qdb("B88508/8ef88eda-5305-4122-a553-70293db1cd90-bt-14-26-sophie-balm-labial-toy-story-lacada-brilhante-3g-88508-1.jpg"),
 };

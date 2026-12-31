@@ -1975,6 +1975,7 @@ export const EANS: Record<string, Ean[]> = {
   "bot-icb-b50447": [{ code: "7891033504473", source: "deduzido" }], // Leite e Mel
   "bot-icb-b55064": [{ code: "7891033550647", source: "deduzido" }], // Banana
   "bot-img-b83884": [{ code: "7891033838844", source: "deduzido" }], // Uma Hidratadinha
+  "bot-sph-b88508": [{ code: "7891033885084", source: "marca" }], // Laçada Brilhante
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
