@@ -41,8 +41,8 @@ import { Neighbors } from "./tez/Neighbors";
 import { ShareCartela } from "./tez/ShareCartela";
 import { PullToRefresh } from "./tez/PullToRefresh";
 import { AppShell } from "./tez/Shell";
-import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts } from "./tez/Edition";
-import { POSTS, postMeta } from "./tez/posts";
+import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts, LatestWaiting, NoEditions } from "./tez/Edition";
+import { postMeta, type Post } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
 import { byScore, lineQuery, ofColor, searchProducts, similarTo, searchPicks, homePicks } from "./tez/search";
@@ -221,7 +221,7 @@ function BottomNav({ tab, T, fm }: any) {
 
 // ── Home ────────────────────────────────────────────────────────────────────────
 function Home({ st, T, fd, fm, ct, actions }: any) {
-  const latest = POSTS[0];
+  const latest: Post | undefined = st.posts[0];
   const today = daily();
   return (
     <div>
@@ -239,15 +239,19 @@ function Home({ st, T, fd, fm, ct, actions }: any) {
           <span style={{ fontFamily: fm, fontSize: 16, color: T.accent, flexShrink: 0 }}>→</span>
         </div>
       )}
-      <div onClick={actions.openLatest} style={{ margin: `${section()}px ${GUTTER}px 0`, border: `1px solid ${T.line}`, cursor: "pointer" }}>
-        <Cover post={latest} T={T} ratio="16 / 9" sizes="100vw" />
-        <div style={{ padding: "20px 18px 22px" }}>
-          <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".06em", color: T.muted, textWrap: "balance" }}>CURADORIA · {postMeta(latest)}</div>
-          <div style={{ fontFamily: fd, fontSize: 25, marginTop: 10, lineHeight: 1.05 }}>{latest.title}</div>
-          <div style={{ fontFamily: fm, fontSize: 15, color: T.muted, marginTop: 10, lineHeight: 1.5 }}>{latest.dek}</div>
-          <div style={{ fontFamily: fm, fontSize: 15, color: T.accent, marginTop: 16 }}>ler edição →</div>
+      {latest ? (
+        <div onClick={actions.openLatest} style={{ margin: `${section()}px ${GUTTER}px 0`, border: `1px solid ${T.line}`, cursor: "pointer" }}>
+          <Cover key={latest.id} post={latest} T={T} ratio="16 / 9" sizes="100vw" />
+          <div style={{ padding: "20px 18px 22px" }}>
+            <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".06em", color: T.muted, textWrap: "balance" }}>CURADORIA · {postMeta(latest)}</div>
+            <div style={{ fontFamily: fd, fontSize: 25, marginTop: 10, lineHeight: 1.05 }}>{latest.title}</div>
+            <div style={{ fontFamily: fm, fontSize: 15, color: T.muted, marginTop: 10, lineHeight: 1.5 }}>{latest.dek}</div>
+            <div style={{ fontFamily: fm, fontSize: 15, color: T.accent, marginTop: 16 }}>ler edição →</div>
+          </div>
         </div>
-      </div>
+      ) : st.postsState === "loading" && (
+        <div style={{ margin: `${section()}px ${GUTTER}px 0` }}><LatestWaiting T={T} height={400} /></div>
+      )}
       <div style={{ padding: `${section()}px ${GUTTER}px 48px` }}>
         <h2 style={{ fontFamily: fd, fontWeight: 400, fontSize: 27, lineHeight: 1.05, margin: "0 0 18px" }}>{st.season ? "para a sua cartela" : "do catálogo"}</h2>
         <ProductRow pick={(n) => homePicks(st.season, n)} base={4} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
@@ -313,8 +317,9 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
 
 // ── Curation ────────────────────────────────────────────────────────────────────
 function Curation({ st, T, fd, fm, ct, actions }: any) {
-  if (st.openPost) {
-    const po = POSTS.find((x) => x.id === st.openPost)!;
+  const posts: Post[] = st.posts;
+  const po = st.openPost && posts.find((x) => x.id === st.openPost);
+  if (po) {
     return (
       <div>
         <div style={{ padding: `15px ${GUTTER}px`, borderBottom: `1px solid ${T.line}` }}>
@@ -334,21 +339,26 @@ function Curation({ st, T, fd, fm, ct, actions }: any) {
       </div>
     );
   }
-  const [latest, ...others] = POSTS;
+  // O endereço é de uma edição que não está na lista guardada: espera a nova.
+  if (st.openPost) return <NoEditions st={st} T={T} actions={actions} />;
+  const [latest, ...others] = posts;
   return (
     <div style={{ padding: `32px ${GUTTER}px 48px` }}>
       <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".16em", color: T.muted }}>CURADORIA</div>
       <div style={{ fontFamily: fd, fontSize: 31, lineHeight: 1, marginTop: 12 }}>edições</div>
-      <div onClick={() => actions.openPostFn(latest.id)} style={{ marginTop: 24, border: `1px solid ${T.line}`, cursor: "pointer" }}>
-        <Cover post={latest} T={T} ratio="16 / 10" sizes="100vw" style={{ borderBottom: `1px solid ${T.line}` }} />
-        <div style={{ padding: "22px 18px 24px" }}>
-          <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>ÚLTIMA EDIÇÃO</div>
-          <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".08em", color: T.accent, marginTop: 8, textWrap: "balance" }}>{postMeta(latest)}</div>
-          <div style={{ fontFamily: fd, fontSize: 32, lineHeight: 1.04, marginTop: 12, textWrap: "pretty" }}>{latest.title}</div>
-          <div style={{ fontFamily: fm, fontSize: 15, color: T.muted, marginTop: 12, lineHeight: 1.5 }}>{latest.dek}</div>
-          <div style={{ fontFamily: fm, fontSize: 15, color: T.accent, marginTop: 18 }}>ler edição →</div>
+      {!latest && <NoEditions st={st} T={T} actions={actions} />}
+      {latest && (
+        <div onClick={() => actions.openPostFn(latest.id)} style={{ marginTop: 24, border: `1px solid ${T.line}`, cursor: "pointer" }}>
+          <Cover key={latest.id} post={latest} T={T} ratio="16 / 10" sizes="100vw" style={{ borderBottom: `1px solid ${T.line}` }} />
+          <div style={{ padding: "22px 18px 24px" }}>
+            <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>ÚLTIMA EDIÇÃO</div>
+            <div style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".08em", color: T.accent, marginTop: 8, textWrap: "balance" }}>{postMeta(latest)}</div>
+            <div style={{ fontFamily: fd, fontSize: 32, lineHeight: 1.04, marginTop: 12, textWrap: "pretty" }}>{latest.title}</div>
+            <div style={{ fontFamily: fm, fontSize: 15, color: T.muted, marginTop: 12, lineHeight: 1.5 }}>{latest.dek}</div>
+            <div style={{ fontFamily: fm, fontSize: 15, color: T.accent, marginTop: 18 }}>ler edição →</div>
+          </div>
         </div>
-      </div>
+      )}
       <div style={{ marginTop: 18 }}>
         {others.map((p) => (
           <div key={p.id} onClick={() => actions.openPostFn(p.id)} style={{ display: "flex", gap: 16, padding: "26px 0", borderBottom: `1px solid ${T.line}`, cursor: "pointer" }}>

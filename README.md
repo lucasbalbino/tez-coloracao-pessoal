@@ -11,6 +11,7 @@ npm install
 npm run dev      # http://localhost:3000 (ou PORT=…)
 npm test         # rotas, busca, armazenamento e permissões do banco
 npm run lint     # tipos
+npm run conferir-edicao   # as edições da curadoria (ver "Curadoria")
 ```
 
 ## Publicar
@@ -77,12 +78,82 @@ npm run deploy
 Os valores entram no site durante o `npm run build`, que falha sem eles: só a entrada, que
 tem o login, os termos de uso e a política de privacidade abrem sem conta.
 
+## Curadoria
+
+Todas as edições, resenhas e notícias, ficam na tabela `posts` do Supabase. Publicar é gravar uma linha,
+sem deploy. O site só lê, e só o que está publicado; quem escreve é o painel ou o conector do Supabase.
+
+| Coluna | O que é |
+| --- | --- |
+| `slug` | O endereço, `/curadoria/<slug>`: o título sem acento, com hífens. Não muda depois de publicado. |
+| `status` | `rascunho` (padrão) ou `publicado`. |
+| `published_on` | A data da edição. Com data futura, ela só aparece no dia, no horário de São Paulo. |
+| `content` | A edição, em JSON. |
+| `created_at` | Desempata as edições do mesmo dia. |
+
+O site guarda a última lista no navegador e a atualiza a cada visita. Uma edição malformada é ignorada.
+
+### O formato de `content`
+
+```json
+{
+  "kind": "NOTÍCIAS",
+  "author": { "name": "Redação do Tez", "verified": true },
+  "title": "o ano vira em vermelho",
+  "dek": "Uma ou duas frases sobre a notícia principal.",
+  "cover": {
+    "src": "https://images.unsplash.com/photo-ID?w={px}&q=75&fm=webp",
+    "alt": "O que a foto mostra",
+    "by": "Autoria",
+    "url": "https://unsplash.com/photos/..."
+  },
+  "products": ["qdb-gm-q96480"],
+  "body": [{ "title": "intertítulo", "paras": ["Texto com {qdb-gm-q96480} no meio."] }],
+  "notes": { "inv-bri": { "title": "manchete da cartela", "text": "Texto com {id} e {!id}." } },
+  "sources": [{ "label": "Veículo, assunto", "url": "https://..." }]
+}
+```
+
+- **Resenha:** no lugar de `products`, leva `line` (o prefixo da linha em `catalog.ts`, como `kiko-lmv`) e
+  `lineName`. No texto, o tom entra só com o código dele na linha: `{05}`. No máximo uma resenha por linha.
+- **Outras edições:** `products` lista os ids dos tons citados e mais alguns, até cada cartela ter pelo menos
+  três com nota a partir de 55. No texto, o tom entra com o id inteiro.
+- **`notes`:** sempre as doze cartelas. `{id}` é um tom que combina (nota 55 ou mais) e `{!id}` é um que destoa.
+  Sem `title`, o site escreve o veredito.
+- **`cover.src`:** `{px}` fica no lugar da largura (800 e 1600). Aceita só `https://images.unsplash.com/` e
+  `/curadoria/`, a pasta `public/curadoria/`, onde estão as capas das três primeiras resenhas.
+- **Links:** só `https://`. Tudo é mostrado como texto, sem HTML.
+
+### Conferir
+
+```bash
+npm run conferir-edicao -- arquivo.json   # uma edição, antes de gravar
+npm run conferir-edicao                   # todas as publicadas, lidas do banco
+```
+
+O script acusa campo ou cartela que falta, tom que não existe ou com a nota do lado errado, travessão e fonte
+sem `https://`. No fim, mostra a nota de cada tom citado, para comparar com o texto. Rode a segunda forma
+sempre que uma cor do catálogo mudar ou um produto sair dele.
+
+### Regras editoriais da edição de notícias
+
+- A semana vai da sexta anterior à quinta. Notícias do Brasil vêm primeiro; as internacionais entram quando houver.
+- Tipo "NOTÍCIAS", autoria "Redação do Tez" verificada. Título e subtítulo falam da notícia principal.
+- Capa: foto gratuita do Unsplash ("Unsplash License", não a "Unsplash+"), ligada à notícia principal, que pode
+  ser conceitual. Sempre com crédito e sem marca, produto identificável ou rosto.
+- "Para a sua cartela" parte da notícia principal.
+- Notícia de moda pede duas fontes independentes; release repetido conta como uma. Item de fonte única leva o
+  nome dela no texto. Rumor não entra.
+- Dizer se o produto chegou ao Brasil. Texto próprio, linguagem neutra, hífen no lugar de travessão, nada de
+  explicar a conta da nota.
+- Nota só para produto do catálogo, e só para lábios. Não associar tom de pele a cartela.
+
 ## Como está organizado
 
 - `src/tez/route.ts` - URLs do site; o histórico do navegador diz qual tela mostrar.
 - `src/tez/useTez.ts` - estado e ações, comuns ao mobile (`src/App.tsx`) e ao desktop (`src/tez/desktop/`).
-- `src/tez/storage.ts` - o que fica no navegador: preferências e o destino depois do login.
-- `src/tez/backend.ts` - conta e perfil no Supabase. A cartela vem sempre da conta.
+- `src/tez/storage.ts` - o que fica no navegador: preferências, a última lista de edições e o destino depois do login.
+- `src/tez/backend.ts` - conta, perfil e edições da curadoria no Supabase. É o único arquivo do site que fala com ele. A cartela vem sempre da conta.
 - `src/tez/features.ts` - o que está ligado. Notificações e suporte têm layout pronto, mas
   ficam ocultos até funcionarem. A busca por foto aparece como "em breve".
 - `src/tez/daily.ts` - o título do Início, um por dia.
@@ -95,8 +166,8 @@ tem o login, os termos de uso e a política de privacidade abrem sem conta.
 - `src/tez/Wheel.tsx` e `src/tez/PickSeason.tsx` - a roda e a tela de escolha da cartela.
 - `src/tez/data.ts` - as estações e as cores da marca (`INST`).
 - `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.
-- `src/tez/posts.ts` - as edições da curadoria: no máximo uma resenha por linha, com uma nota para cada cartela.
-  As capas ficam em `public/curadoria/` (Unsplash, uso livre).
+- `src/tez/posts.ts` - o formato das edições da curadoria e a conferência do que vem do banco (ver "Curadoria").
+  `posts.fixture.ts` tem duas edições de mentira, só para os testes.
 - `src/tez/tips.ts` - as dicas sorteadas na página do produto, uma lista para cada tipo (batom cremoso, líquido matte,
   lápis, gloss...). O tipo sai da categoria do catálogo. Também a dica de como usar as duas cores de um
   produto duplo, no quadro de compatibilidade.

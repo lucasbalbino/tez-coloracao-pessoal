@@ -44,6 +44,7 @@ export function clearSaved() {
     localStorage.removeItem(KEY);
     localStorage.removeItem(INTRO);
     localStorage.removeItem(CAMERA);
+    localStorage.removeItem(POSTS);
   } catch {
     /* sem armazenamento */
   }
@@ -79,6 +80,24 @@ export function cameraSeen(): boolean {
 export function markCameraSeen() {
   try {
     localStorage.setItem(CAMERA, "1");
+  } catch {
+    /* sem armazenamento */
+  }
+}
+
+// A última lista de edições lida do banco, para o Início e a Curadoria abrirem sem
+// espera. Vai como veio, e é conferida de novo ao ler (parsePosts, em posts.ts).
+const POSTS = "tez:posts";
+export function loadPostRows(): unknown {
+  try {
+    return JSON.parse(localStorage.getItem(POSTS) || "null");
+  } catch {
+    return null;
+  }
+}
+export function savePostRows(rows: unknown[]) {
+  try {
+    localStorage.setItem(POSTS, JSON.stringify(rows));
   } catch {
     /* sem armazenamento */
   }

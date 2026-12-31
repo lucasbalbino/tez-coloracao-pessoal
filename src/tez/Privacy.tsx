@@ -45,6 +45,7 @@ const SECTIONS: LegalSection[] = [
       ["Supabase", "Guarda as contas, os perfis e as cartelas. O banco de dados fica em São Paulo."],
       ["Cloudflare", "Entrega as páginas do site até você."],
       ["Google", "Faz o login, fornece as fontes de texto do site e entrega a sua foto de perfil. Por causa das fontes, recebe o seu endereço IP já na tela de entrada, antes do login."],
+      ["Unsplash", "As fotos das edições da curadoria podem ser carregadas do Unsplash, um banco de imagens, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Kiko Milano", "As fotos dos batons são carregadas do site da marca, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Quem Disse, Berenice? (Grupo Boticário)", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Bruna Tavares", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
@@ -72,7 +73,7 @@ const SECTIONS: LegalSection[] = [
   },
   {
     title: "o que fica no seu navegador",
-    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, os registros de que você já entrou, já viu a apresentação do site e já viu a explicação do leitor de código de barras e, só durante o login, a página para onde você vai voltar. Sair da conta apaga tudo isso deste navegador."],
+    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, os registros de que você já entrou, já viu a apresentação do site e já viu a explicação do leitor de código de barras, a última lista de edições da curadoria e, só durante o login, a página para onde você vai voltar. Sair da conta apaga tudo isso deste navegador."],
   },
   {
     title: "por quanto tempo",

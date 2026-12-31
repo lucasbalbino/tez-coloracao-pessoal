@@ -12,7 +12,8 @@
     "deploy": "npm run build && npx wrangler@4 deploy",
     "clean": "rm -rf dist build",
     "lint": "tsc --noEmit",
-    "test": "tsx --test src/tez/tez.test.ts supabase/profiles.test.ts"
+    "test": "tsx --test src/tez/tez.test.ts scripts/conferir-edicao.test.ts supabase/profiles.test.ts supabase/posts.test.ts",
+    "conferir-edicao": "tsx scripts/conferir-edicao.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

@@ -1,7 +1,7 @@
 // Tez - as URLs do site. Cada tela tem um endereço; o histórico do navegador é
 // a única fonte de verdade sobre onde a pessoa está.
 import { useSyncExternalStore } from "react";
-import { POSTS } from "./posts";
+import { isSlug } from "./posts";
 import { PRODUCTS } from "./catalog";
 import { toEan13 } from "./barcodes";
 import { isColorGroup, normalize, type ColorGroup } from "./search";
@@ -13,7 +13,9 @@ export type Route =
   | { name: "search"; q: string; color?: ColorGroup }
   /** O leitor de código de barras; com `code`, o resultado do código lido. */
   | { name: "scanner"; code?: string }
-  | { name: "product" | "post"; id: string };
+  | { name: "product"; id: string }
+  /** Só o endereço: a edição vem do banco, e pode não existir (ver useTez.ts). */
+  | { name: "post"; slug: string };
 
 export const slugify = (s: string) =>
   normalize(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -49,7 +51,7 @@ export const PATHS = {
   color: (g: ColorGroup) => `/busca?cor=${g}`,
   scanner: (code = "") => (code ? `/leitor?codigo=${code}` : "/leitor"),
   product: (id: string) => `/produto/${productSlug(itemById(id))}`,
-  post: (id: string) => `/curadoria/${slugify(POSTS.find((p) => p.id === id)!.title)}`,
+  post: (id: string) => `/curadoria/${id}`,
 };
 
 export function parseRoute(url: string): Route {
@@ -72,10 +74,7 @@ export function parseRoute(url: string): Route {
       const p = [...PRODUCTS, ...UNRATED].find((x) => productSlug(x) === slug);
       if (p) return { name: "product", id: p.id };
     }
-    if (section === "curadoria") {
-      const p = POSTS.find((x) => slugify(x.title) === slug);
-      if (p) return { name: "post", id: p.id };
-    }
+    if (section === "curadoria" && isSlug(slug)) return { name: "post", slug };
   }
   return { name: "notfound" };
 }

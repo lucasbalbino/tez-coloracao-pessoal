@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
 import { failureOf } from "./camera";
 import { BRAND_INFO, lineDesc, LINES, PRODUCTS, PRODUCT_BY_ID, type Line, type Product } from "./catalog";
@@ -10,9 +10,10 @@ import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
 import { ALIGNED, analyze, compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ranking, GREAT, scoreOf, USABLE } from "./logic";
 import { PHOTOS } from "./photos";
-import { parseNote, POSTS } from "./posts";
+import { contentErrors, coverSrc, parseNote, parsePosts, postDate, readTime, refreshed } from "./posts";
+import { NEWS, REVIEW } from "./posts.fixture";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { citedIn, lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, duoUse, tipKindOf, TIPS, type TipKind } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -20,6 +21,9 @@ import { firstPerson } from "./shareStory";
 import { birthdayText, editErrors, today } from "./profile";
 import { parseSaved } from "./storage";
 import { isRated, itemById, REASONS, UNRATED, type Item } from "./unrated";
+
+/** Uma edição de notícias e uma resenha, como o site as lê do banco. */
+const POSTS = parsePosts([NEWS, REVIEW]);
 
 /** Marcas diferentes podem ter linhas de mesmo nome. */
 const sameLine = (a: Item, b: Item) => a.brand === b.brand && a.line === b.line;
@@ -32,11 +36,11 @@ test("catálogo sem códigos repetidos e com cores válidas", () => {
 
 test("todo produto e toda edição têm URL própria, ida e volta", () => {
   for (const p of PRODUCTS) assert.deepEqual(parseRoute(PATHS.product(p.id)), { name: "product", id: p.id });
-  for (const p of POSTS) assert.deepEqual(parseRoute(PATHS.post(p.id)), { name: "post", id: p.id });
+  for (const p of POSTS) assert.deepEqual(parseRoute(PATHS.post(p.id)), { name: "post", slug: p.id });
 });
 
 test("rotas desconhecidas viram notfound", () => {
-  for (const u of ["/nada", "/produto/nao-existe", "/produto", "/curadoria/x/y", "/constructor"])
+  for (const u of ["/nada", "/produto/nao-existe", "/produto", "/curadoria/x/y", "/curadoria/Com%20Espaço", "/constructor"])
     assert.equal(parseRoute(u).name, "notfound", u);
   assert.equal(parseRoute("/busca/").name, "search");
   assert.equal(parseRoute(PATHS.privacy).name, "privacy");
@@ -150,42 +154,62 @@ test("a nota respeita temperatura e intensidade", () => {
   assert.ok(score("05", "ver-cla") > 85 && score("05", "out-pur") < 40, "malva frio não é de outono quente");
 });
 
-test("toda edição é de uma linha do catálogo e está completa, com capa e nota para toda cartela", () => {
-  for (const post of POSTS) {
-    assert.ok(ofLine(post.line).every((p) => p.line === post.lineName) && ofLine(post.line).length, post.id);
-    assert.deepEqual(Object.keys(post.notes).sort(), SEASONS.map((s) => s.key).sort(), post.id);
-    for (const w of [800, 1600]) assert.ok(existsSync(new URL(`../../public/curadoria/${post.cover.file}-${w}.webp`, import.meta.url)), post.id);
+test("as edições vêm do banco com o endereço e a data no formato do site, e a malformada fica de fora", () => {
+  assert.deepEqual(POSTS.map((p) => [p.id, p.date]), [["uma-semana-de-noticias", "24 DEZ 2026"], ["uma-resenha", "07 DEZ 2026"]]);
+  assert.equal(readTime(POSTS[0]), "1\u00a0MIN");
+  for (const raw of [null, undefined, "x", {}, [null, 1, "x", {}, { slug: "a" }]]) assert.deepEqual(parsePosts(raw), []);
+  for (const bad of [
+    { ...NEWS, slug: "Com Espaço" }, { ...NEWS, published_on: "ontem" }, { ...NEWS, published_on: "2026-13-01" }, { ...NEWS, content: null },
+    ...Object.keys(NEWS.content).map((k) => ({ ...NEWS, content: { ...NEWS.content, [k]: undefined } })),
+    ...Object.keys(NEWS.content).map((k) => ({ ...NEWS, content: { ...NEWS.content, [k]: 7 } })),
+  ]) assert.deepEqual(parsePosts([bad, REVIEW]).map((p) => p.id), ["uma-resenha"], JSON.stringify(bad).slice(0, 80));
+  assert.equal(postDate("2026-01-09"), "09 JAN 2026");
+});
+
+test("link de fonte e de capa só com https, e capa só do site ou do Unsplash", () => {
+  const { content } = NEWS;
+  for (const url of ["http://a.com", "javascript:alert(1)", "//a.com", "https://"]) {
+    assert.ok(contentErrors({ ...content, sources: [{ label: "x", url }] }).length, url);
+    assert.ok(contentErrors({ ...content, cover: { ...content.cover, url } }).length, url);
   }
+  for (const src of ["https://images.unsplash.com.evil.com/a", "https://a.com/{px}", "//a.com/curadoria/", "data:image/png;base64,AA", "/outra/{px}.webp"])
+    assert.ok(contentErrors({ ...content, cover: { ...content.cover, src } }).length, src);
+  assert.equal(coverSrc(POSTS[0], 800), "https://images.unsplash.com/photo-1?w=800&q=75&fm=webp");
+  assert.equal(coverSrc(POSTS[1], 1600), "/curadoria/lasting-matte-veil-1600.webp");
 });
 
-test("os tons que as notas indicam ou desaconselham batem com a nota", () => {
-  for (const post of POSTS)
-    for (const [season, note] of Object.entries(post.notes)) {
-      assert.ok(!/[{}]/.test(parseNote(note).map((x) => ("text" in x ? x.text : "")).join("")), `${post.id} ${season}`);
-      for (const part of parseNote(note)) {
-        if ("text" in part) continue;
-        const p = PRODUCT_BY_ID[`${post.line}-${part.code}`];
-        assert.ok(p, `${post.id} ${season} ${part.code}`);
-        const score = scoreOf(p, season);
-        assert.equal(score < USABLE, part.avoid, `${post.id} ${season}: ${p.name} tem nota ${score}`);
-      }
-    }
+test("ao atualizar a lista, a edição que não mudou continua o mesmo objeto", () => {
+  const next = parsePosts(structuredClone([NEWS, { ...REVIEW, content: { ...REVIEW.content, title: "outro título" } }]));
+  const list = refreshed(POSTS, next);
+  assert.equal(list[0], POSTS[0]);
+  assert.equal(list[1].title, "outro título");
 });
 
-test("os produtos da edição servem à cartela; sem cartela, são um sorteio da linha", () => {
+test("os citados na matéria entram na ordem do texto, sem repetir e com qualquer nota; na resenha, nenhum", () => {
+  const [a, b] = PRODUCTS;
+  const cited = citedIn({ body: [{ title: "", paras: [`{${b.id}} e {${a.id}}`, `{${b.id}} e {nao-existe}`] }] });
+  assert.deepEqual(cited.map((p) => p.id), [b.id, a.id]);
+  assert.equal(citedIn(POSTS[0]).length, 2);
+  assert.equal(citedIn(POSTS[1]).length, 0);
+});
+
+test("os produtos da edição servem à cartela; sem cartela, são um sorteio dos tons dela", () => {
   for (const post of POSTS) {
+    const own = new Set(post.products ?? ofLine(post.line!).map((p) => p.id));
     for (const s of SEASONS) {
-      const { list, other } = editionProducts(post.line, s.key, 6);
+      const { list, other } = editionProducts(post, s.key, 6);
       assert.ok(list.length > 0 && list.length <= 6, `${post.id} ${s.key}`);
       for (const p of list) {
         assert.ok(scoreOf(p, s.key) >= USABLE, `${post.id} ${s.key} ${p.name}`);
-        assert.equal(p.line !== post.lineName, other);
+        assert.equal(own.has(p.id), !other);
       }
     }
-    const { list } = editionProducts(post.line, null, 6);
+    const { list } = editionProducts(post, null, 6);
     assert.equal(new Set(list.map((p) => p.id)).size, 6);
-    assert.ok(list.every((p) => p.line === post.lineName));
+    assert.ok(list.every((p) => own.has(p.id)));
   }
+  // Um código que saiu do catálogo some da lista.
+  assert.deepEqual(editionProducts({ products: ["nao-existe", "constructor", PRODUCTS[0].id] }, null, 6).list, [PRODUCTS[0]]);
 });
 
 test("cada foto é de um produto do catálogo, por https, sem repetição", () => {
@@ -524,7 +548,7 @@ test("nenhum sem nota sai em sugestão, parecido, treino, cor ou edição", () =
     clean(homePicks(season, 200), `homePicks ${season}`);
     clean(searchPicks(season, 200), `searchPicks ${season}`);
     clean(suggestions(season, 200), `suggestions ${season}`);
-    for (const post of POSTS) clean(editionProducts(post.line, season, 200).list, `editionProducts ${post.id} ${season}`);
+    for (const post of POSTS) clean(editionProducts(post, season, 200).list, `editionProducts ${post.id} ${season}`);
     if (season) clean(Object.values(trainingPair(season)!), `trainingPair ${season}`);
   }
   for (const p of PRODUCTS) clean(similarTo(p, 200), `similarTo ${p.id}`);

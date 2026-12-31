@@ -9,14 +9,14 @@ import { Button, Logo, QuietButton } from "./ds";
 import { SeasonIconEl } from "./icons";
 import { Bullet, MARKS, type Item } from "./Makeup";
 import { GREAT, scoreOf, type Theme } from "./logic";
-import { POSTS } from "./posts";
+import { coverSrc, type Post } from "./posts";
 import { ofLine, searchProducts } from "./search";
 import { isRated } from "./unrated";
 import { GUTTER } from "./space";
 import type { Tez } from "./useTez";
 
 type Layout = "phone" | "tablet" | "desktop";
-type StageProps = { T: Theme; layout: Layout };
+type StageProps = { T: Theme; layout: Layout; posts: Post[] };
 
 const label = (T: Theme): React.CSSProperties => ({ fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".14em", color: T.muted });
 const body = (T: Theme): React.CSSProperties => ({ fontFamily: FONT_MONO, fontSize: 16, lineHeight: 1.55, color: T.muted, margin: 0, textWrap: "pretty" });
@@ -127,7 +127,7 @@ const SHELF_SEASON = "pri-pur";
 const SHELF = (["kiko-lmv", "kiko-sf", "kiko-vp", "qdb-im"] satisfies LineId[]).flatMap(ofLine);
 const KEY_MS = 85;
 
-function FindStage({ T, layout }: StageProps) {
+function FindStage({ T, layout, posts }: StageProps) {
   const [calm] = useState(isCalm);
   const [i, setI] = useState(0);
   const [typed, setTyped] = useState(calm ? QUERIES[0].length : 0);
@@ -166,9 +166,10 @@ function FindStage({ T, layout }: StageProps) {
       <div style={{ height: phone ? 32 : 40, marginTop: 14, textAlign: "center", fontFamily: FONT_DISPLAY, fontSize: phone ? 21 : 27, lineHeight: 1.2, color: T.ink }}>
         {done && <div key={query} className="tez-rise">{fits.size} de {list.length} combinam com a cartela</div>}
       </div>
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 14, marginTop: 10, paddingTop: 14, borderTop: `1px solid ${T.line}` }}>
-        <span style={{ display: "flex", flexShrink: 0 }}>
-          {POSTS.slice(0, 3).map((p, n) => <img key={p.id} src={`/curadoria/${p.cover.file}-800.webp`} alt="" style={{ width: 52, height: 52, objectFit: "cover", marginLeft: n ? -14 : 0, border: `2px solid ${T.bg}`, background: T.sunken }} />)}
+      {/* Sem as capas a linha some, mas guarda o lugar: a cena não anda quando elas chegam. */}
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 14, marginTop: 10, paddingTop: 14, borderTop: `1px solid ${T.line}`, visibility: posts.length ? undefined : "hidden" }}>
+        <span style={{ display: "flex", flexShrink: 0, minHeight: 56 }}>
+          {posts.slice(0, 3).map((p, n) => <img key={p.id} src={coverSrc(p, 800)} alt="" referrerPolicy="no-referrer" style={{ width: 52, height: 52, objectFit: "cover", marginLeft: n ? -14 : 0, border: `2px solid ${T.bg}`, background: T.sunken }} />)}
         </span>
         <span style={{ ...label(T) }}>CURADORIA</span>
       </div>
@@ -204,7 +205,7 @@ function Stepper({ T, step, go, names }: { T: Theme; step: number; go: (n: numbe
   );
 }
 
-export function Intro({ T, finishIntro, layout }: Pick<Tez, "T" | "finishIntro"> & { layout: Layout }) {
+export function Intro({ st, T, finishIntro, layout }: Pick<Tez, "st" | "T" | "finishIntro"> & { layout: Layout }) {
   const [step, setStep] = useState(0);
   const heading = useRef<HTMLHeadingElement>(null);
   const scroller = useRef<HTMLDivElement>(null);
@@ -244,14 +245,14 @@ export function Intro({ T, finishIntro, layout }: Pick<Tez, "T" | "finishIntro">
       </header>
       {wide ? (
         <div style={{ flex: 1, minHeight: 0, overflow: "auto", display: "grid", gridTemplateColumns: "1.15fr 1fr" }}>
-          <div style={{ minWidth: 0, alignSelf: "center" }}><Stage T={T} layout={layout} /></div>
+          <div style={{ minWidth: 0, alignSelf: "center" }}><Stage T={T} layout={layout} posts={st.posts} /></div>
           <div style={{ alignSelf: "center", padding: "24px 72px 24px 56px" }}>{words}{controls}</div>
         </div>
       ) : (
         <>
           <div ref={scroller} style={{ flex: 1, minHeight: 0, overflow: "auto", display: "flex", flexDirection: "column" }}>
             {words}
-            {fit ? <Fit key={`cena-${step}`}><Stage T={T} layout={layout} /></Fit> : <Stage T={T} layout={layout} />}
+            {fit ? <Fit key={`cena-${step}`}><Stage T={T} layout={layout} posts={st.posts} /></Fit> : <Stage T={T} layout={layout} posts={st.posts} />}
           </div>
           <div className="tez-safe-bottom" style={{ flexShrink: 0, background: T.bg, borderTop: `1px solid ${T.line}` }}><div style={{ padding: phone ? `10px ${GUTTER}px 12px` : `14px ${GUTTER}px 18px` }}>{controls}</div></div>
         </>

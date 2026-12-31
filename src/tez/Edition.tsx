@@ -1,15 +1,19 @@
-// Tez - uma edição da curadoria, comum ao mobile e ao desktop: a história da
-// linha, a leitura para a cartela da pessoa e os produtos. `wide` é o desktop.
+// Tez - uma edição da curadoria, comum ao mobile e ao desktop: a história, a
+// leitura para a cartela da pessoa e os produtos. `wide` é o desktop. Também o que
+// aparece no lugar das edições enquanto elas não chegam.
 import React, { useMemo, useState } from "react";
 import { FONT_DISPLAY, FONT_EDITORIAL, FONT_MONO, SEASON_BY_KEY } from "./data";
-import { PRODUCT_BY_ID, type Product } from "./catalog";
-import { parseNote, type Author, type Post } from "./posts";
+import type { Product } from "./catalog";
+import { coverSrc, parseNote, type Author, type Post } from "./posts";
 import { endsOf, type CardTheme, type Theme } from "./logic";
-import { editionProducts, lineFit } from "./search";
+import { citedIn, editionFit, editionProducts, toneOf } from "./search";
 import { linkTo, PATHS } from "./route";
 import { PhotoLoader } from "./PhotoLoader";
 import { ProductCard } from "./ProductCard";
 import { Button } from "./ds";
+import { LogoLoader } from "./LogoMotion";
+import { ErrorText } from "./AccountParts";
+import type { Tez } from "./useTez";
 import { cardGrid, section } from "./space";
 
 /** A capa. Se a foto falhar, fica o fundo listrado. */
@@ -17,7 +21,6 @@ export function Cover({ post, T, ratio, sizes, credit = false, style }: {
   post: Post; T: Theme; ratio: string; sizes: string; credit?: boolean; style?: React.CSSProperties;
 }) {
   const [status, setStatus] = useState<"loading" | "ok" | "error">("loading");
-  const src = (w: number) => `/curadoria/${post.cover.file}-${w}.webp`;
   return (
     <div
       style={{
@@ -35,9 +38,10 @@ export function Cover({ post, T, ratio, sizes, credit = false, style }: {
         ref={(el) => {
           if (el?.complete && el.naturalWidth && status === "loading") setStatus("ok");
         }}
-        src={src(1600)}
-        srcSet={`${src(800)} 800w, ${src(1600)} 1600w`}
+        src={coverSrc(post, 1600)}
+        srcSet={`${coverSrc(post, 800)} 800w, ${coverSrc(post, 1600)} 1600w`}
         sizes={sizes}
+        referrerPolicy="no-referrer"
         alt={post.cover.alt}
         onLoad={() => setStatus("ok")}
         onError={() => setStatus("error")}
@@ -89,23 +93,41 @@ export function Byline({ author, T, style }: { author: Author; T: Theme; style?:
   );
 }
 
-/** Parte 1: a história da linha, igual para todo mundo. */
+/** Texto com tons citados: {05} é da linha da edição, {nat-cc-92526} é de qualquer uma. */
+function Rich({ text, post, T }: { text: string; post: Post; T: Theme }) {
+  const parts = parseNote(text);
+  return (
+    <>
+      {parts.map((part, i) => {
+        if ("text" in part) return part.text;
+        const p = toneOf(post, part.code);
+        if (p) return <Tone key={i} p={p} T={T} />;
+        // Um código que não existe não pode deixar um buraco na frase.
+        const before = parts[i - 1];
+        const starts = !before || ("text" in before && /[.!?]\s+$/.test(before.text));
+        return `${starts ? "Um" : "um"} tom fora do catálogo`;
+      })}
+    </>
+  );
+}
+
+/** Parte 1: a história ou as notícias, iguais para todo mundo. */
 export function EditionBody({ post, T, wide = false }: { post: Post; T: Theme; wide?: boolean }) {
   return (
     <>
-      {post.body.map((s) => (
-        <section key={s.title} style={{ marginBottom: wide ? 48 : 38 }}>
+      {post.body.map((s, i) => (
+        <section key={i} style={{ marginBottom: wide ? 48 : 38 }}>
           <h2 style={{ ...heading(wide), color: T.ink, margin: "0 0 16px" }}>{s.title}</h2>
-          {s.paras.map((p) => (
-            <p key={p} style={{ ...prose(wide), color: T.ink, margin: "0 0 18px" }}>{p}</p>
+          {s.paras.map((p, n) => (
+            <p key={n} style={{ ...prose(wide), color: T.ink, margin: "0 0 18px" }}><Rich text={p} post={post} T={T} /></p>
           ))}
         </section>
       ))}
       <details style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.7, color: T.muted }}>
         <summary style={{ cursor: "pointer" }}>De onde tiramos</summary>
         <ul style={{ margin: "6px 0 0", paddingLeft: 18 }}>
-          {post.sources.map((s) => (
-            <li key={s.url}>
+          {post.sources.map((s, i) => (
+            <li key={i}>
               <a href={s.url} target="_blank" rel="noreferrer" style={{ color: "inherit" }}>{s.label}</a>
             </li>
           ))}
@@ -140,7 +162,7 @@ function verdictOf(good: number, usable: number): string {
   return "não combina";
 }
 
-/** Parte 2: a linha comparada com a cartela, ou o convite para escolher uma. */
+/** Parte 2: os tons da edição comparados com a cartela, ou o convite para escolher uma. */
 export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: {
   post: Post; season: string | null; T: Theme; wide?: boolean; onGoToPick: () => void;
 }) {
@@ -157,7 +179,7 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
         <div style={label(T)}>PARA A SUA CARTELA</div>
         <h2 style={{ ...heading(wide), color: T.ink, margin: "14px 0 0" }}>e em você, funciona?</h2>
         <p style={{ ...prose(wide), color: T.muted, margin: "14px 0 24px" }}>
-          Escolha a sua cartela para saber se a {post.lineName} combina com você, quais tons somam e quais destoam.
+          {post.line ? `Escolha a sua cartela para saber se a ${post.lineName} combina com você, quais tons somam e quais destoam.` : "Escolha a sua cartela para saber o que esta edição muda para você e quais tons citados combinam."}
         </p>
         <Button size="md" onClick={onGoToPick}>Escolher minha cartela</Button>
       </section>
@@ -165,7 +187,8 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
   }
 
   const s = SEASON_BY_KEY[season];
-  const fit = lineFit(post.line, season);
+  const note = post.notes[season];
+  const fit = editionFit(post, season);
   const usable = fit.good.length + fit.caution.length;
   const total = usable + fit.avoid.length;
   const groups: [string, Product[]][] = [
@@ -183,15 +206,15 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
         </span>
       </div>
       <h2 style={{ ...heading(wide), color: T.ink, margin: "14px 0 0" }}>
-        {verdictOf(fit.good.length, usable)} com {s.label}
+        {note.title ?? `${verdictOf(fit.good.length, usable)} com ${s.label}`}
       </h2>
-      <p style={{ fontFamily: FONT_EDITORIAL, fontSize: wide ? 21 : 19, lineHeight: 1.35, color: T.muted, margin: "12px 0 0" }}>
-        {fit.good.length === 0 ? "Nenhum" : fit.good.length} dos {total} tons {fit.good.length > 1 ? "são indicados" : "é indicado"} para você.
-      </p>
+      {total > 0 && (
+        <p style={{ fontFamily: FONT_EDITORIAL, fontSize: wide ? 21 : 19, lineHeight: 1.35, color: T.muted, margin: "12px 0 0" }}>
+          {fit.good.length === 0 ? "Nenhum" : fit.good.length} dos {total} tons{post.line ? "" : " desta edição"} {fit.good.length > 1 ? "são indicados" : "é indicado"} para {post.line ? "você" : s.label}.
+        </p>
+      )}
       <p style={{ ...prose(wide), color: T.ink, margin: "20px 0 0" }}>
-        {parseNote(post.notes[season]).map((part, i) =>
-          "text" in part ? part.text : <Tone key={i} p={PRODUCT_BY_ID[`${post.line}-${part.code}`]} T={T} />,
-        )}
+        <Rich text={note.text} post={post} T={T} />
       </p>
       <div style={{ marginTop: 28 }}>
         {groups.filter(([, list]) => list.length).map(([name, list]) => (
@@ -207,39 +230,83 @@ export function EditionForSeason({ post, season, T, wide = false, onGoToPick }: 
   );
 }
 
-/** Os produtos da edição (ver editionProducts em search.ts). */
+/**
+ * Os produtos da edição (ver citedIn e editionProducts em search.ts). Nas que não
+ * são resenha, vêm antes os citados no texto, mesmo os que não combinam.
+ */
 export function EditionProducts({ post, season, T, ct, wide = false, onGoToPick, onOpenProduct }: {
   post: Post; season: string | null; T: Theme; ct: CardTheme; wide?: boolean;
   onGoToPick: () => void; onOpenProduct: (id: string) => void;
 }) {
+  const cited = useMemo(() => citedIn(post), [post]);
   // Guardado para o sorteio não mudar a cada desenho da tela.
-  const { list, other } = useMemo(() => editionProducts(post.line, season, 6), [post.line, season]);
+  const { list, other } = useMemo(() => {
+    const rest = post.line ? post : { products: post.products?.filter((id) => !cited.some((p) => p.id === id)) };
+    return editionProducts(rest, season, 6);
+  }, [post, season, cited]);
+  const intro: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "14px 0 24px" };
+  const grid = (items: Product[]) => (
+    <div style={cardGrid(3, wide)}>
+      {items.map((p) => (
+        <ProductCard key={p.id} product={p} season={season} theme={ct} onOpen={() => onOpenProduct(p.id)} />
+      ))}
+    </div>
+  );
   return (
     <section style={{ marginTop: section(wide) }}>
       <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
         <h2 style={{ ...label(T), fontWeight: "inherit", margin: 0, whiteSpace: "nowrap" }}>PRODUTOS DESTA EDIÇÃO</h2>
         <span style={{ flex: 1, height: 1, background: T.line }} />
       </div>
-      <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: "14px 0 24px" }}>
+      {cited.length > 0 && (
+        <>
+          <p style={intro}>Citados na matéria{season ? `, com a nota para ${SEASON_BY_KEY[season].label}` : ""}.</p>
+          {grid(cited)}
+        </>
+      )}
+      <p style={{ ...intro, marginTop: cited.length ? (wide ? 44 : 34) : 14 }}>
         {!season ? (
           <>
-            Alguns tons da linha.{" "}
+            {post.line ? "Alguns tons da linha. " : list.length ? "Outros tons desta edição. " : ""}
             <button type="button" onClick={onGoToPick} style={{ font: "inherit", color: T.ink, background: "none", border: 0, padding: 0, textDecoration: "underline", textUnderlineOffset: 3, cursor: "pointer" }}>
               Escolha a sua cartela
             </button>{" "}
             para ver os que combinam com você.
           </>
         ) : other ? (
-          `Nenhum tom da ${post.lineName} combina com ${SEASON_BY_KEY[season].label}. Estes são de outras linhas e combinam.`
+          `Nenhum ${cited.length ? "outro " : ""}tom ${post.line ? `da ${post.lineName}` : "desta edição"} combina com ${SEASON_BY_KEY[season].label}. Estes são de outras linhas e combinam.`
         ) : (
-          `Os que mais combinam com ${SEASON_BY_KEY[season].label}.`
+          `${cited.length ? "Outros tons desta edição" : "Os"} que mais combinam com ${SEASON_BY_KEY[season].label}.`
         )}
       </p>
-      <div style={cardGrid(3, wide)}>
-        {list.map((p) => (
-          <ProductCard key={p.id} product={p} season={season} theme={ct} onOpen={() => onOpenProduct(p.id)} />
-        ))}
-      </div>
+      {grid(list)}
     </section>
+  );
+}
+
+/** No Início, o lugar da última edição enquanto a primeira lista não chega. */
+export function LatestWaiting({ T, height }: { T: Theme; height: number }) {
+  return (
+    <div style={{ height, border: `1px solid ${T.line}`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <LogoLoader size={64} season={T.swatches} />
+    </div>
+  );
+}
+
+/** Na Curadoria, sem edição para mostrar: carregando, com erro ou vazia. */
+export function NoEditions({ st, T, actions }: Pick<Tez, "st" | "T" | "actions">) {
+  return (
+    <div style={{ minHeight: "46vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18, padding: 24, textAlign: "center" }}>
+      {st.postsState === "loading" ? (
+        <LogoLoader size={96} season={st.season ? T.swatches : null} />
+      ) : st.postsState === "error" ? (
+        <>
+          <ErrorText>Não conseguimos carregar as edições. Verifique a conexão e tente de novo.</ErrorText>
+          <Button onClick={actions.retryPosts}>tentar de novo</Button>
+        </>
+      ) : (
+        <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: 0 }}>Nenhuma edição publicada por enquanto.</p>
+      )}
+    </div>
   );
 }
