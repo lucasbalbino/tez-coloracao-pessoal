@@ -2424,6 +2424,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-ibb": {
+    brand: "O Boticário",
+    name: "Intense Bubbaloo",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss da coleção com a Bubbaloo.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

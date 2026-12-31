@@ -433,6 +433,11 @@ export const UNRATED: Unrated[] = [
     ["b59406", "Banana"],
     ["b54235", "Biscoito ou Bolacha"],
   ]),
+  // Só há foto do frasco, que em gloss não mostra a cor nos lábios.
+  ...tones("bot-ibb", "amostra", [
+    ["b01080", "Tutti Frutti"],
+    ["b50615", "Morango"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
