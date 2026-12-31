@@ -3049,6 +3049,13 @@ export const LINES = {
     desc: "Bálsamo labial em bastão, com cor e brilho suave.",
     sheer: true,
   },
+  "rr-slg": {
+    brand: "Ruby Rose",
+    name: "Shine Like Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com micropartículas de brilho.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7064,6 +7071,15 @@ export const PRODUCTS: Product[] = [
     ["T20", "Rose", "#d55557", "rosa queimado"],
     ["T30", "Red", "#c82a31", "vermelho"],
     ["T40", "Nude", "#954625", "marrom"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O brilho altera a leitura da cor. SB60 Loud Shine: a loja usa as fotos do SB50 Funny Shine.
+  // Ficou em estudo.
+  ...shades("rr-slg", "estimada", [
+    ["SB20", "Talking Shine", "#f37f78", "rosa coral"],
+    ["SB40", "Shy Shine", "#f92922", "vermelho"],
+    ["SB50", "Funny Shine", "#b74e45", "vermelho queimado"],
   ]),
 ];
 

@@ -2314,6 +2314,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-tbm-t20": [{ code: "6932159605178", source: "marca" }], // Rose
   "rr-tbm-t30": [{ code: "6932159605185", source: "marca" }], // Red
   "rr-tbm-t40": [{ code: "6932159605192", source: "marca" }], // Nude
+  "rr-slg-sb20": [{ code: "7900083017359", source: "marca" }], // Talking Shine
+  "rr-slg-sb40": [{ code: "7900083017373", source: "marca" }], // Shy Shine
+  "rr-slg-sb50": [{ code: "7900083017380", source: "marca" }], // Funny Shine
+  "rr-slg-sb60": [{ code: "7900083017397", source: "marca" }], // Loud Shine
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

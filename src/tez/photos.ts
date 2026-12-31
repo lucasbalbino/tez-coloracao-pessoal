@@ -2776,4 +2776,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-tbm-t20": rr("produto/17301204464092_zoom.jpg"),
   "rr-tbm-t30": rr("produto/17283159183231_zoom.jpg"),
   "rr-tbm-t40": rr("produto/17283159196940_zoom.jpg"),
+  "rr-slg-sb20": rr("produto/17655419067596_zoom.png"),
+  "rr-slg-sb40": rr("produto/17655422458767_zoom.png"),
+  "rr-slg-sb50": rr("produto/17655430521321_zoom.png"),
+  "rr-slg-sb60": rr("produto/17655436643908_zoom.png"),
 };
