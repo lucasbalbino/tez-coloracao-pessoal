@@ -2136,6 +2136,7 @@ export const EANS: Record<string, Ean[]> = {
   "rr-wild-hbl6208-6": [{ code: "7900083021974", source: "marca" }], // Chaos
   "rr-wild-hbl6208-7": [{ code: "7900083021981", source: "marca" }], // Uncontrolled
   "rr-wild-hbl6208-8": [{ code: "7900083021998", source: "marca" }], // Savage
+  "rr-but-hbl6533": [{ code: "7900083021561", source: "marca" }], // Lip Butter
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

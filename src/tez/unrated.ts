@@ -536,6 +536,7 @@ export const UNRATED: Unrated[] = [
     ["hbl6208-6", "Chaos"],
     ["hbl6208-7", "Uncontrolled"],
   ]),
+  ...tones("rr-but", "transparente", [["hbl6533", "Lip Butter"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

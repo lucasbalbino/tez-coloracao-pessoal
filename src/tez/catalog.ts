@@ -2820,6 +2820,14 @@ export const LINES = {
     desc: "Batom líquido de efeito blur e acabamento matte.",
     bareNames: true,
   },
+  "rr-but": {
+    brand: "Ruby Rose",
+    name: "Lip Oil Sólido Lip Butter",
+    category: "ÓLEO LABIAL · EM BASTÃO",
+    desc: "Óleo labial sólido, em bastão, sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
