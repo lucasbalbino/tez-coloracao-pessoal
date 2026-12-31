@@ -3389,6 +3389,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-il": {
+    brand: "Vult",
+    name: "Iconic Line",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7931,6 +7938,14 @@ export const PRODUCTS: Product[] = [
     ["z90920", "Rubi Se Joga com Brilho", "#c52943", "vermelho rosado"],
     ["z90919", "Quartzo Surreal", "#a33950", "vinho"],
     ["z90918", "Golden Mocha", "#99564d", "marrom rosado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: O acabamento matte foi deduzido da textura da amostra; o site da marca não o informa.
+  ...shades("vult-il", "estimada", [
+    ["z95079", "Castanho Claro", "#895043", "marrom"],
+    ["z95080", "Rosé", "#925b56", "marrom rosado"],
+    ["z95104", "Vermelho Rubi", "#ba2d2c", "vermelho"],
+    ["z95106", "Malva", "#a2354c", "vinho"],
   ]),
 ];
 

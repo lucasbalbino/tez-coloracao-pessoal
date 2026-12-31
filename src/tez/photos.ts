@@ -3174,4 +3174,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-is-z90920": qdb("Z90920/bc8766e8-8123-4523-8aa1-bfc9ebb0f584-vu-03-26-vult-gloss-labial-iconic-shine-404-rubi-se-joga-4ml-90920-1.jpg"),
   "vult-is-z90919": qdb("Z90919/d3725ab3-86a6-4f16-9f53-adc9e3dc2411-vu-03-26-vult-gloss-labial-iconic-shine-405-quartzo-surreal-4ml-90919-1.jpg"),
   "vult-is-z90918": qdb("Z90918/9332aea7-b74e-4b50-9ab9-d2b33a155a04-vu-03-26-vult-gloss-labial-iconic-shine-406-golden-mocha-4ml-90918-1.jpg"),
+  "vult-il-z95079": qdb("Z95079/6402161c-2433-4928-88e0-f96fbd23f588-vu-10-26-vult-lapise-lab-ico-lin-cor-1-0-35g-95079-1.jpg"),
+  "vult-il-z95080": qdb("Z95080/de211bfa-5dd5-40d7-b6e8-1672dd1459d3-vu-10-26-vult-lapise-lab-ico-lin-cor-2-0-35g-95080-1.jpg"),
+  "vult-il-z95104": qdb("Z95104/f4a1925a-a4e4-4784-82ea-97497f0beca3-vu-10-26-vult-lapise-lab-ico-lin-cor-3-0-35g-95104-1.jpg"),
+  "vult-il-z95106": qdb("Z95106/f586dfb8-d3a4-4ce4-a03b-8da2ed77e412-vu-10-26-vult-lapise-lab-ico-lin-cor-4-0-35g-95106-1.jpg"),
 };
