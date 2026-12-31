@@ -3477,6 +3477,14 @@ export const LINES = {
     desc: "Lapiseira labial retrátil de alta pigmentação.",
     bareNames: true,
   },
+  "vult-mb": {
+    brand: "Vult",
+    name: "Multi Balm 2 em 1",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo com cor para lábios e olhos, com efeito natural.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8136,6 +8144,13 @@ export const PRODUCTS: Product[] = [
     ["z50710", "Rosé", "#a0514c", "marrom rosado"],
     ["z50712", "Malva", "#a3365f", "malva escuro"],
     ["z50711", "Vermelho Rubi", "#cf202d", "vermelho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A marca descreve a cor como suave, e a amostra oficial mostra a massa. Conferir nos lábios: a nota pode superestimar a profundidade.
+  ...shades("vult-mb", "estimada", [
+    ["z59508", "Vermelho Bala de Morango", "#981c26", "vermelho escuro"],
+    ["z59509", "Marrom Brigadeiro", "#552420", "marrom escuro"],
+    ["z59510", "Bordô Beijinho", "#6c1a31", "vinho"],
   ]),
 ];
 
