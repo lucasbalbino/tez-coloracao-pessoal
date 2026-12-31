@@ -3242,4 +3242,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-ss-z53265": qdb("Z53265/5bf2342b-3554-454a-9a98-368e75986534-vult-53265-gloss-soleil-sunset-bronzeada-frontal-01.jpg"),
   "vult-ss-z53266": qdb("Z53266/6da66bec-85f1-46c0-b4fa-471288977659-vult-53266-gloss-soleil-sunset-praiana-frontal-01.jpg"),
   "vult-cs-z54357": qdb("Z54357/b3e1a3dd-4325-47aa-841b-fa70e61426d4-vult-54357-colors-gloss-labial-superbrilho-frontal-01.jpg"),
+  "vult-bt-z90148": qdb("Z90148/72517c22-ed7c-41ee-8e63-2cc3d7ee4624-vult-90148-vult-gloss-stick-cor-rosa-3g-1.jpg"),
+  "vult-bt-z90149": qdb("Z90149/65f4d545-4957-4ce6-8e84-fc084de433fb-vult-90149-vult-gloss-stick-frutas-vermelhas-3g-1.jpg"),
+  "vult-bt-z90147": qdb("Z90147/fc4d9bea-7efc-4642-8ecb-1ed10cc33b8e-vult-90147-vult-gloss-stick-cor-marrom-3g-1.jpg"),
+  "vult-bt-z94739": qdb("Z94739/8cb3beb0-cae9-451f-960c-529c20d96e81-vult-94739-vult-gloss-stick-translucido-brilho-dourado-3g-1.jpg"),
 };

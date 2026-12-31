@@ -3462,6 +3462,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-bt": {
+    brand: "Vult",
+    name: "Vult & Baton Gloss Stick",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss em bastão de brilho espelhado, criado com a marca de chocolate Baton.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8106,6 +8114,14 @@ export const PRODUCTS: Product[] = [
   ...shades("vult-ss", "estimada", [
     ["z53265", "Bronzeada", "#e56c37", "coral alaranjado"],
     ["z53266", "Praiana", "#e48265", "nude pêssego"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A amostra oficial mostra a cor cheia; em uma camada, o tom é mais leve.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-bt", "estimada", [
+    ["z90148", "Rosa", "#ec4176", "pink"],
+    ["z90149", "Malva Frutas Vermelhas", "#9c1f31", "vermelho escuro"],
+    ["z90147", "Marrom", "#592510", "marrom escuro"],
   ]),
 ];
 
