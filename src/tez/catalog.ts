@@ -2493,6 +2493,13 @@ export const LINES = {
     desc: "Batom líquido cremoso de acabamento vinílico.",
     bareNames: true,
   },
+  "avon-psp": {
+    brand: "Avon",
+    name: "Power Stay Preciso 10h",
+    category: "BATOM EM CANETA · MATTE",
+    desc: "Batom retrátil de ponta fina e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5823,6 +5830,20 @@ export const PRODUCTS: Product[] = [
     ["204685", "Marrom Coral", "#85583c", "marrom"],
     ["204686", "Rosa Castanho", "#964744", "marrom avermelhado"],
     ["204687", "Vermelho Rosado", "#ba363f", "vermelho queimado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-psp", "estimada", [
+    ["159442", "Coral Sutil", "#b55650", "rosa queimado"],
+    ["159443", "Nude Elegante", "#914547", "marrom avermelhado"],
+    ["159444", "Vinho Profundo", "#4d1a2b", "vinho escuro"],
+    ["159445", "Nude Imponente", "#773537", "marrom avermelhado"],
+    ["159446", "Nude Glamour", "#a24f41", "marrom avermelhado"],
+    ["159447", "Rosê Delicado", "#be6561", "marrom rosado"],
+    ["159448", "Rosa Poderoso", "#9b304a", "vinho"],
+    ["159449", "Vinho Intenso", "#7a142c", "vermelho escuro"],
+    ["159450", "Vermelho Vivo", "#a92e33", "vermelho queimado"],
+    ["159451", "Vermelho Impacto", "#d10135", "vermelho"],
   ]),
 ];
 
