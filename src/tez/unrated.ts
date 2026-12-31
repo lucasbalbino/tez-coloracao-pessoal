@@ -473,6 +473,7 @@ export const UNRATED: Unrated[] = [
     ["182391", "Coco"],
     ["182392", "Morango"],
   ]),
+  ...tones("avon-boiadeira", "transparente", [["222051", "Incolor"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -2690,6 +2690,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-boiadeira": {
+    brand: "Avon",
+    name: "A Boiadeira Gloss Labial",
+    category: "GLOSS LABIAL · HOLOGRÁFICO",
+    desc: "Gloss incolor com brilho holográfico, da coleção de Ana Castela.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
