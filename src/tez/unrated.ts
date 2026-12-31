@@ -480,6 +480,212 @@ export const UNRATED: Unrated[] = [
     ["280634", "Pêssego"],
     ["280636", "Summer Beats Pink Lemonade"],
   ]),
+  ...tones("rr-bold", "amostra", [["hbl6207-7", "Crema Touche"]]),
+  ...tones("rr-cute", "transparente", [["hbl6527-1", "Sunny"]]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra.
+  ...tones("rr-gtg", "amostra", [
+    ["hbl6412-1", "Romantic Glow"],
+    ["hbl6412-2", "Red Bouquet"],
+    ["hbl6412-3", "Petal Kiss"],
+    ["hbl6412-4", "Sweet Vows"],
+    ["hbl6412-5", "Classy Wine"],
+    ["hbl6412-6", "Champagne Cheers"],
+  ]),
+  // CONFERIR: A marca descreve o óleo como transparente, mas os frascos são cor de ameixa e rosa. Falta ver a
+  // cor nos lábios.
+  ...tones("rr-flora", "amostra", [
+    ["hbl6525-1", "Night Bloom"],
+    ["hbl6525-2", "Rise Flower"],
+  ]),
+  ...tones("rr-time", "fantasia", [["hbl6701-6", "Forever"]]),
+  // CONFERIR: O efeito é translúcido e só há foto da caneta. Atlas é incolor na foto.
+  ...tones("rr-star", "transparente", [["hbl6530-1", "Atlas"]]),
+  ...tones("rr-star", "amostra", [
+    ["hbl6530-2", "Alya"],
+    ["hbl6530-3", "Polaris"],
+    ["hbl6530-4", "Capella"],
+  ]),
+  ...tones("rr-iris", "transparente", [["hbl6413-1", "Immortality"]]),
+  ...tones("rr-iris", "fantasia", [
+    ["hbl6413-2", "Dusky Challenger"],
+    ["hbl6413-6", "Superstition"],
+  ]),
+  ...tones("rr-iris", "amostra", [["hbl6413-5", "War Chief"]]),
+  ...tones("rr-lum", "transparente", [
+    ["hbl6414-1", "Lux"],
+    ["hbl6414-2", "Splendid"],
+    ["hbl6414-7", "Sparkle"],
+    ["hbl6414-8", "Sunlight"],
+    ["hbl6414-9", "Burning"],
+    ["hbl6414-10", "Clear"],
+    ["hbl6414-12", "Constelattion"],
+  ]),
+  ...tones("rr-lum", "fantasia", [
+    ["hbl6414-3", "Shining"],
+    ["hbl6414-4", "Star"],
+    ["hbl6414-11", "Noctiluca"],
+  ]),
+  ...tones("rr-aura", "muda", [
+    ["hbl6523-1", "Feel Ethereal"],
+    ["hbl6523-2", "Prophecy Essence"],
+  ]),
+  ...tones("rr-soul", "fantasia", [["hbl6209-1", "Spirit"]]),
+  ...tones("rr-wild", "fantasia", [
+    ["hbl6208-5", "Mad"],
+    ["hbl6208-6", "Chaos"],
+    ["hbl6208-7", "Uncontrolled"],
+  ]),
+  ...tones("rr-but", "transparente", [["hbl6533", "Lip Butter"]]),
+  // CONFERIR: Só há foto do bastão. Purplegum é roxo no bastão e pode mudar de cor nos lábios: conferir se o
+  // motivo certo é "muda".
+  ...tones("rr-jel", "amostra", [
+    ["hbl6532-1", "Berries"],
+    ["hbl6532-2", "Gummy Bear"],
+    ["hbl6532-3", "Juicy"],
+    ["hbl6532-4", "Purplegum"],
+  ]),
+  ...tones("rr-fresh", "transparente", [
+    ["hbl6526-1", "1"],
+    ["hbl6526-2", "2"],
+    ["hbl6526-3", "3"],
+    ["hbl6526-5", "5"],
+  ]),
+  // CONFERIR: Cada frasco mistura duas cores que se juntam na aplicação: falta ver o resultado misturado.
+  ...tones("rr-pty", "amostra", [
+    ["hbl6406-2", "Bye Bye"],
+    ["hbl6406-4", "Just Dance"],
+    ["hbl6406-6", "One More Time"],
+  ]),
+  // CONFERIR: Nos três tons, a amostra oficial não bate com a bala (Close Friends é nude na bala e vermelho na
+  // amostra). As fotos parecem trocadas; os três ficaram em estudo.
+  ...tones("rr-bes", "amostra", [
+    ["bs10", "BS10 Close Friends"],
+    ["bs30", "BS30 Gossip"],
+    ["bs60", "BS60 Video Calls"],
+  ]),
+  // CONFERIR: O motivo "quase sem cor" foi deduzido da foto, em que o óleo é um rosa quase transparente.
+  ...tones("rr-flow", "transparente", [["hbl6509", "Flowing"]]),
+  ...tones("rr-ink", "fantasia", [["hbl6600-6", "SI60"]]),
+  ...tones("rr-ssl", "amostra", [
+    ["hbl6201-4", "SL04"],
+    ["hbl6201-12", "SL12"],
+  ]),
+  // CONFERIR: Só há foto da ponta do bastão, e a loja não descreve a cobertura.
+  ...tones("rr-rad", "amostra", [
+    ["hbl6501-1", "RB10"],
+    ["hbl6501-2", "RB20"],
+    ["hbl6501-3", "RB30"],
+    ["hbl6501-4", "RB40"],
+    ["hbl6501-5", "RB50"],
+    ["hbl6501-6", "RB60"],
+  ]),
+  ...tones("rr-dkiss", "amostra", [
+    ["hbl6203-4", "DK04"],
+    ["hbl6203-11", "DK11"],
+  ]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra. Eletric Red e Vintagem Rose são as grafias da loja: conferir na embalagem.
+  ...tones("rr-lgw", "amostra", [
+    ["hbl6502-1", "Eletric Red"],
+    ["hbl6502-2", "Vintagem Rose"],
+  ]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra.
+  ...tones("rr-chl", "amostra", [
+    ["hbl6503-1", "CL10"],
+    ["hbl6503-2", "CL20"],
+    ["hbl6503-3", "CL30"],
+    ["hbl6503-4", "CL40"],
+    ["hbl6503-5", "CL50"],
+    ["hbl6503-6", "CL60"],
+  ]),
+  ...tones("rr-ocl", "amostra", [
+    ["hb71003", "OCL03"],
+    ["hb71004", "OCL04"],
+    ["hb71005", "OCL05"],
+    ["hb71006", "OCL06"],
+  ]),
+  ...tones("rr-mgl", "amostra", [["hb72016", "Graceful"]]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra. Onix é preto na bisnaga: conferir se o motivo certo é "fantasia".
+  ...tones("rr-jj", "amostra", [
+    ["hb74001", "Rhodonite"],
+    ["hb74002", "Onix"],
+    ["hb74003", "Jasper"],
+    ["hb74004", "Tiger Eye"],
+  ]),
+  // CONFERIR: Tom único. A loja escreve Plum no título e Plump na descrição. Só há foto da embalagem, e a cor
+  // nela não é a que fica nos lábios. Os tons ficam em estudo até haver uma amostra.
+  ...tones("rr-mpl", "amostra", [["hb573", "Gloss Plump"]]),
+  ...tones("rr-slg", "amostra", [["sb60", "SB60 Loud Shine"]]),
+  ...tones("rr-bling", "transparente", [["hbl6507-2", "Plush"]]),
+  // CONFERIR: Nas fotos os quatro tons parecem quase sem cor, e dois têm a mesma foto. Conferir se o motivo
+  // certo é "quase sem cor".
+  ...tones("rr-ogl", "amostra", [
+    ["hb72001", "Malachite"],
+    ["hb72002", "Sunstone"],
+    ["hb72003", "Rose Quartz"],
+    ["hb72004", "Moonstone"],
+  ]),
+  ...tones("rr-oob", "transparente", [["hb7300", "Hydra Oil"]]),
+  // CONFERIR: No frasco a tinta é quase preta, e a marca fala em cor suave. Falta uma amostra. A loja só
+  // numera os tons.
+  ...tones("rr-aqt", "amostra", [
+    ["hb5471", "1"],
+    ["hb5472", "2"],
+    ["hb5473", "3"],
+    ["hb5474", "4"],
+  ]),
+  // CONFERIR: No frasco a tinta é muito mais escura do que nos lábios. Falta uma amostra.
+  ...tones("rr-gtn", "amostra", [
+    ["hb5651", "Natural Peach"],
+    ["hb5652", "Natural Pink"],
+    ["hb5653", "Natural Red"],
+  ]),
+  ...tones("rr-gsh", "amostra", [["hb822470", "70"]]),
+  // CONFERIR: O motivo "quase sem cor" foi deduzido da descrição e da foto: é uma cobertura de brilho.
+  ...tones("rr-top", "transparente", [
+    ["hb82281", "1"],
+    ["hb82282", "2"],
+    ["hb82283", "3"],
+    ["hb82284", "4"],
+  ]),
+  // CONFERIR: No frasco a tinta é mais escura do que nos lábios. Falta uma amostra.
+  ...tones("rr-trop", "amostra", [
+    ["hb550", "Morango"],
+    ["hb551", "Citrus"],
+    ["hb552", "Cereja"],
+    ["hb553", "Tutti-Frutti"],
+  ]),
+  ...tones("rr-ocf", "transparente", [
+    ["hb559", "Sorvete de Baunilha"],
+    ["hb560", "Blueberry"],
+    ["hb561", "Bala de Coco"],
+  ]),
+  // CONFERIR: A marca cita seis versões; a loja só mantém a página do Morango.
+  ...tones("rr-oil", "transparente", [["hb8221mrg", "Morango"]]),
+  ...tones("rr-wow", "amostra", [["hb821850", "50 Transparente"]]),
+  ...tones("rr-wow", "transparente", [["hb821852", "52 Dourado"]]),
+  // CONFERIR: No frasco a tinta é muito mais escura do que nos lábios. Falta uma amostra.
+  ...tones("rr-gt", "amostra", [
+    ["hb554", "Fresh Red"],
+    ["hb555", "Summer Coral"],
+    ["hb556", "Cranberry Juice"],
+    ["hb557", "Pitaya Pool"],
+  ]),
+  ...tones("rr-mcool", "amostra", [["hb82191", "Vermelho Metalizado"]]),
+  ...tones("rr-gb", "transparente", [
+    ["hb8222coco", "Coconut"],
+    ["hb8222pea", "Peachilicious"],
+    ["hb8222sug", "Sugar Berry"],
+  ]),
+  ...tones("rr-dlb", "muda", [
+    ["hb8528fro", "Froot Kiss"],
+    ["hb8528ki", "Kiwi Party"],
+    ["hb8528str", "Strawberry Week"],
+  ]),
+  ...tones("rr-fps", "transparente", [["hb558", "FPS 15"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

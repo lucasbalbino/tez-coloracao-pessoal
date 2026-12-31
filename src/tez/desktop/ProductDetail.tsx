@@ -6,6 +6,7 @@ import { FONT_MONO } from "../data";
 import { BRAND_INFO, lineDesc } from "../catalog";
 import { analyze, describe, endsOf, scoreOf, verdictOf, type CardTheme, type Theme } from "../logic";
 import { SeasonIconEl } from "../icons";
+import { AxisCards } from "../AxisCards";
 import { LineTones, TryOn } from "../BuyingGuide";
 import { NoScore } from "../NoScore";
 import { ProductRow } from "../ProductRow";
@@ -188,28 +189,14 @@ export function ProductDetail({
                     {analysis!.prose}
                   </div>
 
-                  <div style={{ display: "flex", gap: 12, marginTop: 24 }}>
-                    {analysis!.axes.map((a) => (
-                      <div key={a.k} style={{ flex: 1, border: `1px solid ${T.line}`, padding: "16px 14px" }}>
-                        <Eyebrow color={T.muted} track="normal">
-                          {a.k}
-                        </Eyebrow>
-                        <Display font={fd} size={20} style={{ marginTop: 8, letterSpacing: "normal" }}>
-                          {a.v}
-                        </Display>
-                        <div style={{ fontFamily: FONT_MONO, fontSize: 13, marginTop: 8, color: a.ok ? T.seasonAccentText : T.muted }}>
-                          {a.ok ? "✓ alinha" : "✕ destoa"}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
+                  <AxisCards key={p.id} axes={analysis!.axes} shade={p.shade} T={T} wide />
                 </>
               )}
               {ends.length > 1 && p.sheer && <SheerNote T={T} />}
             </div>
           )}
 
-          <TryOn key={`tip-${p.id}`} T={T} />
+          <TryOn key={`tip-${p.id}`} category={p.category} T={T} />
           {rated && <SeasonRanking key={p.id} product={rated} season={st.season} T={T} />}
         </div>
       </div>

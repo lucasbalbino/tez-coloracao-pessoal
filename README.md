@@ -47,7 +47,9 @@ npm run deploy
       Bubbaloo, Melissa, Toy Story, Track & Field, Narcisa Tamborindeguy e Manu Gavassi dependem de mais alguém.
 - [ ] Autorização da Avon (Natura) para as fotos (`src/tez/photos.ts`), ou trocá-las. Confirmar se as linhas com
       Disney, Alice, Moranguinho e Ana Castela (A Boiadeira) dependem de mais alguém.
-- [ ] Autorização das quinze marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
+- [ ] Autorização da Ruby Rose para as fotos (`src/tez/photos.ts`), ou trocá-las. Confirmar se as linhas com
+      Hello Kitty e Natalia Beauty dependem de mais alguém.
+- [ ] Autorização das dezesseis marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Revisão jurídica dos termos de uso e da política de privacidade.
@@ -89,7 +91,10 @@ tem o login, os termos de uso e a política de privacidade abrem sem conta.
 - `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.
 - `src/tez/posts.ts` - as edições da curadoria: no máximo uma resenha por linha, com uma nota para cada cartela.
   As capas ficam em `public/curadoria/` (Unsplash, uso livre).
-- `src/tez/tips.ts` - as 20 dicas de batom sorteadas na página do produto.
+- `src/tez/tips.ts` - as dicas sorteadas na página do produto, uma lista para cada tipo (batom cremoso, líquido matte,
+  lápis, gloss...). O tipo sai da categoria do catálogo.
+- `src/tez/AxisCards.tsx` - temperatura, profundidade e intensidade no quadro de compatibilidade: cada uma abre o seu
+  termômetro, o motivo e a escala do cálculo.
 - `src/tez/catalog.ts` - os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no
   site da marca: **precisam ser confirmadas antes do teste com usuários**. O `noindex` em
   `index.html` fica até lá.

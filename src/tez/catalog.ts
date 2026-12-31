@@ -57,6 +57,7 @@ export const BRAND_INFO: Record<string, string> = {
   Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
   "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
   Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
+  "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
 };
 
 export const LINES = {
@@ -2706,6 +2707,658 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-bold": {
+    brand: "Ruby Rose",
+    name: "Classic The Bold Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte suave.",
+    bareNames: true,
+  },
+  "rr-cute": {
+    brand: "Ruby Rose",
+    name: "Hello Kitty Lip Oil Cute",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com aplicador, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-smile": {
+    brand: "Ruby Rose",
+    name: "Hello Kitty Smile!",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em gel, de acabamento brilhante e cor translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-tbl": {
+    brand: "Ruby Rose",
+    name: "Hello Kitty Tint Blur Lovely",
+    category: "TINTA LABIAL · MATTE",
+    desc: "Tinta labial em gel, de acabamento matte suave.",
+    bareNames: true,
+  },
+  "rr-gtg": {
+    brand: "Ruby Rose",
+    name: "Classic Get to Glow",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante e cor translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-charm": {
+    brand: "Ruby Rose",
+    name: "Charm Lips",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de acabamento semimatte aveludado.",
+    bareNames: true,
+  },
+  "rr-cool": {
+    brand: "Ruby Rose",
+    name: "Cool Lips",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bisnaga, de textura leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-flora": {
+    brand: "Ruby Rose",
+    name: "Wonder Lip Oil Flora",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de textura leve.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-time": {
+    brand: "Ruby Rose",
+    name: "Wonder Timeless",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de textura cremosa.",
+    bareNames: true,
+  },
+  "rr-star": {
+    brand: "Ruby Rose",
+    name: "Wonder Starlight",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em caneta, de brilho translúcido.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-iris": {
+    brand: "Ruby Rose",
+    name: "Wonder Glossy Balm Iris",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em bisnaga, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-lum": {
+    brand: "Ruby Rose",
+    name: "Wonder Gloss Labial Lumen",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito vinílico, com micropartículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-aura": {
+    brand: "Ruby Rose",
+    name: "Wonder Balm Mágico Aura",
+    category: "BÁLSAMO LABIAL · MUDA DE COR",
+    desc: "Bálsamo labial que muda de cor em contato com os lábios.",
+    bareNames: true,
+  },
+  "rr-soul": {
+    brand: "Ruby Rose",
+    name: "Wonder Soul",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "rr-wild": {
+    brand: "Ruby Rose",
+    name: "Wonder Wild",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de efeito blur e acabamento matte.",
+    bareNames: true,
+  },
+  "rr-but": {
+    brand: "Ruby Rose",
+    name: "Lip Oil Sólido Lip Butter",
+    category: "ÓLEO LABIAL · EM BASTÃO",
+    desc: "Óleo labial sólido, em bastão, sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-jel": {
+    brand: "Ruby Rose",
+    name: "Lip Jelly",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em gel, em bastão.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-fresh": {
+    brand: "Ruby Rose",
+    name: "Fresh Lips",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho natural.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-dlay": {
+    brand: "Ruby Rose",
+    name: "Double Layer",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom líquido em uma ponta e gloss transparente na outra.",
+    bareNames: true,
+  },
+  "rr-ltw": {
+    brand: "Ruby Rose",
+    name: "Lip Twice",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom líquido e batom em bala, na mesma cor.",
+    bareNames: true,
+  },
+  "rr-gn": {
+    brand: "Ruby Rose",
+    name: "Girl's Night",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em caneta com clique, de cor leve e brilho.",
+    sheer: true,
+  },
+  "rr-icon": {
+    brand: "Ruby Rose",
+    name: "Popstar Iconic",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de textura macia.",
+    bareNames: true,
+  },
+  "rr-btg": {
+    brand: "Ruby Rose",
+    name: "Balm To Go",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em pote, de textura cremosa.",
+    sheer: true,
+  },
+  "rr-glam": {
+    brand: "Ruby Rose",
+    name: "Popstar Glam Girl",
+    category: "GLOSS · TINTA",
+    desc: "Gloss com tinta, de brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-tgo": {
+    brand: "Ruby Rose",
+    name: "The Glossier One",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com fundo de cor e acabamento luminoso.",
+    sheer: true,
+  },
+  "rr-pty": {
+    brand: "Ruby Rose",
+    name: "Popstar Party Time",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de duas cores no mesmo frasco e acabamento luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-bes": {
+    brand: "Ruby Rose",
+    name: "Satin Besties",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão, cremoso e luminoso.",
+  },
+  "rr-ctg": {
+    brand: "Ruby Rose",
+    name: "Classic Thing",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de cobertura intensa.",
+  },
+  "rr-flow": {
+    brand: "Ruby Rose",
+    name: "Natalia Beauty Flowing",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com aplicador.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-tbs": {
+    brand: "Ruby Rose",
+    name: "Tint Blur Soft Focus",
+    category: "TINTA LABIAL · MATTE",
+    desc: "Tinta labial em gel, de acabamento matte aveludado.",
+    bareNames: true,
+  },
+  "rr-ink": {
+    brand: "Ruby Rose",
+    name: "Shine Ink",
+    category: "GLOSS · TINTA",
+    desc: "Gloss com tinta, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-ssl": {
+    brand: "Ruby Rose",
+    name: "Silk Skin Comfort Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido com aplicador.",
+    bareNames: true,
+  },
+  "rr-rad": {
+    brand: "Ruby Rose",
+    name: "Radiance Balm",
+    category: "BÁLSAMO LABIAL · EM CANETA",
+    desc: "Bálsamo labial em caneta.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-lux": {
+    brand: "Ruby Rose",
+    name: "Satin Lip Luxe",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bala, de acabamento acetinado.",
+    bareNames: true,
+  },
+  "rr-dkiss": {
+    brand: "Ruby Rose",
+    name: "Duo Kiss",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom matte em uma ponta e gloss na outra.",
+    bareNames: true,
+  },
+  "rr-pfl": {
+    brand: "Ruby Rose",
+    name: "Perfect Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido com aplicador.",
+    bareNames: true,
+  },
+  "rr-lgw": {
+    brand: "Ruby Rose",
+    name: "Lip Glow",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-chl": {
+    brand: "Ruby Rose",
+    name: "Cherry Lips",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bisnaga, de cor suave e translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-rk": {
+    brand: "Ruby Rose",
+    name: "Radiant Kiss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-ocl": {
+    brand: "Ruby Rose",
+    name: "Obsidian Crème Lip",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de textura cremosa.",
+    bareNames: true,
+  },
+  "rr-mgl": {
+    brand: "Ruby Rose",
+    name: "Mood Colour Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss em bisnaga, com cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-jj": {
+    brand: "Ruby Rose",
+    name: "Obsidian Jelly Jewel",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bisnaga, com toque suave de cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-ct": {
+    brand: "Ruby Rose",
+    name: "Cream Tint HB8233",
+    category: "TINTA LABIAL · CREMOSA",
+    desc: "Tinta cremosa para lábios, olhos e bochechas.",
+    bareNames: true,
+  },
+  "rr-mpl": {
+    brand: "Ruby Rose",
+    name: "Mood Gloss Plump",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com efeito de volume.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-mlq": {
+    brand: "Ruby Rose",
+    name: "Mood Batom Líquido",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de textura cremosa.",
+    bareNames: true,
+  },
+  "rr-tbm": {
+    brand: "Ruby Rose",
+    name: "Feels Mood Tinted Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, com cor e brilho suave.",
+    sheer: true,
+  },
+  "rr-slg": {
+    brand: "Ruby Rose",
+    name: "Shine Like Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com micropartículas de brilho.",
+    sheer: true,
+  },
+  "rr-bling": {
+    brand: "Ruby Rose",
+    name: "Popstar Gimme Bling",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de acabamento luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-lgl": {
+    brand: "Ruby Rose",
+    name: "Lápis Labial Glass",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira.",
+    bareNames: true,
+  },
+  "rr-fire": {
+    brand: "Ruby Rose",
+    name: "Lip Gloss HB8234",
+    category: "GLOSS · COM GLITTER",
+    desc: "Gloss de efeito molhado, com glitter.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-ocs": {
+    brand: "Ruby Rose",
+    name: "Obsidian Cream Satin",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bala, cremoso, de acabamento acetinado.",
+    bareNames: true,
+  },
+  "rr-ogl": {
+    brand: "Ruby Rose",
+    name: "Obsidian Glossy Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-usl": {
+    brand: "Ruby Rose",
+    name: "Mood Ultra Slick",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bala, de cobertura intensa.",
+    bareNames: true,
+  },
+  "rr-ssd": {
+    brand: "Ruby Rose",
+    name: "Silk Skin Dream Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com cor e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-smb": {
+    brand: "Ruby Rose",
+    name: "Silk Skin Smooth Blur",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de efeito blur.",
+    bareNames: true,
+  },
+  "rr-gcm": {
+    brand: "Ruby Rose",
+    name: "Glass Creamy Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala, de acabamento matte suave.",
+    bareNames: true,
+  },
+  "rr-bld": {
+    brand: "Ruby Rose",
+    name: "Duo Gloss e Batom Líquido",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom líquido em uma ponta e gloss transparente na outra.",
+    bareNames: true,
+  },
+  "rr-oob": {
+    brand: "Ruby Rose",
+    name: "Obsidian Hydra Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de acabamento natural.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-ldg": {
+    brand: "Ruby Rose",
+    name: "Mood Duo Batom e Gloss",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom líquido matte em uma ponta e gloss com cor na outra.",
+    bareNames: true,
+  },
+  "rr-aqt": {
+    brand: "Ruby Rose",
+    name: "Aqua Tint",
+    category: "TINTA LABIAL · LÍQUIDA",
+    desc: "Tinta de pigmentação suave para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-vlq": {
+    brand: "Ruby Rose",
+    name: "Glass Velvety Líquido",
+    category: "BATOM LÍQUIDO · AVELUDADO",
+    desc: "Batom líquido de alta cobertura e acabamento aveludado.",
+    bareNames: true,
+  },
+  "rr-sfb": {
+    brand: "Ruby Rose",
+    name: "Glass Soft Blur",
+    category: "BATOM LÍQUIDO · AVELUDADO",
+    desc: "Batom líquido de efeito blur.",
+    bareNames: true,
+  },
+  "rr-vel": {
+    brand: "Ruby Rose",
+    name: "Glass Velvety",
+    category: "BATOM · AVELUDADO",
+    desc: "Batom em bala, de cobertura média e acabamento aveludado.",
+    bareNames: true,
+  },
+  "rr-glq": {
+    brand: "Ruby Rose",
+    name: "Glass Gloss Laqueado",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de alta pigmentação e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-mdm": {
+    brand: "Ruby Rose",
+    name: "Mood Batom Duo Matte",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
+    bareNames: true,
+  },
+  "rr-sfx": {
+    brand: "Ruby Rose",
+    name: "Stay Fix",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+  },
+  "rr-gtn": {
+    brand: "Ruby Rose",
+    name: "Mood Gel Tint",
+    category: "TINTA LABIAL · EM GEL",
+    desc: "Tinta em gel para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-gsh": {
+    brand: "Ruby Rose",
+    name: "Shine Gloss",
+    category: "GLOSS · COM GLITTER",
+    desc: "Gloss com partículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-ctm": {
+    brand: "Ruby Rose",
+    name: "Mood Cream Tint",
+    category: "TINTA LABIAL · CREMOSA",
+    desc: "Tinta cremosa para lábios, olhos e bochechas.",
+  },
+  "rr-top": {
+    brand: "Ruby Rose",
+    name: "Shine Top Coat",
+    category: "GLOSS · COM GLITTER",
+    desc: "Cobertura de brilho para usar pura ou sobre o batom.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-trop": {
+    brand: "Ruby Rose",
+    name: "Tropic Tint",
+    category: "TINTA LABIAL · LÍQUIDA",
+    desc: "Tinta para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-ocf": {
+    brand: "Ruby Rose",
+    name: "Lip Oil Care Fun",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho incolor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-glz": {
+    brand: "Ruby Rose",
+    name: "Feels Lip Glaze",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com cor e brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-oil": {
+    brand: "Ruby Rose",
+    name: "Lip Oil HB8221",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho incolor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-wow": {
+    brand: "Ruby Rose",
+    name: "Wow Shiny Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito de volume, com versões intensas e cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-gt": {
+    brand: "Ruby Rose",
+    name: "Gel Tint",
+    category: "TINTA LABIAL · EM GEL",
+    desc: "Tinta em gel para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-bm": {
+    brand: "Ruby Rose",
+    name: "Batom Matte HB8516",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bala, de acabamento semimatte.",
+    bareNames: true,
+  },
+  "rr-mcool": {
+    brand: "Ruby Rose",
+    name: "Metalicool",
+    category: "BATOM LÍQUIDO · METÁLICO",
+    desc: "Batom líquido de efeito metalizado.",
+    bareNames: true,
+  },
+  "rr-fmt": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "rr-flq": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Líquido Cremoso",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido em bisnaga, de acabamento cremoso.",
+    bareNames: true,
+  },
+  "rr-skg": {
+    brand: "Ruby Rose",
+    name: "Shine Kisses Glitter",
+    category: "BATOM LÍQUIDO · MATTE COM BRILHO",
+    desc: "Batom líquido matte com partículas discretas de brilho.",
+    bareNames: true,
+  },
+  "rr-dm7": {
+    brand: "Ruby Rose",
+    name: "Batom Duo Matte HB8607",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
+    bareNames: true,
+  },
+  "rr-fdm": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Duo Matte",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom líquido e batom em bala, de acabamento matte.",
+    bareNames: true,
+  },
+  "rr-dm6": {
+    brand: "Ruby Rose",
+    name: "Batom Duo Matte HB8606",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
+    bareNames: true,
+  },
+  "rr-fduo": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Duo",
+    category: "BATOM LÍQUIDO · MATTE E METÁLICO",
+    desc: "Duo de batom líquido matte em uma ponta e metálico na outra.",
+    bareNames: true,
+  },
+  "rr-gb": {
+    brand: "Ruby Rose",
+    name: "Glossy Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em bisnaga, de brilho incolor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "rr-dlb": {
+    brand: "Ruby Rose",
+    name: "Dream Lips Balm Mágico",
+    category: "BÁLSAMO LABIAL · MUDA DE COR",
+    desc: "Bálsamo labial que ganha um tom rosado em contato com os lábios.",
+    bareNames: true,
+  },
+  "rr-fps": {
+    brand: "Ruby Rose",
+    name: "Ruby Skin Balm Labial FPS 15",
+    category: "BÁLSAMO LABIAL · INCOLOR",
+    desc: "Bálsamo labial com FPS 15, sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2713,10 +3366,11 @@ export type LineId = keyof typeof LINES;
 /** Código, nome, hex e cor; num produto de duas cores, também o hex e a cor da outra ponta. */
 type Row = [string, string, string, string] | [string, string, string, string, string, string];
 
+/** O código entra no nome como na embalagem ("BM10") e no id sempre em minúsculas. */
 const shades = (line: LineId, shadeSource: Product["shadeSource"], rows: Row[]): Product[] => {
   const info: Line = LINES[line];
   return rows.map(([code, name, shade, color, shade2, color2]) => ({
-    id: `${line}-${code}`,
+    id: `${line}-${code.toLowerCase()}`,
     brand: info.brand,
     line: info.name,
     category: info.category,
@@ -6346,6 +7000,865 @@ export const PRODUCTS: Product[] = [
   ...shades("avon-sweets", "estimada", [
     ["256544", "K-Jelly", "#f35064", "rosa morango"],
     ["256545", "K-Pudim", "#7d3d3d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em 6 tons; frasco de frente em
+  // Ballet Rosé, Blush Icon, Amber Luxe e Bordeaux Couture.
+  // CONFERIR: Ballet Rosé, Blush Icon, Amber Luxe e Bordeaux Couture não têm amostra e foram lidos no frasco,
+  // que escurece a cor: conferir primeiro. Crema Touche: a amostra oficial é vermelha e o frasco é cor de
+  // ameixa. Sem saber qual vale, ficou em estudo.
+  ...shades("rr-bold", "estimada", [
+    ["hbl6207-1", "Rubis Classique", "#c23941", "vermelho rosado"],
+    ["hbl6207-2", "Cherry Lacqué", "#dd3a3f", "vermelho"],
+    ["hbl6207-3", "Amber Luxe", "#884347", "marrom avermelhado"],
+    ["hbl6207-4", "Rose Aura", "#ab5c62", "malva rosado"],
+    ["hbl6207-5", "Cacao Chic", "#8d4c4d", "marrom avermelhado"],
+    ["hbl6207-6", "Grand Rouge", "#d65e50", "rosa queimado"],
+    ["hbl6207-8", "Blush Icon", "#7e2b37", "vinho"],
+    ["hbl6207-9", "Ballet Rosé", "#b93956", "vermelho rosado"],
+    ["hbl6207-10", "Bordeaux Couture", "#92000d", "vermelho escuro"],
+    ["hbl6207-12", "Pink Clair", "#b85b78", "malva rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma gota grossa: nos lábios a cor fica muito mais leve. Hug, quase marrom na gota, é
+  // o primeiro a conferir. Sunny é dourado claro com brilho e entrou como quase sem cor.
+  ...shades("rr-cute", "estimada", [
+    ["hbl6527-2", "Gently", "#990110", "vermelho"],
+    ["hbl6527-3", "Kawaii", "#d24727", "laranja queimado"],
+    ["hbl6527-4", "Hug", "#592c29", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do produto no pote, visto de cima, no centro.
+  // CONFERIR: A cor foi lida no pote. Nos lábios, o efeito é translúcido. Joyful é marrom no pote e quase
+  // preto na amostra espalhada: conferir.
+  ...shades("rr-smile", "estimada", [
+    ["hbl6528-1", "Cheerful", "#ff2f2f", "vermelho"],
+    ["hbl6528-2", "Joyful", "#7a3623", "marrom avermelhado"],
+    ["hbl6528-3", "Radiant", "#b4514b", "rosa queimado"],
+    ["hbl6528-4", "Sparkling", "#e6496d", "rosa morango"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma gota grossa. O frasco e a camada grossa deixam a cor mais escura e mais intensa
+  // do que nos lábios.
+  ...shades("rr-tbl", "estimada", [
+    ["hbl6605-1", "Adorable", "#944741", "marrom avermelhado"],
+    ["hbl6605-2", "Graceful", "#592c29", "marrom escuro"],
+    ["hbl6605-3", "Pretty", "#8e391a", "marrom"],
+    ["hbl6605-4", "Gorgeous", "#6c0321", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: A bala tem uma faixa de reflexo; o recorte ficou fora dela.
+  ...shades("rr-charm", "estimada", [
+    ["hbl6001-1", "CL01", "#9e4745", "marrom avermelhado"],
+    ["hbl6001-2", "CL02", "#b9282f", "vermelho"],
+    ["hbl6001-3", "CL03", "#844949", "marrom avermelhado"],
+    ["hbl6001-4", "CL04", "#bf4c29", "laranja queimado"],
+    ["hbl6001-5", "CL05", "#8b3868", "roxo"],
+    ["hbl6001-6", "CL06", "#991921", "vermelho escuro"],
+    ["hbl6001-7", "CL07", "#ad2701", "vermelho"],
+    ["hbl6001-8", "CL08", "#612635", "vinho escuro"],
+    ["hbl6001-9", "CL09", "#cd2240", "vermelho rosado"],
+    ["hbl6001-10", "CL10", "#92302d", "vermelho queimado"],
+    ["hbl6001-11", "CL11", "#7e2c28", "marrom avermelhado"],
+    ["hbl6001-12", "CL12", "#6d2c20", "marrom avermelhado"],
+    ["hbl6001-13", "CL13", "#d6505a", "rosa queimado"],
+    ["hbl6001-14", "CL14", "#dc0004", "vermelho"],
+    ["hbl6001-15", "CL15", "#db4554", "vermelho rosado"],
+    ["hbl6001-18", "CL18", "#c90036", "vermelho rosado"],
+    ["hbl6001-19", "CL19", "#c02b2d", "vermelho"],
+    ["hbl6001-20", "CL20", "#e10f3d", "vermelho rosado"],
+    ["hbl6001-21", "CL21", "#bd0900", "vermelho"],
+    ["hbl6001-22", "CL22", "#be222b", "vermelho"],
+    ["hbl6001-23", "CL23", "#ac182f", "vermelho cereja"],
+    ["hbl6001-24", "CL24", "#a82b2f", "vermelho queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A cor varia muito com a espessura; a leitura é da parte mais cheia. LL60 fica bem mais claro
+  // espalhado.
+  ...shades("rr-cool", "estimada", [
+    ["hbl6531-ll10", "LL10", "#a55a40", "nude terracota"],
+    ["hbl6531-ll30", "LL30", "#fb3731", "vermelho"],
+    ["hbl6531-ll40", "LL40", "#c7284b", "vermelho rosado"],
+    ["hbl6531-ll50", "LL50", "#ba122e", "vermelho cereja"],
+    ["hbl6531-ll60", "LL60", "#450d09", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do lápis em close.
+  // CONFERIR: Always é um marrom quase preto: a leitura é pouco segura. Forever é preto e entrou sem nota.
+  ...shades("rr-time", "estimada", [
+    ["hbl6701-1", "Infinite", "#b55238", "laranja queimado"],
+    ["hbl6701-2", "Eternal", "#875c56", "marrom"],
+    ["hbl6701-3", "Everlasting", "#961b3d", "vinho"],
+    ["hbl6701-4", "Boundless", "#c3201c", "vermelho"],
+    ["hbl6701-5", "Always", "#463334", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: textura do produto no aplicador.
+  // CONFERIR: Burgundy Brown e Copatonic foram lidos em camada grossa, quase pretos: nos lábios devem ficar
+  // bem mais leves. War Chief é quase preto na textura; ficou em estudo. Superstition (preto) e Dusky
+  // Challenger (azul-lilás) são cores de efeito.
+  ...shades("rr-iris", "estimada", [
+    ["hbl6413-3", "Burgundy Brown", "#3e0d10", "vinho escuro"],
+    ["hbl6413-4", "Copatonic", "#361417", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O brilho altera a leitura da cor. Noctiluca e Shining são cinza e Star é preto: entraram como
+  // cor de efeito. Lux, Splendid, Sparkle, Constelattion, Clear, Burning e Sunlight são claros demais na
+  // textura e entraram como quase sem cor. Conferir Clear e Sunlight, que são rosados. A grafia Constelattion
+  // é a da loja.
+  ...shades("rr-lum", "estimada", [
+    ["hbl6414-5", "Glorious", "#954d46", "marrom avermelhado"],
+    ["hbl6414-6", "Bright", "#e0938c", "rosa nude"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: Conscience: a ponta do aplicador é vermelha e a foto em boca é um malva escuro. Conferir
+  // primeiro. Spirit é preto e entrou sem nota.
+  ...shades("rr-soul", "estimada", [
+    ["hbl6209-2", "Ego", "#7d040d", "vermelho escuro"],
+    ["hbl6209-3", "Conscience", "#911519", "vermelho escuro"],
+    ["hbl6209-4", "Courage", "#8a412e", "marrom avermelhado"],
+    ["hbl6209-5", "Vitality", "#a81728", "vermelho cereja"],
+    ["hbl6209-6", "Mind", "#b46b64", "marrom rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: Mad (preto), Chaos (roxo quase preto) e Uncontrolled (azul-petróleo) são cores de efeito.
+  ...shades("rr-wild", "estimada", [
+    ["hbl6208-1", "Fierce", "#8a463b", "marrom avermelhado"],
+    ["hbl6208-2", "Ferocious", "#8a041b", "vermelho escuro"],
+    ["hbl6208-3", "Free", "#8d4a41", "marrom avermelhado"],
+    ["hbl6208-4", "Furious", "#4a1421", "vinho escuro"],
+    ["hbl6208-8", "Savage", "#41201f", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma gota grossa com partículas. Os tons 1, 2, 3 e 5 são claros demais e entraram
+  // como quase sem cor; os tons 4, 6, 7 e 8 têm nota, mas podem ficar quase sem cor nos lábios. A loja só
+  // identifica os tons por número.
+  ...shades("rr-fresh", "estimada", [
+    ["hbl6526-4", "4", "#e58f80", "rosa pêssego"],
+    ["hbl6526-6", "6", "#e78290", "rosa claro"],
+    ["hbl6526-7", "7", "#dc9bb3", "malva"],
+    ["hbl6526-8", "8", "#e76db0", "pink fúcsia"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A nota vale para o batom. O gloss da outra ponta é transparente. As amostras são iguais às da
+  // linha Lip Twice nos mesmos números: confirmar se as cores são as mesmas.
+  ...shades("rr-dlay", "estimada", [
+    ["hbl6102-dl10", "DL10", "#b32614", "vermelho"],
+    ["hbl6102-dl20", "DL20", "#b2493c", "vermelho queimado"],
+    ["hbl6102-dl30", "DL30", "#a9002b", "vermelho cereja"],
+    ["hbl6102-dl50", "DL50", "#94060e", "vermelho"],
+    ["hbl6102-dl60", "DL60", "#984b2f", "marrom avermelhado"],
+    ["hbl6102-dl70", "DL70", "#590916", "vinho escuro"],
+    ["hbl6102-dl80", "DL80", "#81382f", "marrom avermelhado"],
+    ["hbl6102-dl90", "DL90", "#930429", "vermelho escuro"],
+    ["hbl6102-dl110", "DL110", "#822841", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia, no lado do batom líquido.
+  // CONFERIR: A amostra da bala é a mesma cor, em outra textura; vale a do líquido.
+  ...shades("rr-ltw", "estimada", [
+    ["hbl6101-lt10", "LT10", "#b22613", "vermelho"],
+    ["hbl6101-lt20", "LT20", "#b2493c", "vermelho queimado"],
+    ["hbl6101-lt30", "LT30", "#aa002b", "vermelho cereja"],
+    ["hbl6101-lt50", "LT50", "#94060d", "vermelho"],
+    ["hbl6101-lt70", "LT70", "#590916", "vinho escuro"],
+    ["hbl6101-lt80", "LT80", "#934135", "marrom avermelhado"],
+    ["hbl6101-lt90", "LT90", "#930429", "vermelho escuro"],
+    ["hbl6101-lt100", "LT100", "#6b3320", "marrom"],
+    ["hbl6101-lt110", "LT110", "#812740", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é opaca, mas a marca fala em toque de cor delicado: a cor pode ficar mais leve nos
+  // lábios. BM60 Talkies tem reflexo roxo na amostra: conferir.
+  ...shades("rr-gn", "estimada", [
+    ["BM10", "Preparty", "#9f554b", "marrom rosado"],
+    ["BM20", "Snacks", "#8b4641", "marrom avermelhado"],
+    ["BM30", "Game Mess", "#763318", "marrom avermelhado"],
+    ["BM40", "Comfort Food", "#63291a", "marrom avermelhado"],
+    ["BM50", "Streaming", "#da3029", "vermelho"],
+    ["BM60", "Talkies", "#a00026", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: traço oficial em fundo branco.
+  ...shades("rr-icon", "estimada", [
+    ["hbl6700-1", "Pop Perfection", "#9b5a49", "nude terracota"],
+    ["hbl6700-2", "Comeback", "#6c4433", "marrom"],
+    ["hbl6700-3", "Red Carpet", "#862120", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A marca descreve a fórmula como neutra, mas as amostras têm cor intensa. Conferir quanto da cor
+  // fica nos lábios.
+  ...shades("rr-btg", "estimada", [
+    ["BG10", "Go to the Mall", "#cc6c4f", "nude terracota"],
+    ["BG20", "Go to the Beach", "#dd584d", "coral"],
+    ["BG30", "Go to the Movies", "#e40d3f", "vermelho rosado"],
+    ["BG40", "Go to the Office", "#862634", "vermelho escuro"],
+    ["BG50", "Go to the Gym", "#772324", "vermelho escuro"],
+    ["BG60", "Go to the Party", "#e6054d", "vermelho rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O brilho altera a leitura da cor. As fotos do frasco se repetem entre tons; valeram as amostras,
+  // que são diferentes.
+  ...shades("rr-glam", "estimada", [
+    ["hbl6603-1", "Obsessed", "#bb7562", "nude terracota"],
+    ["hbl6603-2", "Problem", "#8c3534", "marrom avermelhado"],
+    ["hbl6603-3", "Fancy", "#9f5150", "marrom rosado"],
+    ["hbl6603-4", "Heartbreaker", "#873f38", "marrom avermelhado"],
+    ["hbl6603-5", "Luxurious", "#74343f", "vinho escuro"],
+    ["hbl6603-6", "Single", "#8a3533", "marrom avermelhado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  ...shades("rr-tgo", "estimada", [
+    ["GB10", "Carrie", "#cf836c", "nude pêssego"],
+    ["GB20", "Jane", "#d88479", "nude rosado"],
+    ["GB30", "Emily", "#da7a7e", "rosa nude"],
+    ["GB60", "Annalise", "#7f2128", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O acabamento matte foi deduzido da amostra: a marca não o informa.
+  ...shades("rr-ctg", "estimada", [
+    ["BL30", "Love Letter", "#84080f", "vermelho escuro"],
+    ["BL50", "Vinyl Record", "#9d4637", "marrom avermelhado"],
+    ["BL60", "Classic Cinema", "#771513", "vermelho escuro"],
+    ["BL70", "Red Lips", "#a61014", "vermelho"],
+    ["BL80", "Cosmopolitan", "#c20034", "vermelho cereja"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma camada grossa, muito escura. O frasco e a camada grossa deixam a cor mais escura
+  // e mais intensa do que nos lábios.
+  ...shades("rr-tbs", "estimada", [
+    ["hbl6601-1", "Eclipse", "#4a0004", "vinho escuro"],
+    ["hbl6601-2", "Enchanted", "#8c0013", "vermelho escuro"],
+    ["hbl6601-3", "Scarlet", "#610008", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma camada grossa e brilhante, muito escura. O frasco e a camada grossa deixam a cor
+  // mais escura e mais intensa do que nos lábios. Conferir primeiro SI30 e SI50. SI60 é quase preto na amostra
+  // e entrou como cor de efeito.
+  ...shades("rr-ink", "estimada", [
+    ["hbl6600-1", "SI10", "#610004", "vermelho escuro"],
+    ["hbl6600-2", "SI20", "#9d001a", "vermelho"],
+    ["hbl6600-3", "SI30", "#411a0d", "marrom escuro"],
+    ["hbl6600-4", "SI40", "#670911", "vermelho escuro"],
+    ["hbl6600-5", "SI50", "#480004", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: A loja chama a linha de Batom Líquido Silk Skin no título e de Confort Lips na descrição;
+  // confirmar o nome e o acabamento. SL04 tem fotos de duas cores (marrom rosado e vermelho). SL12 usa duas
+  // fotos do SL06 e uma de outro tom. Os dois ficaram em estudo.
+  ...shades("rr-ssl", "estimada", [
+    ["hbl6201-1", "SL01", "#883534", "marrom avermelhado"],
+    ["hbl6201-2", "SL02", "#824563", "malva escuro"],
+    ["hbl6201-3", "SL03", "#734449", "marrom avermelhado"],
+    ["hbl6201-5", "SL05", "#895156", "malva escuro"],
+    ["hbl6201-6", "SL06", "#6c4639", "marrom escuro"],
+    ["hbl6201-7", "SL07", "#ab4c39", "laranja queimado"],
+    ["hbl6201-8", "SL08", "#945a46", "nude terracota"],
+    ["hbl6201-9", "SL09", "#993a63", "ameixa"],
+    ["hbl6201-10", "SL10", "#734945", "marrom"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: As balas parecem escuras nas fotos: conferir LL10 e LL50.
+  ...shades("rr-lux", "estimada", [
+    ["hbl6000-1", "LL10", "#5a000b", "vermelho escuro"],
+    ["hbl6000-2", "LL20", "#702b34", "marrom avermelhado"],
+    ["hbl6000-3", "LL30", "#8b3244", "vinho"],
+    ["hbl6000-5", "LL50", "#4e2124", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A nota vale para o batom. DK04 usa a amostra do DK02, e DK11, a do DK01. No DK04 a embalagem
+  // aberta mostra um magenta. Os dois ficaram em estudo.
+  ...shades("rr-dkiss", "estimada", [
+    ["hbl6203-1", "DK01", "#f43834", "vermelho"],
+    ["hbl6203-2", "DK02", "#ef7a7b", "rosa coral"],
+    ["hbl6203-3", "DK03", "#d20058", "pink magenta"],
+    ["hbl6203-5", "DK05", "#d51f39", "vermelho"],
+    ["hbl6203-6", "DK06", "#e18979", "nude pêssego"],
+    ["hbl6203-7", "DK07", "#9c1a38", "vinho"],
+    ["hbl6203-8", "DK08", "#e0726a", "rosa pêssego"],
+    ["hbl6203-9", "DK09", "#d53751", "vermelho rosado"],
+    ["hbl6203-10", "DK10", "#88463e", "marrom avermelhado"],
+    ["hbl6203-12", "DK12", "#e11e41", "vermelho rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: A loja não informa o acabamento; matte é suposição.
+  ...shades("rr-pfl", "estimada", [
+    ["hbl6200-1", "Fearless", "#8d0926", "vermelho escuro"],
+    ["hbl6200-2", "Positivity", "#ce6153", "nude terracota"],
+    ["hbl6200-3", "Boss Babe", "#b8404d", "vermelho queimado"],
+    ["hbl6200-4", "Self Love", "#c35e55", "nude terracota"],
+    ["hbl6200-7", "Dream Big", "#d07377", "rosa nude"],
+    ["hbl6200-8", "Chasing Dreams", "#c04c6f", "malva rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("rr-rk", "estimada", [
+    ["hbl64001", "RK10", "#fe5744", "coral alaranjado"],
+    ["hbl64002", "RK20", "#b9856f", "nude terracota"],
+    ["hbl64003", "RK30", "#a46a58", "nude terracota"],
+    ["hbl64004", "RK40", "#b17b5d", "nude terracota"],
+    ["hbl64005", "RK50", "#a66258", "marrom rosado"],
+    ["hbl64006", "RK60", "#926756", "marrom taupe"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: OCL04 e OCL05 têm as mesmas fotos, e OCL03 e OCL06 também. Sem saber de quem é cada foto, os
+  // quatro ficaram em estudo.
+  ...shades("rr-ocl", "estimada", [
+    ["hb71001", "OCL01", "#26030a", "vinho escuro"],
+    ["hb71002", "OCL02", "#5b342b", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: gota de produto na ponta da bisnaga.
+  // CONFERIR: A gota é grossa. O frasco e a camada grossa deixam a cor mais escura e mais intensa do que nos
+  // lábios. Graceful usa a foto do Modern, mas a bisnaga mostra outra cor. Ficou em estudo.
+  ...shades("rr-mgl", "estimada", [
+    ["hb72011", "Discreet", "#66221a", "marrom avermelhado"],
+    ["hb72012", "Lively", "#800105", "vermelho escuro"],
+    ["hb72013", "Naive", "#7b242d", "vermelho escuro"],
+    ["hb72014", "Timeless", "#7c242c", "vermelho escuro"],
+    ["hb72015", "Modern", "#6a1e43", "ameixa escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-ct", "estimada", [
+    ["hb82331", "Happier", "#e12555", "vermelho rosado"],
+    ["hb82332", "Lonely", "#a46a67", "marrom rosado"],
+    ["hb82335", "Confident", "#b73128", "vermelho"],
+    ["hb82336", "Fever", "#643136", "marrom avermelhado"],
+    ["hb82337", "Shivers", "#7a3f4e", "marrom avermelhado"],
+    ["hb82338", "Trust", "#ab6c6a", "nude rosado"],
+    ["hb82339", "Feelings", "#b26269", "malva rosado"],
+    ["hb823310", "Cold", "#936158", "marrom rosado"],
+    ["hb823311", "Heartbreaker", "#d03b3d", "vermelho"],
+    ["hb823312", "Intentions", "#ad5d5a", "marrom rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: Happiness e Admiration têm a mesma foto do frasco fechado; a cor foi lida no frasco aberto, que
+  // é diferente, mas a leitura deu tons muito próximos.
+  ...shades("rr-mlq", "estimada", [
+    ["hb566s1", "Desire", "#82152a", "vinho"],
+    ["hb566s2", "Satisfaction", "#bd013b", "vermelho rosado"],
+    ["hb566s3", "Romance", "#d5357a", "pink magenta"],
+    ["hb566s4", "Surprise", "#7d010c", "vermelho escuro"],
+    ["hb566s5", "Charm", "#cd4287", "pink magenta"],
+    ["hb566s6", "Appreciation", "#c06784", "malva rosado"],
+    ["hb566s7", "Calm", "#c2606d", "malva rosado"],
+    ["hb566s8", "Happiness", "#d0889a", "malva"],
+    ["hb566s9", "Admiration", "#ca8c96", "malva rosado"],
+    ["hb566s10", "Empathy", "#a46364", "nude rosado"],
+    ["hb566s11", "Worship", "#905a56", "marrom rosado"],
+    ["hb566s12", "Nostalgia", "#9b5f60", "marrom rosado"],
+    ["hb566s13", "Interest", "#945449", "marrom rosado"],
+    ["hb566s14", "Sympathy", "#a75141", "nude terracota"],
+    ["hb566s15", "Triumph", "#8e2a15", "vermelho escuro"],
+    ["hb566s16", "Relief", "#a4251b", "vermelho"],
+    ["hb566s17", "Fun", "#a9091a", "vermelho"],
+    ["hb566s18", "Wish", "#ba1f21", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial espalhada, sobre fundo lilás.
+  // CONFERIR: A bala é mais escura que a amostra; valeu a amostra.
+  ...shades("rr-tbm", "estimada", [
+    ["T20", "Rose", "#d55557", "rosa queimado"],
+    ["T30", "Red", "#c82a31", "vermelho"],
+    ["T40", "Nude", "#954625", "marrom"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O brilho altera a leitura da cor. SB60 Loud Shine: a loja usa as fotos do SB50 Funny Shine.
+  // Ficou em estudo.
+  ...shades("rr-slg", "estimada", [
+    ["SB20", "Talking Shine", "#f37f78", "rosa coral"],
+    ["SB40", "Shy Shine", "#f92922", "vermelho"],
+    ["SB50", "Funny Shine", "#b74e45", "vermelho queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: Liquor: a amostra é uma gota grossa, e a marca fala em cor delicada. Nos lábios deve ficar bem
+  // mais claro.
+  ...shades("rr-bling", "estimada", [
+    ["hbl6507-1", "Liquor", "#fc002d", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: base colorida do lápis, que indica o tom.
+  // CONFERIR: A cor foi lida na base do lápis, não no traço: conferir todos. A loja não informa o acabamento;
+  // a categoria cremoso é suposição.
+  ...shades("rr-lgl", "estimada", [
+    ["hb549-1", "LL01", "#814741", "marrom avermelhado"],
+    ["hb549-2", "LL02", "#83484d", "malva escuro"],
+    ["hb549-3", "LL03", "#9d334c", "vinho"],
+    ["hb549-4", "LL04", "#91232e", "vermelho escuro"],
+    ["hb549-5", "LL05", "#791e31", "vinho"],
+    ["hb549-6", "LL06", "#a23f3d", "marrom avermelhado"],
+    ["hb549-7", "LL07", "#860139", "vinho"],
+    ["hb549-8", "LL08", "#72132b", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O glitter torna a leitura pouco segura em todos os tons. Conferir primeiro Firework, Supernova e
+  // as duas versões do Firefly. Firefly aparece em duas embalagens (HB82341 e HB82341N), com códigos de barras
+  // e cores diferentes.
+  ...shades("rr-fire", "estimada", [
+    ["hb82341", "Firefly", "#d0733b", "caramelo"],
+    ["hb82341n", "Firefly N", "#fdbb76", "pêssego"],
+    ["hb82342", "Flame", "#fa9886", "rosa pêssego"],
+    ["hb82343", "Flashlight", "#db9266", "nude pêssego"],
+    ["hb82344", "Bonfire", "#a2422e", "laranja queimado"],
+    ["hb82344n", "Firework Crush", "#dd494b", "coral"],
+    ["hb82345", "Shooting Star", "#b74651", "vermelho queimado"],
+    ["hb82346", "Firework", "#d30b68", "pink magenta"],
+    ["hb82346n", "Supernova", "#9b5946", "nude terracota"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: HB70002 e HB70003 aparecem na loja sem o nome do tom; OCS02 e OCS03 foram deduzidos da
+  // referência.
+  ...shades("rr-ocs", "estimada", [
+    ["hb70002", "OCS02", "#5a3220", "marrom"],
+    ["hb70003", "OCS03", "#983b35", "marrom avermelhado"],
+    ["hb70004", "OCS04", "#973228", "vermelho queimado"],
+    ["hb70005", "OCS05", "#bb6c4f", "nude terracota"],
+    ["hb70006", "OCS06", "#922625", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: A loja não informa o acabamento; cremoso é suposição.
+  ...shades("rr-usl", "estimada", [
+    ["hb70011", "Antique", "#932b1a", "vermelho queimado"],
+    ["hb70012", "Mean", "#bf221f", "vermelho"],
+    ["hb70013", "Chic", "#b34437", "vermelho queimado"],
+    ["hb70014", "Showy", "#a60804", "vermelho"],
+    ["hb70015", "Mysterious", "#843a36", "marrom avermelhado"],
+    ["hb70016", "Girly", "#8a0114", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O brilho altera a leitura da cor. A cor foi lida na ponta do aplicador: nos lábios fica mais
+  // leve. Ginnamin Glow é quase preto na ponta: conferir. A grafia é a da loja.
+  ...shades("rr-ssd", "estimada", [
+    ["hbf72001", "Misty Rose", "#e4a79c", "nude"],
+    ["hbf72002", "Red Shimmer", "#db2e30", "vermelho"],
+    ["hbf72003", "Ginnamin Glow", "#453029", "marrom escuro"],
+    ["hbf72004", "Sparkle Kiss", "#76272c", "marrom avermelhado"],
+    ["hbf72005", "Sunset Vibe", "#9e3e2b", "vermelho queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-smb", "estimada", [
+    ["hbf71001", "Timeless", "#944645", "marrom avermelhado"],
+    ["hbf71002", "Glamour", "#891e25", "vermelho escuro"],
+    ["hbf71003", "Natural", "#814046", "marrom avermelhado"],
+    ["hbf71004", "Divine", "#b53949", "vermelho queimado"],
+    ["hbf71005", "Serene", "#884544", "marrom avermelhado"],
+    ["hbf71006", "Splendor", "#743035", "marrom avermelhado"],
+    ["hbf71007", "Elegance", "#845449", "marrom"],
+    ["hbf71008", "Radiant", "#af3f51", "vermelho rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  ...shades("rr-gcm", "estimada", [
+    ["hbf5672", "GL02", "#8a3d36", "marrom avermelhado"],
+    ["hbf5673", "GL03", "#955341", "marrom avermelhado"],
+    ["hbf5674", "GL04", "#5e3127", "marrom escuro"],
+    ["hbf5675", "GL05", "#b51519", "vermelho"],
+    ["hbf5676", "GL06", "#8c3031", "marrom avermelhado"],
+    ["hbf5677", "GL07", "#af1115", "vermelho"],
+    ["hbf5678", "GL08", "#60191f", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: A nota vale para o batom. O gloss é transparente. A loja não informa o acabamento do batom;
+  // matte é suposição.
+  ...shades("rr-bld", "estimada", [
+    ["hbf5681", "D01", "#a52a2b", "vermelho"],
+    ["hbf5682", "D02", "#904548", "marrom avermelhado"],
+    ["hbf5683", "D03", "#7c1935", "vinho"],
+    ["hbf5684", "D04", "#8a464b", "marrom avermelhado"],
+    ["hbf5685", "D05", "#781b26", "vermelho escuro"],
+    ["hbf5686", "D06", "#874740", "marrom avermelhado"],
+    ["hbf5687", "D07", "#5b1622", "vinho escuro"],
+    ["hbf5688", "D08", "#8f3f39", "marrom avermelhado"],
+    ["hbf5689", "D09", "#7b262e", "vermelho escuro"],
+    ["hbf56810", "D10", "#532420", "marrom escuro"],
+    ["hbf56811", "D11", "#842d43", "vinho"],
+    ["hbf56812", "D12", "#8a202c", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do verso da embalagem, no lado do batom; a
+  // etiqueta da foto confirma o tom.
+  // CONFERIR: A nota é só do batom. O gloss colorido da outra ponta é de uso opcional. Na loja, a foto
+  // principal do LD02 é a do LD01, e a do LD07 é a do LD06. A cor e a foto daqui vêm do verso, em que a
+  // etiqueta mostra o código certo.
+  ...shades("rr-ldg", "estimada", [
+    ["hbf5691", "LD01", "#970206", "vermelho"],
+    ["hbf5692", "LD02", "#833439", "marrom avermelhado"],
+    ["hbf5693", "LD03", "#6f001c", "vermelho escuro"],
+    ["hbf5694", "LD04", "#812f3d", "vinho"],
+    ["hbf5695", "LD05", "#650101", "vermelho escuro"],
+    ["hbf5696", "LD06", "#854338", "marrom avermelhado"],
+    ["hbf5697", "LD07", "#3f0008", "vinho escuro"],
+    ["hbf5698", "LD08", "#7a2e2b", "marrom avermelhado"],
+    ["hbf5699", "LD09", "#710217", "vermelho escuro"],
+    ["hbf56910", "LD10", "#52180d", "marrom escuro"],
+    ["hbf56911", "LD11", "#730c37", "vinho"],
+    ["hbf56912", "LD12", "#750007", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-vlq", "estimada", [
+    ["hb5781", "BG01", "#9d6c5c", "nude terracota"],
+    ["hb5782", "BG02", "#945e5c", "marrom rosado"],
+    ["hb5783", "BG03", "#ad605f", "marrom rosado"],
+    ["hb5784", "BG04", "#b31e31", "vermelho cereja"],
+    ["hb5785", "BG05", "#913f4a", "vinho"],
+    ["hb5786", "BG06", "#a85d50", "nude terracota"],
+    ["hb5787", "BG07", "#a32246", "vinho"],
+    ["hb5788", "BG08", "#881b1d", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-sfb", "estimada", [
+    ["hb5791", "BG01", "#a27c74", "nude terracota"],
+    ["hb5792", "BG02", "#705152", "marrom"],
+    ["hb5793", "BG03", "#8e686a", "marrom taupe"],
+    ["hb5794", "BG04", "#702927", "marrom avermelhado"],
+    ["hb5795", "BG05", "#6f3c40", "marrom avermelhado"],
+    ["hb5796", "BG06", "#a26a66", "marrom rosado"],
+    ["hb5797", "BG07", "#863940", "marrom avermelhado"],
+    ["hb5798", "BG08", "#6d1f1c", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  ...shades("rr-vel", "estimada", [
+    ["hb5481", "BG01", "#bb714d", "nude terracota"],
+    ["hb5482", "BG02", "#935247", "marrom rosado"],
+    ["hb5483", "BG03", "#be6058", "nude terracota"],
+    ["hb5484", "BG04", "#810102", "vermelho escuro"],
+    ["hb5485", "BG05", "#6e0f1c", "vermelho escuro"],
+    ["hb5486", "BG06", "#c36045", "nude terracota"],
+    ["hb5487", "BG07", "#a91935", "vermelho cereja"],
+    ["hb5488", "BG08", "#98020b", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: O brilho altera a leitura da cor. Só há foto do frasco. A marca informa alta pigmentação, por
+  // isso os tons têm nota: conferir.
+  ...shades("rr-glq", "estimada", [
+    ["hb5771", "BG01", "#b97f6f", "nude terracota"],
+    ["hb5772", "BG02", "#a0635b", "marrom rosado"],
+    ["hb5773", "BG03", "#b76967", "nude rosado"],
+    ["hb5774", "BG04", "#901712", "vermelho escuro"],
+    ["hb5775", "BG05", "#781a35", "vinho"],
+    ["hb5776", "BG06", "#bc665c", "nude terracota"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: A nota usa a bala. O lado líquido parece mais claro em alguns tons (CM16 e CM17 usam a mesma
+  // foto do líquido). CM01 é quase preto na bala: conferir.
+  ...shades("rr-mdm", "estimada", [
+    ["hb86141", "CM01", "#301a1d", "marrom escuro"],
+    ["hb86142", "CM02", "#70372c", "marrom avermelhado"],
+    ["hb86143", "CM03", "#97313b", "vermelho escuro"],
+    ["hb86144", "CM04", "#830201", "vermelho escuro"],
+    ["hb86145", "CM05", "#864132", "marrom avermelhado"],
+    ["hb86146", "CM06", "#7d0107", "vermelho escuro"],
+    ["hb86148", "CM08", "#980144", "vinho"],
+    ["hb86149", "CM09", "#920211", "vermelho escuro"],
+    ["hb861410", "CM10", "#873f33", "marrom avermelhado"],
+    ["hb861411", "CM11", "#690815", "vermelho escuro"],
+    ["hb861412", "CM12", "#c80130", "vermelho"],
+    ["hb861413", "CM13", "#d02822", "vermelho"],
+    ["hb861414", "CM14", "#f24e49", "coral"],
+    ["hb861415", "CM15", "#5f342a", "marrom escuro"],
+    ["hb861416", "CM16", "#a94556", "malva rosado"],
+    ["hb861417", "CM17", "#6f2d22", "marrom avermelhado"],
+    ["hb861418", "CM18", "#49151d", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-sfx", "estimada", [
+    ["CS10", "Maia", "#c78068", "nude terracota"],
+    ["CS20", "Vega", "#c27669", "marrom rosado"],
+    ["CS30", "Bellatrix", "#d1383b", "vermelho"],
+    ["CS40", "Navi", "#d48b81", "nude"],
+    ["CS50", "Rana", "#c86a6b", "rosa nude"],
+    ["CS60", "Electra", "#cc4241", "vermelho queimado"],
+    ["CS70", "Alya", "#ba585b", "rosa queimado"],
+    ["CS80", "Adhara", "#a4204c", "pink magenta"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O glitter torna a leitura pouco segura: conferir todos. O tom 70 está sem foto acessível na loja
+  // e ficou em estudo.
+  ...shades("rr-gsh", "estimada", [
+    ["hb822468", "68", "#cca2aa", "nude"],
+    ["hb822469", "69", "#d84359", "vermelho rosado"],
+    ["hb822471", "71", "#f49e74", "pêssego"],
+    ["hb822472", "72", "#ec7179", "rosa coral"],
+    ["hb822473", "73", "#e84a49", "coral"],
+    ["hb822474", "74", "#e5568e", "pink magenta"],
+    ["hb822475", "75", "#e0569b", "pink fúcsia"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: Berry e Teddy têm fotos de outra embalagem, atrás de plástico fosco: a leitura é menos segura.
+  ...shades("rr-ctm", "estimada", [
+    ["C20", "Mauve", "#a4423a", "marrom avermelhado"],
+    ["C30", "Peach", "#925046", "marrom avermelhado"],
+    ["C40", "Berry", "#d997b3", "lilás"],
+    ["C70", "Teddy", "#ca9898", "nude"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: O brilho altera a leitura da cor. Só há foto do frasco. A marca informa cor intensa, por isso os
+  // tons têm nota: conferir.
+  ...shades("rr-glz", "estimada", [
+    ["hb822776", "76", "#ea515e", "vermelho rosado"],
+    ["hb822777", "77", "#d67b78", "nude rosado"],
+    ["hb822778", "78", "#d75986", "rosa pink"],
+    ["hb822779", "79", "#cb423b", "vermelho"],
+    ["hb822780", "80", "#e93e36", "vermelho alaranjado"],
+    ["hb822781", "81", "#ab1d69", "pink magenta"],
+    ["hb822782", "82", "#cc1c2c", "vermelho"],
+    ["hb822783", "83", "#9a3f73", "roxo"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O brilho altera a leitura da cor. O 50 se chama Transparente, mas o gloss da foto é violeta.
+  // Ficou em estudo. O 52 é um dourado muito claro e entrou como quase sem cor. O 67 só tem foto do frasco.
+  ...shades("rr-wow", "estimada", [
+    ["hb821845", "45", "#d85a8d", "rosa pink"],
+    ["hb821846", "46 Marrom", "#803323", "marrom avermelhado"],
+    ["hb821847", "47 Nude Dourado", "#c87f66", "nude terracota"],
+    ["hb821848", "48 Vermelho Alaranjado", "#db362e", "vermelho alaranjado"],
+    ["hb821849", "49 Marrom Holográfico", "#8d5249", "marrom avermelhado"],
+    ["hb821851", "51 Nude Rosado", "#d98b7d", "nude pêssego"],
+    ["hb821853", "53 Nude", "#a45646", "nude terracota"],
+    ["hb821854", "54 Vermelho", "#cf2518", "vermelho"],
+    ["hb821865", "65 Malva", "#99484d", "marrom avermelhado"],
+    ["hb821866", "66 Glitter Rosa", "#c2335f", "pink magenta"],
+    ["hb821867", "67 Laranja", "#db673b", "laranja queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: As fotos têm luz desigual, e os tons antigos (1, 38, 56, 200, 211, 273, 283 e 292) parecem mais
+  // escuros do que a marca descreve: conferir primeiro o 283 (Nude) e o 292 (Nude Acinzentado). Os tons 38, 56
+  // e 273 só têm foto com a tampa transparente. O nome da linha na loja é só Batom Matte. A marca cita mais de
+  // 36 cores; a loja mantém 23.
+  ...shades("rr-bm", "estimada", [
+    ["hb85161", "1", "#6c1d17", "vermelho escuro"],
+    ["hb851638", "38", "#7b3b64", "roxo"],
+    ["hb851656", "56", "#896960", "marrom taupe"],
+    ["hb8516200", "200", "#501817", "vinho escuro"],
+    ["hb8516211", "211", "#4c201d", "marrom escuro"],
+    ["hb8516273", "273", "#4b3f3d", "marrom escuro"],
+    ["hb8516283", "283", "#612c1f", "marrom avermelhado"],
+    ["hb8516292", "292", "#4c201e", "marrom escuro"],
+    ["hb8516301", "301", "#bb5b8d", "roxo"],
+    ["hb8516303", "303", "#ae2f59", "ameixa"],
+    ["hb8516304", "304", "#ac3c31", "vermelho queimado"],
+    ["hb8516305", "305", "#9b375f", "ameixa"],
+    ["hb8516306", "306", "#b75a4b", "nude terracota"],
+    ["hb8516307", "307", "#a7433f", "marrom avermelhado"],
+    ["hb8516308", "308", "#bd343c", "vermelho queimado"],
+    ["hb8516309", "309", "#bd4043", "vermelho queimado"],
+    ["hb8516310", "310", "#683346", "ameixa escuro"],
+    ["hb8516311", "311", "#c05067", "malva rosado"],
+    ["hb8516312", "312", "#a55173", "malva escuro"],
+    ["hb8516313", "313", "#9f5968", "malva rosado"],
+    ["hb8516314", "314", "#a54c66", "malva escuro"],
+    ["hb8516315", "315", "#ae1c3c", "vermelho cereja"],
+    ["hb8516316", "316", "#902c40", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: frasco de frente, faixa central entre os dois
+  // reflexos.
+  // CONFERIR: O efeito metálico e as letras do frasco alteram a leitura: conferir todos. HB82191 usa a foto do
+  // HB8219279 (Vermelho Intenso) e é chamado de vermelho no título e de nude rosado na descrição. Ficou em
+  // estudo. O nome dos tons vem do título da loja. Nos três sem nome, vem do campo Cor, que é o mesmo; o
+  // número os diferencia.
+  ...shades("rr-mcool", "estimada", [
+    ["hb821910", "10 Nude Rosado Metalizado", "#ce5d6d", "malva rosado"],
+    ["hb821913", "13 Nude Rosado Metalizado", "#b14351", "vermelho rosado"],
+    ["hb821961", "61 Nude Rosado Metalizado", "#db346e", "pink magenta"],
+    ["hb821963", "Pink Avermelhado Metalizado", "#cd3551", "vermelho rosado"],
+    ["hb8219190", "Marrom Escuro Metalizado", "#4c211a", "marrom escuro"],
+    ["hb8219202", "Rosa Bebê Metalizado", "#ca7eaa", "malva"],
+    ["hb8219210", "Roxo Metalizado", "#91205e", "pink magenta"],
+    ["hb8219211", "Nude Chocolate Metalizado", "#af5a68", "malva rosado"],
+    ["hb8219230", "Intenso Metalizado", "#731b28", "vermelho escuro"],
+    ["hb8219241", "241 Vinho Metalizado", "#791928", "vermelho escuro"],
+    ["hb8219242", "Nude Metalizado", "#c6848c", "nude rosado"],
+    ["hb8219253", "Marrom Intenso Metalizado", "#642021", "marrom avermelhado"],
+    ["hb8219256", "Bordô Metalizado", "#7e1832", "vinho"],
+    ["hb8219262", "Vinho Metalizado", "#ac1e45", "vinho"],
+    ["hb8219273", "Marrom Metalizado", "#964731", "marrom avermelhado"],
+    ["hb8219279", "Vermelho Intenso Metalizado", "#e0181e", "vermelho"],
+    ["hb8219296", "Nude Acinzentado Metalizado", "#8a4c57", "malva escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-fmt", "estimada", [
+    ["hb822624", "24", "#e87b5c", "coral alaranjado"],
+    ["hb8226353", "353", "#e72a42", "vermelho rosado"],
+    ["hb8226354", "354", "#e4bbc3", "rosa claro"],
+    ["hb8226356", "356", "#ca867e", "nude rosado"],
+    ["hb8226357", "357", "#da8aba", "lilás"],
+    ["hb8226358", "358", "#e73136", "vermelho"],
+    ["hb8226359", "359", "#db2a78", "pink magenta"],
+    ["hb8226360", "360", "#d5a2a9", "nude rosado"],
+    ["hb8226361", "361", "#e0181e", "vermelho"],
+    ["hb8226362", "362", "#d56d87", "rosa pink"],
+    ["hb8226363", "363", "#ca5d95", "pink magenta"],
+    ["hb8226364", "364", "#c71720", "vermelho"],
+    ["hb8226365", "365", "#ef7884", "rosa coral"],
+    ["hb8226366", "366", "#b04354", "vermelho rosado"],
+    ["hb8226367", "367", "#e7317e", "pink"],
+    ["hb8226368", "368", "#d5acb4", "rosa claro"],
+    ["hb8226369", "369", "#c9171d", "vermelho"],
+    ["hb8226370", "370", "#e394bb", "rosa claro"],
+    ["hb8226371", "371", "#ea5180", "pink"],
+    ["hb8226372", "372", "#ee86a4", "rosa claro"],
+    ["hb8226373", "373", "#f19c94", "rosa nude"],
+    ["hb8226374", "374", "#c0283f", "vermelho rosado"],
+    ["hb8226375", "375", "#e94174", "pink"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: produto na esponja do aplicador.
+  // CONFERIR: A faixa colorida da bisnaga não bate com o produto; valeu a esponja.
+  ...shades("rr-flq", "estimada", [
+    ["hb8229354", "354", "#d27d7a", "nude rosado"],
+    ["hb8229355", "355", "#b8283c", "vermelho cereja"],
+    ["hb8229357", "357", "#da6385", "rosa pink"],
+    ["hb8229358", "358", "#ec2428", "vermelho"],
+    ["hb8229359", "359", "#b11a44", "vermelho rosado"],
+    ["hb8229360", "360", "#c2706a", "marrom rosado"],
+    ["hb8229361", "361", "#c30e25", "vermelho"],
+    ["hb8229362", "362", "#af4748", "rosa queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: As partículas de brilho alteram a leitura da cor, principalmente no 367.
+  ...shades("rr-skg", "estimada", [
+    ["hb8223353", "353", "#f42132", "vermelho"],
+    ["hb8223354", "354", "#edb1b9", "rosa claro"],
+    ["hb8223355", "355", "#d33b50", "vermelho rosado"],
+    ["hb8223356", "356", "#c77067", "marrom rosado"],
+    ["hb8223357", "357", "#f660b1", "pink fúcsia"],
+    ["hb8223358", "358", "#f83636", "vermelho"],
+    ["hb8223359", "359", "#cb142a", "vermelho"],
+    ["hb8223360", "360", "#cd8a9b", "rosa nude"],
+    ["hb8223361", "361", "#f71a2b", "vermelho"],
+    ["hb8223362", "362", "#be4a50", "rosa queimado"],
+    ["hb8223363", "363", "#a72c55", "ameixa"],
+    ["hb8223364", "364", "#b51720", "vermelho"],
+    ["hb8223365", "365", "#f64a52", "coral"],
+    ["hb8223366", "366", "#b93643", "vermelho queimado"],
+    ["hb8223367", "367", "#f6328f", "pink"],
+    ["hb8223368", "368", "#cb7f90", "malva rosado"],
+    ["hb8223369", "369", "#d21727", "vermelho"],
+    ["hb8223370", "370", "#fb6aa4", "rosa pink"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo, no lado do batom líquido.
+  // CONFERIR: As fotos têm um tom azulado, que deixa os nudes acinzentados ou lilases: conferir primeiro 235,
+  // 283 e 292.
+  ...shades("rr-dm7", "estimada", [
+    ["hb860719", "19", "#be3135", "vermelho"],
+    ["hb860730", "30", "#e86c8a", "rosa pink"],
+    ["hb860738", "38", "#d9579b", "pink magenta"],
+    ["hb860765", "65", "#c875a4", "malva rosa"],
+    ["hb860775", "75", "#b13c55", "vermelho rosado"],
+    ["hb8607173", "173", "#b270ad", "lilás"],
+    ["hb8607199", "199", "#cc2d2c", "vermelho"],
+    ["hb8607235", "235", "#b080a6", "lilás"],
+    ["hb8607243", "243", "#eb6059", "coral"],
+    ["hb8607246", "246", "#9e6cad", "roxo"],
+    ["hb8607248", "248", "#e94a36", "vermelho alaranjado"],
+    ["hb8607273", "273", "#aa5438", "nude terracota"],
+    ["hb8607283", "283", "#917271", "marrom taupe"],
+    ["hb8607290", "290", "#af5381", "ameixa"],
+    ["hb8607291", "291", "#d495a7", "malva"],
+    ["hb8607292", "292", "#b27392", "malva"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo, no lado do batom líquido.
+  ...shades("rr-fdm", "estimada", [
+    ["hb860865", "65", "#b8657f", "malva rosado"],
+    ["hb8608211", "211", "#d48894", "rosa nude"],
+    ["hb8608302", "302", "#ef8ea1", "rosa claro"],
+    ["hb8608303", "303", "#9b1e4d", "ameixa"],
+    ["hb8608304", "304", "#d16657", "nude terracota"],
+    ["hb8608306", "306", "#ba5032", "laranja queimado"],
+    ["hb8608307", "307", "#e35943", "coral"],
+    ["hb8608309", "309", "#d04226", "vermelho alaranjado"],
+    ["hb8608310", "310", "#46141a", "vinho escuro"],
+    ["hb8608311", "311", "#ed6571", "rosa coral"],
+    ["hb8608312", "312", "#cb2230", "vermelho"],
+    ["hb8608313", "313", "#773833", "marrom avermelhado"],
+    ["hb8608315", "315", "#e94376", "pink"],
+    ["hb8608316", "316", "#e42337", "vermelho"],
+    ["hb8608356", "356", "#b5766d", "nude rosado"],
+    ["hb8608359", "359", "#e94790", "pink"],
+    ["hb8608360", "360", "#edbec9", "rosa claro"],
+    ["hb8608361", "361", "#e73035", "vermelho"],
+    ["hb8608362", "362", "#e281a4", "malva rosa"],
+    ["hb8608364", "364", "#9d1a27", "vermelho escuro"],
+    ["hb8608366", "366", "#9d485f", "malva escuro"],
+    ["hb8608369", "369", "#91191b", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo, no lado do batom líquido.
+  ...shades("rr-dm6", "estimada", [
+    ["hb860624", "24", "#e67760", "coral alaranjado"],
+    ["hb860665", "65", "#e983b3", "rosa claro"],
+    ["hb8606211", "211", "#d795a5", "rosa nude"],
+    ["hb8606253", "253", "#802629", "vermelho escuro"],
+    ["hb8606303", "303", "#cd3161", "pink magenta"],
+    ["hb8606310", "310", "#9a1c28", "vermelho escuro"],
+    ["hb8606313", "313", "#aa393b", "vermelho queimado"],
+    ["hb8606353", "353", "#e73d57", "vermelho rosado"],
+    ["hb8606355", "355", "#ea4e78", "pink"],
+    ["hb8606356", "356", "#e4adad", "rosa claro"],
+    ["hb8606357", "357", "#e29dc6", "lilás"],
+    ["hb8606358", "358", "#e83c3d", "vermelho"],
+    ["hb8606359", "359", "#e93f87", "pink"],
+    ["hb8606360", "360", "#eab4ba", "rosa claro"],
+    ["hb8606361", "361", "#e62a2d", "vermelho"],
+    ["hb8606362", "362", "#ee8fb7", "rosa claro"],
+    ["hb8606363", "363", "#e068a2", "pink magenta"],
+    ["hb8606364", "364", "#d02736", "vermelho"],
+    ["hb8606366", "366", "#cc5366", "rosa queimado"],
+    ["hb8606367", "367", "#ec5d95", "rosa pink"],
+    ["hb8606369", "369", "#e61a1f", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo, nas duas pontas.
+  // CONFERIR: Entram com duas cores os tons em que as pontas são visivelmente diferentes. A ponta 1 é a de
+  // cima na foto; a embalagem não numera as pontas. O lado metálico altera a leitura da cor.
+  ...shades("rr-fduo", "estimada", [
+    ["hb822524", "24", "#e58373", "nude rosado"],
+    ["hb8225357", "357", "#de82b4", "rosa claro"],
+    ["hb8225359", "359", "#cf1b68", "pink magenta", "#bc164c", "vermelho rosado"],
+    ["hb8225360", "360", "#d499a0", "rosa nude"],
+    ["hb8225362", "362", "#d15e78", "rosa pink", "#bf4b59", "rosa queimado"],
+    ["hb8225363", "363", "#c05083", "ameixa", "#b13765", "ameixa"],
+    ["hb8225364", "364", "#c31823", "vermelho"],
+    ["hb8225365", "365", "#ed7180", "rosa coral"],
+    ["hb8225366", "366", "#a53b4e", "vermelho rosado"],
+    ["hb8225367", "367", "#e72b78", "pink"],
+    ["hb8225368", "368", "#d7a5ae", "rosa claro"],
+    ["hb8225369", "369", "#c71620", "vermelho"],
+    ["hb8225370", "370", "#e388af", "rosa claro", "#e76495", "rosa pink"],
+    ["hb8225371", "371", "#cc4269", "pink magenta", "#dc5a88", "rosa pink"],
+    ["hb8225372", "372", "#d95b70", "rosa pink", "#eb80a1", "rosa claro"],
+    ["hb8225373", "373", "#e37459", "coral alaranjado", "#ec7e77", "rosa pêssego"],
+    ["hb8225374", "374", "#871b2b", "vermelho escuro"],
+    ["hb8225375", "375", "#ba436d", "ameixa"],
   ]),
 ];
 

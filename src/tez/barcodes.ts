@@ -2034,6 +2034,654 @@ export const EANS: Record<string, Ean[]> = {
   "avon-ctr-146983": [{ code: "7909189303328", source: "varejo" }], // Cobertura de Chocolate
   "avon-ctbm-174928": [{ code: "7909189351220", source: "varejo" }], // Moranguinho
   "avon-boiadeira-222051": [{ code: "7909189382712", source: "varejo" }], // Incolor
+  "rr-bold-hbl6207-1": [{ code: "7900083028669", source: "marca" }], // Rubis Classique
+  "rr-bold-hbl6207-2": [{ code: "7900083028676", source: "marca" }], // Cherry Lacqué
+  "rr-bold-hbl6207-3": [{ code: "7900083028683", source: "marca" }], // Amber Luxe
+  "rr-bold-hbl6207-4": [{ code: "7900083028690", source: "marca" }], // Rose Aura
+  "rr-bold-hbl6207-5": [{ code: "7900083028706", source: "marca" }], // Cacao Chic
+  "rr-bold-hbl6207-6": [{ code: "7900083028713", source: "marca" }], // Grand Rouge
+  "rr-bold-hbl6207-7": [{ code: "7900083028720", source: "marca" }], // Crema Touche
+  "rr-bold-hbl6207-8": [{ code: "7900083028737", source: "marca" }], // Blush Icon
+  "rr-bold-hbl6207-9": [{ code: "7900083028744", source: "marca" }], // Ballet Rosé
+  "rr-bold-hbl6207-10": [{ code: "7900083028751", source: "marca" }], // Bordeaux Couture
+  "rr-bold-hbl6207-12": [{ code: "7900083028775", source: "marca" }], // Pink Clair
+  "rr-cute-hbl6527-1": [{ code: "7900083024791", source: "marca" }], // Sunny
+  "rr-cute-hbl6527-2": [{ code: "7900083024807", source: "marca" }], // Gently
+  "rr-cute-hbl6527-3": [{ code: "7900083024814", source: "marca" }], // Kawaii
+  "rr-cute-hbl6527-4": [{ code: "7900083024821", source: "marca" }], // Hug
+  "rr-smile-hbl6528-1": [{ code: "7900083024579", source: "marca" }], // Cheerful
+  "rr-smile-hbl6528-2": [{ code: "7900083024586", source: "marca" }], // Joyful
+  "rr-smile-hbl6528-3": [{ code: "7900083024593", source: "marca" }], // Radiant
+  "rr-smile-hbl6528-4": [{ code: "7900083024609", source: "marca" }], // Sparkling
+  "rr-tbl-hbl6605-1": [{ code: "7900083024746", source: "marca" }], // Adorable
+  "rr-tbl-hbl6605-2": [{ code: "7900083024753", source: "marca" }], // Graceful
+  "rr-tbl-hbl6605-3": [{ code: "7900083024760", source: "marca" }], // Pretty
+  "rr-tbl-hbl6605-4": [{ code: "7900083024777", source: "marca" }], // Gorgeous
+  "rr-gtg-hbl6412-1": [{ code: "7900083029161", source: "marca" }], // Romantic Glow
+  "rr-gtg-hbl6412-2": [{ code: "7900083029178", source: "marca" }], // Red Bouquet
+  "rr-gtg-hbl6412-3": [{ code: "7900083029185", source: "marca" }], // Petal Kiss
+  "rr-gtg-hbl6412-4": [{ code: "7900083029192", source: "marca" }], // Sweet Vows
+  "rr-gtg-hbl6412-5": [{ code: "7900083029208", source: "marca" }], // Classy Wine
+  "rr-gtg-hbl6412-6": [{ code: "7900083029215", source: "marca" }], // Champagne Cheers
+  "rr-charm-hbl6001-1": [{ code: "7900083020885", source: "marca" }], // CL01
+  "rr-charm-hbl6001-2": [{ code: "7900083020892", source: "marca" }], // CL02
+  "rr-charm-hbl6001-3": [{ code: "7900083020908", source: "marca" }], // CL03
+  "rr-charm-hbl6001-4": [{ code: "7900083020915", source: "marca" }], // CL04
+  "rr-charm-hbl6001-5": [{ code: "7900083020922", source: "marca" }], // CL05
+  "rr-charm-hbl6001-6": [{ code: "7900083020939", source: "marca" }], // CL06
+  "rr-charm-hbl6001-7": [{ code: "7900083020946", source: "marca" }], // CL07
+  "rr-charm-hbl6001-8": [{ code: "7900083020953", source: "marca" }], // CL08
+  "rr-charm-hbl6001-9": [{ code: "7900083020960", source: "marca" }], // CL09
+  "rr-charm-hbl6001-10": [{ code: "7900083020977", source: "marca" }], // CL10
+  "rr-charm-hbl6001-11": [{ code: "7900083020984", source: "marca" }], // CL11
+  "rr-charm-hbl6001-12": [{ code: "7900083020991", source: "marca" }], // CL12
+  "rr-charm-hbl6001-13": [{ code: "7900083021004", source: "marca" }], // CL13
+  "rr-charm-hbl6001-14": [{ code: "7900083021011", source: "marca" }], // CL14
+  "rr-charm-hbl6001-15": [{ code: "7900083021028", source: "marca" }], // CL15
+  "rr-charm-hbl6001-18": [{ code: "7900083021059", source: "marca" }], // CL18
+  "rr-charm-hbl6001-19": [{ code: "7900083021066", source: "marca" }], // CL19
+  "rr-charm-hbl6001-20": [{ code: "7900083021073", source: "marca" }], // CL20
+  "rr-charm-hbl6001-21": [{ code: "7900083021080", source: "marca" }], // CL21
+  "rr-charm-hbl6001-22": [{ code: "7900083021097", source: "marca" }], // CL22
+  "rr-charm-hbl6001-23": [{ code: "7900083021103", source: "marca" }], // CL23
+  "rr-charm-hbl6001-24": [{ code: "7900083021110", source: "marca" }], // CL24
+  "rr-cool-hbl6531-ll10": [{ code: "7900083022322", source: "marca" }], // LL10
+  "rr-cool-hbl6531-ll30": [{ code: "7900083022346", source: "marca" }], // LL30
+  "rr-cool-hbl6531-ll40": [{ code: "7900083022353", source: "marca" }], // LL40
+  "rr-cool-hbl6531-ll50": [{ code: "7900083022360", source: "marca" }], // LL50
+  "rr-cool-hbl6531-ll60": [{ code: "7900083022377", source: "marca" }], // LL60
+  "rr-flora-hbl6525-1": [{ code: "7900083021714", source: "marca" }], // Night Bloom
+  "rr-flora-hbl6525-2": [{ code: "7900083021721", source: "marca" }], // Rise Flower
+  "rr-time-hbl6701-1": [{ code: "7900083022674", source: "marca" }], // Infinite
+  "rr-time-hbl6701-2": [{ code: "7900083022681", source: "marca" }], // Eternal
+  "rr-time-hbl6701-3": [{ code: "7900083022698", source: "marca" }], // Everlasting
+  "rr-time-hbl6701-4": [{ code: "7900083022704", source: "marca" }], // Boundless
+  "rr-time-hbl6701-5": [{ code: "7900083022711", source: "marca" }], // Always
+  "rr-time-hbl6701-6": [{ code: "7900083022728", source: "marca" }], // Forever
+  "rr-star-hbl6530-1": [{ code: "7900083021745", source: "marca" }], // Atlas
+  "rr-star-hbl6530-2": [{ code: "7900083021752", source: "marca" }], // Alya
+  "rr-star-hbl6530-3": [{ code: "7900083021769", source: "marca" }], // Polaris
+  "rr-star-hbl6530-4": [{ code: "7900083021776", source: "marca" }], // Capella
+  "rr-iris-hbl6413-1": [{ code: "7900083022025", source: "marca" }], // Immortality
+  "rr-iris-hbl6413-2": [{ code: "7900083022032", source: "marca" }], // Dusky Challenger
+  "rr-iris-hbl6413-3": [{ code: "7900083022049", source: "marca" }], // Burgundy Brown
+  "rr-iris-hbl6413-4": [{ code: "7900083022056", source: "marca" }], // Copatonic
+  "rr-iris-hbl6413-5": [{ code: "7900083022063", source: "marca" }], // War Chief
+  "rr-iris-hbl6413-6": [{ code: "7900083022070", source: "marca" }], // Superstition
+  "rr-lum-hbl6414-1": [{ code: "7900083021790", source: "marca" }], // Lux
+  "rr-lum-hbl6414-2": [{ code: "7900083021806", source: "marca" }], // Splendid
+  "rr-lum-hbl6414-3": [{ code: "7900083021813", source: "marca" }], // Shining
+  "rr-lum-hbl6414-4": [{ code: "7900083021820", source: "marca" }], // Star
+  "rr-lum-hbl6414-5": [{ code: "7900083021837", source: "marca" }], // Glorious
+  "rr-lum-hbl6414-6": [{ code: "7900083021844", source: "marca" }], // Bright
+  "rr-lum-hbl6414-7": [{ code: "7900083021851", source: "marca" }], // Sparkle
+  "rr-lum-hbl6414-8": [{ code: "7900083021868", source: "marca" }], // Sunlight
+  "rr-lum-hbl6414-9": [{ code: "7900083021875", source: "marca" }], // Burning
+  "rr-lum-hbl6414-10": [{ code: "7900083021882", source: "marca" }], // Clear
+  "rr-lum-hbl6414-11": [{ code: "7900083023015", source: "marca" }], // Noctiluca
+  "rr-lum-hbl6414-12": [{ code: "7900083023022", source: "marca" }], // Constelattion
+  "rr-aura-hbl6523-1": [{ code: "7900083021684", source: "marca" }], // Feel Ethereal
+  "rr-aura-hbl6523-2": [{ code: "7900083021691", source: "marca" }], // Prophecy Essence
+  "rr-soul-hbl6209-1": [{ code: "7900083023251", source: "marca" }], // Spirit
+  "rr-soul-hbl6209-2": [{ code: "7900083023268", source: "marca" }], // Ego
+  "rr-soul-hbl6209-3": [{ code: "7900083023275", source: "marca" }], // Conscience
+  "rr-soul-hbl6209-4": [{ code: "7900083023282", source: "marca" }], // Courage
+  "rr-soul-hbl6209-5": [{ code: "7900083023299", source: "marca" }], // Vitality
+  "rr-soul-hbl6209-6": [{ code: "7900083023305", source: "marca" }], // Mind
+  "rr-wild-hbl6208-1": [{ code: "7900083021929", source: "marca" }], // Fierce
+  "rr-wild-hbl6208-2": [{ code: "7900083021936", source: "marca" }], // Ferocious
+  "rr-wild-hbl6208-3": [{ code: "7900083021943", source: "marca" }], // Free
+  "rr-wild-hbl6208-4": [{ code: "7900083021950", source: "marca" }], // Furious
+  "rr-wild-hbl6208-5": [{ code: "7900083021967", source: "marca" }], // Mad
+  "rr-wild-hbl6208-6": [{ code: "7900083021974", source: "marca" }], // Chaos
+  "rr-wild-hbl6208-7": [{ code: "7900083021981", source: "marca" }], // Uncontrolled
+  "rr-wild-hbl6208-8": [{ code: "7900083021998", source: "marca" }], // Savage
+  "rr-but-hbl6533": [{ code: "7900083021561", source: "marca" }], // Lip Butter
+  "rr-jel-hbl6532-1": [{ code: "7900083021585", source: "marca" }], // Berries
+  "rr-jel-hbl6532-2": [{ code: "7900083021592", source: "marca" }], // Gummy Bear
+  "rr-jel-hbl6532-3": [{ code: "7900083021608", source: "marca" }], // Juicy
+  "rr-jel-hbl6532-4": [{ code: "7900083021615", source: "marca" }], // Purplegum
+  "rr-fresh-hbl6526-1": [{ code: "7900083021127", source: "marca" }], // 1
+  "rr-fresh-hbl6526-2": [{ code: "7900083021134", source: "marca" }], // 2
+  "rr-fresh-hbl6526-3": [{ code: "7900083021141", source: "marca" }], // 3
+  "rr-fresh-hbl6526-4": [{ code: "7900083021158", source: "marca" }], // 4
+  "rr-fresh-hbl6526-5": [{ code: "7900083021165", source: "marca" }], // 5
+  "rr-fresh-hbl6526-6": [{ code: "7900083021172", source: "marca" }], // 6
+  "rr-fresh-hbl6526-7": [{ code: "7900083021189", source: "marca" }], // 7
+  "rr-fresh-hbl6526-8": [{ code: "7900083021196", source: "marca" }], // 8
+  "rr-dlay-hbl6102-dl10": [{ code: "7900083019483", source: "marca" }], // DL10
+  "rr-dlay-hbl6102-dl20": [{ code: "7900083019490", source: "marca" }], // DL20
+  "rr-dlay-hbl6102-dl30": [{ code: "7900083019506", source: "marca" }], // DL30
+  "rr-dlay-hbl6102-dl50": [{ code: "7900083019520", source: "marca" }], // DL50
+  "rr-dlay-hbl6102-dl60": [{ code: "7900083019537", source: "marca" }], // DL60
+  "rr-dlay-hbl6102-dl70": [{ code: "7900083019544", source: "marca" }], // DL70
+  "rr-dlay-hbl6102-dl80": [{ code: "7900083019551", source: "marca" }], // DL80
+  "rr-dlay-hbl6102-dl90": [{ code: "7900083019568", source: "marca" }], // DL90
+  "rr-dlay-hbl6102-dl110": [{ code: "7900083019582", source: "marca" }], // DL110
+  "rr-ltw-hbl6101-lt10": [{ code: "7900083019360", source: "marca" }], // LT10
+  "rr-ltw-hbl6101-lt20": [{ code: "7900083019377", source: "marca" }], // LT20
+  "rr-ltw-hbl6101-lt30": [{ code: "7900083019384", source: "marca" }], // LT30
+  "rr-ltw-hbl6101-lt50": [{ code: "7900083019407", source: "marca" }], // LT50
+  "rr-ltw-hbl6101-lt70": [{ code: "7900083019421", source: "marca" }], // LT70
+  "rr-ltw-hbl6101-lt80": [{ code: "7900083019438", source: "marca" }], // LT80
+  "rr-ltw-hbl6101-lt90": [{ code: "7900083019445", source: "marca" }], // LT90
+  "rr-ltw-hbl6101-lt100": [{ code: "7900083019452", source: "marca" }], // LT100
+  "rr-ltw-hbl6101-lt110": [{ code: "7900083019469", source: "marca" }], // LT110
+  "rr-gn-bm10": [{ code: "7900083019254", source: "marca" }], // Preparty
+  "rr-gn-bm20": [{ code: "7900083019261", source: "marca" }], // Snacks
+  "rr-gn-bm30": [{ code: "7900083019278", source: "marca" }], // Game Mess
+  "rr-gn-bm40": [{ code: "7900083019285", source: "marca" }], // Comfort Food
+  "rr-gn-bm50": [{ code: "7900083019292", source: "marca" }], // Streaming
+  "rr-gn-bm60": [{ code: "7900083019308", source: "marca" }], // Talkies
+  "rr-icon-hbl6700-1": [{ code: "7900083016611", source: "marca" }], // Pop Perfection
+  "rr-icon-hbl6700-2": [{ code: "7900083016628", source: "marca" }], // Comeback
+  "rr-icon-hbl6700-3": [{ code: "7900083016635", source: "marca" }], // Red Carpet
+  "rr-btg-bg10": [{ code: "7900083017656", source: "marca" }], // Go to the Mall
+  "rr-btg-bg20": [{ code: "7900083017663", source: "marca" }], // Go to the Beach
+  "rr-btg-bg30": [{ code: "7900083017670", source: "marca" }], // Go to the Movies
+  "rr-btg-bg40": [{ code: "7900083017687", source: "marca" }], // Go to the Office
+  "rr-btg-bg50": [{ code: "7900083017694", source: "marca" }], // Go to the Gym
+  "rr-btg-bg60": [{ code: "7900083017700", source: "marca" }], // Go to the Party
+  "rr-glam-hbl6603-1": [{ code: "7900083015751", source: "marca" }], // Obsessed
+  "rr-glam-hbl6603-2": [{ code: "7900083015768", source: "marca" }], // Problem
+  "rr-glam-hbl6603-3": [{ code: "7900083015775", source: "marca" }], // Fancy
+  "rr-glam-hbl6603-4": [{ code: "7900083015782", source: "marca" }], // Heartbreaker
+  "rr-glam-hbl6603-5": [{ code: "7900083015799", source: "marca" }], // Luxurious
+  "rr-glam-hbl6603-6": [{ code: "7900083015805", source: "marca" }], // Single
+  "rr-tgo-gb10": [{ code: "7900083019834", source: "marca" }], // Carrie
+  "rr-tgo-gb20": [{ code: "7900083019841", source: "marca" }], // Jane
+  "rr-tgo-gb30": [{ code: "7900083019858", source: "marca" }], // Emily
+  "rr-tgo-gb60": [{ code: "7900083019889", source: "marca" }], // Annalise
+  "rr-pty-hbl6406-2": [{ code: "7900083015553", source: "marca" }], // Bye Bye
+  "rr-pty-hbl6406-4": [{ code: "7900083015577", source: "marca" }], // Just Dance
+  "rr-pty-hbl6406-6": [{ code: "7900083015591", source: "marca" }], // One More Time
+  "rr-bes-bs10": [{ code: "7900083019001", source: "marca" }], // Close Friends
+  "rr-bes-bs30": [{ code: "7900083019025", source: "marca" }], // Gossip
+  "rr-bes-bs60": [{ code: "7900083019056", source: "marca" }], // Video Calls
+  "rr-ctg-bl30": [{ code: "7900083019926", source: "marca" }], // Love Letter
+  "rr-ctg-bl50": [{ code: "7900083019940", source: "marca" }], // Vinyl Record
+  "rr-ctg-bl60": [{ code: "7900083019957", source: "marca" }], // Classic Cinema
+  "rr-ctg-bl70": [{ code: "7900083019964", source: "marca" }], // Red Lips
+  "rr-ctg-bl80": [{ code: "7900083019971", source: "marca" }], // Cosmopolitan
+  "rr-flow-hbl6509": [{ code: "7897840309584", source: "marca" }], // Flowing
+  "rr-tbs-hbl6601-1": [{ code: "7900083012842", source: "marca" }], // Eclipse
+  "rr-tbs-hbl6601-2": [{ code: "7900083012859", source: "marca" }], // Enchanted
+  "rr-tbs-hbl6601-3": [{ code: "7900083012866", source: "marca" }], // Scarlet
+  "rr-ink-hbl6600-1": [{ code: "7900083012118", source: "marca" }], // SI10
+  "rr-ink-hbl6600-2": [{ code: "7900083012125", source: "marca" }], // SI20
+  "rr-ink-hbl6600-3": [{ code: "7900083012132", source: "marca" }], // SI30
+  "rr-ink-hbl6600-4": [{ code: "7900083012149", source: "marca" }], // SI40
+  "rr-ink-hbl6600-5": [{ code: "7900083012156", source: "marca" }], // SI50
+  "rr-ink-hbl6600-6": [{ code: "7900083012163", source: "marca" }], // SI60
+  "rr-ssl-hbl6201-1": [{ code: "7897840304343", source: "marca" }], // SL01
+  "rr-ssl-hbl6201-2": [{ code: "7897840304350", source: "marca" }], // SL02
+  "rr-ssl-hbl6201-3": [{ code: "7897840304367", source: "marca" }], // SL03
+  "rr-ssl-hbl6201-4": [{ code: "7897840304374", source: "marca" }], // SL04
+  "rr-ssl-hbl6201-5": [{ code: "7897840304381", source: "marca" }], // SL05
+  "rr-ssl-hbl6201-6": [{ code: "7897840304398", source: "marca" }], // SL06
+  "rr-ssl-hbl6201-7": [{ code: "7897840304404", source: "marca" }], // SL07
+  "rr-ssl-hbl6201-8": [{ code: "7897840304411", source: "marca" }], // SL08
+  "rr-ssl-hbl6201-9": [{ code: "7897840304428", source: "marca" }], // SL09
+  "rr-ssl-hbl6201-10": [{ code: "7897840304435", source: "marca" }], // SL10
+  "rr-ssl-hbl6201-12": [{ code: "7897840304466", source: "marca" }], // SL12
+  "rr-rad-hbl6501-1": [{ code: "7900083012514", source: "marca" }], // RB10
+  "rr-rad-hbl6501-2": [{ code: "7900083012521", source: "marca" }], // RB20
+  "rr-rad-hbl6501-3": [{ code: "7900083012538", source: "marca" }], // RB30
+  "rr-rad-hbl6501-4": [{ code: "7900083012545", source: "marca" }], // RB40
+  "rr-rad-hbl6501-5": [{ code: "7900083012552", source: "marca" }], // RB50
+  "rr-rad-hbl6501-6": [{ code: "7900083012569", source: "marca" }], // RB60
+  "rr-lux-hbl6000-1": [{ code: "7900083010985", source: "marca" }], // LL10
+  "rr-lux-hbl6000-2": [{ code: "7900083010992", source: "marca" }], // LL20
+  "rr-lux-hbl6000-3": [{ code: "7900083011005", source: "marca" }], // LL30
+  "rr-lux-hbl6000-5": [{ code: "7900083011029", source: "marca" }], // LL50
+  "rr-dkiss-hbl6203-1": [{ code: "7900083013047", source: "marca" }], // DK01
+  "rr-dkiss-hbl6203-2": [{ code: "7900083013054", source: "marca" }], // DK02
+  "rr-dkiss-hbl6203-3": [{ code: "7900083013061", source: "marca" }], // DK03
+  "rr-dkiss-hbl6203-4": [{ code: "7900083013078", source: "marca" }], // DK04
+  "rr-dkiss-hbl6203-5": [{ code: "7900083013085", source: "marca" }], // DK05
+  "rr-dkiss-hbl6203-6": [{ code: "7900083013092", source: "marca" }], // DK06
+  "rr-dkiss-hbl6203-7": [{ code: "7900083013108", source: "marca" }], // DK07
+  "rr-dkiss-hbl6203-8": [{ code: "7900083013115", source: "marca" }], // DK08
+  "rr-dkiss-hbl6203-9": [{ code: "7900083013122", source: "marca" }], // DK09
+  "rr-dkiss-hbl6203-10": [{ code: "7900083013139", source: "marca" }], // DK10
+  "rr-dkiss-hbl6203-11": [{ code: "7900083013146", source: "marca" }], // DK11
+  "rr-dkiss-hbl6203-12": [{ code: "7900083013153", source: "marca" }], // DK12
+  "rr-pfl-hbl6200-1": [{ code: "7900083014044", source: "marca" }], // Fearless
+  "rr-pfl-hbl6200-2": [{ code: "7900083014051", source: "marca" }], // Positivity
+  "rr-pfl-hbl6200-3": [{ code: "7900083014068", source: "marca" }], // Boss Babe
+  "rr-pfl-hbl6200-4": [{ code: "7900083014075", source: "marca" }], // Self Love
+  "rr-pfl-hbl6200-7": [{ code: "7900083014105", source: "marca" }], // Dream Big
+  "rr-pfl-hbl6200-8": [{ code: "7900083014112", source: "marca" }], // Chasing Dreams
+  "rr-lgw-hbl6502-1": [{ code: "7900083012026", source: "marca" }], // Eletric Red
+  "rr-lgw-hbl6502-2": [{ code: "7900083012033", source: "marca" }], // Vintagem Rose
+  "rr-chl-hbl6503-1": [{ code: "7900083012347", source: "marca" }], // CL10
+  "rr-chl-hbl6503-2": [{ code: "7900083012354", source: "marca" }], // CL20
+  "rr-chl-hbl6503-3": [{ code: "7900083012361", source: "marca" }], // CL30
+  "rr-chl-hbl6503-4": [{ code: "7900083012378", source: "marca" }], // CL40
+  "rr-chl-hbl6503-5": [{ code: "7900083012385", source: "marca" }], // CL50
+  "rr-chl-hbl6503-6": [{ code: "7900083012392", source: "marca" }], // CL60
+  "rr-rk-hbl64001": [{ code: "7900083011951", source: "marca" }], // RK10
+  "rr-rk-hbl64002": [{ code: "7900083011968", source: "marca" }], // RK20
+  "rr-rk-hbl64003": [{ code: "7900083011975", source: "marca" }], // RK30
+  "rr-rk-hbl64004": [{ code: "7900083011982", source: "marca" }], // RK40
+  "rr-rk-hbl64005": [{ code: "7900083011999", source: "marca" }], // RK50
+  "rr-rk-hbl64006": [{ code: "7900083012002", source: "marca" }], // RK60
+  "rr-ocl-hb71001": [{ code: "6932159616594", source: "marca" }], // OCL01
+  "rr-ocl-hb71002": [{ code: "6932159616600", source: "marca" }], // OCL02
+  "rr-ocl-hb71003": [{ code: "6932159616617", source: "marca" }], // OCL03
+  "rr-ocl-hb71004": [{ code: "6932159616624", source: "marca" }], // OCL04
+  "rr-ocl-hb71005": [{ code: "6932159616631", source: "marca" }], // OCL05
+  "rr-ocl-hb71006": [{ code: "6932159616648", source: "marca" }], // OCL06
+  "rr-mgl-hb72011": [{ code: "6932159615375", source: "marca" }], // Discreet
+  "rr-mgl-hb72012": [{ code: "6932159615382", source: "marca" }], // Lively
+  "rr-mgl-hb72013": [{ code: "6932159615399", source: "marca" }], // Naive
+  "rr-mgl-hb72014": [{ code: "6932159615405", source: "marca" }], // Timeless
+  "rr-mgl-hb72015": [{ code: "6932159615412", source: "marca" }], // Modern
+  "rr-mgl-hb72016": [{ code: "6932159615429", source: "marca" }], // Graceful
+  "rr-jj-hb74001": [{ code: "6932159615023", source: "marca" }], // Rhodonite
+  "rr-jj-hb74002": [{ code: "6932159615030", source: "marca" }], // Onix
+  "rr-jj-hb74003": [{ code: "6932159615047", source: "marca" }], // Jasper
+  "rr-jj-hb74004": [{ code: "6932159615054", source: "marca" }], // Tiger Eye
+  "rr-ct-hb82331": [{ code: "6932159610714", source: "marca" }], // Happier
+  "rr-ct-hb82332": [{ code: "6932159610721", source: "marca" }], // Lonely
+  "rr-ct-hb82335": [{ code: "6932159610752", source: "marca" }], // Confident
+  "rr-ct-hb82336": [{ code: "6932159610769", source: "marca" }], // Fever
+  "rr-ct-hb82337": [{ code: "6932159610783", source: "marca" }], // Shivers
+  "rr-ct-hb82338": [{ code: "6932159610790", source: "marca" }], // Trust
+  "rr-ct-hb82339": [{ code: "6932159610806", source: "marca" }], // Feelings
+  "rr-ct-hb823310": [{ code: "6932159610813", source: "marca" }], // Cold
+  "rr-ct-hb823311": [{ code: "6932159610820", source: "marca" }], // Heartbreaker
+  "rr-ct-hb823312": [{ code: "6932159610837", source: "marca" }], // Intentions
+  "rr-mpl-hb573": [{ code: "7898671428994", source: "marca" }], // Gloss Plump
+  "rr-mlq-hb566s1": [{ code: "7898671427560", source: "marca" }], // Desire
+  "rr-mlq-hb566s2": [{ code: "7898671427577", source: "marca" }], // Satisfaction
+  "rr-mlq-hb566s3": [{ code: "7898671427584", source: "marca" }], // Romance
+  "rr-mlq-hb566s4": [{ code: "7898671427591", source: "marca" }], // Surprise
+  "rr-mlq-hb566s5": [{ code: "7898671427607", source: "marca" }], // Charm
+  "rr-mlq-hb566s6": [{ code: "7898671427614", source: "marca" }], // Appreciation
+  "rr-mlq-hb566s7": [{ code: "7898671427621", source: "marca" }], // Calm
+  "rr-mlq-hb566s8": [{ code: "7898671427638", source: "marca" }], // Happiness
+  "rr-mlq-hb566s9": [{ code: "7898671427645", source: "marca" }], // Admiration
+  "rr-mlq-hb566s10": [{ code: "7898671427652", source: "marca" }], // Empathy
+  "rr-mlq-hb566s11": [{ code: "7898671427669", source: "marca" }], // Worship
+  "rr-mlq-hb566s12": [{ code: "7898671427676", source: "marca" }], // Nostalgia
+  "rr-mlq-hb566s13": [{ code: "7898671427683", source: "marca" }], // Interest
+  "rr-mlq-hb566s14": [{ code: "7898671427690", source: "marca" }], // Sympathy
+  "rr-mlq-hb566s15": [{ code: "7898671427706", source: "marca" }], // Triumph
+  "rr-mlq-hb566s16": [{ code: "7898671427713", source: "marca" }], // Relief
+  "rr-mlq-hb566s17": [{ code: "7898671427720", source: "marca" }], // Fun
+  "rr-mlq-hb566s18": [{ code: "7898671427737", source: "marca" }], // Wish
+  "rr-tbm-t20": [{ code: "6932159605178", source: "marca" }], // Rose
+  "rr-tbm-t30": [{ code: "6932159605185", source: "marca" }], // Red
+  "rr-tbm-t40": [{ code: "6932159605192", source: "marca" }], // Nude
+  "rr-slg-sb20": [{ code: "7900083017359", source: "marca" }], // Talking Shine
+  "rr-slg-sb40": [{ code: "7900083017373", source: "marca" }], // Shy Shine
+  "rr-slg-sb50": [{ code: "7900083017380", source: "marca" }], // Funny Shine
+  "rr-slg-sb60": [{ code: "7900083017397", source: "marca" }], // Loud Shine
+  "rr-bling-hbl6507-1": [{ code: "7900083015720", source: "marca" }], // Liquor
+  "rr-bling-hbl6507-2": [{ code: "7900083015737", source: "marca" }], // Plush
+  "rr-lgl-hb549-1": [{ code: "7900083003116", source: "marca" }], // LL01
+  "rr-lgl-hb549-2": [{ code: "7900083003123", source: "marca" }], // LL02
+  "rr-lgl-hb549-3": [{ code: "7900083003130", source: "marca" }], // LL03
+  "rr-lgl-hb549-4": [{ code: "7900083003147", source: "marca" }], // LL04
+  "rr-lgl-hb549-5": [{ code: "7900083003154", source: "marca" }], // LL05
+  "rr-lgl-hb549-6": [{ code: "7900083003161", source: "marca" }], // LL06
+  "rr-lgl-hb549-7": [{ code: "7900083003178", source: "marca" }], // LL07
+  "rr-lgl-hb549-8": [{ code: "7900083003185", source: "marca" }], // LL08
+  "rr-fire-hb82341": [{ code: "6932159610868", source: "marca" }], // Firefly
+  "rr-fire-hb82341n": [{ code: "7900083013979", source: "marca" }], // Firefly N
+  "rr-fire-hb82342": [{ code: "6932159610875", source: "marca" }], // Flame
+  "rr-fire-hb82343": [{ code: "6932159610882", source: "marca" }], // Flashlight
+  "rr-fire-hb82344": [{ code: "6932159610899", source: "marca" }], // Bonfire
+  "rr-fire-hb82344n": [{ code: "7900083014006", source: "marca" }], // Firework Crush
+  "rr-fire-hb82345": [{ code: "6932159610905", source: "marca" }], // Shooting Star
+  "rr-fire-hb82346": [{ code: "6932159610912", source: "marca" }], // Firework
+  "rr-fire-hb82346n": [{ code: "7900083014020", source: "marca" }], // Supernova
+  "rr-ocs-hb70002": [{ code: "6932159616266", source: "marca" }], // OCS02
+  "rr-ocs-hb70003": [{ code: "6932159616273", source: "marca" }], // OCS03
+  "rr-ocs-hb70004": [{ code: "6932159616280", source: "marca" }], // OCS04
+  "rr-ocs-hb70005": [{ code: "6932159616297", source: "marca" }], // OCS05
+  "rr-ocs-hb70006": [{ code: "6932159616303", source: "marca" }], // OCS06
+  "rr-ogl-hb72001": [{ code: "6932159616457", source: "marca" }], // Malachite
+  "rr-ogl-hb72002": [{ code: "6932159616464", source: "marca" }], // Sunstone
+  "rr-ogl-hb72003": [{ code: "6932159616471", source: "marca" }], // Rose Quartz
+  "rr-ogl-hb72004": [{ code: "6932159616488", source: "marca" }], // Moonstone
+  "rr-usl-hb70011": [{ code: "6932159616792", source: "marca" }], // Antique
+  "rr-usl-hb70012": [{ code: "6932159616808", source: "marca" }], // Mean
+  "rr-usl-hb70013": [{ code: "6932159616815", source: "marca" }], // Chic
+  "rr-usl-hb70014": [{ code: "6932159616822", source: "marca" }], // Showy
+  "rr-usl-hb70015": [{ code: "6932159616839", source: "marca" }], // Mysterious
+  "rr-usl-hb70016": [{ code: "6932159616846", source: "marca" }], // Girly
+  "rr-ssd-hbf72001": [{ code: "7900083008500", source: "marca" }], // Misty Rose
+  "rr-ssd-hbf72002": [{ code: "7900083008517", source: "marca" }], // Red Shimmer
+  "rr-ssd-hbf72003": [{ code: "7900083008524", source: "marca" }], // Ginnamin Glow
+  "rr-ssd-hbf72004": [{ code: "7900083008531", source: "marca" }], // Sparkle Kiss
+  "rr-ssd-hbf72005": [{ code: "7900083008548", source: "marca" }], // Sunset Vibe
+  "rr-smb-hbf71001": [{ code: "7900083008821", source: "marca" }], // Timeless
+  "rr-smb-hbf71002": [{ code: "7900083008838", source: "marca" }], // Glamour
+  "rr-smb-hbf71003": [{ code: "7900083008845", source: "marca" }], // Natural
+  "rr-smb-hbf71004": [{ code: "7900083008869", source: "marca" }], // Divine
+  "rr-smb-hbf71005": [{ code: "7900083008890", source: "marca" }], // Serene
+  "rr-smb-hbf71006": [{ code: "7900083008852", source: "marca" }], // Splendor
+  "rr-smb-hbf71007": [{ code: "7900083008876", source: "marca" }], // Elegance
+  "rr-smb-hbf71008": [{ code: "7900083008883", source: "marca" }], // Radiant
+  "rr-gcm-hbf5672": [{ code: "7900083002157", source: "marca" }], // GL02
+  "rr-gcm-hbf5673": [{ code: "7900083002164", source: "marca" }], // GL03
+  "rr-gcm-hbf5674": [{ code: "7900083002171", source: "marca" }], // GL04
+  "rr-gcm-hbf5675": [{ code: "7900083002188", source: "marca" }], // GL05
+  "rr-gcm-hbf5676": [{ code: "7900083002195", source: "marca" }], // GL06
+  "rr-gcm-hbf5677": [{ code: "7900083002201", source: "marca" }], // GL07
+  "rr-gcm-hbf5678": [{ code: "7900083002218", source: "marca" }], // GL08
+  "rr-bld-hbf5681": [{ code: "7900083002027", source: "marca" }], // D01
+  "rr-bld-hbf5682": [{ code: "7900083002034", source: "marca" }], // D02
+  "rr-bld-hbf5683": [{ code: "7900083002041", source: "marca" }], // D03
+  "rr-bld-hbf5684": [{ code: "7900083002058", source: "marca" }], // D04
+  "rr-bld-hbf5685": [{ code: "7900083002065", source: "marca" }], // D05
+  "rr-bld-hbf5686": [{ code: "7900083002072", source: "marca" }], // D06
+  "rr-bld-hbf5687": [{ code: "7900083002089", source: "marca" }], // D07
+  "rr-bld-hbf5688": [{ code: "7900083002096", source: "marca" }], // D08
+  "rr-bld-hbf5689": [{ code: "7900083002102", source: "marca" }], // D09
+  "rr-bld-hbf56810": [{ code: "7900083002119", source: "marca" }], // D10
+  "rr-bld-hbf56811": [{ code: "7900083002126", source: "marca" }], // D11
+  "rr-bld-hbf56812": [{ code: "7900083002133", source: "marca" }], // D12
+  "rr-oob-hb7300": [{ code: "6932159614996", source: "marca" }], // Hydra Oil
+  "rr-ldg-hbf5691": [{ code: "7900083007909", source: "marca" }], // LD01
+  "rr-ldg-hbf5692": [{ code: "7900083007916", source: "marca" }], // LD02
+  "rr-ldg-hbf5693": [{ code: "7900083007923", source: "marca" }], // LD03
+  "rr-ldg-hbf5694": [{ code: "7900083007930", source: "marca" }], // LD04
+  "rr-ldg-hbf5695": [{ code: "7900083007947", source: "marca" }], // LD05
+  "rr-ldg-hbf5696": [{ code: "7900083007954", source: "marca" }], // LD06
+  "rr-ldg-hbf5697": [{ code: "7900083007961", source: "marca" }], // LD07
+  "rr-ldg-hbf5698": [{ code: "7900083007978", source: "marca" }], // LD08
+  "rr-ldg-hbf5699": [{ code: "7900083007985", source: "marca" }], // LD09
+  "rr-ldg-hbf56910": [{ code: "7900083007992", source: "marca" }], // LD10
+  "rr-ldg-hbf56911": [{ code: "7900083008005", source: "marca" }], // LD11
+  "rr-ldg-hbf56912": [{ code: "7900083008012", source: "marca" }], // LD12
+  "rr-aqt-hb5471": [{ code: "7900083002874", source: "marca" }], // 1
+  "rr-aqt-hb5472": [{ code: "7900083002881", source: "marca" }], // 2
+  "rr-aqt-hb5473": [{ code: "7900083002898", source: "marca" }], // 3
+  "rr-aqt-hb5474": [{ code: "7900083002904", source: "marca" }], // 4
+  "rr-vlq-hb5781": [{ code: "7900083002508", source: "marca" }], // BG01
+  "rr-vlq-hb5782": [{ code: "7900083002515", source: "marca" }], // BG02
+  "rr-vlq-hb5783": [{ code: "7900083002522", source: "marca" }], // BG03
+  "rr-vlq-hb5784": [{ code: "7900083002539", source: "marca" }], // BG04
+  "rr-vlq-hb5785": [{ code: "7900083002546", source: "marca" }], // BG05
+  "rr-vlq-hb5786": [{ code: "7900083002553", source: "marca" }], // BG06
+  "rr-vlq-hb5787": [{ code: "7900083002560", source: "marca" }], // BG07
+  "rr-vlq-hb5788": [{ code: "7900083002577", source: "marca" }], // BG08
+  "rr-sfb-hb5791": [{ code: "7900083002706", source: "marca" }], // BG01
+  "rr-sfb-hb5792": [{ code: "7900083002713", source: "marca" }], // BG02
+  "rr-sfb-hb5793": [{ code: "7900083002720", source: "marca" }], // BG03
+  "rr-sfb-hb5794": [{ code: "7900083002737", source: "marca" }], // BG04
+  "rr-sfb-hb5795": [{ code: "7900083002744", source: "marca" }], // BG05
+  "rr-sfb-hb5796": [{ code: "7900083002751", source: "marca" }], // BG06
+  "rr-sfb-hb5797": [{ code: "7900083002768", source: "marca" }], // BG07
+  "rr-sfb-hb5798": [{ code: "7900083002775", source: "marca" }], // BG08
+  "rr-vel-hb5481": [{ code: "7900083002478", source: "marca" }], // BG01
+  "rr-vel-hb5482": [{ code: "7900083002461", source: "marca" }], // BG02
+  "rr-vel-hb5483": [{ code: "7900083002454", source: "marca" }], // BG03
+  "rr-vel-hb5484": [{ code: "7900083002447", source: "marca" }], // BG04
+  "rr-vel-hb5485": [{ code: "7900083002430", source: "marca" }], // BG05
+  "rr-vel-hb5486": [{ code: "7900083002423", source: "marca" }], // BG06
+  "rr-vel-hb5487": [{ code: "7900083002485", source: "marca" }], // BG07
+  "rr-vel-hb5488": [{ code: "7900083002492", source: "marca" }], // BG08
+  "rr-glq-hb5771": [{ code: "7900083002584", source: "marca" }], // BG01
+  "rr-glq-hb5772": [{ code: "7900083002591", source: "marca" }], // BG02
+  "rr-glq-hb5773": [{ code: "7900083002607", source: "marca" }], // BG03
+  "rr-glq-hb5774": [{ code: "7900083002614", source: "marca" }], // BG04
+  "rr-glq-hb5775": [{ code: "7900083002621", source: "marca" }], // BG05
+  "rr-glq-hb5776": [{ code: "7900083002638", source: "marca" }], // BG06
+  "rr-mdm-hb86141": [{ code: "7900083000160", source: "marca" }], // CM01
+  "rr-mdm-hb86142": [{ code: "7900083000177", source: "marca" }], // CM02
+  "rr-mdm-hb86143": [{ code: "7900083000184", source: "marca" }], // CM03
+  "rr-mdm-hb86144": [{ code: "7900083000191", source: "marca" }], // CM04
+  "rr-mdm-hb86145": [{ code: "7900083000207", source: "marca" }], // CM05
+  "rr-mdm-hb86146": [{ code: "7900083000214", source: "marca" }], // CM06
+  "rr-mdm-hb86148": [{ code: "7900083000238", source: "marca" }], // CM08
+  "rr-mdm-hb86149": [{ code: "7900083000245", source: "marca" }], // CM09
+  "rr-mdm-hb861410": [{ code: "7900083000252", source: "marca" }], // CM10
+  "rr-mdm-hb861411": [{ code: "7900083000269", source: "marca" }], // CM11
+  "rr-mdm-hb861412": [{ code: "7900083000276", source: "marca" }], // CM12
+  "rr-mdm-hb861413": [{ code: "7900083000283", source: "marca" }], // CM13
+  "rr-mdm-hb861414": [{ code: "7900083000290", source: "marca" }], // CM14
+  "rr-mdm-hb861415": [{ code: "7900083000306", source: "marca" }], // CM15
+  "rr-mdm-hb861416": [{ code: "7900083000313", source: "marca" }], // CM16
+  "rr-mdm-hb861417": [{ code: "7900083000320", source: "marca" }], // CM17
+  "rr-mdm-hb861418": [{ code: "7900083000337", source: "marca" }], // CM18
+  "rr-sfx-cs10": [{ code: "7898671424521", source: "marca" }], // Maia
+  "rr-sfx-cs20": [{ code: "7898671424477", source: "marca" }], // Vega
+  "rr-sfx-cs30": [{ code: "7898671424491", source: "marca" }], // Bellatrix
+  "rr-sfx-cs40": [{ code: "7898671424415", source: "marca" }], // Navi
+  "rr-sfx-cs50": [{ code: "7898671424460", source: "marca" }], // Rana
+  "rr-sfx-cs60": [{ code: "7898671424514", source: "marca" }], // Electra
+  "rr-sfx-cs70": [{ code: "7898671424484", source: "marca" }], // Alya
+  "rr-sfx-cs80": [{ code: "7898671424507", source: "marca" }], // Adhara
+  "rr-gtn-hb5651": [{ code: "7898671424323", source: "marca" }], // Natural Peach
+  "rr-gtn-hb5652": [{ code: "7898671424316", source: "marca" }], // Natural Pink
+  "rr-gtn-hb5653": [{ code: "7898671424330", source: "marca" }], // Natural Red
+  "rr-gsh-hb822468": [{ code: "6295125036773", source: "marca" }], // 68
+  "rr-gsh-hb822469": [{ code: "6295125036780", source: "marca" }], // 69
+  "rr-gsh-hb822470": [{ code: "6295125036797", source: "marca" }], // 70
+  "rr-gsh-hb822471": [{ code: "6295125036803", source: "marca" }], // 71
+  "rr-gsh-hb822472": [{ code: "6295125036810", source: "marca" }], // 72
+  "rr-gsh-hb822473": [{ code: "6295125036827", source: "marca" }], // 73
+  "rr-gsh-hb822474": [{ code: "6295125036834", source: "marca" }], // 74
+  "rr-gsh-hb822475": [{ code: "6295125036841", source: "marca" }], // 75
+  "rr-ctm-c20": [{ code: "7898671423227", source: "marca" }], // Mauve
+  "rr-ctm-c30": [{ code: "7898671423234", source: "marca" }], // Peach
+  "rr-ctm-c40": [{ code: "7898671423241", source: "marca" }], // Berry
+  "rr-ctm-c70": [{ code: "7898671423272", source: "marca" }], // Teddy
+  "rr-top-hb82281": [{ code: "6972858360077", source: "marca" }], // 1
+  "rr-top-hb82282": [{ code: "6972858360084", source: "marca" }], // 2
+  "rr-top-hb82283": [{ code: "6972858360091", source: "marca" }], // 3
+  "rr-top-hb82284": [{ code: "6972858360107", source: "marca" }], // 4
+  "rr-trop-hb550": [{ code: "7898671420097", source: "marca" }], // Morango
+  "rr-trop-hb551": [{ code: "7898671420103", source: "marca" }], // Citrus
+  "rr-trop-hb552": [{ code: "7898671420110", source: "marca" }], // Cereja
+  "rr-trop-hb553": [{ code: "7898671420127", source: "marca" }], // Tutti-Frutti
+  "rr-ocf-hb559": [{ code: "7898671421353", source: "marca" }], // Sorvete de Baunilha
+  "rr-ocf-hb560": [{ code: "7898671421360", source: "marca" }], // Blueberry
+  "rr-ocf-hb561": [{ code: "7898671421377", source: "marca" }], // Bala de Coco
+  "rr-glz-hb822776": [{ code: "6972858360909", source: "marca" }], // 76
+  "rr-glz-hb822777": [{ code: "6972858360916", source: "marca" }], // 77
+  "rr-glz-hb822778": [{ code: "6972858360923", source: "marca" }], // 78
+  "rr-glz-hb822779": [{ code: "6972858360930", source: "marca" }], // 79
+  "rr-glz-hb822780": [{ code: "6972858360947", source: "marca" }], // 80
+  "rr-glz-hb822781": [{ code: "6972858360954", source: "marca" }], // 81
+  "rr-glz-hb822782": [{ code: "6972858360961", source: "marca" }], // 82
+  "rr-glz-hb822783": [{ code: "6972858360978", source: "marca" }], // 83
+  "rr-oil-hb8221mrg": [{ code: "6972858362163", source: "marca" }], // Morango
+  "rr-wow-hb821845": [{ code: "6295125029126", source: "marca" }], // 45
+  "rr-wow-hb821846": [{ code: "6295125029119", source: "marca" }], // 46 Marrom
+  "rr-wow-hb821847": [{ code: "6295125029096", source: "marca" }], // 47 Nude Dourado
+  "rr-wow-hb821848": [{ code: "6295125029102", source: "marca" }], // 48 Vermelho Alaranjado
+  "rr-wow-hb821849": [{ code: "6295125029133", source: "marca" }], // 49 Marrom Holográfico
+  "rr-wow-hb821850": [{ code: "6295125029140", source: "marca" }], // 50 Transparente
+  "rr-wow-hb821851": [{ code: "6295125029157", source: "marca" }], // 51 Nude Rosado
+  "rr-wow-hb821852": [{ code: "6295125029164", source: "marca" }], // 52 Dourado
+  "rr-wow-hb821853": [{ code: "6295125029188", source: "marca" }], // 53 Nude
+  "rr-wow-hb821854": [{ code: "6295125029171", source: "marca" }], // 54 Vermelho
+  "rr-wow-hb821865": [{ code: "6295125029195", source: "marca" }], // 65 Malva
+  "rr-wow-hb821866": [{ code: "6295125029201", source: "marca" }], // 66 Glitter Rosa
+  "rr-wow-hb821867": [{ code: "6295125031419", source: "marca" }], // 67 Laranja
+  "rr-gt-hb554": [{ code: "7898671421049", source: "marca" }], // Fresh Red
+  "rr-gt-hb555": [{ code: "7898671421056", source: "marca" }], // Summer Coral
+  "rr-gt-hb556": [{ code: "7898671421063", source: "marca" }], // Cranberry Juice
+  "rr-gt-hb557": [{ code: "7898671421070", source: "marca" }], // Pitaya Pool
+  "rr-bm-hb85161": [{ code: "6972858364969", source: "marca" }], // 1
+  "rr-bm-hb851638": [{ code: "6972858365157", source: "marca" }], // 38
+  "rr-bm-hb851656": [{ code: "6295125008329", source: "marca" }], // 56
+  "rr-bm-hb8516200": [{ code: "6972858365041", source: "marca" }], // 200
+  "rr-bm-hb8516211": [{ code: "6295125012128", source: "marca" }], // 211
+  "rr-bm-hb8516273": [{ code: "6972858365188", source: "marca" }], // 273
+  "rr-bm-hb8516283": [{ code: "6972858365034", source: "marca" }], // 283
+  "rr-bm-hb8516292": [{ code: "6972858365133", source: "marca" }], // 292
+  "rr-bm-hb8516301": [{ code: "6295125040602", source: "marca" }], // 301
+  "rr-bm-hb8516303": [{ code: "6972858365027", source: "marca" }], // 303
+  "rr-bm-hb8516304": [{ code: "6972858364976", source: "marca" }], // 304
+  "rr-bm-hb8516305": [{ code: "6972858364990", source: "marca" }], // 305
+  "rr-bm-hb8516306": [{ code: "6295125040626", source: "marca" }], // 306
+  "rr-bm-hb8516307": [{ code: "6972858365164", source: "marca" }], // 307
+  "rr-bm-hb8516308": [{ code: "6972858365195", source: "marca" }], // 308
+  "rr-bm-hb8516309": [{ code: "6972858364983", source: "marca" }], // 309
+  "rr-bm-hb8516310": [{ code: "6972858365171", source: "marca" }], // 310
+  "rr-bm-hb8516311": [{ code: "6295125040565", source: "marca" }], // 311
+  "rr-bm-hb8516312": [{ code: "6295125040558", source: "marca" }], // 312
+  "rr-bm-hb8516313": [{ code: "6295125040589", source: "marca" }], // 313
+  "rr-bm-hb8516314": [{ code: "6972858365119", source: "marca" }], // 314
+  "rr-bm-hb8516315": [{ code: "6295125040596", source: "marca" }], // 315
+  "rr-bm-hb8516316": [{ code: "6972858365201", source: "marca" }], // 316
+  "rr-mcool-hb82191": [{ code: "6295125033369", source: "marca" }], // Vermelho Metalizado
+  "rr-mcool-hb821910": [{ code: "6295125033345", source: "marca" }], // 10 Nude Rosado Metalizado
+  "rr-mcool-hb821913": [{ code: "6295125033499", source: "marca" }], // 13 Nude Rosado Metalizado
+  "rr-mcool-hb821961": [{ code: "6295125033505", source: "marca" }], // 61 Nude Rosado Metalizado
+  "rr-mcool-hb821963": [{ code: "6295125033451", source: "marca" }], // Pink Avermelhado Metalizado
+  "rr-mcool-hb8219190": [{ code: "6295125033413", source: "marca" }], // Marrom Escuro Metalizado
+  "rr-mcool-hb8219202": [{ code: "6295125033468", source: "marca" }], // Rosa Bebê Metalizado
+  "rr-mcool-hb8219210": [{ code: "6295125033437", source: "marca" }], // Roxo Metalizado
+  "rr-mcool-hb8219211": [{ code: "6295125033406", source: "marca" }], // Nude Chocolate Metalizado
+  "rr-mcool-hb8219230": [{ code: "6295125033475", source: "marca" }], // Intenso Metalizado
+  "rr-mcool-hb8219241": [{ code: "6295125033420", source: "marca" }], // 241 Vinho Metalizado
+  "rr-mcool-hb8219242": [{ code: "6295125033444", source: "marca" }], // Nude Metalizado
+  "rr-mcool-hb8219253": [{ code: "6295125033352", source: "marca" }], // Marrom Intenso Metalizado
+  "rr-mcool-hb8219256": [{ code: "6295125033376", source: "marca" }], // Bordô Metalizado
+  "rr-mcool-hb8219262": [{ code: "6295125033390", source: "marca" }], // Vinho Metalizado
+  "rr-mcool-hb8219273": [{ code: "6295125033383", source: "marca" }], // Marrom Metalizado
+  "rr-mcool-hb8219279": [{ code: "6295125033482", source: "marca" }], // Vermelho Intenso Metalizado
+  "rr-mcool-hb8219296": [{ code: "6295125033512", source: "marca" }], // Nude Acinzentado Metalizado
+  "rr-fmt-hb822624": [{ code: "6972858363375", source: "marca" }], // 24
+  "rr-fmt-hb8226353": [{ code: "6295125035813", source: "marca" }], // 353
+  "rr-fmt-hb8226354": [{ code: "6295125035820", source: "marca" }], // 354
+  "rr-fmt-hb8226356": [{ code: "6972858363535", source: "marca" }], // 356
+  "rr-fmt-hb8226357": [{ code: "6295125035851", source: "marca" }], // 357
+  "rr-fmt-hb8226358": [{ code: "6295125035868", source: "marca" }], // 358
+  "rr-fmt-hb8226359": [{ code: "6295125035875", source: "marca" }], // 359
+  "rr-fmt-hb8226360": [{ code: "6295125035882", source: "marca" }], // 360
+  "rr-fmt-hb8226361": [{ code: "6295125035899", source: "marca" }], // 361
+  "rr-fmt-hb8226362": [{ code: "6972858363436", source: "marca" }], // 362
+  "rr-fmt-hb8226363": [{ code: "6295125035912", source: "marca" }], // 363
+  "rr-fmt-hb8226364": [{ code: "6972858363344", source: "marca" }], // 364
+  "rr-fmt-hb8226365": [{ code: "6295125035936", source: "marca" }], // 365
+  "rr-fmt-hb8226366": [{ code: "6295125035943", source: "marca" }], // 366
+  "rr-fmt-hb8226367": [{ code: "6295125035950", source: "marca" }], // 367
+  "rr-fmt-hb8226368": [{ code: "6295125035967", source: "marca" }], // 368
+  "rr-fmt-hb8226369": [{ code: "6295125035974", source: "marca" }], // 369
+  "rr-fmt-hb8226370": [{ code: "6295125035981", source: "marca" }], // 370
+  "rr-fmt-hb8226371": [{ code: "6972858363351", source: "marca" }], // 371
+  "rr-fmt-hb8226372": [{ code: "6972858363368", source: "marca" }], // 372
+  "rr-fmt-hb8226373": [{ code: "6972858363382", source: "marca" }], // 373
+  "rr-fmt-hb8226374": [{ code: "6972858363399", source: "marca" }], // 374
+  "rr-fmt-hb8226375": [{ code: "6972858363443", source: "marca" }], // 375
+  "rr-flq-hb8229354": [{ code: "6972858367632", source: "marca" }], // 354
+  "rr-flq-hb8229355": [{ code: "6972858367694", source: "marca" }], // 355
+  "rr-flq-hb8229357": [{ code: "6972858367663", source: "marca" }], // 357
+  "rr-flq-hb8229358": [{ code: "6972858367700", source: "marca" }], // 358
+  "rr-flq-hb8229359": [{ code: "6972858367687", source: "marca" }], // 359
+  "rr-flq-hb8229360": [{ code: "6972858367649", source: "marca" }], // 360
+  "rr-flq-hb8229361": [{ code: "6972858367670", source: "marca" }], // 361
+  "rr-flq-hb8229362": [{ code: "6972858367656", source: "marca" }], // 362
+  "rr-skg-hb8223353": [{ code: "6295125036872", source: "marca" }], // 353
+  "rr-skg-hb8223354": [{ code: "6295125036889", source: "marca" }], // 354
+  "rr-skg-hb8223355": [{ code: "6295125036896", source: "marca" }], // 355
+  "rr-skg-hb8223356": [{ code: "6295125036902", source: "marca" }], // 356
+  "rr-skg-hb8223357": [{ code: "6295125036919", source: "marca" }], // 357
+  "rr-skg-hb8223358": [{ code: "6295125036926", source: "marca" }], // 358
+  "rr-skg-hb8223359": [{ code: "6295125036933", source: "marca" }], // 359
+  "rr-skg-hb8223360": [{ code: "6295125036940", source: "marca" }], // 360
+  "rr-skg-hb8223361": [{ code: "6295125036957", source: "marca" }], // 361
+  "rr-skg-hb8223362": [{ code: "6295125036964", source: "marca" }], // 362
+  "rr-skg-hb8223363": [{ code: "6295125036971", source: "marca" }], // 363
+  "rr-skg-hb8223364": [{ code: "6295125036988", source: "marca" }], // 364
+  "rr-skg-hb8223365": [{ code: "6295125036995", source: "marca" }], // 365
+  "rr-skg-hb8223366": [{ code: "6295125037008", source: "marca" }], // 366
+  "rr-skg-hb8223367": [{ code: "6295125037015", source: "marca" }], // 367
+  "rr-skg-hb8223368": [{ code: "6295125037022", source: "marca" }], // 368
+  "rr-skg-hb8223369": [{ code: "6295125037039", source: "marca" }], // 369
+  "rr-skg-hb8223370": [{ code: "6295125037046", source: "marca" }], // 370
+  "rr-dm7-hb860719": [{ code: "6295125030856", source: "marca" }], // 19
+  "rr-dm7-hb860730": [{ code: "6295125030764", source: "marca" }], // 30
+  "rr-dm7-hb860738": [{ code: "6295125030863", source: "marca" }], // 38
+  "rr-dm7-hb860765": [{ code: "6295125030818", source: "marca" }], // 65
+  "rr-dm7-hb860775": [{ code: "6295125028921", source: "marca" }], // 75
+  "rr-dm7-hb8607173": [{ code: "6295125030795", source: "marca" }], // 173
+  "rr-dm7-hb8607199": [{ code: "6295125030771", source: "marca" }], // 199
+  "rr-dm7-hb8607235": [{ code: "6295125030788", source: "marca" }], // 235
+  "rr-dm7-hb8607243": [{ code: "6295125031006", source: "marca" }], // 243
+  "rr-dm7-hb8607246": [{ code: "6295125030870", source: "marca" }], // 246
+  "rr-dm7-hb8607248": [{ code: "6295125030849", source: "marca" }], // 248
+  "rr-dm7-hb8607273": [{ code: "6295125030757", source: "marca" }], // 273
+  "rr-dm7-hb8607283": [{ code: "6295125028914", source: "marca" }], // 283
+  "rr-dm7-hb8607290": [{ code: "6295125030740", source: "marca" }], // 290
+  "rr-dm7-hb8607291": [{ code: "6295125030733", source: "marca" }], // 291
+  "rr-dm7-hb8607292": [{ code: "6295125030825", source: "marca" }], // 292
+  "rr-fdm-hb860865": [{ code: "6972858364822", source: "marca" }], // 65
+  "rr-fdm-hb8608211": [{ code: "6972858364891", source: "marca" }], // 211
+  "rr-fdm-hb8608302": [{ code: "6972858361029", source: "marca" }], // 302
+  "rr-fdm-hb8608303": [{ code: "6972858364907", source: "marca" }], // 303
+  "rr-fdm-hb8608304": [{ code: "6972858364815", source: "marca" }], // 304
+  "rr-fdm-hb8608306": [{ code: "6972858364914", source: "marca" }], // 306
+  "rr-fdm-hb8608307": [{ code: "6972858361043", source: "marca" }], // 307
+  "rr-fdm-hb8608309": [{ code: "6972858361111", source: "marca" }], // 309
+  "rr-fdm-hb8608310": [{ code: "6972858364860", source: "marca" }], // 310
+  "rr-fdm-hb8608311": [{ code: "6972858361104", source: "marca" }], // 311
+  "rr-fdm-hb8608312": [{ code: "6972858364884", source: "marca" }], // 312
+  "rr-fdm-hb8608313": [{ code: "6972858364846", source: "marca" }], // 313
+  "rr-fdm-hb8608315": [{ code: "6972858361098", source: "marca" }], // 315
+  "rr-fdm-hb8608316": [{ code: "6972858361012", source: "marca" }], // 316
+  "rr-fdm-hb8608356": [{ code: "6972858364938", source: "marca" }], // 356
+  "rr-fdm-hb8608359": [{ code: "6972858361036", source: "marca" }], // 359
+  "rr-fdm-hb8608360": [{ code: "6972858361005", source: "marca" }], // 360
+  "rr-fdm-hb8608361": [{ code: "6972858361074", source: "marca" }], // 361
+  "rr-fdm-hb8608362": [{ code: "6972858361081", source: "marca" }], // 362
+  "rr-fdm-hb8608364": [{ code: "6972858364839", source: "marca" }], // 364
+  "rr-fdm-hb8608366": [{ code: "6972858364853", source: "marca" }], // 366
+  "rr-fdm-hb8608369": [{ code: "6972858364921", source: "marca" }], // 369
+  "rr-dm6-hb860624": [{ code: "6295125025296", source: "marca" }], // 24
+  "rr-dm6-hb860665": [{ code: "6295125026903", source: "marca" }], // 65
+  "rr-dm6-hb8606211": [{ code: "6295125013033", source: "marca" }], // 211
+  "rr-dm6-hb8606253": [{ code: "6972858364655", source: "marca" }], // 253
+  "rr-dm6-hb8606303": [{ code: "6972858364624", source: "marca" }], // 303
+  "rr-dm6-hb8606310": [{ code: "6972858364587", source: "marca" }], // 310
+  "rr-dm6-hb8606313": [{ code: "6972858364563", source: "marca" }], // 313
+  "rr-dm6-hb8606353": [{ code: "6295125041555", source: "marca" }], // 353
+  "rr-dm6-hb8606355": [{ code: "6295125041579", source: "marca" }], // 355
+  "rr-dm6-hb8606356": [{ code: "6295125041562", source: "marca" }], // 356
+  "rr-dm6-hb8606357": [{ code: "6295125041456", source: "marca" }], // 357
+  "rr-dm6-hb8606358": [{ code: "6295125041463", source: "marca" }], // 358
+  "rr-dm6-hb8606359": [{ code: "6295125041500", source: "marca" }], // 359
+  "rr-dm6-hb8606360": [{ code: "6295125041470", source: "marca" }], // 360
+  "rr-dm6-hb8606361": [{ code: "6295125041494", source: "marca" }], // 361
+  "rr-dm6-hb8606362": [{ code: "6295125041487", source: "marca" }], // 362
+  "rr-dm6-hb8606363": [{ code: "6295125041548", source: "marca" }], // 363
+  "rr-dm6-hb8606364": [{ code: "6295125041449", source: "marca" }], // 364
+  "rr-dm6-hb8606366": [{ code: "6295125041517", source: "marca" }], // 366
+  "rr-dm6-hb8606367": [{ code: "6295125041531", source: "marca" }], // 367
+  "rr-dm6-hb8606369": [{ code: "6295125041524", source: "marca" }], // 369
+  "rr-fduo-hb822524": [{ code: "6972858363184", source: "marca" }], // 24
+  "rr-fduo-hb8225357": [{ code: "6295125035769", source: "marca" }], // 357
+  "rr-fduo-hb8225359": [{ code: "6972858363269", source: "marca" }], // 359
+  "rr-fduo-hb8225360": [{ code: "6972858363238", source: "marca" }], // 360
+  "rr-fduo-hb8225362": [{ code: "6972858363245", source: "marca" }], // 362
+  "rr-fduo-hb8225363": [{ code: "6295125035721", source: "marca" }], // 363
+  "rr-fduo-hb8225364": [{ code: "6295125035714", source: "marca" }], // 364
+  "rr-fduo-hb8225365": [{ code: "6295125035653", source: "marca" }], // 365
+  "rr-fduo-hb8225366": [{ code: "6972858363276", source: "marca" }], // 366
+  "rr-fduo-hb8225367": [{ code: "6295125035707", source: "marca" }], // 367
+  "rr-fduo-hb8225368": [{ code: "6295125035677", source: "marca" }], // 368
+  "rr-fduo-hb8225369": [{ code: "6972858363283", source: "marca" }], // 369
+  "rr-fduo-hb8225370": [{ code: "6295125035691", source: "marca" }], // 370
+  "rr-fduo-hb8225371": [{ code: "6972858363160", source: "marca" }], // 371
+  "rr-fduo-hb8225372": [{ code: "6972858363177", source: "marca" }], // 372
+  "rr-fduo-hb8225373": [{ code: "6972858363191", source: "marca" }], // 373
+  "rr-fduo-hb8225374": [{ code: "6972858363207", source: "marca" }], // 374
+  "rr-fduo-hb8225375": [{ code: "6972858363252", source: "marca" }], // 375
+  "rr-gb-hb8222coco": [{ code: "6972858367137", source: "marca" }], // Coconut
+  "rr-gb-hb8222pea": [{ code: "6972858367120", source: "marca" }], // Peachilicious
+  "rr-gb-hb8222sug": [{ code: "6972858367144", source: "marca" }], // Sugar Berry
+  "rr-dlb-hb8528fro": [{ code: "6972858367076", source: "marca" }], // Froot Kiss
+  "rr-dlb-hb8528ki": [{ code: "6972858367083", source: "marca" }], // Kiwi Party
+  "rr-dlb-hb8528str": [{ code: "6972858367069", source: "marca" }], // Strawberry Week
+  "rr-fps-hb558": [{ code: "7898671421629", source: "marca" }], // FPS 15
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
