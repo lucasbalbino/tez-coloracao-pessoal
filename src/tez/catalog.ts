@@ -2674,6 +2674,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-alice": {
+    brand: "Avon",
+    name: "Alice Gloss Labial",
+    category: "GLOSS LABIAL · BRILHANTE",
+    desc: "Gloss cremoso da coleção Alice no País das Maravilhas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6304,6 +6312,11 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em avon.com.br em 30/12/2026: produto aberto na foto oficial, uma leitura para cada metade.
   ...shades("avon-ctbm", "estimada", [
     ["174928", "Moranguinho", "#dd6a6b", "rosa coral", "#c5443f", "vermelho queimado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: textura do produto na foto oficial, a parte de cor cheia.
+  ...shades("avon-alice", "estimada", [
+    ["244327", "Elixir Sereno", "#9c584d", "marrom rosado"],
+    ["244338", "Elixir Escarlate", "#942d3b", "vermelho escuro"],
   ]),
 ];
 
