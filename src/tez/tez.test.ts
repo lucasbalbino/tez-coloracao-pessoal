@@ -55,7 +55,7 @@ test("só a entrada e as páginas legais abrem sem conta", () => {
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("veil PESSEGO").map((p) => p.id), ["kiko-lmv-09"]);
   assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13", "kiko-3dx-11"]);
-  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051"]);
+  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787"]);
   assert.deepEqual(searchProducts("  "), []);
 });
 

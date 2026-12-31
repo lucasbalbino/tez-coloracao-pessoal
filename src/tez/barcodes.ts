@@ -2401,6 +2401,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-aqt-hb5472": [{ code: "7900083002881", source: "marca" }], // 2
   "rr-aqt-hb5473": [{ code: "7900083002898", source: "marca" }], // 3
   "rr-aqt-hb5474": [{ code: "7900083002904", source: "marca" }], // 4
+  "rr-vlq-hb5781": [{ code: "7900083002508", source: "marca" }], // BG01
+  "rr-vlq-hb5782": [{ code: "7900083002515", source: "marca" }], // BG02
+  "rr-vlq-hb5783": [{ code: "7900083002522", source: "marca" }], // BG03
+  "rr-vlq-hb5784": [{ code: "7900083002539", source: "marca" }], // BG04
+  "rr-vlq-hb5785": [{ code: "7900083002546", source: "marca" }], // BG05
+  "rr-vlq-hb5786": [{ code: "7900083002553", source: "marca" }], // BG06
+  "rr-vlq-hb5787": [{ code: "7900083002560", source: "marca" }], // BG07
+  "rr-vlq-hb5788": [{ code: "7900083002577", source: "marca" }], // BG08
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

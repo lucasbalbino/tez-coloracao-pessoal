@@ -3153,6 +3153,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-vlq": {
+    brand: "Ruby Rose",
+    name: "Glass Velvety Líquido",
+    category: "BATOM LÍQUIDO · AVELUDADO",
+    desc: "Batom líquido de alta cobertura e acabamento aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7304,6 +7311,18 @@ export const PRODUCTS: Product[] = [
     ["hbf56910", "LD10", "#52180d", "marrom escuro"],
     ["hbf56911", "LD11", "#730c37", "vinho"],
     ["hbf56912", "LD12", "#750007", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-vlq", "estimada", [
+    ["hb5781", "BG01", "#9d6c5c", "nude terracota"],
+    ["hb5782", "BG02", "#945e5c", "marrom rosado"],
+    ["hb5783", "BG03", "#ad605f", "marrom rosado"],
+    ["hb5784", "BG04", "#b31e31", "vermelho cereja"],
+    ["hb5785", "BG05", "#913f4a", "vinho"],
+    ["hb5786", "BG06", "#a85d50", "nude terracota"],
+    ["hb5787", "BG07", "#a32246", "vinho"],
+    ["hb5788", "BG08", "#881b1d", "vermelho escuro"],
   ]),
 ];
 
