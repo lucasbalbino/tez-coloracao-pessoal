@@ -3620,6 +3620,13 @@ export const LINES = {
     desc: "Batom líquido de alta cobertura e acabamento matte.",
     bareNames: true,
   },
+  "vult-su": {
+    brand: "Vult",
+    name: "Surprise",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8409,6 +8416,13 @@ export const PRODUCTS: Product[] = [
     ["06", "Cor 06", "#7e2827", "vermelho escuro"],
     ["07", "Cor 07", "#884a4b", "marrom avermelhado"],
     ["08", "Cor 08", "#663c40", "marrom escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-su", "estimada", [
+    ["fantastic-pink", "Fantastic Pink", "#cf3c66", "pink magenta"],
+    ["illusion-red", "Illusion Red", "#b73130", "vermelho"],
+    ["magic-wine", "Magic Wine", "#57232f", "vinho escuro"],
+    ["surprise-nude", "Surprise Nude", "#ad7155", "nude terracota"],
   ]),
 ];
 
