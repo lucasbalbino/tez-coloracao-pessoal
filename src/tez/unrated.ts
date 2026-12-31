@@ -452,6 +452,11 @@ export const UNRATED: Unrated[] = [
     ["169801", "Glow Fantasy"],
   ]),
   ...tones("avon-ucr", "amostra", [["135521", "Rosa Queimado"]]),
+  ...tones("avon-lg", "amostra", [
+    ["244433", "Nude Rosado"],
+    ["244436", "Nude Castanho"],
+  ]),
+  ...tones("avon-lg", "transparente", [["244438", "Natural"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -2571,6 +2571,14 @@ export const LINES = {
     desc: "Batom em bala de acabamento luminoso com núcleo hidratante.",
     bareNames: true,
   },
+  "avon-lg": {
+    brand: "Avon",
+    name: "Make Up + Care Sérum Lip Gloss",
+    category: "GLOSS LABIAL · BRILHANTE",
+    desc: "Gloss com sérum, de cor translúcida e brilho espelhado, com FPS 20.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6078,6 +6086,13 @@ export const PRODUCTS: Product[] = [
     ["152744", "Marsala Rosê", "#cf5e60", "rosa queimado"],
     ["152746", "Vermelho Vinho", "#9c1f2f", "vermelho queimado"],
     ["152747", "Rosado Frio", "#de4a6e", "rosa pink"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: a linha inteira. O site troca imagens entre os tons.
+  ...shades("avon-lg", "estimada", [
+    ["244434", "Cereja Cristal", "#ad3836", "vermelho queimado"],
+    ["244435", "Rosa Encanto", "#b14859", "malva rosado"],
   ]),
 ];
 
