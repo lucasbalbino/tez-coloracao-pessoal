@@ -658,6 +658,11 @@ export const UNRATED: Unrated[] = [
     ["hb552", "Cereja"],
     ["hb553", "Tutti-Frutti"],
   ]),
+  ...tones("rr-ocf", "transparente", [
+    ["hb559", "Sorvete de Baunilha"],
+    ["hb560", "Blueberry"],
+    ["hb561", "Bala de Coco"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
