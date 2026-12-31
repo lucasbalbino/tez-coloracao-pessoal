@@ -2937,6 +2937,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-ssl": {
+    brand: "Ruby Rose",
+    name: "Silk Skin Comfort Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido com aplicador.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6827,6 +6834,22 @@ export const PRODUCTS: Product[] = [
     ["hbl6600-3", "SI30", "#411a0d", "marrom escuro"],
     ["hbl6600-4", "SI40", "#670911", "vermelho escuro"],
     ["hbl6600-5", "SI50", "#480004", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: A loja chama a linha de Batom Líquido Silk Skin no título e de Confort Lips na descrição;
+  // confirmar o nome e o acabamento. SL04 tem fotos de duas cores (marrom rosado e vermelho). SL12 usa duas
+  // fotos do SL06 e uma de outro tom. Os dois ficaram em estudo.
+  ...shades("rr-ssl", "estimada", [
+    ["hbl6201-1", "SL01", "#883534", "marrom avermelhado"],
+    ["hbl6201-2", "SL02", "#824563", "malva escuro"],
+    ["hbl6201-3", "SL03", "#734449", "marrom avermelhado"],
+    ["hbl6201-5", "SL05", "#895156", "malva escuro"],
+    ["hbl6201-6", "SL06", "#6c4639", "marrom escuro"],
+    ["hbl6201-7", "SL07", "#ab4c39", "laranja queimado"],
+    ["hbl6201-8", "SL08", "#945a46", "nude terracota"],
+    ["hbl6201-9", "SL09", "#993a63", "ameixa"],
+    ["hbl6201-10", "SL10", "#734945", "marrom"],
   ]),
 ];
 

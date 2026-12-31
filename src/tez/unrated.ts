@@ -567,6 +567,10 @@ export const UNRATED: Unrated[] = [
   // CONFERIR: O motivo "quase sem cor" foi deduzido da foto, em que o óleo é um rosa quase transparente.
   ...tones("rr-flow", "transparente", [["hbl6509", "Flowing"]]),
   ...tones("rr-ink", "fantasia", [["hbl6600-6", "SI60"]]),
+  ...tones("rr-ssl", "amostra", [
+    ["hbl6201-4", "SL04"],
+    ["hbl6201-12", "SL12"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

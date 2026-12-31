@@ -2213,6 +2213,17 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ink-hbl6600-4": [{ code: "7900083012149", source: "marca" }], // SI40
   "rr-ink-hbl6600-5": [{ code: "7900083012156", source: "marca" }], // SI50
   "rr-ink-hbl6600-6": [{ code: "7900083012163", source: "marca" }], // SI60
+  "rr-ssl-hbl6201-1": [{ code: "7897840304343", source: "marca" }], // SL01
+  "rr-ssl-hbl6201-2": [{ code: "7897840304350", source: "marca" }], // SL02
+  "rr-ssl-hbl6201-3": [{ code: "7897840304367", source: "marca" }], // SL03
+  "rr-ssl-hbl6201-4": [{ code: "7897840304374", source: "marca" }], // SL04
+  "rr-ssl-hbl6201-5": [{ code: "7897840304381", source: "marca" }], // SL05
+  "rr-ssl-hbl6201-6": [{ code: "7897840304398", source: "marca" }], // SL06
+  "rr-ssl-hbl6201-7": [{ code: "7897840304404", source: "marca" }], // SL07
+  "rr-ssl-hbl6201-8": [{ code: "7897840304411", source: "marca" }], // SL08
+  "rr-ssl-hbl6201-9": [{ code: "7897840304428", source: "marca" }], // SL09
+  "rr-ssl-hbl6201-10": [{ code: "7897840304435", source: "marca" }], // SL10
+  "rr-ssl-hbl6201-12": [{ code: "7897840304466", source: "marca" }], // SL12
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
