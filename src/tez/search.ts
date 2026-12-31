@@ -228,22 +228,41 @@ export function brandPicks(query: string, n = 5): string[] {
 const nearest = (a: Product, b: Product) =>
   Math.min(...endsOf(a).flatMap((x) => endsOf(b).map((y) => distance(x.shade, y.shade))));
 
+/** O que o produto é, sem o acabamento: do mais específico ao mais geral, vale a primeira regra que servir. */
+const KINDS: [RegExp, string][] = [
+  [/^MULTIFUNCIONAL|· MULTIFUNCIONAL$|^BATOM E BLUSH/, "multifuncional"],
+  [/^(BATOM LÍQUIDO|MOUSSE)|^LÁBIOS · COR E BRILHO$/, "batom líquido"],
+  [/^BATOM/, "batom"],
+  [/^(LÁPIS|DELINEADOR)/, "lápis"],
+  [/^(GLOSS|GLITTER|BRILHO LABIAL)/, "gloss"],
+  [/^ÓLEO/, "óleo"],
+  [/^(BÁLSAMO|HIDRATANTE)|^LÁBIOS · COR SUAVE$/, "bálsamo"],
+  [/^(LIP TINT|TINTA|CANETA)/, "tinta"],
+];
+/** O tipo de produto de uma categoria do catálogo, para "Cores parecidas"; undefined se nenhuma regra servir. */
+export const productKind = (category: string) => KINDS.find(([r]) => r.test(category))?.[1];
+
 /** Até esta distância (ΔE 76), duas cores passam por parecidas. */
 export const CLOSE = 8;
+/** Quanto pesa ser de outro tipo: até o dobro de CLOSE, um tom do mesmo tipo vem antes de qualquer outro. */
+export const OTHER_KIND = 2 * CLOSE;
 const drawnNear = new Map<string, { x: Product; d: number }[]>();
 
 /**
- * "Cores parecidas": de cada uma das outras marcas, o tom mais próximo do produto.
- * Sorteia entre os que passam por parecidos; se faltarem, entram os seguintes. Vai
- * do mais próximo ao mais distante e, como no Início, vale até recarregar a página.
+ * "Cores parecidas": de cada uma das outras marcas, o tom mais próximo do produto, de
+ * preferência do mesmo tipo (batom com batom, lápis com lápis). Os de outro tipo só
+ * entram quando faltam cores próximas no mesmo. Sorteia entre os que passam por
+ * parecidos; se faltarem, entram os seguintes. Vai do mais próximo ao mais distante,
+ * com os do mesmo tipo na frente, e, como no Início, vale até recarregar a página.
  */
 export function similarTo(p: Product, n: number): Product[] {
   let list = drawnNear.get(p.id);
   if (!list) {
     const best = new Map<string, { x: Product; d: number }>();
+    const kind = productKind(p.category);
     for (const x of PRODUCTS) {
       if (x.brand === p.brand) continue;
-      const d = nearest(x, p);
+      const d = nearest(x, p) + (productKind(x.category) === kind ? 0 : OTHER_KIND);
       if (d < (best.get(x.brand)?.d ?? Infinity)) best.set(x.brand, { x, d });
     }
     const near = [...best.values()].sort((a, b) => a.d - b.d);

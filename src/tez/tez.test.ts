@@ -9,10 +9,11 @@ import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
 import { ALIGNED, analyze, compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ranking, GREAT, scoreOf, USABLE } from "./logic";
+import { centered, cropSide, fitCrop, MAX_ZOOM } from "./photo";
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, productKind, OTHER_KIND, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, duoUse, tipKindOf, TIPS, type TipKind } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -55,7 +56,7 @@ test("só a entrada e as páginas legais abrem sem conta", () => {
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("veil PESSEGO").map((p) => p.id), ["kiko-lmv-09"]);
   assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13", "kiko-3dx-11"]);
-  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787", "vult-cl-103773"]);
+  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787", "vult-cl-103773", "c1g-mv-merlot", "c1g-mv-savana"]);
   assert.deepEqual(searchProducts("  "), []);
 });
 
@@ -123,11 +124,49 @@ test("parecidos são os mais próximos de outras marcas, uma por produto, e o so
     assert.deepEqual(similarTo(p, 4), four, p.id);
   }
   // A mesma cor em outra marca não fica atrás de uma cor distante.
-  const p = PRODUCTS[0], gap = (x: Product) => Math.min(...endsOf(x).map((e) => distance(e.shade, p.shade)));
+  const p = PRODUCTS[0], gap = (x: Product) => Math.min(...endsOf(x).map((e) => distance(e.shade, p.shade))) + (productKind(x.category) === productKind(p.category) ? 0 : OTHER_KIND);
   for (const x of similarTo(p, 4)) {
     const own = PRODUCTS.filter((y) => y.brand === x.brand);
     assert.equal(gap(x), Math.min(...own.map(gap)), x.id);
   }
+});
+
+test("parecidos são do mesmo tipo de produto sempre que há cor próxima nele", () => {
+  for (const { category } of Object.values(LINES)) assert.ok(productKind(category) || category === "PRIMER LABIAL · INCOLOR", category);
+  for (const [category, kind] of [
+    ["BATOM · MATTE", "batom"], ["BATOM EM LÁPIS · MATTE", "batom"], ["BATOM LÍQUIDO · MATTE", "batom líquido"], ["MOUSSE LABIAL · MATTE", "batom líquido"],
+    ["LÁPIS · OLHOS E LÁBIOS", "lápis"], ["BÁLSAMO · MULTIFUNCIONAL", "multifuncional"], ["BÁLSAMO LABIAL · COM COR", "bálsamo"], ["CANETA LABIAL · TINT", "tinta"],
+  ]) assert.equal(productKind(category), kind, category);
+  let changed = 0;
+  // Um produto de cada linha basta para passar por todos os tipos.
+  for (const p of new Map(PRODUCTS.map((x) => [`${x.brand} ${x.line}`, x])).values()) {
+    const list = similarTo(p, 4), same = (x: Product) => productKind(x.category) === productKind(p.category);
+    const far = (x: Product) => Math.min(...endsOf(x).flatMap((a) => endsOf(p).map((b) => distance(a.shade, b.shade))));
+    // Os do mesmo tipo vêm na frente, a não ser que a cor deles já seja bem distante.
+    const first = list.findIndex((x) => !same(x));
+    if (first >= 0) for (const x of list.slice(first)) if (same(x)) assert.ok(far(x) >= OTHER_KIND, `${p.id} ${x.id}`);
+    // Outro tipo só entra se faltarem marcas com cor próxima no mesmo.
+    const near = new Set(PRODUCTS.filter((x) => x.brand !== p.brand && same(x) && far(x) < OTHER_KIND).map((x) => x.brand));
+    assert.ok(list.filter(same).length >= Math.min(4, near.size), p.id);
+    if (list.every(same)) changed++;
+  }
+  assert.ok(changed > 0);
+});
+
+test("o recorte da foto nunca sai da imagem, começa no centro e respeita os limites", () => {
+  const wide = { width: 1600, height: 900 };
+  assert.deepEqual(centered(wide), { x: 800, y: 450, zoom: 1 });
+  assert.deepEqual(fitCrop(wide, centered(wide)), centered(wide));
+  // Sem aproximar, uma foto deitada só corre para os lados.
+  assert.deepEqual(fitCrop(wide, { x: 0, y: 0, zoom: 1 }), { x: 450, y: 450, zoom: 1 });
+  assert.deepEqual(fitCrop(wide, { x: 9999, y: 9999, zoom: 2 }), { x: 1375, y: 675, zoom: 2 });
+  assert.equal(fitCrop(wide, { x: 800, y: 450, zoom: 0.1 }).zoom, 1);
+  assert.equal(fitCrop(wide, { x: 800, y: 450, zoom: 99 }).zoom, MAX_ZOOM);
+  for (const img of [wide, { width: 900, height: 1600 }, { width: 500, height: 500 }])
+    for (const zoom of [1, 1.7, MAX_ZOOM]) for (const [x, y] of [[-50, 5000], [5000, -50], [300, 300]]) {
+      const c = fitCrop(img, { x, y, zoom }), half = cropSide(img, zoom) / 2;
+      assert.ok(c.x - half >= 0 && c.x + half <= img.width && c.y - half >= 0 && c.y + half <= img.height, JSON.stringify(c));
+    }
 });
 
 test("dados salvos inválidos são descartados", () => {
@@ -445,7 +484,13 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   const vult = ["vult-lr-37422"];
   // No Batom Balão, da Vizzela, a loja da marca e o varejo trocam entre si os códigos destes dois.
   const vizzela = ["1338", "1339"].map((c) => `vzl-bi-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela]);
+  // Na Contém 1g, faltam os que não têm código publicado ou que as lojas trocam entre si.
+  const contem1g = ["c1g-mv-glam-orange", "c1g-mv-euforia", "c1g-tb-electra"];
+  // Na Detoni Beauty, faltam os que o site e o varejo não mostram.
+  const detoni = ["detoni-lv-amberbrown", "detoni-lv-fadedrose", "detoni-lv-tandoorispice", "detoni-lg-lg002db", "detoni-lg-rosenude", "detoni-lg-lg004db"];
+  // Os dois da Coffee Make, da Nina Makeup, só são vendidos em um kit.
+  const nina = ["nina-cm-10330", "nina-cm-10331"];
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g, ...detoni, ...nina]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);

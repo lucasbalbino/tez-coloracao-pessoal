@@ -793,6 +793,45 @@ export const UNRATED: Unrated[] = [
     ["peach", "Peach Pie"],
     ["vanilla", "Vanilla Cake"],
   ]),
+  ...tones("c1g-lg", "amostra", [["sentinela", "Sentinela"]]),
+  ...tones("detoni-lv", "amostra", [["gingerspice", "Ginger Spice"]]),
+  ...tones("detoni-rb", "transparente", [
+    ["bl003db", "Clear"],
+    ["rb008db", "Honey Glow"],
+    ["rb011db", "Salted Butter"],
+  ]),
+  ...tones("detoni-rb", "muda", [["rb012db", "Lolly Balm"]]),
+  ...tones("detoni-pbb", "amostra", [
+    ["pbb001db", "Pistacchio"],
+    ["pbb002db", "Cioccolato Belga"],
+    ["pbb003db", "Lampone"],
+    ["pbb004db", "Fragola"],
+  ]),
+  ...tones("detoni-lg", "transparente", [["lg001db", "Crystal Lips"]]),
+  ...tones("detoni-oil", "transparente", [
+    ["lo001db", "Fresh Citrus"],
+    ["lo003db", "Cold Breeze"],
+    ["lo005db", "Golden Snow"],
+  ]),
+  ...tones("detoni-oil", "muda", [
+    ["lo002db", "Ice Berry"],
+    ["lo004db", "Candy Frost"],
+  ]),
+  ...tones("nina-ig", "amostra", [["pink", "Pink"]]),
+  ...tones("nina-lm", "transparente", [
+    ["10021", "Clear"],
+    ["framboesa", "Framboesa"],
+    ["nude", "Nude"],
+  ]),
+  ...tones("nina-sc", "amostra", [
+    ["10036", "Mauve"],
+    ["10037", "Night"],
+  ]),
+  ...tones("nina-gx", "transparente", [
+    ["10044", "Sedna"],
+    ["10045", "Saturno"],
+    ["10046", "Marte"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
