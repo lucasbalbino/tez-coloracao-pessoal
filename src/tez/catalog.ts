@@ -2258,6 +2258,13 @@ export const LINES = {
     desc: "Batom em bastão, de alta cobertura e acabamento semimatte.",
     bareNames: true,
   },
+  "bot-mhp": {
+    brand: "O Boticário",
+    name: "Make B. Hyaluronic Batom Preenchedor",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso, com uma versão sem cor.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5384,6 +5391,14 @@ export const PRODUCTS: Product[] = [
     ["b87802", "Nude Chic", "#8e5d56", "marrom taupe"],
     ["b87803", "Cinnamon", "#7f4d46", "marrom"],
     ["b87804", "Rich Brown", "#815643", "marrom"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Red Classic, que não tem essa
+  // amostra, foto da textura, recorte no centro da amostra.
+  ...shades("bot-mhp", "estimada", [
+    ["b55981", "Red Classic", "#a62f38", "vermelho queimado"],
+    ["b55982", "Nude Chic", "#ae5159", "malva rosado"],
+    ["b55983", "Rose Blush", "#b04b5b", "malva rosado"],
+    ["b55984", "Candy Tofee", "#bf6354", "nude terracota"],
   ]),
 ];
 

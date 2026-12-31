@@ -2161,4 +2161,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mhc-b87802": qdb("B87802/cdb423d2-ac11-41b8-9dd7-3e3cdd89074a-bt-12-26-makeb-hyaluronic-batom-nude-chic-87802-1.jpg"),
   "bot-mhc-b87803": qdb("B87803/7176d34f-8a67-46cd-b583-130bd2e2a232-bt-12-26-makeb-hyaluronic-batom-cinnamon-87803-1.jpg"),
   "bot-mhc-b87804": qdb("B87804/2cde0150-f918-4f8f-b534-0d488d735711-bt-12-26-makeb-hyaluronic-batom-rich-brown-87804-1.jpg"),
+  "bot-mhp-b55981": qdb("B55981/41212e21-fa41-4233-81fc-914fe6103608-bot-55981-make-b-hyaluronic-batom-red-classic-frontal-01.jpg"),
+  "bot-mhp-b55982": qdb("B55982/77924f63-708b-4aea-92a7-e2b3b924edaa-bot-55982-make-b-hyaluronic-batom-nude-chic-frontal-01.jpg"),
+  "bot-mhp-b55983": qdb("B55983/07c932a3-cf04-4b16-a441-495c21d3fa81-bot-55983-make-b-hyaluronic-batom-rose-blush-frontal-01.jpg"),
+  "bot-mhp-b55984": qdb("B55984/85d90622-135c-4e29-91ed-580d4ed376bd-bot-55984-make-b-hyaluronic-batom-candy-tofee-01.jpg"),
+  "bot-mhp-b56051": qdb("B56051/0b40f614-b02b-4ee5-bf1d-ac28a4c36634-bot-56051-make-b-hyaluronic-preenchedor-sem-cor-01.jpg"),
 };

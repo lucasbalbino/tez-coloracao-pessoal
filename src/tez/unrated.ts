@@ -394,6 +394,7 @@ export const UNRATED: Unrated[] = [
     ["b87819", "True Plum"],
     ["b87820", "Warm Clay"],
   ]),
+  ...tones("bot-mhp", "transparente", [["b56051", "Balm Sem Cor"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

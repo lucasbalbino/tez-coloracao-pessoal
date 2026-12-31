@@ -1896,6 +1896,11 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mhc-b87802": [{ code: "7891033878024", source: "deduzido" }], // Nude Chic
   "bot-mhc-b87803": [{ code: "7891033878031", source: "deduzido" }], // Cinnamon
   "bot-mhc-b87804": [{ code: "7891033878048", source: "deduzido" }], // Rich Brown
+  "bot-mhp-b55981": [{ code: "7891033559817", source: "marca" }], // Red Classic
+  "bot-mhp-b55982": [{ code: "7891033559824", source: "deduzido" }], // Nude Chic
+  "bot-mhp-b55983": [{ code: "7891033559831", source: "deduzido" }], // Rose Blush
+  "bot-mhp-b55984": [{ code: "7891033559848", source: "deduzido" }], // Candy Tofee
+  "bot-mhp-b56051": [{ code: "7891033560516", source: "marca" }], // Balm Sem Cor
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
