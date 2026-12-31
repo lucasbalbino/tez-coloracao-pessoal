@@ -2210,4 +2210,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-ipp-b02100": qdbs("B02100/INTENSE-BATOM-CREMOSO-POP-ROSA_B02100.jpg"),
   "bot-ipp-b02215": qdbs("B02215/INTENSE-BATOM-MATE-POP-ROSA-TELHA_B02215.jpg"),
   "bot-isg-b50380": qdb("B50380/d63533dd-962d-4754-9a67-a66f4b771602-bot-50380-intense-batom-gloss-stick-vermelho-frontal-01.jpg"),
+  "bot-isn-b52259": qdb("B52259/34528cfb-4df1-48be-8d81-9e878063dc07-bot-52259-intense-batom-natural-nude-frontal-01.jpg"),
 };

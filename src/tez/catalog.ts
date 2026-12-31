@@ -2395,6 +2395,13 @@ export const LINES = {
     desc: "Batom em bastão fino, com brilho de gloss.",
     bareNames: true,
   },
+  "bot-isn": {
+    brand: "O Boticário",
+    name: "Intense Super Fresh",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de cor natural.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5636,6 +5643,11 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: o brilho altera a leitura.
   ...shades("bot-isg", "estimada", [
     ["b50380", "Vermelho", "#e62c2f", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto da bala do batom, mediana da área.
+  // CONFERIR: só há a foto da bala, com sombra e brilho, e a leitura é pouco segura.
+  ...shades("bot-isn", "estimada", [
+    ["b52259", "Nude", "#9f6a6a", "marrom rosado"],
   ]),
 ];
 
