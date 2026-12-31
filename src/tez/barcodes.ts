@@ -2293,6 +2293,24 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ct-hb823311": [{ code: "6932159610820", source: "marca" }], // Heartbreaker
   "rr-ct-hb823312": [{ code: "6932159610837", source: "marca" }], // Intentions
   "rr-mpl-hb573": [{ code: "7898671428994", source: "marca" }], // Gloss Plump
+  "rr-mlq-hb566s1": [{ code: "7898671427560", source: "marca" }], // Desire
+  "rr-mlq-hb566s2": [{ code: "7898671427577", source: "marca" }], // Satisfaction
+  "rr-mlq-hb566s3": [{ code: "7898671427584", source: "marca" }], // Romance
+  "rr-mlq-hb566s4": [{ code: "7898671427591", source: "marca" }], // Surprise
+  "rr-mlq-hb566s5": [{ code: "7898671427607", source: "marca" }], // Charm
+  "rr-mlq-hb566s6": [{ code: "7898671427614", source: "marca" }], // Appreciation
+  "rr-mlq-hb566s7": [{ code: "7898671427621", source: "marca" }], // Calm
+  "rr-mlq-hb566s8": [{ code: "7898671427638", source: "marca" }], // Happiness
+  "rr-mlq-hb566s9": [{ code: "7898671427645", source: "marca" }], // Admiration
+  "rr-mlq-hb566s10": [{ code: "7898671427652", source: "marca" }], // Empathy
+  "rr-mlq-hb566s11": [{ code: "7898671427669", source: "marca" }], // Worship
+  "rr-mlq-hb566s12": [{ code: "7898671427676", source: "marca" }], // Nostalgia
+  "rr-mlq-hb566s13": [{ code: "7898671427683", source: "marca" }], // Interest
+  "rr-mlq-hb566s14": [{ code: "7898671427690", source: "marca" }], // Sympathy
+  "rr-mlq-hb566s15": [{ code: "7898671427706", source: "marca" }], // Triumph
+  "rr-mlq-hb566s16": [{ code: "7898671427713", source: "marca" }], // Relief
+  "rr-mlq-hb566s17": [{ code: "7898671427720", source: "marca" }], // Fun
+  "rr-mlq-hb566s18": [{ code: "7898671427737", source: "marca" }], // Wish
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

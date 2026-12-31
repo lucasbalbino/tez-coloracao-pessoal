@@ -3035,6 +3035,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-mlq": {
+    brand: "Ruby Rose",
+    name: "Mood Batom Líquido",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7019,6 +7026,30 @@ export const PRODUCTS: Product[] = [
     ["hb823310", "Cold", "#936158", "marrom rosado"],
     ["hb823311", "Heartbreaker", "#d03b3d", "vermelho"],
     ["hb823312", "Intentions", "#ad5d5a", "marrom rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: Happiness e Admiration têm a mesma foto do frasco fechado; a cor foi lida no frasco aberto, que
+  // é diferente, mas a leitura deu tons muito próximos.
+  ...shades("rr-mlq", "estimada", [
+    ["hb566s1", "Desire", "#82152a", "vinho"],
+    ["hb566s2", "Satisfaction", "#bd013b", "vermelho rosado"],
+    ["hb566s3", "Romance", "#d5357a", "pink magenta"],
+    ["hb566s4", "Surprise", "#7d010c", "vermelho escuro"],
+    ["hb566s5", "Charm", "#cd4287", "pink magenta"],
+    ["hb566s6", "Appreciation", "#c06784", "malva rosado"],
+    ["hb566s7", "Calm", "#c2606d", "malva rosado"],
+    ["hb566s8", "Happiness", "#d0889a", "malva"],
+    ["hb566s9", "Admiration", "#ca8c96", "malva rosado"],
+    ["hb566s10", "Empathy", "#a46364", "nude rosado"],
+    ["hb566s11", "Worship", "#905a56", "marrom rosado"],
+    ["hb566s12", "Nostalgia", "#9b5f60", "marrom rosado"],
+    ["hb566s13", "Interest", "#945449", "marrom rosado"],
+    ["hb566s14", "Sympathy", "#a75141", "nude terracota"],
+    ["hb566s15", "Triumph", "#8e2a15", "vermelho escuro"],
+    ["hb566s16", "Relief", "#a4251b", "vermelho"],
+    ["hb566s17", "Fun", "#a9091a", "vermelho"],
+    ["hb566s18", "Wish", "#ba1f21", "vermelho"],
   ]),
 ];
 
