@@ -2203,6 +2203,7 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ctg-bl60": [{ code: "7900083019957", source: "marca" }], // Classic Cinema
   "rr-ctg-bl70": [{ code: "7900083019964", source: "marca" }], // Red Lips
   "rr-ctg-bl80": [{ code: "7900083019971", source: "marca" }], // Cosmopolitan
+  "rr-flow-hbl6509": [{ code: "7897840309584", source: "marca" }], // Flowing
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

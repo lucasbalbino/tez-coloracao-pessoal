@@ -2914,6 +2914,14 @@ export const LINES = {
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido de cobertura intensa.",
   },
+  "rr-flow": {
+    brand: "Ruby Rose",
+    name: "Natalia Beauty Flowing",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com aplicador.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
