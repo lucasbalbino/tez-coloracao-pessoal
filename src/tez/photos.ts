@@ -3278,4 +3278,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-vi-rosa-frio": epo(396177, "batom-liquido-vult-visage-rosa-frio--4-.jpg"),
   "vult-vi-vermelho-frio": epo(396181, "batom-liquido-vult-visage-vermelho-frio--4-.jpg"),
   "vult-vi-violeta-frio": epo(396185, "batom-liquido-vult-visage-violeta-frio--3-.jpg"),
+  "vult-pa-102680": epo(523700, "lapis-batom-vult-paz-e-amor--1-.jpg"),
+  "vult-pa-102682": epo(523703, "lapis-batom-vult-paz-e-amor--1-.jpg"),
 };

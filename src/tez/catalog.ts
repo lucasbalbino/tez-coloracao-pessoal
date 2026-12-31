@@ -3556,6 +3556,13 @@ export const LINES = {
     desc: "Batom líquido com tons separados em quentes e frios.",
     bareNames: true,
   },
+  "vult-pa": {
+    brand: "Vult",
+    name: "Paz e Amor 3 em 1",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis batom multiuso, da coleção Paz e Amor.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8262,6 +8269,13 @@ export const PRODUCTS: Product[] = [
     ["rosa-frio", "Rosa Frio", "#9f5459", "marrom rosado"],
     ["vermelho-frio", "Vermelho Frio", "#ad1f37", "vermelho cereja"],
     ["violeta-frio", "Violeta Frio", "#743045", "ameixa escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Marrom Boêmio: a amostra da Vult (#804444) e a da Época (#7a1d15) divergem. Usei a da marca, mais próxima da ponta do lápis.
+  // CONFERIR: Vermelho Hippie: a amostra no site da Vult é, pelo nome do arquivo, de um batom Make B., então usei a da Época.
+  ...shades("vult-pa", "estimada", [
+    ["102680", "Vermelho Hippie", "#ec372c", "vermelho alaranjado"],
+    ["102682", "Marrom Boêmio", "#804444", "marrom avermelhado"],
   ]),
 ];
 
