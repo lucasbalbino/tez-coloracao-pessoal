@@ -2337,6 +2337,11 @@ export const EANS: Record<string, Ean[]> = {
   "rr-fire-hb82345": [{ code: "6932159610905", source: "marca" }], // Shooting Star
   "rr-fire-hb82346": [{ code: "6932159610912", source: "marca" }], // Firework
   "rr-fire-hb82346n": [{ code: "7900083014020", source: "marca" }], // Supernova
+  "rr-ocs-hb70002": [{ code: "6932159616266", source: "marca" }], // OCS02
+  "rr-ocs-hb70003": [{ code: "6932159616273", source: "marca" }], // OCS03
+  "rr-ocs-hb70004": [{ code: "6932159616280", source: "marca" }], // OCS04
+  "rr-ocs-hb70005": [{ code: "6932159616297", source: "marca" }], // OCS05
+  "rr-ocs-hb70006": [{ code: "6932159616303", source: "marca" }], // OCS06
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

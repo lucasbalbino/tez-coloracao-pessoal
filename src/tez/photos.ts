@@ -2799,4 +2799,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-fire-hb82345": rr("unidade/17229658222272_zoom.jpg"),
   "rr-fire-hb82346": rr("unidade/17240895636711_zoom.jpg"),
   "rr-fire-hb82346n": rr("produto/17407539703948_zoom.jpg"),
+  "rr-ocs-hb70002": rr("produto/17291943412839_zoom.jpg"),
+  "rr-ocs-hb70003": rr("produto/17279676686160_zoom.jpg"),
+  "rr-ocs-hb70004": rr("produto/17279673792217_zoom.jpg"),
+  "rr-ocs-hb70005": rr("produto/17279673865782_zoom.jpg"),
+  "rr-ocs-hb70006": rr("produto/17279673912638_zoom.jpg"),
 };

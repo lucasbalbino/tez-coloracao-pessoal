@@ -3079,6 +3079,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-ocs": {
+    brand: "Ruby Rose",
+    name: "Obsidian Cream Satin",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bala, cremoso, de acabamento acetinado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7138,6 +7145,17 @@ export const PRODUCTS: Product[] = [
     ["hb82345", "Shooting Star", "#b74651", "vermelho queimado"],
     ["hb82346", "Firework", "#d30b68", "pink magenta"],
     ["hb82346n", "Supernova", "#9b5946", "nude terracota"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: HB70002 e HB70003 aparecem na loja sem o nome do tom; OCS02 e OCS03 foram deduzidos da
+  // referência.
+  ...shades("rr-ocs", "estimada", [
+    ["hb70002", "OCS02", "#5a3220", "marrom"],
+    ["hb70003", "OCS03", "#983b35", "marrom avermelhado"],
+    ["hb70004", "OCS04", "#973228", "vermelho queimado"],
+    ["hb70005", "OCS05", "#bb6c4f", "nude terracota"],
+    ["hb70006", "OCS06", "#922625", "vermelho escuro"],
   ]),
 ];
 
