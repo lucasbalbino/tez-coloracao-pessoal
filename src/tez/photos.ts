@@ -3241,4 +3241,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-gl-amora": amo(359853, "19628_1.jpg"),
   "vult-ss-z53265": qdb("Z53265/5bf2342b-3554-454a-9a98-368e75986534-vult-53265-gloss-soleil-sunset-bronzeada-frontal-01.jpg"),
   "vult-ss-z53266": qdb("Z53266/6da66bec-85f1-46c0-b4fa-471288977659-vult-53266-gloss-soleil-sunset-praiana-frontal-01.jpg"),
+  "vult-cs-z54357": qdb("Z54357/b3e1a3dd-4325-47aa-841b-fa70e61426d4-vult-54357-colors-gloss-labial-superbrilho-frontal-01.jpg"),
 };

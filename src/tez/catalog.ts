@@ -3454,6 +3454,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-cs": {
+    brand: "Vult",
+    name: "Colors Superbrilho",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido com brilho holográfico.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
