@@ -724,6 +724,9 @@ export const UNRATED: Unrated[] = [
   ...tones("vult-sb", "amostra", [
     ["102687", "Cranberry"],
   ]),
+  ...tones("vult-lo", "transparente", [
+    ["102757", "Lip Oil 2"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

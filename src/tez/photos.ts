@@ -3267,4 +3267,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-pl-96316": qdb("96316/78567105-3c84-4c26-925e-6920e7378b78-96316-vult-balm-protetor-labial-morango-35g.png"),
   "vult-pl-z54899": qdb("Z54899/c088e7b6-e519-459b-ba4a-f37bd7c7d358-vult-54899-balm-labial-amora-frontal-01.jpg"),
   "vult-sb-102687": qdb("102687/f88e399f-8d16-4fd4-bfd6-03df1ab8fd1b-102687-vult-balm-labial-fps15-soleil-36g.png"),
+  "vult-lo-102757": qdb("102757/e76fd223-1419-4361-95c8-321f085a1554-622b586ad6d1671603d2fab6-17233588200443551982.jpg"),
 };
