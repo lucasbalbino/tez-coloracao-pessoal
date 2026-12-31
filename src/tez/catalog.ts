@@ -2500,6 +2500,13 @@ export const LINES = {
     desc: "Batom retrátil de ponta fina e acabamento matte.",
     bareNames: true,
   },
+  "avon-psd": {
+    brand: "Avon",
+    name: "Power Stay Delineador Labial",
+    category: "DELINEADOR LABIAL · MATTE",
+    desc: "Delineador labial retrátil de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5844,6 +5851,16 @@ export const PRODUCTS: Product[] = [
     ["159449", "Vinho Intenso", "#7a142c", "vermelho escuro"],
     ["159450", "Vermelho Vivo", "#a92e33", "vermelho queimado"],
     ["159451", "Vermelho Impacto", "#d10135", "vermelho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: ponta do delineador na foto oficial, em alta resolução.
+  // CONFERIR: a linha inteira. A ponta ocupa poucos pixels na foto.
+  ...shades("avon-psd", "estimada", [
+    ["245289", "Vinho Marsala", "#78152d", "vermelho escuro"],
+    ["245290", "Vermelhaço", "#e1322b", "vermelho"],
+    ["245291", "Rosa Magenta", "#ef4c97", "pink fúcsia"],
+    ["245292", "Marrom Rubi", "#904147", "marrom avermelhado"],
+    ["245293", "Vermelho Mais Quente", "#ff3c43", "vermelho"],
+    ["245294", "Uva Rosada", "#972b42", "vinho"],
   ]),
 ];
 
