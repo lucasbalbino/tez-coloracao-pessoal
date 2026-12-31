@@ -2730,6 +2730,8 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-il-10": [{ code: "7908517905289", source: "marca" }], // Baby
   "vzl-hl-1342": [{ code: "7908517901946", source: "marca" }], // Brown
   "vzl-hl-1343": [{ code: "7908517901953", source: "marca" }], // Crystal
+  "vzl-pl-79": [{ code: "7898640655499", source: "marca" }], // Incolor
+  "vzl-pl-80": [{ code: "7898640656380", source: "marca" }], // Tint
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

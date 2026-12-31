@@ -3393,6 +3393,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vzl-pl": {
+    brand: "Vizzela",
+    name: "Power Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, para usar sozinho ou por cima do batom.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
