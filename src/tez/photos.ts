@@ -3215,4 +3215,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-nh-z51045": qdb("Z51045/f6caa34d-345f-4484-8e60-84703665fcbd-vult-51045-batom-liquido-mate-nano-hd-rosa-vintage-frontal-01.jpg"),
   "vult-nh-z51048": qdb("Z51048/8ac892ff-6ddd-49a8-bf11-4f7f41c65ea9-51048-1.jpg"),
   "vult-nh-z54062": qdb("Z54062/3b4fb12c-136b-4070-9263-8fac80ab7e2b-54062-1.jpg"),
+  "vult-nh4-amendoa": epo(513192, "batom-liquido-vult-nano-hd-amendoa.jpg"),
+  "vult-nh4-bordo": epo(513208, "batom-liquido-vult-nano-hd-bordo.jpg"),
+  "vult-nh4-castanho-claro": epo(513215, "batom-liquido-vult-nano-hd-castanho-claro.jpg"),
+  "vult-nh4-castanho-escuro": epo(513219, "batom-liquido-vult-nano-hd-castanho-escuro.jpg"),
+  "vult-nh4-malva": epo(512268, "batom-liquido-vult-nano-hd-malva.jpg"),
+  "vult-nh4-rosa-cha": epo(513195, "batom-liquido-vult-nano-hd-rosa-cha.jpg"),
+  "vult-nh4-rosa-vintage": epo(513198, "batom-liquido-vult-nano-hd-rosa-vintage.jpg"),
+  "vult-nh4-vermelho-rubi": epo(513188, "batom-liquido-vult-nano-hd-vermelho-rubi.jpg"),
 };

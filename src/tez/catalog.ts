@@ -3417,6 +3417,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte aveludado, em frasco de 5 ml.",
     bareNames: true,
   },
+  "vult-nh4": {
+    brand: "Vult",
+    name: "Nano HD 4 g",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, na embalagem anterior, de 4 g.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8018,6 +8025,18 @@ export const PRODUCTS: Product[] = [
     ["z51045", "Rosa Vintage", "#873c50", "malva escuro"],
     ["z51048", "Bordô", "#702e36", "vinho escuro"],
     ["z54062", "Caramelo", "#b1543e", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Versão antiga da Nano HD, com outro volume e outros códigos de barras. As cores foram lidas das amostras da própria embalagem antiga e diferem um pouco das atuais.
+  ...shades("vult-nh4", "estimada", [
+    ["amendoa", "Amêndoa", "#9f4d53", "malva escuro"],
+    ["bordo", "Bordô", "#7f2332", "vermelho escuro"],
+    ["castanho-claro", "Castanho Claro", "#8f5446", "marrom"],
+    ["castanho-escuro", "Castanho Escuro", "#6e3635", "marrom avermelhado"],
+    ["malva", "Malva", "#903b58", "malva escuro"],
+    ["rosa-cha", "Rosa Chá", "#9e5568", "malva rosado"],
+    ["rosa-vintage", "Rosa Vintage", "#833646", "malva escuro"],
+    ["vermelho-rubi", "Vermelho Rubi", "#cb2730", "vermelho"],
   ]),
 ];
 

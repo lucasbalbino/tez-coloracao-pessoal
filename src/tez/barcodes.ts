@@ -2753,6 +2753,14 @@ export const EANS: Record<string, Ean[]> = {
   "vult-nh-z51045": [{ code: "7899852022505", source: "varejo" }], // Rosa Vintage
   "vult-nh-z51048": [{ code: "7899852022512", source: "varejo" }], // Bordô
   "vult-nh-z54062": [{ code: "7899852024974", source: "varejo" }], // Caramelo
+  "vult-nh4-amendoa": [{ code: "7899852020785", source: "varejo" }], // Amêndoa
+  "vult-nh4-bordo": [{ code: "7899852020815", source: "varejo" }], // Bordô
+  "vult-nh4-castanho-claro": [{ code: "7899852020761", source: "varejo" }], // Castanho Claro
+  "vult-nh4-castanho-escuro": [{ code: "7899852020808", source: "varejo" }], // Castanho Escuro
+  "vult-nh4-malva": [{ code: "7899852018409", source: "varejo" }], // Malva
+  "vult-nh4-rosa-cha": [{ code: "7899852020754", source: "varejo" }], // Rosa Chá
+  "vult-nh4-rosa-vintage": [{ code: "7899852020792", source: "varejo" }], // Rosa Vintage
+  "vult-nh4-vermelho-rubi": [{ code: "7899852020778", source: "varejo" }], // Vermelho Rubi
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
