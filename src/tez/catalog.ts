@@ -3217,6 +3217,14 @@ export const LINES = {
     category: "TINTA LABIAL · CREMOSA",
     desc: "Tinta cremosa para lábios, olhos e bochechas.",
   },
+  "rr-top": {
+    brand: "Ruby Rose",
+    name: "Shine Top Coat",
+    category: "GLOSS · COM GLITTER",
+    desc: "Cobertura de brilho para usar pura ou sobre o batom.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

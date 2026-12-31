@@ -644,6 +644,13 @@ export const UNRATED: Unrated[] = [
     ["hb5653", "Natural Red"],
   ]),
   ...tones("rr-gsh", "amostra", [["hb822470", "70"]]),
+  // CONFERIR: O motivo "quase sem cor" foi deduzido da descrição e da foto: é uma cobertura de brilho.
+  ...tones("rr-top", "transparente", [
+    ["hb82281", "1"],
+    ["hb82282", "2"],
+    ["hb82283", "3"],
+    ["hb82284", "4"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
