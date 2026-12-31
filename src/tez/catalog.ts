@@ -2608,6 +2608,13 @@ export const LINES = {
     desc: "Batom matte da coleção Coffee Date.",
     bareNames: true,
   },
+  "avon-ctmd": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte Disney",
+    category: "BATOM · MATTE",
+    desc: "Batom matte da coleção Disney.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6168,6 +6175,15 @@ export const PRODUCTS: Product[] = [
     ["244986", "Latte", "#a06054", "marrom rosado"],
     ["244987", "Expresso Duplo", "#472b3a", "ameixa escuro"],
     ["244988", "Cappuccino", "#653c44", "malva escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: Amor Profundo e Rosa Romântico. No site, a foto de um mostra a cor da amostra do outro. Aqui as
+  // fotos foram trocadas para combinar com a amostra e com o nome.
+  ...shades("avon-ctmd", "estimada", [
+    ["178071", "Nude Neutro", "#913e38", "marrom avermelhado"],
+    ["178072", "Amor Profundo", "#5f2730", "vinho escuro"],
+    ["178073", "Rosa Romântico", "#8e2d4e", "ameixa"],
   ]),
 ];
 
