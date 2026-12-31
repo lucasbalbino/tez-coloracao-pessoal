@@ -1,8 +1,9 @@
 // Tez - busca no catálogo e produtos próximos.
 import { findByEan, toEan13 } from "./barcodes";
-import { BRAND_INFO, LINES, PRODUCTS, type Line, type Product } from "./catalog";
+import { BRAND_INFO, LINES, PRODUCT_BY_ID, PRODUCTS, type Line, type Product } from "./catalog";
 import { distance, labOf } from "./color";
 import { endsOf, GREAT, scoreOf, USABLE } from "./logic";
+import { parseNote, type Post } from "./posts";
 import { isRated, UNRATED, type Item, type Unrated } from "./unrated";
 
 /** Minúsculas e sem acento: "Pêssego" e "pessego" são a mesma busca. */
@@ -292,8 +293,20 @@ export const ofLine = (line: string) => PRODUCTS.filter((p) => p.id.startsWith(`
 const lineIdOf = (p: Product) => Object.keys(LINES).find((l) => p.id.startsWith(`${l}-`))!;
 
 /** Os tons da linha separados pelo quanto servem à cartela, do melhor ao pior. */
-export function lineFit(line: string, season: string) {
-  const all = byScore(ofLine(line), season);
+export const lineFit = (line: string, season: string) => fitOf(ofLine(line), season);
+
+/** O produto de um código que veio de fora do site; undefined se não existir. */
+export const findProduct = (id: string): Product | undefined => (Object.hasOwn(PRODUCT_BY_ID, id) ? PRODUCT_BY_ID[id] : undefined);
+/** O tom citado no texto de uma edição (ver posts.ts). */
+export const toneOf = (post: { line?: string }, code: string) => findProduct(post.line ? `${post.line}-${code}` : code);
+
+type Cited = { line?: string; products?: string[] };
+/** Os tons de uma edição: a linha inteira, na resenha, ou os citados no texto. */
+const ofEdition = (post: Cited) => (post.line ? ofLine(post.line) : (post.products ?? []).flatMap((id) => findProduct(id) ?? []));
+export const editionFit = (post: Cited, season: string) => fitOf(ofEdition(post), season);
+
+function fitOf(list: Product[], season: string) {
+  const all = byScore(list, season);
   const between = (min: number, max: number) => all.filter((p) => scoreOf(p, season) >= min && scoreOf(p, season) < max);
   return { good: between(GREAT, 100), caution: between(USABLE, GREAT), avoid: between(0, USABLE) };
 }
@@ -358,14 +371,21 @@ function shuffled<T>(list: T[]): T[] {
   return a;
 }
 
+/** Os tons citados no texto da edição, na ordem em que aparecem, com qualquer nota. */
+export function citedIn(post: Pick<Post, "line" | "body">): Product[] {
+  if (post.line) return [];
+  const ids = post.body.flatMap((s) => s.paras).flatMap((p) => parseNote(p).flatMap((x) => ("text" in x ? [] : [x.code])));
+  return [...new Set(ids)].flatMap((id) => findProduct(id) ?? []);
+}
+
 /**
- * Os produtos de uma edição: os tons da linha que servem à cartela, do melhor ao
+ * Os produtos de uma edição: os tons dela que servem à cartela, do melhor ao
  * pior. Se nenhum servir, os que servem nas outras linhas (`other`). Sem cartela,
- * um sorteio da linha.
+ * um sorteio dos tons da edição.
  */
-export function editionProducts(line: string, season: string | null, n: number): { list: Product[]; other: boolean } {
-  if (!season) return { list: shuffled(ofLine(line)).slice(0, n), other: false };
-  const { good, caution } = lineFit(line, season);
+export function editionProducts(post: Cited, season: string | null, n: number): { list: Product[]; other: boolean } {
+  if (!season) return { list: shuffled(ofEdition(post)).slice(0, n), other: false };
+  const { good, caution } = editionFit(post, season);
   const own = [...good, ...caution];
   return own.length ? { list: own.slice(0, n), other: false } : { list: suggestions(season, n), other: true };
 }

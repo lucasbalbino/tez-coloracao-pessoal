@@ -7,11 +7,11 @@ import { itemById } from "./unrated";
 import { preloadPhoto } from "./ProductPhoto";
 import { byScore, type ColorGroup } from "./search";
 import { SEASON_BY_KEY, FONT_MONO } from "./data";
-import { POSTS } from "./posts";
+import { parsePosts, refreshed, type Post } from "./posts";
 import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "./logic";
-import { deleteAccount, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
+import { deleteAccount, fetchPosts, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
 import { editErrors, type EditDraft } from "./profile";
-import { clearSaved, introSeen, loadSaved, markIntroSeen, saveSaved, getNext, setNext } from "./storage";
+import { clearSaved, introSeen, loadPostRows, loadSaved, savePostRows, markIntroSeen, saveSaved, getNext, setNext } from "./storage";
 import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
 
 export type Screen = "welcome" | "intro" | "pick" | "app" | "gate" | "privacy" | "terms" | "notfound";
@@ -35,7 +35,14 @@ export interface AppState {
   scanner: boolean;
   /** O código já lido, com 13 dígitos (está na URL). */
   scanned: string | null;
+  /** O endereço da edição aberta; ela pode ainda não ter chegado em `posts`. */
   openPost: string | null;
+  /** As edições da curadoria, da mais nova à mais antiga. É a única lista do site. */
+  posts: Post[];
+  /** Com "loading" e "error", `posts` ainda pode ter a última lista guardada. */
+  postsState: "loading" | "ready" | "error";
+  /** Quantas vezes a pessoa pediu para ler as edições de novo. */
+  postsTry: number;
   openProduct: string | null;
   stationMore: boolean;
   openCartela: boolean;
@@ -73,6 +80,9 @@ export const INITIAL: AppState = {
   scanner: false,
   scanned: null,
   openPost: null,
+  posts: [],
+  postsState: "loading",
+  postsTry: 0,
   openProduct: null,
   stationMore: false,
   openCartela: false,
@@ -108,6 +118,7 @@ export interface TezActions {
   saveEdit: () => void;
   dismissSaved: () => void;
   openLatest: () => void;
+  retryPosts: () => void;
   goSearchTab: () => void;
   logout: () => void;
   loginGoogle: () => void;
@@ -159,7 +170,7 @@ function viewOf(r: Route): Partial<AppState> {
     case "scanner": return { screen: "app", tab: "search", scanner: true, scanned: r.code ?? null };
     case "product": return { screen: "app", tab: "search", openProduct: r.id };
     case "curation": return { screen: "app", tab: "curation" };
-    case "post": return { screen: "app", tab: "curation", openPost: r.id };
+    case "post": return { screen: "app", tab: "curation", openPost: r.slug };
     case "account": return { screen: "app", tab: "account" };
   }
 }
@@ -181,14 +192,19 @@ function isGated(r: Route, s: AppState): boolean {
   return needsAccount(r) || (r.name === "welcome" && s.entered && s.accountState === "loading");
 }
 
-function titleOf(r: Route): string {
+/** "Página não encontrada" só depois de a lista chegar sem aquela edição. */
+const isMissingPost = (r: Route, s: AppState) =>
+  r.name === "post" && s.postsState === "ready" && !s.posts.some((p) => p.id === r.slug);
+
+function titleOf(r: Route, posts: Post[], missing: boolean): string {
   const page: Partial<Record<Route["name"], string>> = {
     intro: "Boas-vindas", pick: "Escolha a sua estação", cartela: "Sua cartela", search: "Busca", scanner: "Leitor de código de barras", curation: "Curadoria",
     account: "Conta", privacy: "Política de privacidade", terms: "Termos de uso", notfound: "Página não encontrada",
   };
   const t =
-    r.name === "product" ? itemById(r.id).name
-    : r.name === "post" ? POSTS.find((p) => p.id === r.id)!.title
+    missing ? page.notfound
+    : r.name === "product" ? itemById(r.id).name
+    : r.name === "post" ? posts.find((p) => p.id === r.slug)?.title ?? page.curation
     : page[r.name];
   return t ? `${t} · Tez` : "Tez - Coloração Pessoal";
 }
@@ -198,9 +214,10 @@ export function useTez(): Tez {
   const route = parseRoute(url);
   const [local, setSt] = useState<AppState>(() => {
     const saved = loadSaved();
-    return { ...INITIAL, ...saved, pendingSeason: saved.season };
+    return { ...INITIAL, ...saved, pendingSeason: saved.season, posts: parsePosts(loadPostRows()) };
   });
-  const st: AppState = { ...local, ...viewOf(route), ...(isGated(route, local) ? { screen: "gate" } : {}) };
+  const missing = isMissingPost(route, local);
+  const st: AppState = { ...local, ...viewOf(route), ...(isGated(route, local) ? { screen: "gate" } : missing ? { screen: "notfound" } : {}) };
   // /entrar é o endereço antigo do login: mostra a entrada e corrige a barra.
   const redirect = redirectOf(route, st) ?? (route.name === "welcome" && url !== PATHS.welcome ? PATHS.welcome : null);
   const pushSeason = (a: Account, season: string) =>
@@ -218,8 +235,13 @@ export function useTez(): Tez {
     navigate(redirect, { replace: true });
   }, [redirect]);
 
+  // A edição pode chegar depois do endereço.
+  const title = titleOf(route, local.posts, missing);
   useEffect(() => {
-    document.title = titleOf(route);
+    document.title = title;
+  }, [title]);
+
+  useEffect(() => {
     // O campo acompanha a URL ao voltar e avançar; a edição aberta se fecha.
     set({ edit: null, editTried: false, editSaved: false, saveError: false, ...(route.name === "search" ? { searchQuery: route.q } : {}) });
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -259,6 +281,24 @@ export function useTez(): Tez {
   useEffect(() => {
     if (accountId) byScore(PRODUCTS, st.season).slice(0, 12).forEach((p) => preloadPhoto(p, 400));
   }, [accountId, st.season]);
+
+  // As edições guardadas já estão na tela; esta leitura as atualiza por trás.
+  useEffect(() => {
+    if (!accountId) return;
+    let stopped = false;
+    set({ postsState: "loading" });
+    fetchPosts().then(
+      (rows) => {
+        if (stopped) return;
+        savePostRows(rows);
+        set((s) => ({ posts: refreshed(s.posts, parsePosts(rows)), postsState: "ready" }));
+      },
+      () => !stopped && set({ postsState: "error" }),
+    );
+    return () => {
+      stopped = true;
+    };
+  }, [accountId, local.postsTry]);
 
   const T = makeTheme(st.season);
   const resAcc = resultAccent(st.season, T);
@@ -340,7 +380,8 @@ export function useTez(): Tez {
     );
   };
   const dismissSaved = () => set({ editSaved: false });
-  const openLatest = () => openPostFn(POSTS[0].id);
+  const openLatest = () => st.posts[0] && openPostFn(st.posts[0].id);
+  const retryPosts = () => set((s) => ({ postsState: "loading", postsTry: s.postsTry + 1 }));
   const goSearchTab = () => setTab("search");
   // Em aparelho compartilhado nada fica para trás: sair também limpa a cartela
   // do navegador, que continua guardada na conta.
@@ -361,7 +402,7 @@ export function useTez(): Tez {
 
   const actions: TezActions = {
     goToPick, openCartelaFn, closeCartela, setTab, doSearch,
-    openProductFn, closeProduct, openPostFn, closePost, toggleNotif, openLatest, goSearchTab, logout, onQuery,
+    openProductFn, closeProduct, openPostFn, closePost, toggleNotif, openLatest, retryPosts, goSearchTab, logout, onQuery,
     openEdit, setEdit, cancelEdit, saveEdit, dismissSaved,
     loginGoogle, loginEmail, resetAuth, removeAccount, retrySeason,
   };

@@ -1,4 +1,4 @@
-// Tez - conta e perfil no Supabase. É o único arquivo que fala com o backend.
+// Tez - conta, perfil e edições da curadoria no Supabase. É o único arquivo que fala com o backend.
 // A chave usada aqui é pública: quem protege os dados são as regras de acesso
 // em supabase/migrations.
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -58,6 +58,20 @@ export async function saveProfile(id: string, patch: { name?: string; season?: s
 /** Guarda o produto que a pessoa procurava e não encontrou. O site não lê esses pedidos. */
 export async function reportMissing(query: string, product: string) {
   check(await (await db()).from("product_requests").insert({ query: clip(query), product: clip(product) }));
+}
+
+/**
+ * As edições publicadas, da mais nova à mais antiga, como estão no banco: quem lê
+ * confere (parsePosts, em posts.ts). `from` é para o script conferir-edicao.ts.
+ */
+export async function fetchPosts(from?: SupabaseClient): Promise<unknown[]> {
+  const { data, error } = await (from ?? (await db()))
+    .from("posts")
+    .select("slug, published_on, content")
+    .order("published_on", { ascending: false })
+    .order("created_at", { ascending: false });
+  check({ error });
+  return data ?? [];
 }
 
 export async function signOut() {

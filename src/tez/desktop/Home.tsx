@@ -2,8 +2,8 @@
 // curadoria e quatro produtos que combinam com a cartela.
 import React from "react";
 import { FONT_MONO } from "../data";
-import { POSTS, postMeta } from "../posts";
-import { Cover } from "../Edition";
+import { postMeta } from "../posts";
+import { Cover, LatestWaiting } from "../Edition";
 import { type CardTheme, type Theme } from "../logic";
 import { Button } from "../ds";
 import { ProductRow } from "../ProductRow";
@@ -16,7 +16,7 @@ import { useWide } from "./wide";
 import { CONTENT_WRAP, Display, Eyebrow } from "./parts";
 
 export function Home({ st, T, fd, ct, actions }: { st: AppState; T: Theme; fd: string; ct: CardTheme; actions: TezActions }) {
-  const latest = POSTS[0];
+  const latest = st.posts.at(0);
   const today = daily();
   const wide = useWide();
   return (
@@ -35,15 +35,19 @@ export function Home({ st, T, fd, ct, actions }: { st: AppState; T: Theme; fd: s
         </div>
       )}
 
-      <div onClick={actions.openLatest} style={{ marginTop: section(true), border: `1px solid ${T.line}`, cursor: "pointer", display: "grid", gridTemplateColumns: "1fr 1fr" }}>
-        <Cover post={latest} T={T} ratio="auto" sizes="50vw" style={{ minHeight: wide ? 330 : 270 }} />
-        <div style={{ padding: wide ? "56px 52px" : "36px 30px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
-          <Eyebrow color={T.muted} track=".12em">CURADORIA · {postMeta(latest)}</Eyebrow>
-          <Display font={fd} size={36} style={{ marginTop: 16, lineHeight: 1.04 }}>{latest.title}</Display>
-          <div style={{ fontFamily: FONT_MONO, fontSize: 16, color: T.muted, marginTop: 16, lineHeight: 1.55 }}>{latest.dek}</div>
-          <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.accent, marginTop: 24 }}>ler edição →</div>
+      {latest ? (
+        <div onClick={actions.openLatest} style={{ marginTop: section(true), border: `1px solid ${T.line}`, cursor: "pointer", display: "grid", gridTemplateColumns: "1fr 1fr" }}>
+          <Cover key={latest.id} post={latest} T={T} ratio="auto" sizes="50vw" style={{ minHeight: wide ? 330 : 270 }} />
+          <div style={{ padding: wide ? "56px 52px" : "36px 30px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
+            <Eyebrow color={T.muted} track=".12em">CURADORIA · {postMeta(latest)}</Eyebrow>
+            <Display font={fd} size={36} style={{ marginTop: 16, lineHeight: 1.04 }}>{latest.title}</Display>
+            <div style={{ fontFamily: FONT_MONO, fontSize: 16, color: T.muted, marginTop: 16, lineHeight: 1.55 }}>{latest.dek}</div>
+            <div style={{ fontFamily: FONT_MONO, fontSize: 15, color: T.accent, marginTop: 24 }}>ler edição →</div>
+          </div>
         </div>
-      </div>
+      ) : st.postsState === "loading" && (
+        <div style={{ marginTop: section(true) }}><LatestWaiting T={T} height={wide ? 332 : 272} /></div>
+      )}
 
       <Display font={fd} size={34} style={{ margin: `${section(true)}px 0 28px` }}>{st.season ? "para a sua cartela" : "do catálogo"}</Display>
       <ProductRow pick={(n) => homePicks(st.season, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={actions.openProductFn} />

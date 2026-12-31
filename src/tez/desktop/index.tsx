@@ -153,10 +153,7 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
           T={T}
           fd={fd}
           ct={ct}
-          onOpenPost={actions.openPostFn}
-          onClosePost={actions.closePost}
-          onGoToPick={actions.goToPick}
-          onOpenProduct={actions.openProductFn}
+          actions={actions}
         />
       );
     case "account":
