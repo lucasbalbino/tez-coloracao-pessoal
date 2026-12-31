@@ -1892,6 +1892,10 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mem-b95419": [{ code: "7891033954193", source: "deduzido" }], // Rosa Rose
   "bot-mem-b87819": [{ code: "7891033878192", source: "deduzido" }], // True Plum
   "bot-mem-b87820": [{ code: "7891033878208", source: "deduzido" }], // Warm Clay
+  "bot-mhc-b87801": [{ code: "7891033878017", source: "deduzido" }], // Rosa Rose
+  "bot-mhc-b87802": [{ code: "7891033878024", source: "deduzido" }], // Nude Chic
+  "bot-mhc-b87803": [{ code: "7891033878031", source: "deduzido" }], // Cinnamon
+  "bot-mhc-b87804": [{ code: "7891033878048", source: "deduzido" }], // Rich Brown
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

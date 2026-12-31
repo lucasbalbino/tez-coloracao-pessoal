@@ -2157,4 +2157,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mem-b95419": qdb("B95419/3ea9df7c-718a-4a98-b6bb-d478144a1c4a-bt-07-26-95419-make-b-batom-easy-mate-bare-rose-3-9g-1.jpg"),
   "bot-mem-b87819": qdb("B87819/4a6173fb-c475-4910-8d79-95b62ae6fe5b-bt-87819-make-b-batom-easy-mate-true-plum-3-9g-1.jpg"),
   "bot-mem-b87820": qdb("B87820/f286938d-cd49-4cad-9cbb-899c8d9a59e1-bt-07-26-87820-make-b-batom-easy-mate-warm-clay-3-9g-1.jpg"),
+  "bot-mhc-b87801": qdb("B87801/eff023ce-43c1-43de-90de-8eb821c1ba39-bt-12-26-makeb-hyaluronic-batom-rosa-rose-87801-1.jpg"),
+  "bot-mhc-b87802": qdb("B87802/cdb423d2-ac11-41b8-9dd7-3e3cdd89074a-bt-12-26-makeb-hyaluronic-batom-nude-chic-87802-1.jpg"),
+  "bot-mhc-b87803": qdb("B87803/7176d34f-8a67-46cd-b583-130bd2e2a232-bt-12-26-makeb-hyaluronic-batom-cinnamon-87803-1.jpg"),
+  "bot-mhc-b87804": qdb("B87804/2cde0150-f918-4f8f-b534-0d488d735711-bt-12-26-makeb-hyaluronic-batom-rich-brown-87804-1.jpg"),
 };

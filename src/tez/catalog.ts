@@ -2251,6 +2251,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento semimatte aveludado.",
     bareNames: true,
   },
+  "bot-mhc": {
+    brand: "O Boticário",
+    name: "Make B. Hyaluronic Batom Cremoso",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de alta cobertura e acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5370,6 +5377,13 @@ export const PRODUCTS: Product[] = [
   ...shades("bot-mem", "estimada", [
     ["b87818", "Whisper Beige", "#9b4d41", "marrom avermelhado"],
     ["b95419", "Rosa Rose", "#cd695a", "nude terracota"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mhc", "estimada", [
+    ["b87801", "Rosa Rose", "#af6b62", "nude rosado"],
+    ["b87802", "Nude Chic", "#8e5d56", "marrom taupe"],
+    ["b87803", "Cinnamon", "#7f4d46", "marrom"],
+    ["b87804", "Rich Brown", "#815643", "marrom"],
   ]),
 ];
 
