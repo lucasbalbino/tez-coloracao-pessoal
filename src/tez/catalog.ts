@@ -2997,6 +2997,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-ocl": {
+    brand: "Ruby Rose",
+    name: "Obsidian Crème Lip",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6950,6 +6957,13 @@ export const PRODUCTS: Product[] = [
     ["hbl64004", "RK40", "#b17b5d", "nude terracota"],
     ["hbl64005", "RK50", "#a66258", "marrom rosado"],
     ["hbl64006", "RK60", "#926756", "marrom taupe"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: OCL04 e OCL05 têm as mesmas fotos, e OCL03 e OCL06 também. Sem saber de quem é cada foto, os
+  // quatro ficaram em estudo.
+  ...shades("rr-ocl", "estimada", [
+    ["hb71001", "OCL01", "#26030a", "vinho escuro"],
+    ["hb71002", "OCL02", "#5b342b", "marrom escuro"],
   ]),
 ];
 
