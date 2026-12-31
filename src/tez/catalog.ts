@@ -3385,6 +3385,14 @@ export const LINES = {
     desc: "Gloss de acabamento brilhante, em versões com e sem partículas de brilho.",
     sheer: true,
   },
+  "vzl-hl": {
+    brand: "Vizzela",
+    name: "Hot Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante, com sensação de aquecimento.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7946,6 +7954,11 @@ export const PRODUCTS: Product[] = [
     ["08", "Docinho", "#c6857c", "nude pêssego"],
     ["09", "Amor", "#ad5e5c", "rosa queimado"],
     ["10", "Baby", "#c63e73", "rosa pink"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto do frasco de frente, recorte entre as letras.
+  // CONFERIR: Nos lábios das fotos, o marrom aparece mais claro e avermelhado.
+  ...shades("vzl-hl", "estimada", [
+    ["1342", "Brown", "#673625", "marrom"],
   ]),
 ];
 
