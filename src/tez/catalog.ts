@@ -61,6 +61,7 @@ export const BRAND_INFO: Record<string, string> = {
   Vult: "Marca brasileira de maquiagem e cuidados pessoais do Grupo Boticário.",
   Vizzela: "Marca brasileira de maquiagem e cuidados com a pele.",
   "Contém 1g": "Marca brasileira de maquiagem.",
+  "Detoni Beauty": "Marca brasileira de maquiagem vegana.",
 };
 
 export const LINES = {
@@ -3858,6 +3859,12 @@ export const LINES = {
     category: "BATOM · SEMIMATTE",
     desc: "Batom em formato de lápis grosso, cremoso e de acabamento semimatte.",
     bareNames: true,
+  },
+  "detoni-iv": {
+    brand: "Detoni Beauty",
+    name: "Iconic Velvet",
+    category: "BATOM · AVELUDADO",
+    desc: "Batom em bastão, cremoso e de acabamento aveludado.",
   },
 } satisfies Record<string, Line>;
 
@@ -8912,6 +8919,18 @@ export const PRODUCTS: Product[] = [
     ["ameixa-preta", "Ameixa Preta", "#432831", "ameixa escuro"],
     ["eterno", "Eterno", "#ab6564", "marrom rosado"],
     ["wild-berry", "Wild Berry", "#b03b4d", "vermelho rosado"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: foto oficial do batom de frente, recorte no centro da bala.
+  // CONFERIR: O 202 é mais claro e rosado na amostra espalhada (#b35a53) do que na bala, usada aqui.
+  ...shades("detoni-iv", "estimada", [
+    ["100", "Neutral Nude", "#ac604e", "nude terracota"],
+    ["101", "Cashmere Nude", "#a15e52", "marrom rosado"],
+    ["200", "Natural Rose", "#c6816c", "nude"],
+    ["201", "Medium Rose", "#8e534e", "marrom avermelhado"],
+    ["202", "Rosy Nude", "#944b46", "marrom avermelhado"],
+    ["203", "Dusty Rose", "#92494c", "marrom avermelhado"],
+    ["204", "Satin Rose", "#a74c4e", "marrom rosado"],
+    ["305", "Paparazzi", "#ac0025", "vermelho cereja"],
   ]),
 ];
 

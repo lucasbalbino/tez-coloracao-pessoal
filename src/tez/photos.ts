@@ -2,9 +2,9 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela e da Contém 1g: para avaliação, com acesso
-// restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
-// README). Parte das fotos da Océane, da Eudora, da Vult e da Vizzela vem de lojas.
+// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela, da Contém 1g e da Detoni Beauty: para
+// avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
+// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela e da Detoni Beauty vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -49,6 +49,9 @@ const vzl = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1
 const mel = (id: number) => (px: number) => `https://tdc0tj.vteximg.com.br/arquivos/ids/${id}-${px}-auto/vizzela.jpg`;
 const sun = (file: string) => (px: number) => `https://cdn.vnda.com.br/${px}x/sunsetcosmeticos/${file}`;
 const c1g = (file: string) => (px: number) => `https://contem1g.com.br/cdn/shop/${file}${file.includes("?") ? "&" : "?"}width=${px}`;
+const dto = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0559/8933/8202/files/${file}&width=${px}`;
+/** Os tons da Detoni Beauty que saíram do site dela usam as fotos da loja da marca no Rappi. O tamanho é um só. */
+const rap = (file: string) => () => `https://images.rappi.com.br/products/${file}?e=webp&d=800x800&q=80`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3514,4 +3517,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "c1g-tb-ameixa-preta": c1g("products/batom_tubby_ameixa_preta_pack.jpg"),
   "c1g-tb-eterno": c1g("products/batom_tubby_eterno_pack.jpg"),
   "c1g-tb-wild-berry": c1g("products/batom_tubby_wild_berry_pack.jpg"),
+  "detoni-iv-100": dto("2_29e1f576-0449-426d-b2bb-6183499c5d64.png?v=1760884760"),
+  "detoni-iv-101": dto("1_efa6bb14-cfdf-4918-be2b-06d3c4d47055.png?v=1792722017"),
+  "detoni-iv-200": dto("3.png?v=1760884761"),
+  "detoni-iv-201": dto("4_6a0d3556-0509-455b-bb2c-ff68871fa019.png?v=1760884760"),
+  "detoni-iv-202": dto("4_dcb2f503-741e-4fd5-95c7-d90485e33796.png?v=1792722144"),
+  "detoni-iv-203": dto("BATOM_ICONIC_VELVET_203_DUSTY_ROSE.png?v=1793828124"),
+  "detoni-iv-204": dto("BATOM_ICONIC_VELVET_204_SATIN_ROSE.png?v=1793828101"),
+  "detoni-iv-305": dto("1_6ba10985-8388-4195-bd7e-5b9d0df95b5f.png?v=1760884790"),
 };

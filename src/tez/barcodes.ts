@@ -3041,6 +3041,14 @@ export const EANS: Record<string, Ean[]> = {
   "c1g-tb-ameixa-preta": [{ code: "7908335402571", source: "varejo" }], // Ameixa Preta
   "c1g-tb-eterno": [{ code: "7908335402588", source: "varejo" }], // Eterno
   "c1g-tb-wild-berry": [{ code: "7908335402595", source: "varejo" }], // Wild Berry
+  "detoni-iv-100": [{ code: "7898996173364", source: "marca" }], // Neutral Nude
+  "detoni-iv-101": [{ code: "7898750181086", source: "marca" }], // Cashmere Nude
+  "detoni-iv-200": [{ code: "7898996173371", source: "marca" }], // Natural Rose
+  "detoni-iv-201": [{ code: "7898996173388", source: "marca" }], // Medium Rose
+  "detoni-iv-202": [{ code: "7898750181093", source: "marca" }], // Rosy Nude
+  "detoni-iv-203": [{ code: "7898750181109", source: "marca" }], // Dusty Rose
+  "detoni-iv-204": [{ code: "7898750181116", source: "marca" }], // Satin Rose
+  "detoni-iv-305": [{ code: "7898750180157", source: "marca" }], // Paparazzi
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
