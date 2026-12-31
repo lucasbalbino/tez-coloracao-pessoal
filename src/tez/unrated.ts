@@ -685,6 +685,7 @@ export const UNRATED: Unrated[] = [
     ["hb8528ki", "Kiwi Party"],
     ["hb8528str", "Strawberry Week"],
   ]),
+  ...tones("rr-fps", "transparente", [["hb558", "FPS 15"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

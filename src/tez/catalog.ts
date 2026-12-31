@@ -3351,6 +3351,14 @@ export const LINES = {
     desc: "Bálsamo labial que ganha um tom rosado em contato com os lábios.",
     bareNames: true,
   },
+  "rr-fps": {
+    brand: "Ruby Rose",
+    name: "Ruby Skin Balm Labial FPS 15",
+    category: "BÁLSAMO LABIAL · INCOLOR",
+    desc: "Bálsamo labial com FPS 15, sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

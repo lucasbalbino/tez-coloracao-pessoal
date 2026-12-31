@@ -2681,6 +2681,7 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dlb-hb8528fro": [{ code: "6972858367076", source: "marca" }], // Froot Kiss
   "rr-dlb-hb8528ki": [{ code: "6972858367083", source: "marca" }], // Kiwi Party
   "rr-dlb-hb8528str": [{ code: "6972858367069", source: "marca" }], // Strawberry Week
+  "rr-fps-hb558": [{ code: "7898671421629", source: "marca" }], // FPS 15
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
