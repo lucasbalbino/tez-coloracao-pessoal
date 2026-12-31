@@ -3446,6 +3446,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-ss": {
+    brand: "Vult",
+    name: "Soleil Sunset",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss dourado com brilho, de edição limitada.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8084,6 +8092,12 @@ export const PRODUCTS: Product[] = [
     ["z50670", "Rosa", "#ba5d65", "malva rosado"],
     ["z50671", "Vermelho Rubi", "#f74e53", "coral"],
     ["z50672", "Bronze", "#7b2c32", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-ss", "estimada", [
+    ["z53265", "Bronzeada", "#e56c37", "coral alaranjado"],
+    ["z53266", "Praiana", "#e48265", "nude pêssego"],
   ]),
 ];
 
