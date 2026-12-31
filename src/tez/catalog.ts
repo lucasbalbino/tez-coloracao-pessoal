@@ -3470,6 +3470,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-ll": {
+    brand: "Vult",
+    name: "Vult Lapiseira Labial",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil de alta pigmentação.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8122,6 +8129,13 @@ export const PRODUCTS: Product[] = [
     ["z90148", "Rosa", "#ec4176", "pink"],
     ["z90149", "Malva Frutas Vermelhas", "#9c1f31", "vermelho escuro"],
     ["z90147", "Marrom", "#592510", "marrom escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-ll", "estimada", [
+    ["z50709", "Castanho Claro", "#956c66", "marrom taupe"],
+    ["z50710", "Rosé", "#a0514c", "marrom rosado"],
+    ["z50712", "Malva", "#a3365f", "malva escuro"],
+    ["z50711", "Vermelho Rubi", "#cf202d", "vermelho"],
   ]),
 ];
 

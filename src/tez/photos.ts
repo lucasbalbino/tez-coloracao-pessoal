@@ -3246,4 +3246,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-bt-z90149": qdb("Z90149/65f4d545-4957-4ce6-8e84-fc084de433fb-vult-90149-vult-gloss-stick-frutas-vermelhas-3g-1.jpg"),
   "vult-bt-z90147": qdb("Z90147/fc4d9bea-7efc-4642-8ecb-1ed10cc33b8e-vult-90147-vult-gloss-stick-cor-marrom-3g-1.jpg"),
   "vult-bt-z94739": qdb("Z94739/8cb3beb0-cae9-451f-960c-529c20d96e81-vult-94739-vult-gloss-stick-translucido-brilho-dourado-3g-1.jpg"),
+  "vult-ll-z50709": qdb("Z50709/2fde7a66-068e-4ccd-a39a-1f6c1c0e87f4-50709-1.jpg"),
+  "vult-ll-z50710": qdb("Z50710/22998156-7958-4b16-a769-6af94efe2612-50710-1.jpg"),
+  "vult-ll-z50712": qdb("Z50712/4b4bc781-e123-45d2-a56f-9b0f997271ed-50712-1.jpg"),
+  "vult-ll-z50711": qdb("Z50711/8abce965-890a-4216-825a-fb29e8ecee16-50711-1.jpg"),
 };
