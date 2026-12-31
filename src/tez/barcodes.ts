@@ -2804,6 +2804,8 @@ export const EANS: Record<string, Ean[]> = {
   "vult-pl-z54899": [{ code: "7899852025780", source: "marca" }], // Amora
   "vult-sb-102687": [{ code: "7899852020952", source: "varejo" }], // Cranberry
   "vult-ag-z53679": [{ code: "7899852024967", source: "varejo" }], // Red
+  "vult-at-68430": [{ code: "7899852012735", source: "varejo" }], // Aqua Red
+  "vult-at-68431": [{ code: "7899852012797", source: "varejo" }], // Aqua Violet
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

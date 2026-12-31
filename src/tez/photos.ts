@@ -3270,4 +3270,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-lo-102757": qdb("102757/e76fd223-1419-4361-95c8-321f085a1554-622b586ad6d1671603d2fab6-17233588200443551982.jpg"),
   "vult-ag-z53679": qdb("Z53679/3602253f-9b59-4146-a007-92d65d5b6bd3-z53679-principal.jpg"),
   "vult-ag-z53678": qdb("Z53678/9a28d37b-78a3-4748-85de-f6475931b6e7-z53678-principal.jpg"),
+  "vult-at-68430": epo(515936, "batom-vult-aqua-tint--1-.jpg"),
+  "vult-at-68431": epo(348203, "batom-liquido-vult-aqua-tint.jpg"),
 };
