@@ -2475,6 +2475,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-top-hb82282": [{ code: "6972858360084", source: "marca" }], // 2
   "rr-top-hb82283": [{ code: "6972858360091", source: "marca" }], // 3
   "rr-top-hb82284": [{ code: "6972858360107", source: "marca" }], // 4
+  "rr-trop-hb550": [{ code: "7898671420097", source: "marca" }], // Morango
+  "rr-trop-hb551": [{ code: "7898671420103", source: "marca" }], // Citrus
+  "rr-trop-hb552": [{ code: "7898671420110", source: "marca" }], // Cereja
+  "rr-trop-hb553": [{ code: "7898671420127", source: "marca" }], // Tutti-Frutti
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

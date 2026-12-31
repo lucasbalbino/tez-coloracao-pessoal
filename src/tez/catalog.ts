@@ -3225,6 +3225,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-trop": {
+    brand: "Ruby Rose",
+    name: "Tropic Tint",
+    category: "TINTA LABIAL · LÍQUIDA",
+    desc: "Tinta para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
