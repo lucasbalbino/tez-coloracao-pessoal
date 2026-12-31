@@ -2813,6 +2813,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "rr-wild": {
+    brand: "Ruby Rose",
+    name: "Wonder Wild",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de efeito blur e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6573,6 +6580,15 @@ export const PRODUCTS: Product[] = [
     ["hbl6209-4", "Courage", "#8a412e", "marrom avermelhado"],
     ["hbl6209-5", "Vitality", "#a81728", "vermelho cereja"],
     ["hbl6209-6", "Mind", "#b46b64", "marrom rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: Mad (preto), Chaos (roxo quase preto) e Uncontrolled (azul-petróleo) são cores de efeito.
+  ...shades("rr-wild", "estimada", [
+    ["hbl6208-1", "Fierce", "#8a463b", "marrom avermelhado"],
+    ["hbl6208-2", "Ferocious", "#8a041b", "vermelho escuro"],
+    ["hbl6208-3", "Free", "#8d4a41", "marrom avermelhado"],
+    ["hbl6208-4", "Furious", "#4a1421", "vinho escuro"],
+    ["hbl6208-8", "Savage", "#41201f", "marrom escuro"],
   ]),
 ];
 

@@ -531,6 +531,11 @@ export const UNRATED: Unrated[] = [
     ["hbl6523-2", "Prophecy Essence"],
   ]),
   ...tones("rr-soul", "fantasia", [["hbl6209-1", "Spirit"]]),
+  ...tones("rr-wild", "fantasia", [
+    ["hbl6208-5", "Mad"],
+    ["hbl6208-6", "Chaos"],
+    ["hbl6208-7", "Uncontrolled"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

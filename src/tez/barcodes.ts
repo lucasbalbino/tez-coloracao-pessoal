@@ -2128,6 +2128,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-soul-hbl6209-4": [{ code: "7900083023282", source: "marca" }], // Courage
   "rr-soul-hbl6209-5": [{ code: "7900083023299", source: "marca" }], // Vitality
   "rr-soul-hbl6209-6": [{ code: "7900083023305", source: "marca" }], // Mind
+  "rr-wild-hbl6208-1": [{ code: "7900083021929", source: "marca" }], // Fierce
+  "rr-wild-hbl6208-2": [{ code: "7900083021936", source: "marca" }], // Ferocious
+  "rr-wild-hbl6208-3": [{ code: "7900083021943", source: "marca" }], // Free
+  "rr-wild-hbl6208-4": [{ code: "7900083021950", source: "marca" }], // Furious
+  "rr-wild-hbl6208-5": [{ code: "7900083021967", source: "marca" }], // Mad
+  "rr-wild-hbl6208-6": [{ code: "7900083021974", source: "marca" }], // Chaos
+  "rr-wild-hbl6208-7": [{ code: "7900083021981", source: "marca" }], // Uncontrolled
+  "rr-wild-hbl6208-8": [{ code: "7900083021998", source: "marca" }], // Savage
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

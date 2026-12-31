@@ -2590,4 +2590,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-soul-hbl6209-4": rr("produto/17853375116343_zoom.jpeg"),
   "rr-soul-hbl6209-5": rr("produto/17853375589209_zoom.jpeg"),
   "rr-soul-hbl6209-6": rr("produto/17853340284406_zoom.jpeg"),
+  "rr-wild-hbl6208-1": rr("produto/17849029566658_zoom.jpeg"),
+  "rr-wild-hbl6208-2": rr("produto/17849029121177_zoom.jpeg"),
+  "rr-wild-hbl6208-3": rr("produto/17849028802687_zoom.jpeg"),
+  "rr-wild-hbl6208-4": rr("produto/17849028324086_zoom.jpeg"),
+  "rr-wild-hbl6208-5": rr("produto/17849028004916_zoom.jpeg"),
+  "rr-wild-hbl6208-6": rr("produto/17849026541347_zoom.jpeg"),
+  "rr-wild-hbl6208-7": rr("produto/17849026165548_zoom.jpeg"),
+  "rr-wild-hbl6208-8": rr("produto/17849025895462_zoom.jpeg"),
 };
