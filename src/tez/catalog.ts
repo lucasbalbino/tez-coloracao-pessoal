@@ -2536,6 +2536,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-ucl": {
+    brand: "Avon",
+    name: "Ultra Color Lip Paint",
+    category: "BATOM LÍQUIDO · SEMIMATTE",
+    desc: "Batom líquido cremoso de acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5953,6 +5960,22 @@ export const PRODUCTS: Product[] = [
     ["135548", "Nude Rubi", "#854a50", "malva escuro"],
     ["169802", "Rosa Impacto", "#ab2658", "pink magenta"],
     ["169803", "Vermelho Conquista", "#a02e44", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Framboesa Intenso, Malva Marcante e Vinho Que Quero Ser, frasco de frente.
+  // CONFERIR: Vinho Que Quero Ser. A amostra do site é roxa e o frasco é vinho. Nos outros tons, frasco e
+  // amostra coincidem, então valeu o frasco.
+  ...shades("avon-ucl", "estimada", [
+    ["135088", "Framboesa Intenso", "#881f2c", "vermelho escuro"],
+    ["135089", "Marsala Profundo", "#742b27", "marrom avermelhado"],
+    ["135090", "Rosa Independência", "#ba2e70", "pink magenta"],
+    ["135092", "Vinho Que Quero Ser", "#5f2335", "vinho escuro"],
+    ["135550", "Atitude Nude", "#7b4e43", "marrom"],
+    ["135551", "Doce Rosa", "#b65b5a", "rosa queimado"],
+    ["135552", "Nude Delicado", "#9f6456", "nude terracota"],
+    ["135553", "Rosé Destemido", "#a30c4d", "vinho"],
+    ["135554", "Rose Singular", "#a44653", "malva rosado"],
+    ["156977", "Malva Marcante", "#7d2236", "vinho"],
   ]),
 ];
 
