@@ -3965,6 +3965,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nina-lm": {
+    brand: "Nina Makeup",
+    name: "Lip Maximizer",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss de brilho espelhado e sensação refrescante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
