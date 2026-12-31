@@ -3123,6 +3123,13 @@ export const LINES = {
     desc: "Batom em bala, de acabamento matte suave.",
     bareNames: true,
   },
+  "rr-bld": {
+    brand: "Ruby Rose",
+    name: "Duo Gloss e Batom Líquido",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom líquido em uma ponta e gloss transparente na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7237,6 +7244,24 @@ export const PRODUCTS: Product[] = [
     ["hbf5676", "GL06", "#8c3031", "marrom avermelhado"],
     ["hbf5677", "GL07", "#af1115", "vermelho"],
     ["hbf5678", "GL08", "#60191f", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: A nota vale para o batom. O gloss é transparente. A loja não informa o acabamento do batom;
+  // matte é suposição.
+  ...shades("rr-bld", "estimada", [
+    ["hbf5681", "D01", "#a52a2b", "vermelho"],
+    ["hbf5682", "D02", "#904548", "marrom avermelhado"],
+    ["hbf5683", "D03", "#7c1935", "vinho"],
+    ["hbf5684", "D04", "#8a464b", "marrom avermelhado"],
+    ["hbf5685", "D05", "#781b26", "vermelho escuro"],
+    ["hbf5686", "D06", "#874740", "marrom avermelhado"],
+    ["hbf5687", "D07", "#5b1622", "vinho escuro"],
+    ["hbf5688", "D08", "#8f3f39", "marrom avermelhado"],
+    ["hbf5689", "D09", "#7b262e", "vermelho escuro"],
+    ["hbf56810", "D10", "#532420", "marrom escuro"],
+    ["hbf56811", "D11", "#842d43", "vinho"],
+    ["hbf56812", "D12", "#8a202c", "vermelho escuro"],
   ]),
 ];
 

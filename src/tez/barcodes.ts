@@ -2372,6 +2372,18 @@ export const EANS: Record<string, Ean[]> = {
   "rr-gcm-hbf5676": [{ code: "7900083002195", source: "marca" }], // GL06
   "rr-gcm-hbf5677": [{ code: "7900083002201", source: "marca" }], // GL07
   "rr-gcm-hbf5678": [{ code: "7900083002218", source: "marca" }], // GL08
+  "rr-bld-hbf5681": [{ code: "7900083002027", source: "marca" }], // D01
+  "rr-bld-hbf5682": [{ code: "7900083002034", source: "marca" }], // D02
+  "rr-bld-hbf5683": [{ code: "7900083002041", source: "marca" }], // D03
+  "rr-bld-hbf5684": [{ code: "7900083002058", source: "marca" }], // D04
+  "rr-bld-hbf5685": [{ code: "7900083002065", source: "marca" }], // D05
+  "rr-bld-hbf5686": [{ code: "7900083002072", source: "marca" }], // D06
+  "rr-bld-hbf5687": [{ code: "7900083002089", source: "marca" }], // D07
+  "rr-bld-hbf5688": [{ code: "7900083002096", source: "marca" }], // D08
+  "rr-bld-hbf5689": [{ code: "7900083002102", source: "marca" }], // D09
+  "rr-bld-hbf56810": [{ code: "7900083002119", source: "marca" }], // D10
+  "rr-bld-hbf56811": [{ code: "7900083002126", source: "marca" }], // D11
+  "rr-bld-hbf56812": [{ code: "7900083002133", source: "marca" }], // D12
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
