@@ -3873,6 +3873,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte aveludado e textura leve.",
     bareNames: true,
   },
+  "detoni-lp": {
+    brand: "Detoni Beauty",
+    name: "Lip Pencil",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial em gel, de textura cremosa e cor intensa.",
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8946,6 +8953,21 @@ export const PRODUCTS: Product[] = [
     ["amberbrown", "Amber Brown", "#bb8775", "nude terracota"],
     ["fadedrose", "Faded Rose", "#b96962", "marrom rosado"],
     ["tandoorispice", "Tandoori Spice", "#c05451", "rosa queimado"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: traço do lápis na foto oficial.
+  // CONFERIR: 203 Rich Mauve aparece terroso e 205 Pop Rose, marrom: o nome não combina com o traço da foto.
+  ...shades("detoni-lp", "estimada", [
+    ["100", "Neutral Nude", "#965959", "marrom rosado"],
+    ["101", "Camel Nude", "#9e5e4b", "nude terracota"],
+    ["102", "Toasted Bread", "#7b3824", "marrom avermelhado"],
+    ["103", "Deep Brown", "#6b4131", "marrom"],
+    ["200", "Natural Rose", "#b26b60", "nude terracota"],
+    ["201", "Medium Rose", "#8a4a4e", "marrom avermelhado"],
+    ["202", "Fair Rose", "#d4766e", "nude rosado"],
+    ["203", "Rich Mauve", "#ab4d40", "marrom avermelhado"],
+    ["204", "Soft Terracota", "#c6554e", "rosa queimado"],
+    ["205", "Pop Rose", "#8c4230", "marrom avermelhado"],
+    ["305", "Paparazzi", "#aa0e39", "vermelho cereja"],
   ]),
 ];
 

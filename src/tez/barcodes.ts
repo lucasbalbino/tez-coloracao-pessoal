@@ -3050,6 +3050,17 @@ export const EANS: Record<string, Ean[]> = {
   "detoni-iv-204": [{ code: "7898750181116", source: "marca" }], // Satin Rose
   "detoni-iv-305": [{ code: "7898750180157", source: "marca" }], // Paparazzi
   "detoni-lv-lv005db": [{ code: "7898750180119", source: "marca" }], // Barbados Cherry
+  "detoni-lp-100": [{ code: "7898750180010", source: "marca" }], // Neutral Nude
+  "detoni-lp-101": [{ code: "7898750180904", source: "marca" }], // Camel Nude
+  "detoni-lp-102": [{ code: "7898750181000", source: "marca" }], // Toasted Bread
+  "detoni-lp-103": [{ code: "7898750180911", source: "marca" }], // Deep Brown
+  "detoni-lp-200": [{ code: "7898996173395", source: "marca" }], // Natural Rose
+  "detoni-lp-201": [{ code: "7898750180003", source: "marca" }], // Medium Rose
+  "detoni-lp-202": [{ code: "7898750180874", source: "marca" }], // Fair Rose
+  "detoni-lp-203": [{ code: "7898750180881", source: "marca" }], // Rich Mauve
+  "detoni-lp-204": [{ code: "7898750180898", source: "marca" }], // Soft Terracota
+  "detoni-lp-205": [{ code: "7898750181024", source: "marca" }], // Pop Rose
+  "detoni-lp-305": [{ code: "7898750180195", source: "marca" }], // Paparazzi
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
