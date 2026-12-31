@@ -2682,6 +2682,26 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dlb-hb8528ki": [{ code: "6972858367083", source: "marca" }], // Kiwi Party
   "rr-dlb-hb8528str": [{ code: "6972858367069", source: "marca" }], // Strawberry Week
   "rr-fps-hb558": [{ code: "7898671421629", source: "marca" }], // FPS 15
+  "vzl-dl-01": [{ code: "7898640654959", source: "marca" }], // Spitz Alemão
+  "vzl-dl-02": [{ code: "7898640654966", source: "marca" }], // Shih Tzu
+  "vzl-dl-03": [{ code: "7898640654973", source: "marca" }], // Poodle
+  "vzl-dl-04": [{ code: "7898640654980", source: "marca" }], // Vira Lata
+  "vzl-dl-05": [{ code: "7898640654997", source: "marca" }], // Yorkshire
+  "vzl-dl-06": [{ code: "7898640655000", source: "marca" }], // Golden
+  "vzl-dl-07": [{ code: "7898640655017", source: "marca" }], // Beagle
+  "vzl-dl-08": [{ code: "7898640655024", source: "marca" }], // Cavalier
+  "vzl-dl-09": [{ code: "7898640655031", source: "marca" }], // Bulldog
+  "vzl-dl-10": [{ code: "7898640655048", source: "marca" }], // Pug
+  "vzl-dl-11": [{ code: "7898640655055", source: "deduzido" }], // Pinscher
+  "vzl-dl-12": [{ code: "7898640655062", source: "varejo" }], // Basset
+  "vzl-dl-13": [{ code: "7898640658421", source: "marca" }], // Labrador
+  "vzl-dl-14": [{ code: "7898640658438", source: "marca" }], // Pastor Alemão
+  "vzl-dl-15": [{ code: "7898640658445", source: "marca" }], // Husky
+  "vzl-dl-16": [{ code: "7898640658452", source: "marca" }], // Maltês
+  "vzl-dl-17": [{ code: "7898640658469", source: "marca" }], // Chow Chow
+  "vzl-dl-18": [{ code: "7898640658476", source: "marca" }], // Chihuahua
+  "vzl-dl-19": [{ code: "7908517902080", source: "marca" }], // Border Collie
+  "vzl-dl-20": [{ code: "7908517902097", source: "marca" }], // Caramelo
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

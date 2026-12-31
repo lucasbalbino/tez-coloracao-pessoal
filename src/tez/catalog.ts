@@ -58,6 +58,7 @@ export const BRAND_INFO: Record<string, string> = {
   "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
   Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
   "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
+  Vizzela: "Marca brasileira de maquiagem e cuidados com a pele.",
 };
 
 export const LINES = {
@@ -3358,6 +3359,12 @@ export const LINES = {
     desc: "Bálsamo labial com FPS 15, sem cor.",
     bareNames: true,
     sheer: true,
+  },
+  "vzl-dl": {
+    brand: "Vizzela",
+    name: "Dog Lovers",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, com tons que levam nomes de raças de cachorro.",
   },
 } satisfies Record<string, Line>;
 
@@ -7859,6 +7866,30 @@ export const PRODUCTS: Product[] = [
     ["hb8225373", "373", "#e37459", "coral alaranjado", "#ec7e77", "rosa pêssego"],
     ["hb8225374", "374", "#871b2b", "vermelho escuro"],
     ["hb8225375", "375", "#ba436d", "ameixa"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto do frasco de frente, recorte no centro do produto.
+  // CONFERIR: O 13 tem partículas de brilho, que alteram a leitura da cor.
+  ...shades("vzl-dl", "estimada", [
+    ["01", "Spitz Alemão", "#9d6d65", "nude rosado"],
+    ["02", "Shih Tzu", "#a1737b", "malva rosado"],
+    ["03", "Poodle", "#a96c70", "rosa queimado"],
+    ["04", "Vira Lata", "#9c5762", "rosa queimado"],
+    ["05", "Yorkshire", "#ad5c72", "malva rosa"],
+    ["06", "Golden", "#a3494c", "marrom avermelhado"],
+    ["07", "Beagle", "#7b464b", "marrom rosado"],
+    ["08", "Cavalier", "#bf2e30", "vermelho"],
+    ["09", "Bulldog", "#8a3045", "vinho"],
+    ["10", "Pug", "#7c3438", "marrom avermelhado"],
+    ["11", "Pinscher", "#643b4d", "ameixa"],
+    ["12", "Basset", "#4f2f2e", "marrom escuro"],
+    ["13", "Labrador", "#b66660", "rosa queimado"],
+    ["14", "Pastor Alemão", "#975d4f", "nude terracota"],
+    ["15", "Husky", "#b51b5d", "pink magenta"],
+    ["16", "Maltês", "#ab525c", "rosa queimado"],
+    ["17", "Chow Chow", "#8f4659", "malva escuro"],
+    ["18", "Chihuahua", "#ad7d71", "nude"],
+    ["19", "Border Collie", "#945551", "marrom avermelhado"],
+    ["20", "Caramelo", "#74200e", "marrom avermelhado"],
   ]),
 ];
 

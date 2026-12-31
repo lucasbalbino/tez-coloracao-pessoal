@@ -49,6 +49,9 @@ npm run deploy
       Disney, Alice, Moranguinho e Ana Castela (A Boiadeira) dependem de mais alguém.
 - [ ] Autorização da Ruby Rose para as fotos (`src/tez/photos.ts`), ou trocá-las. Confirmar se as linhas com
       Hello Kitty e Natalia Beauty dependem de mais alguém.
+- [ ] Autorização da Vizzela para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons fora de linha vêm da
+      Melinda, da Época Cosméticos e da Sunset Cosméticos: confirmar também com essas lojas. Confirmar se os produtos
+      com Corinthians, Haskell, La's e Zaxy dependem de mais alguém.
 - [ ] Autorização das dezesseis marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.

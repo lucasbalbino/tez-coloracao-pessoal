@@ -2,8 +2,9 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário, da Avon e da Ruby Rose: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de
-// cada marca (ver "Antes de divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
+// Eudora, d'O Boticário, da Avon, da Ruby Rose e da Vizzela: para avaliação, com acesso restrito.
+// Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
+// README). Parte das fotos da Océane, da Eudora e da Vizzela vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -39,6 +40,7 @@ const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/pro
 const avon = (file: string) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/${file}?sw=${px}&q=80`;
 /** Um tamanho só: o maior que a loja da Ruby Rose publica. */
 const rr = (file: string) => () => `https://static.cdnlive.com.br/uploads/724/${file}`;
+const vzl = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0744/9201/8941/files/${file}&width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3143,4 +3145,24 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-dlb-hb8528ki": rr("produto/17430110728979_zoom.jpg"),
   "rr-dlb-hb8528str": rr("produto/17430110725204_zoom.jpg"),
   "rr-fps-hb558": rr("produto/16552178954173_zoom.jpg"),
+  "vzl-dl-01": vzl("1020-1.jpg?v=1748376328"),
+  "vzl-dl-02": vzl("1021-1.jpg?v=1748376327"),
+  "vzl-dl-03": vzl("1022-1.jpg?v=1748376325"),
+  "vzl-dl-04": vzl("1023-1.jpg?v=1748376324"),
+  "vzl-dl-05": vzl("1024-1.jpg?v=1748376322"),
+  "vzl-dl-06": vzl("1025-1.jpg?v=1748376321"),
+  "vzl-dl-07": vzl("1026-1.jpg?v=1748376320"),
+  "vzl-dl-08": vzl("1027-1.jpg?v=1748376318"),
+  "vzl-dl-09": vzl("1028-1.jpg?v=1748376317"),
+  "vzl-dl-10": vzl("1029-1.jpg?v=1748376316"),
+  "vzl-dl-11": vzl("1030-1.jpg?v=1748376314"),
+  "vzl-dl-12": vzl("1031-1.jpg?v=1748376313"),
+  "vzl-dl-13": vzl("1032-1.jpg?v=1748376311"),
+  "vzl-dl-14": vzl("1033-1.jpg?v=1748376310"),
+  "vzl-dl-15": vzl("1034-1.jpg?v=1748376308"),
+  "vzl-dl-16": vzl("Vizzela_Liquid_Lipstick_Cor_16_Maltes.jpg?v=1752763285"),
+  "vzl-dl-17": vzl("1036-1.jpg?v=1748376306"),
+  "vzl-dl-18": vzl("1037-1.jpg?v=1748376304"),
+  "vzl-dl-19": vzl("1038-1.jpg?v=1748376303"),
+  "vzl-dl-20": vzl("1039-1.jpg?v=1748376301"),
 };
