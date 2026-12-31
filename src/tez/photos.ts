@@ -2814,4 +2814,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-usl-hb70014": rr("produto/17225400576623_zoom.jpg"),
   "rr-usl-hb70015": rr("produto/17225400616617_zoom.jpg"),
   "rr-usl-hb70016": rr("produto/17225426286831_zoom.jpg"),
+  "rr-ssd-hbf72001": rr("produto/17226281074620_zoom.jpg"),
+  "rr-ssd-hbf72002": rr("produto/17226281098060_zoom.jpg"),
+  "rr-ssd-hbf72003": rr("produto/17226281119906_zoom.jpg"),
+  "rr-ssd-hbf72004": rr("produto/17231220505051_zoom.jpg"),
+  "rr-ssd-hbf72005": rr("produto/17229564908493_zoom.jpg"),
 };

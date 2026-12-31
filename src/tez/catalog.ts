@@ -3101,6 +3101,14 @@ export const LINES = {
     desc: "Batom em bala, de cobertura intensa.",
     bareNames: true,
   },
+  "rr-ssd": {
+    brand: "Ruby Rose",
+    name: "Silk Skin Dream Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com cor e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7182,6 +7190,16 @@ export const PRODUCTS: Product[] = [
     ["hb70014", "Showy", "#a60804", "vermelho"],
     ["hb70015", "Mysterious", "#843a36", "marrom avermelhado"],
     ["hb70016", "Girly", "#8a0114", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O brilho altera a leitura da cor. A cor foi lida na ponta do aplicador: nos lábios fica mais
+  // leve. Ginnamin Glow é quase preto na ponta: conferir. A grafia é a da loja.
+  ...shades("rr-ssd", "estimada", [
+    ["hbf72001", "Misty Rose", "#e4a79c", "nude"],
+    ["hbf72002", "Red Shimmer", "#db2e30", "vermelho"],
+    ["hbf72003", "Ginnamin Glow", "#453029", "marrom escuro"],
+    ["hbf72004", "Sparkle Kiss", "#76272c", "marrom avermelhado"],
+    ["hbf72005", "Sunset Vibe", "#9e3e2b", "vermelho queimado"],
   ]),
 ];
 

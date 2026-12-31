@@ -2352,6 +2352,11 @@ export const EANS: Record<string, Ean[]> = {
   "rr-usl-hb70014": [{ code: "6932159616822", source: "marca" }], // Showy
   "rr-usl-hb70015": [{ code: "6932159616839", source: "marca" }], // Mysterious
   "rr-usl-hb70016": [{ code: "6932159616846", source: "marca" }], // Girly
+  "rr-ssd-hbf72001": [{ code: "7900083008500", source: "marca" }], // Misty Rose
+  "rr-ssd-hbf72002": [{ code: "7900083008517", source: "marca" }], // Red Shimmer
+  "rr-ssd-hbf72003": [{ code: "7900083008524", source: "marca" }], // Ginnamin Glow
+  "rr-ssd-hbf72004": [{ code: "7900083008531", source: "marca" }], // Sparkle Kiss
+  "rr-ssd-hbf72005": [{ code: "7900083008548", source: "marca" }], // Sunset Vibe
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
