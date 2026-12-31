@@ -2714,6 +2714,14 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte suave.",
     bareNames: true,
   },
+  "rr-cute": {
+    brand: "Ruby Rose",
+    name: "Hello Kitty Lip Oil Cute",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com aplicador, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6372,6 +6380,15 @@ export const PRODUCTS: Product[] = [
     ["hbl6207-9", "Ballet Rosé", "#b93956", "vermelho rosado"],
     ["hbl6207-10", "Bordeaux Couture", "#92000d", "vermelho escuro"],
     ["hbl6207-12", "Pink Clair", "#b85b78", "malva rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma gota grossa: nos lábios a cor fica muito mais leve. Hug, quase marrom na gota, é
+  // o primeiro a conferir. Sunny é dourado claro com brilho e entrou como quase sem cor.
+  ...shades("rr-cute", "estimada", [
+    ["hbl6527-2", "Gently", "#990110", "vermelho"],
+    ["hbl6527-3", "Kawaii", "#d24727", "laranja queimado"],
+    ["hbl6527-4", "Hug", "#592c29", "marrom escuro"],
   ]),
 ];
 

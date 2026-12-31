@@ -2045,6 +2045,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-bold-hbl6207-9": [{ code: "7900083028744", source: "marca" }], // Ballet Rosé
   "rr-bold-hbl6207-10": [{ code: "7900083028751", source: "marca" }], // Bordeaux Couture
   "rr-bold-hbl6207-12": [{ code: "7900083028775", source: "marca" }], // Pink Clair
+  "rr-cute-hbl6527-1": [{ code: "7900083024791", source: "marca" }], // Sunny
+  "rr-cute-hbl6527-2": [{ code: "7900083024807", source: "marca" }], // Gently
+  "rr-cute-hbl6527-3": [{ code: "7900083024814", source: "marca" }], // Kawaii
+  "rr-cute-hbl6527-4": [{ code: "7900083024821", source: "marca" }], // Hug
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
