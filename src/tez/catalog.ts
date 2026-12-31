@@ -3138,6 +3138,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-ldg": {
+    brand: "Ruby Rose",
+    name: "Mood Duo Batom e Gloss",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom líquido matte em uma ponta e gloss com cor na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7270,6 +7277,25 @@ export const PRODUCTS: Product[] = [
     ["hbf56810", "D10", "#532420", "marrom escuro"],
     ["hbf56811", "D11", "#842d43", "vinho"],
     ["hbf56812", "D12", "#8a202c", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do verso da embalagem, no lado do batom; a
+  // etiqueta da foto confirma o tom.
+  // CONFERIR: A nota é só do batom. O gloss colorido da outra ponta é de uso opcional. Na loja, a foto
+  // principal do LD02 é a do LD01, e a do LD07 é a do LD06. A cor e a foto daqui vêm do verso, em que a
+  // etiqueta mostra o código certo.
+  ...shades("rr-ldg", "estimada", [
+    ["hbf5691", "LD01", "#970206", "vermelho"],
+    ["hbf5692", "LD02", "#833439", "marrom avermelhado"],
+    ["hbf5693", "LD03", "#6f001c", "vermelho escuro"],
+    ["hbf5694", "LD04", "#812f3d", "vinho"],
+    ["hbf5695", "LD05", "#650101", "vermelho escuro"],
+    ["hbf5696", "LD06", "#854338", "marrom avermelhado"],
+    ["hbf5697", "LD07", "#3f0008", "vinho escuro"],
+    ["hbf5698", "LD08", "#7a2e2b", "marrom avermelhado"],
+    ["hbf5699", "LD09", "#710217", "vermelho escuro"],
+    ["hbf56910", "LD10", "#52180d", "marrom escuro"],
+    ["hbf56911", "LD11", "#730c37", "vinho"],
+    ["hbf56912", "LD12", "#750007", "vermelho escuro"],
   ]),
 ];
 

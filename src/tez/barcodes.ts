@@ -2385,6 +2385,18 @@ export const EANS: Record<string, Ean[]> = {
   "rr-bld-hbf56811": [{ code: "7900083002126", source: "marca" }], // D11
   "rr-bld-hbf56812": [{ code: "7900083002133", source: "marca" }], // D12
   "rr-oob-hb7300": [{ code: "6932159614996", source: "marca" }], // Hydra Oil
+  "rr-ldg-hbf5691": [{ code: "7900083007909", source: "marca" }], // LD01
+  "rr-ldg-hbf5692": [{ code: "7900083007916", source: "marca" }], // LD02
+  "rr-ldg-hbf5693": [{ code: "7900083007923", source: "marca" }], // LD03
+  "rr-ldg-hbf5694": [{ code: "7900083007930", source: "marca" }], // LD04
+  "rr-ldg-hbf5695": [{ code: "7900083007947", source: "marca" }], // LD05
+  "rr-ldg-hbf5696": [{ code: "7900083007954", source: "marca" }], // LD06
+  "rr-ldg-hbf5697": [{ code: "7900083007961", source: "marca" }], // LD07
+  "rr-ldg-hbf5698": [{ code: "7900083007978", source: "marca" }], // LD08
+  "rr-ldg-hbf5699": [{ code: "7900083007985", source: "marca" }], // LD09
+  "rr-ldg-hbf56910": [{ code: "7900083007992", source: "marca" }], // LD10
+  "rr-ldg-hbf56911": [{ code: "7900083008005", source: "marca" }], // LD11
+  "rr-ldg-hbf56912": [{ code: "7900083008012", source: "marca" }], // LD12
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
