@@ -2730,6 +2730,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-tbl": {
+    brand: "Ruby Rose",
+    name: "Hello Kitty Tint Blur Lovely",
+    category: "TINTA LABIAL · MATTE",
+    desc: "Tinta labial em gel, de acabamento matte suave.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6406,6 +6413,16 @@ export const PRODUCTS: Product[] = [
     ["hbl6528-2", "Joyful", "#7a3623", "marrom avermelhado"],
     ["hbl6528-3", "Radiant", "#b4514b", "rosa queimado"],
     ["hbl6528-4", "Sparkling", "#e6496d", "rosa morango"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma gota grossa. O frasco e a camada grossa deixam a cor mais escura e mais intensa
+  // do que nos lábios.
+  ...shades("rr-tbl", "estimada", [
+    ["hbl6605-1", "Adorable", "#944741", "marrom avermelhado"],
+    ["hbl6605-2", "Graceful", "#592c29", "marrom escuro"],
+    ["hbl6605-3", "Pretty", "#8e391a", "marrom"],
+    ["hbl6605-4", "Gorgeous", "#6c0321", "vermelho escuro"],
   ]),
 ];
 
