@@ -2643,6 +2643,13 @@ export const LINES = {
     desc: "Batom líquido cremoso de acabamento matte.",
     bareNames: true,
   },
+  "avon-ctl": {
+    brand: "Avon",
+    name: "Color Trend Lápis Kiss Olhos e Boca",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis de madeira para contornar olhos e boca.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6256,6 +6263,19 @@ export const PRODUCTS: Product[] = [
     ["169809", "Pavê de Morango", "#b5796f", "nude rosado"],
     ["169810", "Picolé de Uva", "#5d0f36", "ameixa escuro"],
     ["169811", "Raspadinha de Groselha", "#9f0446", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: Batida de Vinho. A amostra é bem mais clara que o batom de mesmo nome, embora combine com a tampa
+  // e a ponta do lápis.
+  ...shades("avon-ctl", "estimada", [
+    ["136117", "Batida de Vinho", "#c92f45", "vermelho rosado"],
+    ["153972", "Nude Plenitude", "#b66e6d", "nude rosado"],
+    ["153973", "Paixão por Roxão", "#732c52", "ameixa escuro"],
+    ["153974", "Pink Dopamina", "#da4e74", "pink magenta"],
+    ["159439", "Ao Leite", "#914238", "marrom avermelhado"],
+    ["159440", "Amargo", "#2e2523", "marrom escuro"],
+    ["159441", "Belga", "#692b2a", "marrom avermelhado"],
   ]),
 ];
 

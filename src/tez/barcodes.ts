@@ -2027,6 +2027,10 @@ export const EANS: Record<string, Ean[]> = {
   "avon-cth-135588": [{ code: "7909189239306", source: "varejo" }], // Rosa Chiclete
   "avon-ctd-136171": [{ code: "7909189130160", source: "varejo" }], // Merengue
   "avon-ctd-136175": [{ code: "7909189130245", source: "varejo" }], // Maçã do Amor
+  "avon-ctl-136117": [{ code: "7909189329793", source: "varejo" }], // Batida de Vinho
+  "avon-ctl-153972": [{ code: "7909189329809", source: "varejo" }], // Nude Plenitude
+  "avon-ctl-153973": [{ code: "7909189329816", source: "varejo" }], // Paixão por Roxão
+  "avon-ctl-153974": [{ code: "7909189329823", source: "varejo" }], // Pink Dopamina
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
