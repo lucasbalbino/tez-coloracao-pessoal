@@ -2748,6 +2748,10 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-gi-1333": [{ code: "7908517905524", source: "marca" }], // Vagalume
   "vzl-gi-1334": [{ code: "7908517905531", source: "marca" }], // Cometa
   "vzl-gi-1335": [{ code: "7908517905548", source: "marca" }], // Estrelinha
+  "vzl-ll-sugar": [{ code: "7898640657400", source: "varejo" }], // Pop Sugar
+  "vzl-ll-pink": [{ code: "7898640657417", source: "varejo" }], // Pop Pink
+  "vzl-ll-kiss": [{ code: "7898640657424", source: "varejo" }], // Pop Kiss
+  "vzl-ll-berry": [{ code: "7898640657431", source: "varejo" }], // Pop Berry
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -3447,6 +3447,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vzl-ll": {
+    brand: "Vizzela",
+    name: "Cream Tint Lollipop",
+    category: "LÁBIOS · COR SUAVE",
+    desc: "Tint cremoso para lábios e bochechas, no frasco de 3 ml.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8030,6 +8038,14 @@ export const PRODUCTS: Product[] = [
     ["1338", "Flutua", "#a82626", "vermelho escuro"],
     ["1339", "Fantástico", "#cd354e", "vermelho rosado"],
     ["1340", "Catavento", "#ca5c42", "laranja queimado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: gota do produto, em uma foto com os quatro tons.
+  // CONFERIR: A iluminação da foto é intensa e deixa as cores vivas. A ligação de cada gota ao tom segue a descrição das lojas.
+  ...shades("vzl-ll", "estimada", [
+    ["sugar", "Pop Sugar", "#fa6c41", "coral alaranjado"],
+    ["pink", "Pop Pink", "#ee0374", "pink magenta"],
+    ["kiss", "Pop Kiss", "#f4353b", "vermelho"],
+    ["berry", "Pop Berry", "#a20425", "vermelho escuro"],
   ]),
 ];
 
