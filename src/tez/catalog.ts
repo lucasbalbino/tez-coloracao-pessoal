@@ -3888,6 +3888,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "detoni-rb": {
+    brand: "Detoni Beauty",
+    name: "Rich Balm",
+    category: "BÁLSAMO LABIAL · LUMINOSO",
+    desc: "Bálsamo labial em bastão, de textura cremosa e acabamento luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8985,6 +8993,18 @@ export const PRODUCTS: Product[] = [
     ["plp003db", "Caramel", "#e09995", "rosa nude"],
     ["plp005db", "Espresso", "#9d4642", "marrom avermelhado"],
     ["plp006db", "Marsala", "#db8691", "rosa nude"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: foto oficial do bálsamo de frente, recorte no centro da bala.
+  // CONFERIR: Nos lábios, o bálsamo fica mais leve do que na bala, sobretudo o Pink e o Cherry.
+  ...shades("detoni-rb", "estimada", [
+    ["bl001db", "Cherry", "#c60039", "vermelho rosado"],
+    ["bl002db", "Pink", "#ff6e71", "coral"],
+    ["bl004db", "Toffee", "#985748", "marrom rosado"],
+    ["bl005db", "Petal", "#89403d", "marrom avermelhado"],
+    ["bl006db", "Mocha", "#714232", "marrom"],
+    ["bl007db", "Rosewood", "#903b34", "marrom avermelhado"],
+    ["rb009db", "Guava Pink", "#99403f", "marrom avermelhado"],
+    ["rb010db", "Blackberry", "#612d32", "vinho escuro"],
   ]),
 ];
 

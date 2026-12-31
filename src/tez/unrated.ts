@@ -795,6 +795,12 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("c1g-lg", "amostra", [["sentinela", "Sentinela"]]),
   ...tones("detoni-lv", "amostra", [["gingerspice", "Ginger Spice"]]),
+  ...tones("detoni-rb", "transparente", [
+    ["bl003db", "Clear"],
+    ["rb008db", "Honey Glow"],
+    ["rb011db", "Salted Butter"],
+  ]),
+  ...tones("detoni-rb", "muda", [["rb012db", "Lolly Balm"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

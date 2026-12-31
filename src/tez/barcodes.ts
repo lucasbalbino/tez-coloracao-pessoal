@@ -3066,6 +3066,18 @@ export const EANS: Record<string, Ean[]> = {
   "detoni-pen-plp003db": [{ code: "7898750180959", source: "marca" }], // Caramel
   "detoni-pen-plp005db": [{ code: "7898750180966", source: "marca" }], // Espresso
   "detoni-pen-plp006db": [{ code: "7898750180973", source: "marca" }], // Marsala
+  "detoni-rb-bl001db": [{ code: "7898750180188", source: "marca" }], // Cherry
+  "detoni-rb-bl002db": [{ code: "7898750180171", source: "marca" }], // Pink
+  "detoni-rb-bl003db": [{ code: "7898750180164", source: "marca" }], // Clear
+  "detoni-rb-bl004db": [{ code: "7898750180560", source: "marca" }], // Toffee
+  "detoni-rb-bl005db": [{ code: "7898750180591", source: "marca" }], // Petal
+  "detoni-rb-bl006db": [{ code: "7898750180584", source: "marca" }], // Mocha
+  "detoni-rb-bl007db": [{ code: "7898750180577", source: "marca" }], // Rosewood
+  "detoni-rb-rb008db": [{ code: "7898750181048", source: "marca" }], // Honey Glow
+  "detoni-rb-rb009db": [{ code: "7898750181055", source: "marca" }], // Guava Pink
+  "detoni-rb-rb010db": [{ code: "7898750181062", source: "marca" }], // Blackberry
+  "detoni-rb-rb011db": [{ code: "7898750181079", source: "marca" }], // Salted Butter
+  "detoni-rb-rb012db": [{ code: "7898750181178", source: "marca" }], // Lolly Balm
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
