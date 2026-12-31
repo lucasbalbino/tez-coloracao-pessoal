@@ -3517,6 +3517,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-sb": {
+    brand: "Vult",
+    name: "Soleil Balm Labial",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo em bastão com FPS 15 e cor suave.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
