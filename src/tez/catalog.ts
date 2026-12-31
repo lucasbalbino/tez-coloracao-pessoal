@@ -3211,6 +3211,12 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-ctm": {
+    brand: "Ruby Rose",
+    name: "Mood Cream Tint",
+    category: "TINTA LABIAL · CREMOSA",
+    desc: "Tinta cremosa para lábios, olhos e bochechas.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7457,6 +7463,15 @@ export const PRODUCTS: Product[] = [
     ["hb822473", "73", "#e84a49", "coral"],
     ["hb822474", "74", "#e5568e", "pink magenta"],
     ["hb822475", "75", "#e0569b", "pink fúcsia"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: Berry e Teddy têm fotos de outra embalagem, atrás de plástico fosco: a leitura é menos segura.
+  ...shades("rr-ctm", "estimada", [
+    ["C20", "Mauve", "#a4423a", "marrom avermelhado"],
+    ["C30", "Peach", "#925046", "marrom avermelhado"],
+    ["C40", "Berry", "#d997b3", "lilás"],
+    ["C70", "Teddy", "#ca9898", "nude"],
   ]),
 ];
 

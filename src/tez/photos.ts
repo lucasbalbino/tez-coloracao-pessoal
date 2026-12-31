@@ -2928,4 +2928,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-gsh-hb822473": rr("produto/16557300826571_zoom.jpg"),
   "rr-gsh-hb822474": rr("produto/16557300818632_zoom.jpg"),
   "rr-gsh-hb822475": rr("produto/16557300842642_zoom.jpg"),
+  "rr-ctm-c20": rr("produto/17471402857084_zoom.jpeg"),
+  "rr-ctm-c30": rr("produto/17696233296195_zoom.jpeg"),
+  "rr-ctm-c40": rr("unidade/17558882896335_zoom.jpg"),
+  "rr-ctm-c70": rr("unidade/17558882917391_zoom.jpg"),
 };

@@ -2467,6 +2467,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-gsh-hb822473": [{ code: "6295125036827", source: "marca" }], // 73
   "rr-gsh-hb822474": [{ code: "6295125036834", source: "marca" }], // 74
   "rr-gsh-hb822475": [{ code: "6295125036841", source: "marca" }], // 75
+  "rr-ctm-c20": [{ code: "7898671423227", source: "marca" }], // Mauve
+  "rr-ctm-c30": [{ code: "7898671423234", source: "marca" }], // Peach
+  "rr-ctm-c40": [{ code: "7898671423241", source: "marca" }], // Berry
+  "rr-ctm-c70": [{ code: "7898671423272", source: "marca" }], // Teddy
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
