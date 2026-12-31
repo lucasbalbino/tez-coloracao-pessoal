@@ -2246,6 +2246,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dkiss-hbl6203-10": [{ code: "7900083013139", source: "marca" }], // DK10
   "rr-dkiss-hbl6203-11": [{ code: "7900083013146", source: "marca" }], // DK11
   "rr-dkiss-hbl6203-12": [{ code: "7900083013153", source: "marca" }], // DK12
+  "rr-pfl-hbl6200-1": [{ code: "7900083014044", source: "marca" }], // Fearless
+  "rr-pfl-hbl6200-2": [{ code: "7900083014051", source: "marca" }], // Positivity
+  "rr-pfl-hbl6200-3": [{ code: "7900083014068", source: "marca" }], // Boss Babe
+  "rr-pfl-hbl6200-4": [{ code: "7900083014075", source: "marca" }], // Self Love
+  "rr-pfl-hbl6200-7": [{ code: "7900083014105", source: "marca" }], // Dream Big
+  "rr-pfl-hbl6200-8": [{ code: "7900083014112", source: "marca" }], // Chasing Dreams
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

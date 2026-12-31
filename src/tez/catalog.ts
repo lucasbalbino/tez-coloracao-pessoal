@@ -2966,6 +2966,13 @@ export const LINES = {
     desc: "Duo de batom matte em uma ponta e gloss na outra.",
     bareNames: true,
   },
+  "rr-pfl": {
+    brand: "Ruby Rose",
+    name: "Perfect Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido com aplicador.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6897,6 +6904,17 @@ export const PRODUCTS: Product[] = [
     ["hbl6203-9", "DK09", "#d53751", "vermelho rosado"],
     ["hbl6203-10", "DK10", "#88463e", "marrom avermelhado"],
     ["hbl6203-12", "DK12", "#e11e41", "vermelho rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: A loja não informa o acabamento; matte é suposição.
+  ...shades("rr-pfl", "estimada", [
+    ["hbl6200-1", "Fearless", "#8d0926", "vermelho escuro"],
+    ["hbl6200-2", "Positivity", "#ce6153", "nude terracota"],
+    ["hbl6200-3", "Boss Babe", "#b8404d", "vermelho queimado"],
+    ["hbl6200-4", "Self Love", "#c35e55", "nude terracota"],
+    ["hbl6200-7", "Dream Big", "#d07377", "rosa nude"],
+    ["hbl6200-8", "Chasing Dreams", "#c04c6f", "malva rosado"],
   ]),
 ];
 
