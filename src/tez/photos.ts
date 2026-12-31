@@ -3218,4 +3218,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-ll-sugar": epo(1255858, "vizzela.jpg"),
   "vzl-ll-pink": epo(437772, "vizzela.jpg"),
   "vzl-cg-cherry": mel(346689),
+  "vzl-zx-peach": epo(689770, "vizzela.jpg"),
+  "vzl-zx-velvet": epo(689775, "vizzela.jpg"),
+  "vzl-zx-yogurt": epo(689782, "vizzela.jpg"),
+  "vzl-zx-vanilla": epo(689789, "vizzela.jpg"),
 };

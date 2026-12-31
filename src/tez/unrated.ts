@@ -710,6 +710,10 @@ export const UNRATED: Unrated[] = [
     ["1335", "Estrelinha"],
   ]),
   ...tones("vzl-cg", "amostra", [["cherry", "Cherry"]]),
+  ...tones("vzl-zx", "transparente", [
+    ["peach", "Peach Pie"],
+    ["vanilla", "Vanilla Cake"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

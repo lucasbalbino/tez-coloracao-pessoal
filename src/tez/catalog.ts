@@ -3463,6 +3463,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vzl-zx": {
+    brand: "Vizzela",
+    name: "Lip Sugar Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial líquido de acabamento brilhante, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8054,6 +8062,12 @@ export const PRODUCTS: Product[] = [
     ["pink", "Pop Pink", "#ee0374", "pink magenta"],
     ["kiss", "Pop Kiss", "#f4353b", "vermelho"],
     ["berry", "Pop Berry", "#a20425", "vermelho escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: textura do produto, recorte na área sem reflexo.
+  // CONFERIR: O brilho altera a leitura da cor. Nos lábios das fotos, os dois tons aparecem mais rosados.
+  ...shades("vzl-zx", "estimada", [
+    ["velvet", "Red Velvet", "#8e0118", "vermelho escuro"],
+    ["yogurt", "Frozen Yogurt", "#ff344d", "vermelho rosado"],
   ]),
 ];
 
