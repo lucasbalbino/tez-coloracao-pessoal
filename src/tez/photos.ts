@@ -2216,4 +2216,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-isf-b52156": qdb("B52156/8247bc5c-d2bc-4557-a0c8-3d0dcbff38e7-bot-52156-intense-superfix-tint-batom-vinho-245-v2-frontal-01.jpg"),
   "bot-isf-b52150": qdb("B52150/4ab3b6f6-1f79-4dbd-9592-d456566161ee-b52150.jpg"),
   "bot-isf-b52160": qdb("B52160/531d2be8-adbf-4960-a599-23d805f49853-bot-52160-intense-superfix-tint-batom-marrom-635-v2-frontal-01.jpg"),
+  "bot-igl-b52281": qdb("B52281/63f07191-3c06-429a-9304-7528c4e52d92-intense-glos-lab-115-v2-5ml-b52281-frontal-1.jpg"),
+  "bot-igl-b52282": qdb("B52282/05b1faa0-a4ec-446e-bff7-63b367dca9b6-bot-52282-intense-gloss-rosa-225-v2-frontal-01.jpg"),
+  "bot-igl-b52816": qdb("B52816/d843d51c-f8e3-4f80-ad72-115c0d0528d8-bot-52816-intense-brilho-labial-vinil-frontal-01.jpg"),
+  "bot-igl-b59406": qdb("B59406/5155f318-719a-416c-915f-900750c06525-bot-59406-intense-gloss-banana-frontal-01.jpg"),
+  "bot-igl-b54235": qdb("B54235/78fe6b44-df33-46bb-a380-779f4535036c-bot-54235-intense-gloss-sweet-croc-frontal-01.jpg"),
 };

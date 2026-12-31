@@ -428,6 +428,11 @@ export const UNRATED: Unrated[] = [
     ["rosa", "Rosa"],
     ["vermelho", "Vermelho"],
   ]),
+  ...tones("bot-igl", "transparente", [
+    ["b52816", "Incolor"],
+    ["b59406", "Banana"],
+    ["b54235", "Biscoito ou Bolacha"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

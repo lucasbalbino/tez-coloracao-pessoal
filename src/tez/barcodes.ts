@@ -1955,6 +1955,11 @@ export const EANS: Record<string, Ean[]> = {
   "bot-isf-b52156": [{ code: "7891033521562", source: "deduzido" }], // Vinho 425
   "bot-isf-b52150": [{ code: "7891033521500", source: "deduzido" }], // Malva 535
   "bot-isf-b52160": [{ code: "7891033521609", source: "deduzido" }], // Marrom 635
+  "bot-igl-b52281": [{ code: "7891033522811", source: "deduzido" }, { code: "7891033756506", source: "deduzido" }], // Nude 115
+  "bot-igl-b52282": [{ code: "7891033522828", source: "deduzido" }], // Rosa 215
+  "bot-igl-b52816": [{ code: "7891033528165", source: "marca" }], // Incolor
+  "bot-igl-b59406": [{ code: "7891033594061", source: "marca" }], // Banana
+  "bot-igl-b54235": [{ code: "7891033542352", source: "deduzido" }], // Biscoito ou Bolacha
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

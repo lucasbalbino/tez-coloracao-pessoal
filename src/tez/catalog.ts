@@ -2416,6 +2416,14 @@ export const LINES = {
     desc: "Batom líquido de textura leve e acabamento natural.",
     bareNames: true,
   },
+  "bot-igl": {
+    brand: "O Boticário",
+    name: "Intense Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito molhado, com versões sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5671,6 +5679,12 @@ export const PRODUCTS: Product[] = [
     ["b52156", "Vinho 425", "#762c29", "marrom avermelhado"],
     ["b52150", "Malva 535", "#8a374a", "malva escuro"],
     ["b52160", "Marrom 635", "#84524b", "marrom"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("bot-igl", "estimada", [
+    ["b52281", "Nude 115", "#82373c", "marrom avermelhado"],
+    ["b52282", "Rosa 215", "#c57284", "malva rosado"],
   ]),
 ];
 
