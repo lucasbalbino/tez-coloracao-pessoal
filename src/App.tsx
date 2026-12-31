@@ -44,7 +44,7 @@ import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts } from ".
 import { POSTS, postMeta } from "./tez/posts";
 import { FEATURES } from "./tez/features";
 import { linkTo, PATHS } from "./tez/route";
-import { byScore, lineQuery, ofColor, searchProducts, similarTo, suggestions, homePicks } from "./tez/search";
+import { byScore, lineQuery, ofColor, searchProducts, similarTo, searchPicks, homePicks } from "./tez/search";
 import { Copyright } from "./tez/LegalPage";
 import { Privacy } from "./tez/Privacy";
 import { Terms } from "./tez/Terms";
@@ -303,7 +303,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
             <span style={{ fontFamily: fm, fontSize: 13, letterSpacing: ".14em", color: T.muted }}>ENQUANTO ISSO</span>
             <span style={{ fontFamily: fm, fontSize: 15, color: T.muted }}>algumas sugestões{noSeason ? " do catálogo" : " para a sua estação"}</span>
           </div>
-          <ProductRow pick={(n) => suggestions(st.season, n)} base={2} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
+          <ProductRow pick={(n) => searchPicks(st.season, n)} base={2} season={st.season} ct={ct} onOpenProduct={actions.openProductFn} />
         </div>
       )}
     </div>

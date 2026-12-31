@@ -8,7 +8,7 @@ import { ProductRow } from "../ProductRow";
 import { SearchBox } from "../SearchBox";
 import { ColorFilter } from "../ColorFilter";
 import { BrandFilter } from "../BrandFilter";
-import { byScore, ofColor, searchProducts, similarTo, suggestions } from "../search";
+import { byScore, ofColor, searchProducts, similarTo, searchPicks } from "../search";
 import { NoResults } from "../Notice";
 import { isRated } from "../unrated";
 import { ResultAnchor } from "../ResultAnchor";
@@ -120,7 +120,7 @@ export function Search({
               · algumas sugestões {locked ? "do catálogo" : "para a sua estação"}
             </span>
           </div>
-          <ProductRow pick={(n) => suggestions(st.season, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
+          <ProductRow pick={(n) => searchPicks(st.season, n)} base={4} season={st.season} ct={ct} wide onOpenProduct={onOpenProduct} />
         </div>
       )}
     </div>

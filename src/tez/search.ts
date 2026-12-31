@@ -40,9 +40,20 @@ export function searchProducts(query: string): Item[] {
   const named = NAMED.get(terms.join(" "));
   if (named) return [...named];
   return [...PRODUCTS, ...UNRATED].filter((p) => {
-    const text = normalize([p.name, p.brand, p.line, p.category, p.color, isRated(p) && p.color2].filter(Boolean).join(" "));
+    const text = textOf(p);
     return terms.every((t) => text.includes(t));
   });
+}
+
+const texts = new Map<Item, string>();
+/** Tudo o que a busca lê de um produto, já normalizado; montado uma vez só. */
+function textOf(p: Item): string {
+  let text = texts.get(p);
+  if (text === undefined) {
+    text = normalize([p.name, p.brand, p.line, p.category, p.color, isRated(p) && p.color2].filter(Boolean).join(" "));
+    texts.set(p, text);
+  }
+  return text;
 }
 
 /** O aviso de busca sem resultado. Um código de barras válido foi bem lido: falta o produto. */
@@ -103,11 +114,18 @@ export function didYouMean(query: string, n = 3): string[] {
   const typed = wordsOf(query);
   const joined = typed.join("");
   if (joined.length < 3 || searchProducts(query).length) return [];
+  // Marca, linha e categoria repetem as mesmas palavras em centenas de tons: cada uma é comparada uma vez só.
+  const gaps = typed.map(() => new Map<string, number>());
+  const gapTo = (i: number, w: string) => {
+    let g = gaps[i].get(w);
+    if (g === undefined) gaps[i].set(w, (g = gap(typed[i], w)));
+    return g;
+  };
   const near = TERMS.map(({ label, own, context }) => {
     let cost = 0, hits = 0;
-    for (const t of typed) {
-      const mine = Math.min(...own.map((w) => gap(t, w)));
-      const around = Math.min(Infinity, ...context.map((w) => gap(t, w)));
+    for (const i of typed.keys()) {
+      const mine = Math.min(...own.map((w) => gapTo(i, w)));
+      const around = Math.min(Infinity, ...context.map((w) => gapTo(i, w)));
       if (mine <= around) hits++;
       cost += Math.min(mine, around);
     }
@@ -149,34 +167,47 @@ export const ofColor = (g: ColorGroup) => PRODUCTS.filter((p) => endsOf(p).some(
 
 /** Os que mais combinam com a cartela primeiro e os sem nota no fim; sem cartela, a ordem recebida. */
 export function byScore<P extends Item>(list: P[], season: string | null): P[] {
-  const score = (p: Item) => (isRated(p) ? scoreOf(p, season) : -1);
-  return season ? [...list].sort((a, b) => score(b) - score(a)) : list;
+  if (!season) return list;
+  // A nota é calculada uma vez por produto, não a cada comparação.
+  return list.map((p) => ({ p, score: isRated(p) ? scoreOf(p, season) : -1 })).sort((a, b) => b.score - a.score).map((x) => x.p);
 }
 
 export const suggestions = (season: string | null, n: number) =>
   byScore(PRODUCTS, season).filter((p) => !season || scoreOf(p, season) >= USABLE).slice(0, n);
 
-/** Entre quantos produtos o Início sorteia. */
-const POOL = 12;
+/** Entre quantos tons de cada marca se sorteia. */
+const POOL = 3;
 const drawn = new Map<string, Product[]>();
 
 /**
- * Os produtos do Início: um sorteio entre os mais compatíveis (veredito "ótimo"
- * ou melhor), do melhor ao pior; sem cartela, entre todo o catálogo. Vale até a
- * página ser recarregada, para a lista não mudar quando a pessoa volta de um
- * produto; pedir mais produtos só acrescenta aos que já saíram.
+ * Um sorteio com um produto de cada marca, do melhor ao pior: primeiro as marcas
+ * com tons ótimos para a cartela, depois as que só têm tons usáveis; sem cartela,
+ * entre todo o catálogo. Vale até a página ser recarregada, para a lista não mudar
+ * quando a pessoa volta de um produto; pedir mais produtos só acrescenta aos que já
+ * saíram. `place` separa os sorteios de lugares diferentes do site.
  */
-export function homePicks(season: string | null, n: number): Product[] {
-  const key = String(season);
+function brandDraw(place: string, season: string | null, n: number): Product[] {
+  const key = `${place} ${season}`;
   let list = drawn.get(key);
   if (!list) {
-    const best = season ? suggestions(season, POOL).filter((p) => scoreOf(p, season) >= GREAT) : PRODUCTS;
-    // Se os ótimos não bastarem, entram os seguintes.
-    list = [...shuffled(best), ...suggestions(season, PRODUCTS.length).filter((p) => !best.includes(p))];
+    const tones = new Map<string, Product[]>();
+    for (const p of suggestions(season, PRODUCTS.length)) tones.set(p.brand, [...(tones.get(p.brand) ?? []), p]);
+    const great: Product[] = [], rest: Product[] = [];
+    for (const own of shuffled([...tones.values()])) {
+      const best = season ? own.filter((p) => scoreOf(p, season) >= GREAT).slice(0, POOL) : own;
+      if (best.length) great.push(shuffled(best)[0]);
+      else rest.push(own[0]);
+    }
+    list = [...great, ...rest];
     drawn.set(key, list);
   }
   return byScore(list.slice(0, n), season);
 }
+
+/** "Para a sua cartela", no Início. */
+export const homePicks = (season: string | null, n: number) => brandDraw("início", season, n);
+/** "Enquanto isso", na Busca. */
+export const searchPicks = (season: string | null, n: number) => brandDraw("busca", season, n);
 
 export const BRAND_COUNT = Object.keys(BRAND_INFO).length;
 
@@ -197,11 +228,29 @@ export function brandPicks(query: string, n = 5): string[] {
 const nearest = (a: Product, b: Product) =>
   Math.min(...endsOf(a).flatMap((x) => endsOf(b).map((y) => distance(x.shade, y.shade))));
 
-/** Os de cor mais próxima de um produto. */
+/** Até esta distância (ΔE 76), duas cores passam por parecidas. */
+export const CLOSE = 8;
+const drawnNear = new Map<string, { x: Product; d: number }[]>();
+
+/**
+ * "Cores parecidas": de cada uma das outras marcas, o tom mais próximo do produto.
+ * Sorteia entre os que passam por parecidos; se faltarem, entram os seguintes. Vai
+ * do mais próximo ao mais distante e, como no Início, vale até recarregar a página.
+ */
 export function similarTo(p: Product, n: number): Product[] {
-  return PRODUCTS.filter((x) => x.id !== p.id)
-    .sort((a, b) => nearest(a, p) - nearest(b, p))
-    .slice(0, n);
+  let list = drawnNear.get(p.id);
+  if (!list) {
+    const best = new Map<string, { x: Product; d: number }>();
+    for (const x of PRODUCTS) {
+      if (x.brand === p.brand) continue;
+      const d = nearest(x, p);
+      if (d < (best.get(x.brand)?.d ?? Infinity)) best.set(x.brand, { x, d });
+    }
+    const near = [...best.values()].sort((a, b) => a.d - b.d);
+    list = [...shuffled(near.filter((o) => o.d <= CLOSE)), ...near.filter((o) => o.d > CLOSE)];
+    drawnNear.set(p.id, list);
+  }
+  return list.slice(0, n).sort((a, b) => a.d - b.d).map((o) => o.x);
 }
 
 /**

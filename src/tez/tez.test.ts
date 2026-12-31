@@ -4,6 +4,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { barsOf, EANS, findByEan, numberError, spaced, toEan13, twiceInARow } from "./barcodes";
 import { failureOf } from "./camera";
 import { BRAND_INFO, lineDesc, LINES, PRODUCTS, PRODUCT_BY_ID, type Line, type Product } from "./catalog";
+import { distance } from "./color";
 import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
@@ -11,7 +12,7 @@ import { compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ran
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, LIP_TIPS } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -114,8 +115,19 @@ test("toda cartela tem história e um nome diferente para cada tom", () => {
   assert.equal(new Set(hexes.map((c) => SWATCH_NAME[c])).size, hexes.length);
 });
 
-test("parecidos não incluem o próprio produto", () => {
-  assert.ok(!similarTo(PRODUCTS[0], 4).some((p) => p.id === PRODUCTS[0].id));
+test("parecidos são os mais próximos de outras marcas, uma por produto, e o sorteio não muda", () => {
+  for (const p of [PRODUCTS[0], PRODUCTS.at(-1)!, PRODUCTS.find((x) => x.shade2)!]) {
+    const four = similarTo(p, 4), six = similarTo(p, 6);
+    assert.equal(new Set([p, ...six].map((x) => x.brand)).size, 7, p.id);
+    assert.ok(four.every((x) => six.includes(x)), p.id);
+    assert.deepEqual(similarTo(p, 4), four, p.id);
+  }
+  // A mesma cor em outra marca não fica atrás de uma cor distante.
+  const p = PRODUCTS[0], gap = (x: Product) => Math.min(...endsOf(x).map((e) => distance(e.shade, p.shade)));
+  for (const x of similarTo(p, 4)) {
+    const own = PRODUCTS.filter((y) => y.brand === x.brand);
+    assert.equal(gap(x), Math.min(...own.map(gap)), x.id);
+  }
 });
 
 test("dados salvos inválidos são descartados", () => {
@@ -215,20 +227,20 @@ test("o título do Início muda a cada dia e se repete depois do último", () =>
   assert.equal(at(1), at(1 + TITLES.length));
 });
 
-test("o Início sorteia entre os mais compatíveis e guarda o sorteio", () => {
-  for (const { key } of SEASONS) {
-    const list = homePicks(key, 4);
+test("o Início e a Busca sorteiam produtos compatíveis de marcas diferentes e guardam o sorteio", () => {
+  for (const picks of [homePicks, searchPicks]) for (const { key } of SEASONS) {
+    const list = picks(key, 4);
     assert.equal(new Set(list.map((p) => p.id)).size, 4, key);
     const scores = list.map((p) => scoreOf(p, key));
     assert.ok(scores.every((s) => s >= GREAT), key);
     assert.deepEqual(scores, [...scores].sort((a, b) => b - a), key);
-    assert.deepEqual(homePicks(key, 4), list);
+    assert.deepEqual(picks(key, 4), list);
     // A grade de três colunas pede seis: os quatro que já saíram continuam lá.
-    const six = homePicks(key, 6);
-    assert.equal(new Set(six.map((p) => p.id)).size, 6, key);
+    const six = picks(key, 6);
+    assert.equal(new Set(six.map((p) => p.brand)).size, 6, key);
     assert.ok(list.every((p) => six.includes(p)), key);
   }
-  assert.equal(new Set(homePicks(null, 4).map((p) => p.id)).size, 4);
+  for (const picks of [homePicks, searchPicks]) assert.equal(new Set(picks(null, 6).map((p) => p.brand)).size, 6);
   // Doze sorteios: saírem sempre os quatro melhores é quase impossível.
   const ids = (list: { id: string }[]) => list.map((p) => p.id).join();
   assert.ok(SEASONS.some(({ key }) => ids(homePicks(key, 4)) !== ids(suggestions(key, 4))));
@@ -465,6 +477,7 @@ test("nenhum sem nota sai em sugestão, parecido, treino, cor ou edição", () =
   const clean = (list: { id: string }[], at: string) => assert.ok(!list.some((p) => ids.has(p.id)), at);
   for (const season of [null, ...SEASONS.map((s) => s.key)]) {
     clean(homePicks(season, 200), `homePicks ${season}`);
+    clean(searchPicks(season, 200), `searchPicks ${season}`);
     clean(suggestions(season, 200), `suggestions ${season}`);
     for (const post of POSTS) clean(editionProducts(post.line, season, 200).list, `editionProducts ${post.id} ${season}`);
     if (season) clean(Object.values(trainingPair(season)!), `trainingPair ${season}`);
