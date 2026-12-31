@@ -3649,6 +3649,13 @@ export const LINES = {
     desc: "Lápis batom multiuso.",
     bareNames: true,
   },
+  "vult-rm": {
+    brand: "Vult",
+    name: "Rica de Marré",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte, criado com Rica de Marré.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8471,6 +8478,13 @@ export const PRODUCTS: Product[] = [
     ["fazer", "Fazer", "#a17375", "nude rosado"],
     ["lutar", "Lutar", "#82353d", "marrom avermelhado"],
     ["surpreender", "Surpreender", "#b99392", "nude rosado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-rm", "estimada", [
+    ["cor-4", "Cor 4", "#6f1318", "vermelho escuro"],
+    ["nude-brulee", "Nude Brûlée", "#b66961", "marrom rosado"],
+    ["nude-macaron", "Nude Macaron", "#7b3334", "marrom avermelhado"],
+    ["vermelho-bisou", "Vermelho Bisou", "#b2413d", "vermelho queimado"],
   ]),
 ];
 
