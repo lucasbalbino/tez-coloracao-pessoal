@@ -2615,6 +2615,13 @@ export const LINES = {
     desc: "Batom matte da coleção Disney.",
     bareNames: true,
   },
+  "avon-ctma": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte Astral",
+    category: "BATOM · MATTE",
+    desc: "Batom matte da coleção Astral.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6184,6 +6191,14 @@ export const PRODUCTS: Product[] = [
     ["178071", "Nude Neutro", "#913e38", "marrom avermelhado"],
     ["178072", "Amor Profundo", "#5f2730", "vinho escuro"],
     ["178073", "Rosa Romântico", "#8e2d4e", "ameixa"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: bala do batom na foto oficial, em um ponto sem reflexo.
+  // CONFERIR: a coleção inteira. Não há amostra no site, e a bala tem luz forte de um lado e sombra do outro.
+  // Rose Vênus pode ser mais claro.
+  ...shades("avon-ctma", "estimada", [
+    ["163472", "Laranja Astral", "#fd4835", "vermelho alaranjado"],
+    ["163473", "Vermelho", "#fc0c27", "vermelho"],
+    ["163474", "Rose Vênus", "#8d315a", "ameixa"],
   ]),
 ];
 
