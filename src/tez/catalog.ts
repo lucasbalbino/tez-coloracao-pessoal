@@ -3585,6 +3585,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-mc": {
+    brand: "Vult",
+    name: "Make Up Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de acabamento cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8304,6 +8311,22 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
   ...shades("vult-lr", "estimada", [
     ["37422", "Purple Rock", "#833ea9", "roxo"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Linha antiga e incompleta: a numeração vai pelo menos até 79, e só estes tons ainda têm registro nas lojas consultadas.
+  ...shades("vult-mc", "estimada", [
+    ["01", "Cor 01", "#b25158", "malva rosado"],
+    ["02", "Cor 02", "#78555c", "malva escuro"],
+    ["05", "Cor 05", "#e88d72", "nude pêssego"],
+    ["19", "Cor 19", "#a34442", "marrom avermelhado"],
+    ["24", "Cor 24", "#962223", "vermelho escuro"],
+    ["40", "Cor 40", "#d78683", "rosa nude"],
+    ["42", "Cor 42", "#9e4b69", "malva escuro"],
+    ["45", "Cor 45", "#d0a49b", "nude"],
+    ["60", "Cor 60", "#b68483", "nude rosado"],
+    ["77", "Cor 77", "#885c51", "marrom taupe"],
+    ["78", "Cor 78", "#caa7a3", "nude"],
+    ["79", "Cor 79", "#9a837b", "marrom taupe"],
   ]),
 ];
 

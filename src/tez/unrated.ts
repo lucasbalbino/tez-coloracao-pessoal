@@ -750,6 +750,9 @@ export const UNRATED: Unrated[] = [
     ["96332", "Rosado"],
     ["rubi", "Rubi"],
   ]),
+  ...tones("vult-mc", "amostra", [
+    ["68", "Cor 68"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

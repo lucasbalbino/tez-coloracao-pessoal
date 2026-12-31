@@ -2817,6 +2817,18 @@ export const EANS: Record<string, Ean[]> = {
   "vult-ms-09": [{ code: "7899852000176", source: "varejo" }], // Cor 09
   "vult-hg-96332": [{ code: "7899852020334", source: "varejo" }], // Rosado
   "vult-hg-rubi": [{ code: "7899852020327", source: "varejo" }], // Rubi
+  "vult-mc-01": [{ code: "7898417961013", source: "varejo" }], // Cor 01
+  "vult-mc-02": [{ code: "7898417961020", source: "varejo" }], // Cor 02
+  "vult-mc-05": [{ code: "7898417961051", source: "varejo" }], // Cor 05
+  "vult-mc-19": [{ code: "7898417961198", source: "varejo" }], // Cor 19
+  "vult-mc-24": [{ code: "7898417961242", source: "varejo" }], // Cor 24
+  "vult-mc-40": [{ code: "7898417961402", source: "varejo" }], // Cor 40
+  "vult-mc-42": [{ code: "7898417961426", source: "varejo" }], // Cor 42
+  "vult-mc-45": [{ code: "7898417961457", source: "varejo" }], // Cor 45
+  "vult-mc-60": [{ code: "7898417965264", source: "varejo" }], // Cor 60
+  "vult-mc-77": [{ code: "7899852001357", source: "varejo" }], // Cor 77
+  "vult-mc-78": [{ code: "7899852001654", source: "varejo" }], // Cor 78
+  "vult-mc-79": [{ code: "7899852001661", source: "varejo" }], // Cor 79
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
