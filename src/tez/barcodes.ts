@@ -2883,6 +2883,11 @@ export const EANS: Record<string, Ean[]> = {
   "vult-lb-like": [{ code: "7899852002996", source: "varejo" }], // Like
   "vult-lb-love": [{ code: "7899852002972", source: "varejo" }], // Love
   "vult-lb-up": [{ code: "7899852003009", source: "varejo" }], // Up
+  "vult-l3-arrasar": [{ code: "7899852009292", source: "varejo" }], // Arrasar
+  "vult-l3-causar": [{ code: "7899852009278", source: "varejo" }], // Causar
+  "vult-l3-fazer": [{ code: "7899852009254", source: "varejo" }], // Fazer
+  "vult-l3-lutar": [{ code: "7899852009285", source: "varejo" }], // Lutar
+  "vult-l3-surpreender": [{ code: "7899852009247", source: "varejo" }], // Surpreender
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

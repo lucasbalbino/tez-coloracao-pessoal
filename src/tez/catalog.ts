@@ -3642,6 +3642,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-l3": {
+    brand: "Vult",
+    name: "Lip 3",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis batom multiuso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8455,6 +8462,15 @@ export const PRODUCTS: Product[] = [
     ["like", "Like", "#be8da3", "lilás"],
     ["love", "Love", "#ce635d", "coral"],
     ["up", "Up", "#512c33", "vinho escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Pode haver mais tons: a sequência dos códigos de barras tem um intervalo entre Fazer e Causar.
+  ...shades("vult-l3", "estimada", [
+    ["arrasar", "Arrasar", "#68374a", "ameixa escuro"],
+    ["causar", "Causar", "#b66852", "nude terracota"],
+    ["fazer", "Fazer", "#a17375", "nude rosado"],
+    ["lutar", "Lutar", "#82353d", "marrom avermelhado"],
+    ["surpreender", "Surpreender", "#b99392", "nude rosado"],
   ]),
 ];
 
