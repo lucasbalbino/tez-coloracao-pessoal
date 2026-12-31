@@ -2929,6 +2929,14 @@ export const LINES = {
     desc: "Tinta labial em gel, de acabamento matte aveludado.",
     bareNames: true,
   },
+  "rr-ink": {
+    brand: "Ruby Rose",
+    name: "Shine Ink",
+    category: "GLOSS · TINTA",
+    desc: "Gloss com tinta, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6807,6 +6815,18 @@ export const PRODUCTS: Product[] = [
     ["hbl6601-1", "Eclipse", "#4a0004", "vinho escuro"],
     ["hbl6601-2", "Enchanted", "#8c0013", "vermelho escuro"],
     ["hbl6601-3", "Scarlet", "#610008", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma camada grossa e brilhante, muito escura. O frasco e a camada grossa deixam a cor
+  // mais escura e mais intensa do que nos lábios. Conferir primeiro SI30 e SI50. SI60 é quase preto na amostra
+  // e entrou como cor de efeito.
+  ...shades("rr-ink", "estimada", [
+    ["hbl6600-1", "SI10", "#610004", "vermelho escuro"],
+    ["hbl6600-2", "SI20", "#9d001a", "vermelho"],
+    ["hbl6600-3", "SI30", "#411a0d", "marrom escuro"],
+    ["hbl6600-4", "SI40", "#670911", "vermelho escuro"],
+    ["hbl6600-5", "SI50", "#480004", "vinho escuro"],
   ]),
 ];
 

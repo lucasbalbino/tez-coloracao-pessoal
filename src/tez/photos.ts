@@ -2669,4 +2669,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-tbs-hbl6601-1": rr("produto/17642671252439_zoom.png"),
   "rr-tbs-hbl6601-2": rr("produto/17642672059219_zoom.png"),
   "rr-tbs-hbl6601-3": rr("produto/17642673407679_zoom.png"),
+  "rr-ink-hbl6600-1": rr("produto/17942583521294_zoom.jpeg"),
+  "rr-ink-hbl6600-2": rr("produto/17942584162874_zoom.jpeg"),
+  "rr-ink-hbl6600-3": rr("produto/17942586454400_zoom.jpeg"),
+  "rr-ink-hbl6600-4": rr("produto/17942587077070_zoom.jpeg"),
+  "rr-ink-hbl6600-5": rr("produto/17942587907072_zoom.jpeg"),
+  "rr-ink-hbl6600-6": rr("produto/17942588737089_zoom.jpeg"),
 };

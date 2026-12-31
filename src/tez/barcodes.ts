@@ -2207,6 +2207,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-tbs-hbl6601-1": [{ code: "7900083012842", source: "marca" }], // Eclipse
   "rr-tbs-hbl6601-2": [{ code: "7900083012859", source: "marca" }], // Enchanted
   "rr-tbs-hbl6601-3": [{ code: "7900083012866", source: "marca" }], // Scarlet
+  "rr-ink-hbl6600-1": [{ code: "7900083012118", source: "marca" }], // SI10
+  "rr-ink-hbl6600-2": [{ code: "7900083012125", source: "marca" }], // SI20
+  "rr-ink-hbl6600-3": [{ code: "7900083012132", source: "marca" }], // SI30
+  "rr-ink-hbl6600-4": [{ code: "7900083012149", source: "marca" }], // SI40
+  "rr-ink-hbl6600-5": [{ code: "7900083012156", source: "marca" }], // SI50
+  "rr-ink-hbl6600-6": [{ code: "7900083012163", source: "marca" }], // SI60
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
