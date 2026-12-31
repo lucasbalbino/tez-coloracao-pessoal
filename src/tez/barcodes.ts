@@ -2090,6 +2090,8 @@ export const EANS: Record<string, Ean[]> = {
   "rr-cool-hbl6531-ll40": [{ code: "7900083022353", source: "marca" }], // LL40
   "rr-cool-hbl6531-ll50": [{ code: "7900083022360", source: "marca" }], // LL50
   "rr-cool-hbl6531-ll60": [{ code: "7900083022377", source: "marca" }], // LL60
+  "rr-flora-hbl6525-1": [{ code: "7900083021714", source: "marca" }], // Night Bloom
+  "rr-flora-hbl6525-2": [{ code: "7900083021721", source: "marca" }], // Rise Flower
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

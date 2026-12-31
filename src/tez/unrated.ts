@@ -492,6 +492,12 @@ export const UNRATED: Unrated[] = [
     ["hbl6412-5", "Classy Wine"],
     ["hbl6412-6", "Champagne Cheers"],
   ]),
+  // CONFERIR: A marca descreve o óleo como transparente, mas os frascos são cor de ameixa e rosa. Falta ver a
+  // cor nos lábios.
+  ...tones("rr-flora", "amostra", [
+    ["hbl6525-1", "Night Bloom"],
+    ["hbl6525-2", "Rise Flower"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

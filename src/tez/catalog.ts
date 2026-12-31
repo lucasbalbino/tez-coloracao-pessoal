@@ -2760,6 +2760,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-flora": {
+    brand: "Ruby Rose",
+    name: "Wonder Lip Oil Flora",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de textura leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
