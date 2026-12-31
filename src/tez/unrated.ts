@@ -446,6 +446,7 @@ export const UNRATED: Unrated[] = [
   // Só há foto do pote, que em bálsamo não mostra a cor nos lábios.
   ...tones("bot-img", "amostra", [["b83884", "Uma Hidratadinha"]]),
   ...tones("bot-sph", "muda", [["b88508", "Laçada Brilhante"]]),
+  ...tones("avon-ucb", "transparente", [["177807", "Glow Crystal"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

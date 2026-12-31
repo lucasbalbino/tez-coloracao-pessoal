@@ -2521,6 +2521,13 @@ export const LINES = {
     desc: "Batom em bala de acabamento matte, com FPS 30.",
     bareNames: true,
   },
+  "avon-ucb": {
+    brand: "Avon",
+    name: "Ultra Color Brilhante",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bala cremoso com pigmentos perolados.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5917,6 +5924,15 @@ export const PRODUCTS: Product[] = [
     ["177812", "Nude Marsala", "#92353d", "marrom avermelhado"],
     ["177813", "Vermelho Malva", "#901727", "vermelho escuro"],
     ["177814", "Vermelho Terracota", "#841f23", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca, com a mediana da área, por causa do brilho.
+  ...shades("avon-ucb", "estimada", [
+    ["177746", "Vermelho Glitz", "#ae332a", "vermelho"],
+    ["177748", "Rosa Vibrante", "#fa89af", "rosa claro"],
+    ["177777", "Nude Terracota Glow", "#b65c4a", "nude terracota"],
+    ["177803", "Marrom Cobre", "#a24534", "marrom avermelhado"],
+    ["177808", "Malva Luz", "#912736", "vermelho escuro"],
   ]),
 ];
 
