@@ -3308,6 +3308,13 @@ export const LINES = {
     desc: "Batom líquido matte com partículas discretas de brilho.",
     bareNames: true,
   },
+  "rr-dm7": {
+    brand: "Ruby Rose",
+    name: "Batom Duo Matte HB8607",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7711,6 +7718,28 @@ export const PRODUCTS: Product[] = [
     ["hb8223368", "368", "#cb7f90", "malva rosado"],
     ["hb8223369", "369", "#d21727", "vermelho"],
     ["hb8223370", "370", "#fb6aa4", "rosa pink"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo, no lado do batom líquido.
+  // CONFERIR: As fotos têm um tom azulado, que deixa os nudes acinzentados ou lilases: conferir primeiro 235,
+  // 283 e 292.
+  ...shades("rr-dm7", "estimada", [
+    ["hb860719", "19", "#be3135", "vermelho"],
+    ["hb860730", "30", "#e86c8a", "rosa pink"],
+    ["hb860738", "38", "#d9579b", "pink magenta"],
+    ["hb860765", "65", "#c875a4", "malva rosa"],
+    ["hb860775", "75", "#b13c55", "vermelho rosado"],
+    ["hb8607173", "173", "#b270ad", "lilás"],
+    ["hb8607199", "199", "#cc2d2c", "vermelho"],
+    ["hb8607235", "235", "#b080a6", "lilás"],
+    ["hb8607243", "243", "#eb6059", "coral"],
+    ["hb8607246", "246", "#9e6cad", "roxo"],
+    ["hb8607248", "248", "#e94a36", "vermelho alaranjado"],
+    ["hb8607273", "273", "#aa5438", "nude terracota"],
+    ["hb8607283", "283", "#917271", "marrom taupe"],
+    ["hb8607290", "290", "#af5381", "ameixa"],
+    ["hb8607291", "291", "#d495a7", "malva"],
+    ["hb8607292", "292", "#b27392", "malva"],
   ]),
 ];
 

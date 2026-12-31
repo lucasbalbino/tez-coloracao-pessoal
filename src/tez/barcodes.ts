@@ -2598,6 +2598,22 @@ export const EANS: Record<string, Ean[]> = {
   "rr-skg-hb8223368": [{ code: "6295125037022", source: "marca" }], // 368
   "rr-skg-hb8223369": [{ code: "6295125037039", source: "marca" }], // 369
   "rr-skg-hb8223370": [{ code: "6295125037046", source: "marca" }], // 370
+  "rr-dm7-hb860719": [{ code: "6295125030856", source: "marca" }], // 19
+  "rr-dm7-hb860730": [{ code: "6295125030764", source: "marca" }], // 30
+  "rr-dm7-hb860738": [{ code: "6295125030863", source: "marca" }], // 38
+  "rr-dm7-hb860765": [{ code: "6295125030818", source: "marca" }], // 65
+  "rr-dm7-hb860775": [{ code: "6295125028921", source: "marca" }], // 75
+  "rr-dm7-hb8607173": [{ code: "6295125030795", source: "marca" }], // 173
+  "rr-dm7-hb8607199": [{ code: "6295125030771", source: "marca" }], // 199
+  "rr-dm7-hb8607235": [{ code: "6295125030788", source: "marca" }], // 235
+  "rr-dm7-hb8607243": [{ code: "6295125031006", source: "marca" }], // 243
+  "rr-dm7-hb8607246": [{ code: "6295125030870", source: "marca" }], // 246
+  "rr-dm7-hb8607248": [{ code: "6295125030849", source: "marca" }], // 248
+  "rr-dm7-hb8607273": [{ code: "6295125030757", source: "marca" }], // 273
+  "rr-dm7-hb8607283": [{ code: "6295125028914", source: "marca" }], // 283
+  "rr-dm7-hb8607290": [{ code: "6295125030740", source: "marca" }], // 290
+  "rr-dm7-hb8607291": [{ code: "6295125030733", source: "marca" }], // 291
+  "rr-dm7-hb8607292": [{ code: "6295125030825", source: "marca" }], // 292
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
