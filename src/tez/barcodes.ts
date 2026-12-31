@@ -2490,6 +2490,7 @@ export const EANS: Record<string, Ean[]> = {
   "rr-glz-hb822781": [{ code: "6972858360954", source: "marca" }], // 81
   "rr-glz-hb822782": [{ code: "6972858360961", source: "marca" }], // 82
   "rr-glz-hb822783": [{ code: "6972858360978", source: "marca" }], // 83
+  "rr-oil-hb8221mrg": [{ code: "6972858362163", source: "marca" }], // Morango
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

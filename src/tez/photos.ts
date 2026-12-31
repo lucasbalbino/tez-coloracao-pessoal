@@ -2951,4 +2951,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-glz-hb822781": rr("produto/16552359288108_zoom.jpg"),
   "rr-glz-hb822782": rr("produto/16553007454104_zoom.jpg"),
   "rr-glz-hb822783": rr("produto/16686180588918_zoom.jpg"),
+  "rr-oil-hb8221mrg": rr("produto/17435366916260_zoom.jpg"),
 };

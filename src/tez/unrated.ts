@@ -663,6 +663,8 @@ export const UNRATED: Unrated[] = [
     ["hb560", "Blueberry"],
     ["hb561", "Bala de Coco"],
   ]),
+  // CONFERIR: A marca cita seis versões; a loja só mantém a página do Morango.
+  ...tones("rr-oil", "transparente", [["hb8221mrg", "Morango"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

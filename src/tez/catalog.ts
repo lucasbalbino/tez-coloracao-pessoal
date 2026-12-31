@@ -3249,6 +3249,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-oil": {
+    brand: "Ruby Rose",
+    name: "Lip Oil HB8221",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho incolor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
