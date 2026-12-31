@@ -3679,6 +3679,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-lp": {
+    brand: "Vult",
+    name: "Lapiseira Retrátil",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8536,6 +8543,14 @@ export const PRODUCTS: Product[] = [
     ["03", "Cor 03", "#ba3d65", "pink magenta"],
     ["04", "Cor 04", "#94122a", "vermelho escuro"],
     ["05", "Cor 05", "#4e0c16", "vinho escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: O acabamento matte precisa ser conferido: a loja não o informa.
+  ...shades("vult-lp", "estimada", [
+    ["natural", "Natural", "#9c7361", "marrom taupe"],
+    ["avela", "Avelã", "#ab715b", "nude terracota"],
+    ["rose", "Rose", "#a7524f", "marrom rosado"],
+    ["carmin", "Carmin", "#bd0d21", "vermelho"],
   ]),
 ];
 

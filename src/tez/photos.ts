@@ -3375,4 +3375,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-gv-04": epo(335493, "3825-2.jpg"),
   "vult-gv-05": epo(335494, "3832-2.jpg"),
   "vult-gv-incolor": epo(335495, "3733-2.jpg"),
+  "vult-lp-natural": epo(335425, "6315.jpg"),
+  "vult-lp-avela": epo(335423, "6322.jpg"),
+  "vult-lp-rose": epo(335428, "6339.jpg"),
+  "vult-lp-carmin": epo(207928, "lapiseira-retratil-para-labios-vult-lapis-carmin.jpg"),
 };
