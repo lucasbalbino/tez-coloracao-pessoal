@@ -3592,6 +3592,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento cremoso.",
     bareNames: true,
   },
+  "vult-mm": {
+    brand: "Vult",
+    name: "Make Up Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8327,6 +8334,27 @@ export const PRODUCTS: Product[] = [
     ["77", "Cor 77", "#885c51", "marrom taupe"],
     ["78", "Cor 78", "#caa7a3", "nude"],
     ["79", "Cor 79", "#9a837b", "marrom taupe"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Faltam os tons 09, 10, 11, 18 e 19, que não aparecem nas lojas consultadas.
+  ...shades("vult-mm", "estimada", [
+    ["01", "Cor 01", "#cf9379", "nude pêssego"],
+    ["02", "Cor 02", "#ad8178", "nude rosado"],
+    ["04", "Cor 04", "#c1736f", "marrom rosado"],
+    ["05", "Cor 05", "#e7a0a8", "rosa nude"],
+    ["06", "Cor 06", "#c7698e", "malva rosa"],
+    ["07", "Cor 07", "#da4666", "vermelho rosado"],
+    ["08", "Cor 08", "#c76671", "malva rosado"],
+    ["12", "Cor 12", "#ce4f5a", "rosa queimado"],
+    ["13", "Cor 13", "#b56461", "marrom rosado"],
+    ["14", "Cor 14", "#9f6774", "malva rosado"],
+    ["15", "Cor 15", "#a25960", "malva escuro"],
+    ["16", "Cor 16", "#a16a8a", "malva"],
+    ["20", "Cor 20", "#93675c", "marrom taupe"],
+    ["21", "Cor 21", "#b06d5a", "nude terracota"],
+    ["22", "Cor 22", "#9f504b", "marrom rosado"],
+    ["23", "Cor 23", "#854f80", "roxo"],
+    ["24", "Cor 24", "#533f4a", "roxo escuro"],
   ]),
 ];
 

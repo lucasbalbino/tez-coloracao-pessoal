@@ -2829,6 +2829,25 @@ export const EANS: Record<string, Ean[]> = {
   "vult-mc-77": [{ code: "7899852001357", source: "varejo" }], // Cor 77
   "vult-mc-78": [{ code: "7899852001654", source: "varejo" }], // Cor 78
   "vult-mc-79": [{ code: "7899852001661", source: "varejo" }], // Cor 79
+  "vult-mm-01": [{ code: "7899852001494", source: "varejo" }], // Cor 01
+  "vult-mm-02": [{ code: "7899852001500", source: "varejo" }], // Cor 02
+  "vult-mm-03": [{ code: "7899852001517", source: "varejo" }], // Cor 03
+  "vult-mm-04": [{ code: "7899852001524", source: "varejo" }], // Cor 04
+  "vult-mm-05": [{ code: "7899852001531", source: "varejo" }], // Cor 05
+  "vult-mm-06": [{ code: "7899852001548", source: "varejo" }], // Cor 06
+  "vult-mm-07": [{ code: "7899852001555", source: "varejo" }], // Cor 07
+  "vult-mm-08": [{ code: "7899852001562", source: "varejo" }], // Cor 08
+  "vult-mm-12": [{ code: "7899852001609", source: "varejo" }], // Cor 12
+  "vult-mm-13": [{ code: "7899852001616", source: "varejo" }], // Cor 13
+  "vult-mm-14": [{ code: "7899852001623", source: "varejo" }], // Cor 14
+  "vult-mm-15": [{ code: "7899852001630", source: "varejo" }], // Cor 15
+  "vult-mm-16": [{ code: "7899852001647", source: "varejo" }], // Cor 16
+  "vult-mm-17": [{ code: "7899852002408", source: "varejo" }], // Cor 17
+  "vult-mm-20": [{ code: "7899852002439", source: "varejo" }], // Cor 20
+  "vult-mm-21": [{ code: "7899852002446", source: "varejo" }], // Cor 21
+  "vult-mm-22": [{ code: "7899852002453", source: "varejo" }], // Cor 22
+  "vult-mm-23": [{ code: "7899852002460", source: "varejo" }], // Cor 23
+  "vult-mm-24": [{ code: "7899852002477", source: "varejo" }], // Cor 24
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
