@@ -3259,4 +3259,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-fb-z56826": qdb("Z56826/40ae7c63-8767-4ba7-a445-73462883c2db-56826-vult-colecao-fruittella-balm-labial-fruit-mix-3-5g-1.jpg"),
   "vult-fb-z56825": qdb("Z56825/f14728c6-e6db-47cd-9a4c-5d11180773b9-7899852026480-vult-colecao-fruittella-balm-labial-morango-com-creme-3-5g-aberto.jpg"),
   "vult-fb-z56824": qdb("Z56824/39d6c725-2b14-41b4-9a35-adec5e9a85b7-7899852026497-vult-colecao-fruittella-balm-labial-caramelo-3-5g-sem-tampa-1600x1855.jpg"),
+  "vult-fh-z59185": qdb("Z59185/5b3a5671-bf8a-4e17-8cce-9596e7c3b41f-vult-fruittella-fruit-mix-hidratante-labial-8ml.png"),
+  "vult-fh-z58291": qdb("Z58291/c373f490-c182-4a99-9ec2-c11462de839f-vult-fruittella-morango-com-creme-hidratante-labial-8ml.png"),
+  "vult-fh-z58290": qdb("Z58290/cdc5fd49-8abb-415e-a3c5-a50e45875f06-vult-fruittella-caramelo-hidratante-labial-8ml.png"),
 };

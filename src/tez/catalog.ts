@@ -3501,6 +3501,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-fh": {
+    brand: "Vult",
+    name: "Fruit-tella Hidratante",
+    category: "GLOSS · BRILHANTE",
+    desc: "Hidratante labial em bisnaga, de efeito gloss, criado com a marca de balas Fruit-tella.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8175,6 +8183,12 @@ export const PRODUCTS: Product[] = [
     ["z86139", "Calda de Cereja", "#db172b", "vermelho"],
     ["z86140", "Calda de Amora", "#81103e", "vinho"],
     ["z86141", "Calda de Chocolate", "#632824", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-fh", "estimada", [
+    ["z58291", "Morango com Creme", "#eb3e36", "vermelho alaranjado"],
+    ["z58290", "Caramelo", "#a75230", "laranja queimado"],
   ]),
 ];
 

@@ -711,6 +711,9 @@ export const UNRATED: Unrated[] = [
     ["z56825", "Morango com Creme"],
     ["z56824", "Caramelo"],
   ]),
+  ...tones("vult-fh", "transparente", [
+    ["z59185", "Fruit Mix"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
