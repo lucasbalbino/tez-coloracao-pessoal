@@ -2572,6 +2572,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-fmt-hb8226373": [{ code: "6972858363382", source: "marca" }], // 373
   "rr-fmt-hb8226374": [{ code: "6972858363399", source: "marca" }], // 374
   "rr-fmt-hb8226375": [{ code: "6972858363443", source: "marca" }], // 375
+  "rr-flq-hb8229354": [{ code: "6972858367632", source: "marca" }], // 354
+  "rr-flq-hb8229355": [{ code: "6972858367694", source: "marca" }], // 355
+  "rr-flq-hb8229357": [{ code: "6972858367663", source: "marca" }], // 357
+  "rr-flq-hb8229358": [{ code: "6972858367700", source: "marca" }], // 358
+  "rr-flq-hb8229359": [{ code: "6972858367687", source: "marca" }], // 359
+  "rr-flq-hb8229360": [{ code: "6972858367649", source: "marca" }], // 360
+  "rr-flq-hb8229361": [{ code: "6972858367670", source: "marca" }], // 361
+  "rr-flq-hb8229362": [{ code: "6972858367656", source: "marca" }], // 362
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

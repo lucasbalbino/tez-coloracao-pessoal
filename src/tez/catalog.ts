@@ -3294,6 +3294,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "rr-flq": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Líquido Cremoso",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido em bisnaga, de acabamento cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7662,6 +7669,18 @@ export const PRODUCTS: Product[] = [
     ["hb8226373", "373", "#f19c94", "rosa nude"],
     ["hb8226374", "374", "#c0283f", "vermelho rosado"],
     ["hb8226375", "375", "#e94174", "pink"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: produto na esponja do aplicador.
+  // CONFERIR: A faixa colorida da bisnaga não bate com o produto; valeu a esponja.
+  ...shades("rr-flq", "estimada", [
+    ["hb8229354", "354", "#d27d7a", "nude rosado"],
+    ["hb8229355", "355", "#b8283c", "vermelho cereja"],
+    ["hb8229357", "357", "#da6385", "rosa pink"],
+    ["hb8229358", "358", "#ec2428", "vermelho"],
+    ["hb8229359", "359", "#b11a44", "vermelho rosado"],
+    ["hb8229360", "360", "#c2706a", "marrom rosado"],
+    ["hb8229361", "361", "#c30e25", "vermelho"],
+    ["hb8229362", "362", "#af4748", "rosa queimado"],
   ]),
 ];
 
