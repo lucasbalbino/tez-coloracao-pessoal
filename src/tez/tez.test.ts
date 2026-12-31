@@ -54,7 +54,7 @@ test("só a entrada e as páginas legais abrem sem conta", () => {
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("veil PESSEGO").map((p) => p.id), ["kiko-lmv-09"]);
   assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13", "kiko-3dx-11"]);
-  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06"]);
+  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051"]);
   assert.deepEqual(searchProducts("  "), []);
 });
 
@@ -386,7 +386,9 @@ test("todo tom com nota tem código de barras, menos os da Natura, válido e só
   ].flat();
   // Na Mary Kay, a loja deixou um vazio, e dois só existem na loja dos Estados Unidos, sem código.
   const maryKay = ["10250055", "10249012", "10249007"].map((c) => `mky-gu-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay]);
+  // N'O Boticário, dois tons da Intense Pop! saíram do site e não têm código em lugar nenhum.
+  const boticario = ["vermelho", "magenta"].map((c) => `bot-ipp-${c}`);
+  assert.deepEqual(PRODUCTS.filter((p) => p.brand !== "Natura" && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);

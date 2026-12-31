@@ -1862,6 +1862,120 @@ export const EANS: Record<string, Ean[]> = {
   "eud-nhb-e52584": [{ code: "7891033525843", source: "deduzido" }], // Rosa
   "eud-nhb-e52583": [{ code: "7891033525836", source: "deduzido" }], // Vinho
   "eud-nbc-e54600": [{ code: "7891033546008", source: "deduzido" }], // Love You
+  "bot-mlm-b88009": [{ code: "7891033880096", source: "marca" }], // Ultimate Brown
+  "bot-mlm-b88010": [{ code: "7891033880102", source: "marca" }, { code: "7891033511723", source: "deduzido" }], // Dark Rouge
+  "bot-mlm-b88011": [{ code: "7891033880119", source: "marca" }, { code: "7891033511754", source: "deduzido" }], // Exotic Rose
+  "bot-mlm-b88012": [{ code: "7891033880126", source: "marca" }, { code: "7891033511778", source: "deduzido" }], // Gourmand Berry
+  "bot-mlm-b88015": [{ code: "7891033880157", source: "marca" }], // Deep Rose
+  "bot-mlm-b88016": [{ code: "7891033880164", source: "marca" }], // Brown Wine
+  "bot-mlm-b88017": [{ code: "7891033880171", source: "marca" }], // Red Boost
+  "bot-mlm-b88018": [{ code: "7891033880188", source: "marca" }, { code: "7891033511747", source: "deduzido" }], // Warm Cashmere
+  "bot-mbm-b81618": [{ code: "7891033816187", source: "deduzido" }], // Red Supreme
+  "bot-mbm-b81621": [{ code: "7891033816217", source: "deduzido" }], // Orange Fever
+  "bot-mbm-b81623": [{ code: "7891033816231", source: "deduzido" }], // Violet
+  "bot-mbm-b81624": [{ code: "7891033816248", source: "deduzido" }], // Hot Brown
+  "bot-mbm-b81626": [{ code: "7891033816262", source: "deduzido" }, { code: "7891033513833", source: "deduzido" }], // Rose Fabulous
+  "bot-mbc-b81614": [{ code: "7891033816149", source: "deduzido" }], // Fashion Berry
+  "bot-mbc-b88515": [{ code: "7891033885152", source: "marca" }, { code: "7891033816057", source: "deduzido" }], // Rosa Cashmere
+  "bot-mbc-b88516": [{ code: "7891033885169", source: "deduzido" }, { code: "7891033816088", source: "deduzido" }], // Nude Malva
+  "bot-mbc-b88517": [{ code: "7891033885176", source: "marca" }, { code: "7891033816026", source: "deduzido" }], // Revolution Brown
+  "bot-mbc-b88520": [{ code: "7891033885206", source: "marca" }, { code: "7891033816132", source: "deduzido" }], // Watermelon
+  "bot-mbc-b88522": [{ code: "7891033885220", source: "marca" }, { code: "7891033816101", source: "deduzido" }], // Revolution Red
+  "bot-mbg-b52742": [{ code: "7891033527427", source: "deduzido" }], // Raspberry
+  "bot-mbg-b55490": [{ code: "7891033554904", source: "deduzido" }], // Blackberry
+  "bot-mbg-b57438": [{ code: "7891033574384", source: "deduzido" }], // Coral
+  "bot-mbg-b88518": [{ code: "7891033885183", source: "marca" }, { code: "7891033816125", source: "deduzido" }], // Soft Nude
+  "bot-mbg-b88519": [{ code: "7891033885190", source: "deduzido" }, { code: "7891033816286", source: "deduzido" }], // Nude
+  "bot-mbg-b88521": [{ code: "7891033885213", source: "marca" }, { code: "7891033816293", source: "deduzido" }], // Rose
+  "bot-mbg-b88527": [{ code: "7891033885275", source: "marca" }, { code: "7891033816316", source: "deduzido" }], // Wine
+  "bot-mem-b87818": [{ code: "7891033878185", source: "deduzido" }], // Whisper Beige
+  "bot-mem-b95419": [{ code: "7891033954193", source: "deduzido" }], // Rosa Rose
+  "bot-mem-b87819": [{ code: "7891033878192", source: "deduzido" }], // True Plum
+  "bot-mem-b87820": [{ code: "7891033878208", source: "deduzido" }], // Warm Clay
+  "bot-mhc-b87801": [{ code: "7891033878017", source: "deduzido" }], // Rosa Rose
+  "bot-mhc-b87802": [{ code: "7891033878024", source: "deduzido" }], // Nude Chic
+  "bot-mhc-b87803": [{ code: "7891033878031", source: "deduzido" }], // Cinnamon
+  "bot-mhc-b87804": [{ code: "7891033878048", source: "deduzido" }], // Rich Brown
+  "bot-mhp-b55981": [{ code: "7891033559817", source: "marca" }], // Red Classic
+  "bot-mhp-b55982": [{ code: "7891033559824", source: "deduzido" }], // Nude Chic
+  "bot-mhp-b55983": [{ code: "7891033559831", source: "deduzido" }], // Rose Blush
+  "bot-mhp-b55984": [{ code: "7891033559848", source: "deduzido" }], // Candy Tofee
+  "bot-mhp-b56051": [{ code: "7891033560516", source: "marca" }], // Balm Sem Cor
+  "bot-mrt-b59051": [{ code: "7891033590513", source: "deduzido" }], // Red Velvet
+  "bot-mrt-b59052": [{ code: "7891033590520", source: "deduzido" }], // Pink Hibiscus
+  "bot-mrt-b59053": [{ code: "7891033590537", source: "deduzido" }], // Caramel Classic
+  "bot-mov-b57444": [{ code: "7891033574445", source: "deduzido" }], // Deep Carmine
+  "bot-mov-b57445": [{ code: "7891033574452", source: "deduzido" }], // French Rose
+  "bot-mub-b85164": [{ code: "7891033851645", source: "deduzido" }], // Lace Wine
+  "bot-mub-b86340": [{ code: "7891033863402", source: "deduzido" }], // Lace Red
+  "bot-mub-b86339": [{ code: "7891033863396", source: "deduzido" }], // Lace Ballet
+  "bot-mub-b87271": [{ code: "7891033872718", source: "deduzido" }], // Lace Rose
+  "bot-mna-b86353": [{ code: "7891033863532", source: "marca" }], // Ai Que Loucura
+  "bot-mce-b58234": [{ code: "7891033582341", source: "marca" }], // Red Cherry
+  "bot-mgl-b51173": [{ code: "7891033511730", source: "deduzido" }], // Rose Lover
+  "bot-mgl-b51183": [{ code: "7891033511839", source: "deduzido" }], // Soft Silk
+  "bot-mgl-b52867": [{ code: "7891033528677", source: "deduzido" }], // New Rose
+  "bot-mgl-b51180": [{ code: "7891033511808", source: "deduzido" }], // Crystal Icon
+  "bot-mld-b88556": [{ code: "7891033885565", source: "deduzido" }, { code: "7891033511761", source: "deduzido" }], // Dourado Luxury
+  "bot-mld-b88554": [{ code: "7891033885541", source: "deduzido" }, { code: "7891033511846", source: "deduzido" }], // Rosa Platinum
+  "bot-mld-b51185": [{ code: "7891033511853", source: "deduzido" }], // Furta-Cor Glow
+  "bot-mmt-b51190": [{ code: "7891033511907", source: "deduzido" }], // Rosewater
+  "bot-mmt-b88585": [{ code: "7891033885855", source: "deduzido" }, { code: "7891033511914", source: "deduzido" }], // Grape Wine
+  "bot-mlc-b87102": [{ code: "7891033871025", source: "deduzido" }], // Color Repair Vermelho
+  "bot-mlc-b87103": [{ code: "7891033871032", source: "deduzido" }], // Color Repair Rosa
+  "bot-msc-b87824": [{ code: "7891033878246", source: "marca" }], // Vermelho
+  "bot-mlp-b71497": [{ code: "7891033714971", source: "deduzido" }], // Brown
+  "bot-mlp-b71498": [{ code: "7891033714988", source: "deduzido" }], // Nude Malva
+  "bot-mlp-b71496": [{ code: "7891033714964", source: "deduzido" }], // Red Supreme
+  "bot-muu-b81951": [{ code: "7891033819515", source: "deduzido" }], // Nude
+  "bot-itc-b52155": [{ code: "7891033521555", source: "deduzido" }], // Nude 120
+  "bot-itc-b52934": [{ code: "7891033529346", source: "deduzido" }], // Rosa 227
+  "bot-itc-b52163": [{ code: "7891033521630", source: "deduzido" }], // Rosa 250
+  "bot-itc-b52161": [{ code: "7891033521616", source: "deduzido" }], // Rosa 270
+  "bot-itc-b52146": [{ code: "7891033521463", source: "deduzido" }], // Vinho 260
+  "bot-itc-b53341": [{ code: "7891033533411", source: "deduzido" }], // Vermelho 310
+  "bot-itc-b52145": [{ code: "7891033521456", source: "deduzido" }], // Vermelho 340
+  "bot-itc-b53339": [{ code: "7891033533398", source: "deduzido" }], // Vermelho 350
+  "bot-itc-b52148": [{ code: "7891033521487", source: "deduzido" }], // Vinho 420
+  "bot-itc-b52153": [{ code: "7891033521531", source: "deduzido" }], // Malva 540
+  "bot-itc-b53338": [{ code: "7891033533381", source: "deduzido" }], // Rosa 223
+  "bot-itm-b87925": [{ code: "7891033879250", source: "marca" }, { code: "7891033521982", source: "deduzido" }], // Vermelho 330
+  "bot-iar-b53343": [{ code: "7891033533435", source: "deduzido" }], // Pink Rose
+  "bot-iar-b53849": [{ code: "7891033538492", source: "deduzido" }], // Pôr do Sol
+  "bot-iar-b53850": [{ code: "7891033538508", source: "deduzido" }], // Eu Sou Mais Eu
+  "bot-iam-b54678": [{ code: "7891033546787", source: "marca" }], // Vermelho
+  "bot-ipp-b02094": [{ code: "7891033020942", source: "deduzido" }], // Bege Amêndoa
+  "bot-ipp-b02100": [{ code: "7891033021000", source: "deduzido" }], // Rosa
+  "bot-ipp-b02215": [{ code: "7891033022151", source: "deduzido" }], // Rosa Telha
+  "bot-ipp-b57766": [{ code: "7891033577668", source: "varejo" }], // Rosa Malva
+  "bot-isg-b50380": [{ code: "7891033503803", source: "deduzido" }], // Vermelho
+  "bot-isn-b52259": [{ code: "7891033522590", source: "deduzido" }], // Nude
+  "bot-isf-b52159": [{ code: "7891033521593", source: "deduzido" }], // Rosa 245
+  "bot-isf-b52154": [{ code: "7891033521548", source: "marca" }], // Vermelho 345
+  "bot-isf-b52156": [{ code: "7891033521562", source: "deduzido" }], // Vinho 425
+  "bot-isf-b52150": [{ code: "7891033521500", source: "deduzido" }], // Malva 535
+  "bot-isf-b52160": [{ code: "7891033521609", source: "deduzido" }], // Marrom 635
+  "bot-igl-b52281": [{ code: "7891033522811", source: "deduzido" }, { code: "7891033756506", source: "deduzido" }], // Nude 115
+  "bot-igl-b52282": [{ code: "7891033522828", source: "deduzido" }], // Rosa 215
+  "bot-igl-b52816": [{ code: "7891033528165", source: "marca" }], // Incolor
+  "bot-igl-b59406": [{ code: "7891033594061", source: "marca" }], // Banana
+  "bot-igl-b54235": [{ code: "7891033542352", source: "deduzido" }], // Biscoito ou Bolacha
+  "bot-ibb-b01080": [{ code: "7891033010806", source: "deduzido" }], // Tutti Frutti
+  "bot-ibb-b50615": [{ code: "7891033506156", source: "deduzido" }], // Morango
+  "bot-iml-b51460": [{ code: "7891033514601", source: "deduzido" }], // Holográfico
+  "bot-iml-b51458": [{ code: "7891033514588", source: "deduzido" }], // Vermelho
+  "bot-iil-b76597": [{ code: "7891033765973", source: "deduzido" }], // Nude Rosado
+  "bot-iil-b76598": [{ code: "7891033765980", source: "deduzido" }], // Nude
+  "bot-iil-b76599": [{ code: "7891033765997", source: "deduzido" }], // Vermelho
+  "bot-iil-b76601": [{ code: "7891033766017", source: "marca" }], // Vinho
+  "bot-iil-b82065": [{ code: "7891033820658", source: "deduzido" }], // Rosa
+  "bot-icb-b50446": [{ code: "7891033504466", source: "deduzido" }], // Pessegura
+  "bot-icb-b50448": [{ code: "7891033504480", source: "deduzido" }], // Deleite
+  "bot-icb-b50449": [{ code: "7891033504497", source: "deduzido" }], // Cereja Livre
+  "bot-icb-b50447": [{ code: "7891033504473", source: "deduzido" }], // Leite e Mel
+  "bot-icb-b55064": [{ code: "7891033550647", source: "deduzido" }], // Banana
+  "bot-img-b83884": [{ code: "7891033838844", source: "deduzido" }], // Uma Hidratadinha
+  "bot-sph-b88508": [{ code: "7891033885084", source: "marca" }], // Laçada Brilhante
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

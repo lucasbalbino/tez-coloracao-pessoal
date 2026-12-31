@@ -55,6 +55,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Mary Kay": "Marca estadunidense de cosméticos, vendida por consultoras e consultores e em loja virtual própria.",
   Payot: "Marca de maquiagem e cuidados com a pele, de origem francesa, no Brasil desde 1953.",
   Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
+  "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
 };
 
 export const LINES = {
@@ -2214,6 +2215,261 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom em bastão, de textura cremosa.",
     bareNames: true,
+  },
+  "bot-mlm": {
+    brand: "O Boticário",
+    name: "Make B. Batom Líquido Mate",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "bot-mbm": {
+    brand: "O Boticário",
+    name: "Make B. Batom Mate",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de acabamento matte e embalagem refilável.",
+    bareNames: true,
+  },
+  "bot-mbc": {
+    brand: "O Boticário",
+    name: "Make B. Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
+  "bot-mbg": {
+    brand: "O Boticário",
+    name: "Make B. Batom Glossy",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão, de cor com brilho.",
+    bareNames: true,
+  },
+  "bot-mem": {
+    brand: "O Boticário",
+    name: "Make B. Easy Mate",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de acabamento semimatte aveludado.",
+    bareNames: true,
+  },
+  "bot-mhc": {
+    brand: "O Boticário",
+    name: "Make B. Hyaluronic Batom Cremoso",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bastão, de alta cobertura e acabamento semimatte.",
+    bareNames: true,
+  },
+  "bot-mhp": {
+    brand: "O Boticário",
+    name: "Make B. Hyaluronic Batom Preenchedor",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso, com uma versão sem cor.",
+    bareNames: true,
+  },
+  "bot-mrt": {
+    brand: "O Boticário",
+    name: "Make B. Retinol³ H+",
+    category: "BATOM LÍQUIDO · CREMOSO",
+    desc: "Batom líquido de cor intensa.",
+    bareNames: true,
+  },
+  "bot-mov": {
+    brand: "O Boticário",
+    name: "Make B. One Velvet Sublime",
+    category: "BATOM LÍQUIDO · AVELUDADO",
+    desc: "Batom líquido de acabamento aveludado.",
+    bareNames: true,
+  },
+  "bot-mub": {
+    brand: "O Boticário",
+    name: "Make B. Urban Ballet",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção Urban Ballet.",
+    bareNames: true,
+  },
+  "bot-mna": {
+    brand: "O Boticário",
+    name: "Make B. By Narcisa",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção com Narcisa Tamborindeguy.",
+    bareNames: true,
+  },
+  "bot-mce": {
+    brand: "O Boticário",
+    name: "Make B. Cereja Rouge",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção Cereja Rouge.",
+    bareNames: true,
+  },
+  "bot-mgl": {
+    brand: "O Boticário",
+    name: "Make B. Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, com uma versão sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-mld": {
+    brand: "O Boticário",
+    name: "Make B. Batom Líquido Diamond",
+    category: "BATOM LÍQUIDO · METÁLICO",
+    desc: "Batom líquido com brilho metalizado.",
+    bareNames: true,
+  },
+  "bot-mmt": {
+    brand: "O Boticário",
+    name: "Make B. Micro Tint",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, de cor suave.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-mlc": {
+    brand: "O Boticário",
+    name: "Make B. Lip Chronology",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, com toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-msc": {
+    brand: "O Boticário",
+    name: "Make B. Scandal Lip & Cheek Tint",
+    category: "TINTA LABIAL · COR LEVE",
+    desc: "Tinta líquida para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-mlp": {
+    brand: "O Boticário",
+    name: "Make B. Lápis Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis para o contorno dos lábios.",
+    bareNames: true,
+  },
+  "bot-muu": {
+    brand: "O Boticário",
+    name: "Make B. Unlimited Track & Field",
+    category: "BATOM LÍQUIDO · LONGA DURAÇÃO",
+    desc: "Batom líquido da coleção com a Track & Field.",
+    bareNames: true,
+  },
+  "bot-itc": {
+    brand: "O Boticário",
+    name: "Intense Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
+  "bot-itm": {
+    brand: "O Boticário",
+    name: "Intense Batom Mate",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de alta cobertura e acabamento matte.",
+    bareNames: true,
+  },
+  "bot-iar": {
+    brand: "O Boticário",
+    name: "Intense Batom do Arraso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção do Arraso.",
+    bareNames: true,
+  },
+  "bot-iam": {
+    brand: "O Boticário",
+    name: "Intense By Amor",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bastão, da coleção By Amor.",
+    bareNames: true,
+  },
+  "bot-ipp": {
+    brand: "O Boticário",
+    name: "Intense Pop!",
+    category: "BATOM · CREMOSO E MATTE",
+    desc: "Batom em bastão, com tons cremosos e matte.",
+    bareNames: true,
+  },
+  "bot-isg": {
+    brand: "O Boticário",
+    name: "Intense Stick Glossy",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão fino, com brilho de gloss.",
+    bareNames: true,
+  },
+  "bot-isn": {
+    brand: "O Boticário",
+    name: "Intense Super Fresh",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de cor natural.",
+    bareNames: true,
+  },
+  "bot-isf": {
+    brand: "O Boticário",
+    name: "Intense Superfix Tint",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração.",
+    bareNames: true,
+  },
+  "bot-iaq": {
+    brand: "O Boticário",
+    name: "Intense Aquatint",
+    category: "BATOM LÍQUIDO · NATURAL",
+    desc: "Batom líquido de textura leve e acabamento natural.",
+    bareNames: true,
+  },
+  "bot-igl": {
+    brand: "O Boticário",
+    name: "Intense Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito molhado, com versões sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-ibb": {
+    brand: "O Boticário",
+    name: "Intense Bubbaloo",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss da coleção com a Bubbaloo.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-iml": {
+    brand: "O Boticário",
+    name: "Intense Melissa",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss da coleção com a Melissa.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-iil": {
+    brand: "O Boticário",
+    name: "Intense Instalip Mate",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis batom para contorno e preenchimento, de acabamento matte.",
+    bareNames: true,
+  },
+  "bot-icb": {
+    brand: "O Boticário",
+    name: "Intense & Cuide-se Bem",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Hidratante labial em potinho, com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-img": {
+    brand: "O Boticário",
+    name: "Intense by Manu Gavassi",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em potinho, da coleção com Manu Gavassi.",
+    bareNames: true,
+    sheer: true,
+  },
+  "bot-sph": {
+    brand: "O Boticário",
+    name: "Sophie Toy Story",
+    category: "BÁLSAMO LABIAL · MUDA DE COR",
+    desc: "Bálsamo labial infantil, de cor suave que reage ao pH.",
+    bareNames: true,
+    sheer: true,
   },
 } satisfies Record<string, Line>;
 
@@ -5287,6 +5543,211 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: só há fotos da bala, e a leitura é menos segura.
   ...shades("eud-nbc", "estimada", [
     ["e54600", "Love You", "#792a2d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto frontal do frasco, recorte no centro do produto.
+  ...shades("bot-mlm", "estimada", [
+    ["b88009", "Ultimate Brown", "#4f1e18", "marrom escuro"],
+    ["b88010", "Dark Rouge", "#811517", "vermelho escuro"],
+    ["b88011", "Exotic Rose", "#ab4e5b", "malva rosado"],
+    ["b88012", "Gourmand Berry", "#791230", "vinho"],
+    ["b88015", "Deep Rose", "#a95f5c", "marrom rosado"],
+    ["b88016", "Brown Wine", "#611315", "vinho escuro"],
+    ["b88017", "Red Boost", "#a51012", "vermelho"],
+    ["b88018", "Warm Cashmere", "#71322b", "marrom avermelhado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mbm", "estimada", [
+    ["b81618", "Red Supreme", "#7e2020", "vermelho escuro"],
+    ["b81621", "Orange Fever", "#d64145", "vermelho rosado"],
+    ["b81623", "Violet", "#8c2f4a", "vinho"],
+    ["b81624", "Hot Brown", "#9e4644", "marrom avermelhado"],
+    ["b81626", "Rose Fabulous", "#b75959", "rosa queimado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial em Fashion Berry e Nude Malva; nos
+  // outros, que não têm essa amostra, foto da textura, recorte no centro da amostra.
+  ...shades("bot-mbc", "estimada", [
+    ["b81614", "Fashion Berry", "#6b1930", "vinho"],
+    ["b88515", "Rosa Cashmere", "#dc7d8a", "rosa nude"],
+    ["b88516", "Nude Malva", "#ad4345", "vermelho queimado"],
+    ["b88517", "Revolution Brown", "#72403d", "marrom escuro"],
+    ["b88520", "Watermelon", "#d22c33", "vermelho"],
+    ["b88522", "Revolution Red", "#7e1e1f", "vermelho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Rose e Wine, que não têm essa
+  // amostra, foto da textura, recorte no centro da amostra.
+  // CONFERIR: o brilho altera a leitura. O tom Nude é vermelho escuro em todas as fotos oficiais: vale a cor,
+  // não o nome. O site escreve "Raspyberry" e "Blackbarry"; aqui vale a grafia dos arquivos oficiais.
+  ...shades("bot-mbg", "estimada", [
+    ["b52742", "Raspberry", "#d83844", "vermelho rosado"],
+    ["b55490", "Blackberry", "#5a1c27", "vinho escuro"],
+    ["b57438", "Coral", "#b82a1e", "vermelho"],
+    ["b88518", "Soft Nude", "#a45751", "marrom rosado"],
+    ["b88519", "Nude", "#911220", "vermelho escuro"],
+    ["b88521", "Rose", "#d25963", "rosa queimado"],
+    ["b88527", "Wine", "#a81b29", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mem", "estimada", [
+    ["b87818", "Whisper Beige", "#9b4d41", "marrom avermelhado"],
+    ["b95419", "Rosa Rose", "#cd695a", "nude terracota"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mhc", "estimada", [
+    ["b87801", "Rosa Rose", "#af6b62", "nude rosado"],
+    ["b87802", "Nude Chic", "#8e5d56", "marrom taupe"],
+    ["b87803", "Cinnamon", "#7f4d46", "marrom"],
+    ["b87804", "Rich Brown", "#815643", "marrom"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Red Classic, que não tem essa
+  // amostra, foto da textura, recorte no centro da amostra.
+  ...shades("bot-mhp", "estimada", [
+    ["b55981", "Red Classic", "#a62f38", "vermelho queimado"],
+    ["b55982", "Nude Chic", "#ae5159", "malva rosado"],
+    ["b55983", "Rose Blush", "#b04b5b", "malva rosado"],
+    ["b55984", "Candy Tofee", "#bf6354", "nude terracota"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mrt", "estimada", [
+    ["b59051", "Red Velvet", "#5f1013", "vinho escuro"],
+    ["b59052", "Pink Hibiscus", "#81313a", "vinho"],
+    ["b59053", "Caramel Classic", "#6e2b1b", "marrom avermelhado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mov", "estimada", [
+    ["b57444", "Deep Carmine", "#be3d38", "vermelho queimado"],
+    ["b57445", "French Rose", "#c55e61", "rosa queimado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mub", "estimada", [
+    ["b85164", "Lace Wine", "#430f13", "vinho escuro"],
+    ["b86340", "Lace Red", "#740013", "vermelho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mna", "estimada", [
+    ["b86353", "Ai Que Loucura", "#b00e40", "pink magenta"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto da textura, recorte no centro da amostra.
+  ...shades("bot-mce", "estimada", [
+    ["b58234", "Red Cherry", "#c51824", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("bot-mgl", "estimada", [
+    ["b51173", "Rose Lover", "#a35d79", "malva"],
+    ["b51183", "Soft Silk", "#b68576", "nude terracota"],
+    ["b52867", "New Rose", "#ab5b5a", "marrom rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto frontal do frasco, recorte no centro do produto.
+  // CONFERIR: as partículas de brilho alteram a leitura, e nenhuma cor chega a 60% da área lida. Dar
+  // prioridade a estes dois.
+  ...shades("bot-mld", "estimada", [
+    ["b88556", "Dourado Luxury", "#c87861", "nude pêssego"],
+    ["b88554", "Rosa Platinum", "#984851", "malva escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve que a amostra.
+  ...shades("bot-mmt", "estimada", [
+    ["b51190", "Rosewater", "#f37298", "rosa pink"],
+    ["b88585", "Grape Wine", "#541122", "vinho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve que a amostra.
+  ...shades("bot-mlc", "estimada", [
+    ["b87102", "Color Repair Vermelho", "#c5141c", "vermelho"],
+    ["b87103", "Color Repair Rosa", "#d01b4e", "vermelho rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto da textura, recorte no centro da amostra.
+  // CONFERIR: a leitura é de uma gota; espalhado, o produto fica mais leve.
+  ...shades("bot-msc", "estimada", [
+    ["b87824", "Vermelho", "#9f1822", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto do produto, recorte na ponta do lápis.
+  // CONFERIR: saiu da loja, e as fotos vêm do blog oficial. Pode ter havido outros tons.
+  ...shades("bot-mlp", "estimada", [
+    ["b71497", "Brown", "#874338", "marrom avermelhado"],
+    ["b71498", "Nude Malva", "#994d4a", "marrom avermelhado"],
+    ["b71496", "Red Supreme", "#7a2225", "vermelho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: no Rosa 270, a amostra e a textura são bem mais escuras que a bala.
+  ...shades("bot-itc", "estimada", [
+    ["b52155", "Nude 120", "#ab5b5e", "marrom rosado"],
+    ["b52934", "Rosa 227", "#aa413e", "marrom avermelhado"],
+    ["b52163", "Rosa 250", "#a45461", "malva escuro"],
+    ["b52161", "Rosa 270", "#69042e", "ameixa escuro"],
+    ["b52146", "Vinho 260", "#6d283b", "vinho escuro"],
+    ["b53341", "Vermelho 310", "#a11820", "vermelho"],
+    ["b52145", "Vermelho 340", "#9e3436", "vermelho queimado"],
+    ["b53339", "Vermelho 350", "#b31b28", "vermelho cereja"],
+    ["b52148", "Vinho 420", "#6a2230", "vinho escuro"],
+    ["b52153", "Malva 540", "#5c263d", "ameixa escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto da textura, recorte no centro da amostra.
+  ...shades("bot-itm", "estimada", [
+    ["b87925", "Vermelho 330", "#c64a4f", "rosa queimado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-iar", "estimada", [
+    ["b53343", "Pink Rose", "#a8494d", "marrom rosado"],
+    ["b53849", "Pôr do Sol", "#e02629", "vermelho"],
+    ["b53850", "Eu Sou Mais Eu", "#e40c4b", "rosa morango"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-iam", "estimada", [
+    ["b54678", "Vermelho", "#c42b3d", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Rosa Malva, Vermelho e
+  // Magenta, a cartela de cores oficial da linha, recorte dentro de cada faixa.
+  // CONFERIR: Rosa Malva, Vermelho e Magenta saíram do site. Vermelho e Magenta não têm código da loja: o id
+  // é o nome.
+  ...shades("bot-ipp", "estimada", [
+    ["b02094", "Bege Amêndoa", "#64282a", "marrom escuro"],
+    ["b02100", "Rosa", "#b4445c", "rosa queimado"],
+    ["b02215", "Rosa Telha", "#8d4b57", "malva escuro"],
+    ["b57766", "Rosa Malva", "#ce474e", "rosa coral"],
+    ["vermelho", "Vermelho", "#b41927", "vermelho cereja"],
+    ["magenta", "Magenta", "#76262d", "vinho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("bot-isg", "estimada", [
+    ["b50380", "Vermelho", "#e62c2f", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto da bala do batom, mediana da área.
+  // CONFERIR: só há a foto da bala, com sombra e brilho, e a leitura é pouco segura.
+  ...shades("bot-isn", "estimada", [
+    ["b52259", "Nude", "#9f6a6a", "marrom rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Vermelho 345 e Malva 535, que
+  // não têm essa amostra, a cor mediana do frasco.
+  ...shades("bot-isf", "estimada", [
+    ["b52159", "Rosa 245", "#dc7e8c", "rosa nude"],
+    ["b52154", "Vermelho 345", "#a03634", "vermelho queimado"],
+    ["b52156", "Vinho 425", "#762c29", "marrom avermelhado"],
+    ["b52150", "Malva 535", "#8a374a", "malva escuro"],
+    ["b52160", "Marrom 635", "#84524b", "marrom"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("bot-igl", "estimada", [
+    ["b52281", "Nude 115", "#82373c", "marrom avermelhado"],
+    ["b52282", "Rosa 215", "#c57284", "malva rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Vinho, que não tem essa
+  // amostra, a ponta do lápis.
+  ...shades("bot-iil", "estimada", [
+    ["b76597", "Nude Rosado", "#b17d81", "malva rosado"],
+    ["b76598", "Nude", "#d2938c", "nude pêssego"],
+    ["b76599", "Vermelho", "#ba4647", "vermelho queimado"],
+    ["b76601", "Vinho", "#965352", "marrom rosado"],
+    ["b82065", "Rosa", "#a84b56", "malva rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve que a amostra.
+  ...shades("bot-icb", "estimada", [
+    ["b50446", "Pessegura", "#e98354", "pêssego"],
+    ["b50448", "Deleite", "#c56056", "nude terracota"],
+    ["b50449", "Cereja Livre", "#a11e2a", "vermelho"],
   ]),
 ];
 

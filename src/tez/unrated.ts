@@ -389,6 +389,63 @@ export const UNRATED: Unrated[] = [
   ...tones("eud-mig", "transparente", [["e89095", "Pink Extreme"]]),
   ...tones("eud-dc", "transparente", [["e55961", "Balm Preenchedor"]]),
   ...tones("eud-ngc", "transparente", [["e52585", "Moon Stone"]]),
+  // As fotos do site se contradizem: a boca de um combina com a bala do outro. Parece troca de fotos.
+  ...tones("bot-mem", "amostra", [
+    ["b87819", "True Plum"],
+    ["b87820", "Warm Clay"],
+  ]),
+  ...tones("bot-mhp", "transparente", [["b56051", "Balm Sem Cor"]]),
+  // Saíram do site: só restou uma foto na pele. Os códigos vêm dos nomes das imagens oficiais.
+  ...tones("bot-mub", "amostra", [
+    ["b86339", "Lace Ballet"],
+    ["b87271", "Lace Rose"],
+  ]),
+  ...tones("bot-mgl", "transparente", [["b51180", "Crystal Icon"]]),
+  ...tones("bot-mld", "fantasia", [["b51185", "Furta-Cor Glow"]]),
+  // O frasco é opaco, e só há foto do aplicador.
+  ...tones("bot-muu", "amostra", [["b81951", "Nude"]]),
+  // Saíram do site, sem foto. Os dois últimos não têm código da loja: o id é o nome.
+  ...tones("bot-itc", "amostra", [
+    ["b53338", "Rosa 223"],
+    ["rosa-260", "Rosa 260"],
+    ["rosa-280", "Rosa 280"],
+  ]),
+  // Saíram do site, sem foto nem código da loja: o id é o nome. O 520 aparece como Rosa e como Malva.
+  ...tones("bot-itm", "amostra", [
+    ["nude-130", "Nude 130"],
+    ["rosa-235", "Rosa 235"],
+    ["vermelho-360", "Vermelho 360"],
+    ["vinho-430", "Vinho 430"],
+    ["tom-520", "520"],
+  ]),
+  // Saiu do site, sem foto nem código da loja: o id é o nome.
+  ...tones("bot-iam", "amostra", [["marrom", "Marrom"]]),
+  // Sem foto nem código da loja: o id é o nome.
+  ...tones("bot-ipp", "amostra", [["bege-castanho", "Bege Castanho"]]),
+  // A linha saiu do site, sem foto nem código da loja: o id é o nome.
+  ...tones("bot-iaq", "amostra", [
+    ["coral", "Coral"],
+    ["rosa", "Rosa"],
+    ["vermelho", "Vermelho"],
+  ]),
+  ...tones("bot-igl", "transparente", [
+    ["b52816", "Incolor"],
+    ["b59406", "Banana"],
+    ["b54235", "Biscoito ou Bolacha"],
+  ]),
+  // Só há foto do frasco, que em gloss não mostra a cor nos lábios.
+  ...tones("bot-ibb", "amostra", [
+    ["b01080", "Tutti Frutti"],
+    ["b50615", "Morango"],
+  ]),
+  // Só há foto do frasco, que em gloss não mostra a cor nos lábios.
+  ...tones("bot-iml", "amostra", [["b51458", "Vermelho"]]),
+  ...tones("bot-iml", "transparente", [["b51460", "Holográfico"]]),
+  ...tones("bot-icb", "transparente", [["b50447", "Leite e Mel"]]),
+  ...tones("bot-icb", "muda", [["b55064", "Banana"]]),
+  // Só há foto do pote, que em bálsamo não mostra a cor nos lábios.
+  ...tones("bot-img", "amostra", [["b83884", "Uma Hidratadinha"]]),
+  ...tones("bot-sph", "muda", [["b88508", "Laçada Brilhante"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
