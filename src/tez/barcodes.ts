@@ -2614,6 +2614,28 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dm7-hb8607290": [{ code: "6295125030740", source: "marca" }], // 290
   "rr-dm7-hb8607291": [{ code: "6295125030733", source: "marca" }], // 291
   "rr-dm7-hb8607292": [{ code: "6295125030825", source: "marca" }], // 292
+  "rr-fdm-hb860865": [{ code: "6972858364822", source: "marca" }], // 65
+  "rr-fdm-hb8608211": [{ code: "6972858364891", source: "marca" }], // 211
+  "rr-fdm-hb8608302": [{ code: "6972858361029", source: "marca" }], // 302
+  "rr-fdm-hb8608303": [{ code: "6972858364907", source: "marca" }], // 303
+  "rr-fdm-hb8608304": [{ code: "6972858364815", source: "marca" }], // 304
+  "rr-fdm-hb8608306": [{ code: "6972858364914", source: "marca" }], // 306
+  "rr-fdm-hb8608307": [{ code: "6972858361043", source: "marca" }], // 307
+  "rr-fdm-hb8608309": [{ code: "6972858361111", source: "marca" }], // 309
+  "rr-fdm-hb8608310": [{ code: "6972858364860", source: "marca" }], // 310
+  "rr-fdm-hb8608311": [{ code: "6972858361104", source: "marca" }], // 311
+  "rr-fdm-hb8608312": [{ code: "6972858364884", source: "marca" }], // 312
+  "rr-fdm-hb8608313": [{ code: "6972858364846", source: "marca" }], // 313
+  "rr-fdm-hb8608315": [{ code: "6972858361098", source: "marca" }], // 315
+  "rr-fdm-hb8608316": [{ code: "6972858361012", source: "marca" }], // 316
+  "rr-fdm-hb8608356": [{ code: "6972858364938", source: "marca" }], // 356
+  "rr-fdm-hb8608359": [{ code: "6972858361036", source: "marca" }], // 359
+  "rr-fdm-hb8608360": [{ code: "6972858361005", source: "marca" }], // 360
+  "rr-fdm-hb8608361": [{ code: "6972858361074", source: "marca" }], // 361
+  "rr-fdm-hb8608362": [{ code: "6972858361081", source: "marca" }], // 362
+  "rr-fdm-hb8608364": [{ code: "6972858364839", source: "marca" }], // 364
+  "rr-fdm-hb8608366": [{ code: "6972858364853", source: "marca" }], // 366
+  "rr-fdm-hb8608369": [{ code: "6972858364921", source: "marca" }], // 369
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

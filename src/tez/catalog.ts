@@ -3315,6 +3315,13 @@ export const LINES = {
     desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
     bareNames: true,
   },
+  "rr-fdm": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Duo Matte",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom líquido e batom em bala, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7740,6 +7747,32 @@ export const PRODUCTS: Product[] = [
     ["hb8607290", "290", "#af5381", "ameixa"],
     ["hb8607291", "291", "#d495a7", "malva"],
     ["hb8607292", "292", "#b27392", "malva"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo, no lado do batom líquido.
+  ...shades("rr-fdm", "estimada", [
+    ["hb860865", "65", "#b8657f", "malva rosado"],
+    ["hb8608211", "211", "#d48894", "rosa nude"],
+    ["hb8608302", "302", "#ef8ea1", "rosa claro"],
+    ["hb8608303", "303", "#9b1e4d", "ameixa"],
+    ["hb8608304", "304", "#d16657", "nude terracota"],
+    ["hb8608306", "306", "#ba5032", "laranja queimado"],
+    ["hb8608307", "307", "#e35943", "coral"],
+    ["hb8608309", "309", "#d04226", "vermelho alaranjado"],
+    ["hb8608310", "310", "#46141a", "vinho escuro"],
+    ["hb8608311", "311", "#ed6571", "rosa coral"],
+    ["hb8608312", "312", "#cb2230", "vermelho"],
+    ["hb8608313", "313", "#773833", "marrom avermelhado"],
+    ["hb8608315", "315", "#e94376", "pink"],
+    ["hb8608316", "316", "#e42337", "vermelho"],
+    ["hb8608356", "356", "#b5766d", "nude rosado"],
+    ["hb8608359", "359", "#e94790", "pink"],
+    ["hb8608360", "360", "#edbec9", "rosa claro"],
+    ["hb8608361", "361", "#e73035", "vermelho"],
+    ["hb8608362", "362", "#e281a4", "malva rosa"],
+    ["hb8608364", "364", "#9d1a27", "vermelho escuro"],
+    ["hb8608366", "366", "#9d485f", "malva escuro"],
+    ["hb8608369", "369", "#91191b", "vermelho escuro"],
   ]),
 ];
 
