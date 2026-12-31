@@ -2360,6 +2360,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento cremoso.",
     bareNames: true,
   },
+  "bot-itm": {
+    brand: "O Boticário",
+    name: "Intense Batom Mate",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de alta cobertura e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5570,6 +5577,10 @@ export const PRODUCTS: Product[] = [
     ["b53339", "Vermelho 350", "#b31b28", "vermelho cereja"],
     ["b52148", "Vinho 420", "#6a2230", "vinho escuro"],
     ["b52153", "Malva 540", "#5c263d", "ameixa escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto da textura, recorte no centro da amostra.
+  ...shades("bot-itm", "estimada", [
+    ["b87925", "Vermelho 330", "#c64a4f", "rosa queimado"],
   ]),
 ];
 

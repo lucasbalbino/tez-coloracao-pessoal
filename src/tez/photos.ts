@@ -2201,4 +2201,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-itc-b53339": qdb("B53339/467be0e8-bd91-431b-b82b-d6da8e73c862-intense-batom-cremoso-vermelho-350-v2-b53339.jpg"),
   "bot-itc-b52148": qdb("B52148/6675e75f-7a09-4c67-8af4-c2053bfa2abc-intense-batom-cremoso-420-v2-3-8g-52148-frontal-1.jpg"),
   "bot-itc-b52153": qdb("B52153/d778639a-eac3-4c7c-9c13-e1b2c51049f8-intense-batom-cremoso-540-v2-3-8g-52153-frontal-1.jpg"),
+  "bot-itm-b87925": qdb("B87925/27385f66-6de0-4996-b7bd-1bf34edb44c6-bot-87925-intense-batom-mate-vermelho-330-01.jpg"),
 };

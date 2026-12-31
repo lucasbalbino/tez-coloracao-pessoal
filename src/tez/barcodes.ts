@@ -1939,6 +1939,7 @@ export const EANS: Record<string, Ean[]> = {
   "bot-itc-b52148": [{ code: "7891033521487", source: "deduzido" }], // Vinho 420
   "bot-itc-b52153": [{ code: "7891033521531", source: "deduzido" }], // Malva 540
   "bot-itc-b53338": [{ code: "7891033533381", source: "deduzido" }], // Rosa 223
+  "bot-itm-b87925": [{ code: "7891033879250", source: "marca" }, { code: "7891033521982", source: "deduzido" }], // Vermelho 330
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

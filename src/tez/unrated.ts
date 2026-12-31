@@ -410,6 +410,14 @@ export const UNRATED: Unrated[] = [
     ["rosa-260", "Rosa 260"],
     ["rosa-280", "Rosa 280"],
   ]),
+  // Saíram do site, sem foto nem código da loja: o id é o nome. O 520 aparece como Rosa e como Malva.
+  ...tones("bot-itm", "amostra", [
+    ["nude-130", "Nude 130"],
+    ["rosa-235", "Rosa 235"],
+    ["vermelho-360", "Vermelho 360"],
+    ["vinho-430", "Vinho 430"],
+    ["tom-520", "520"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
