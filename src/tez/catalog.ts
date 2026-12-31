@@ -2564,6 +2564,13 @@ export const LINES = {
     desc: "Batom em bala matte com núcleo hidratante.",
     bareNames: true,
   },
+  "avon-hr": {
+    brand: "Avon",
+    name: "Hydramatic Radiante",
+    category: "BATOM · RADIANTE",
+    desc: "Batom em bala de acabamento luminoso com núcleo hidratante.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6051,6 +6058,26 @@ export const PRODUCTS: Product[] = [
     ["200630", "Marrom Intenso", "#421824", "vinho escuro"],
     ["200631", "Rosa Framboesa", "#77193e", "vinho"],
     ["200632", "Rose Sutil", "#852f48", "vinho"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Malva Suave e Nude Coral, bala do batom.
+  // CONFERIR: Malva Suave. O site mostra nele a mesma amostra do Marrom Bronze, então a cor veio da bala. Nos
+  // outros tons da linha, bala e amostra são quase idênticas.
+  ...shades("avon-hr", "estimada", [
+    ["152720", "Cor-de-Rosa Carmim", "#e71949", "vermelho rosado"],
+    ["152734", "Coral Sutil", "#ff5546", "coral"],
+    ["152735", "Fúcsia Profundo", "#d53365", "pink magenta"],
+    ["152736", "Malva Marrom", "#c05a67", "malva rosado"],
+    ["152737", "Malva Suave", "#c66f5f", "nude terracota"],
+    ["152738", "Marrom Bronze", "#a65c51", "nude terracota"],
+    ["152739", "Vinho Borgonha", "#952440", "vinho"],
+    ["152740", "Nude Coral", "#e8825d", "coral alaranjado"],
+    ["152741", "Rosê Escuro", "#ff7e78", "rosa coral"],
+    ["152742", "Rosa Quente", "#ff3b4c", "vermelho rosado"],
+    ["152743", "Rosado Coral", "#e97d59", "coral alaranjado"],
+    ["152744", "Marsala Rosê", "#cf5e60", "rosa queimado"],
+    ["152746", "Vermelho Vinho", "#9c1f2f", "vermelho queimado"],
+    ["152747", "Rosado Frio", "#de4a6e", "rosa pink"],
   ]),
 ];
 

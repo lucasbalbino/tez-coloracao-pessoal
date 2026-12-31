@@ -2004,6 +2004,12 @@ export const EANS: Record<string, Ean[]> = {
   "avon-hm-135514": [{ code: "7909189267262", source: "varejo" }], // Vermelho Icônico
   "avon-hm-148280": [{ code: "7909189318667", source: "varejo" }], // Rosa Rosê
   "avon-hm-152749": [{ code: "7909189318070", source: "varejo" }], // Magenta Suave
+  "avon-hr-152735": [{ code: "7909189312030", source: "varejo" }], // Fúcsia Profundo
+  "avon-hr-152736": [{ code: "7909189312016", source: "varejo" }], // Malva Marrom
+  "avon-hr-152737": [{ code: "7909189311958", source: "varejo" }], // Malva Suave
+  "avon-hr-152741": [{ code: "7909189311989", source: "varejo" }], // Rosê Escuro
+  "avon-hr-152744": [{ code: "7909189312009", source: "varejo" }], // Marsala Rosê
+  "avon-hr-152747": [{ code: "7909189312023", source: "varejo" }], // Rosado Frio
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
