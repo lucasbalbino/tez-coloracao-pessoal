@@ -3061,6 +3061,11 @@ export const EANS: Record<string, Ean[]> = {
   "detoni-lp-204": [{ code: "7898750180898", source: "marca" }], // Soft Terracota
   "detoni-lp-205": [{ code: "7898750181024", source: "marca" }], // Pop Rose
   "detoni-lp-305": [{ code: "7898750180195", source: "marca" }], // Paparazzi
+  "detoni-pen-plp001db": [{ code: "7898750180935", source: "marca" }], // Slipper
+  "detoni-pen-plp002db": [{ code: "7898750180942", source: "marca" }], // Almond
+  "detoni-pen-plp003db": [{ code: "7898750180959", source: "marca" }], // Caramel
+  "detoni-pen-plp005db": [{ code: "7898750180966", source: "marca" }], // Espresso
+  "detoni-pen-plp006db": [{ code: "7898750180973", source: "marca" }], // Marsala
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

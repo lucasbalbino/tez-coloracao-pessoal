@@ -3880,6 +3880,14 @@ export const LINES = {
     desc: "Lápis labial em gel, de textura cremosa e cor intensa.",
     genericName: true,
   },
+  "detoni-pen": {
+    brand: "Detoni Beauty",
+    name: "Precision Lip Pen",
+    category: "CANETA LABIAL · TINT",
+    desc: "Caneta labial à base de água, de ponta fina e cor leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8968,6 +8976,15 @@ export const PRODUCTS: Product[] = [
     ["204", "Soft Terracota", "#c6554e", "rosa queimado"],
     ["205", "Pop Rose", "#8c4230", "marrom avermelhado"],
     ["305", "Paparazzi", "#aa0e39", "vermelho cereja"],
+  ]),
+  // Cores lidas em detonibeauty.com.br em 31/12/2026: traço da caneta na foto oficial, uma camada.
+  // CONFERIR: É a cor de uma camada; com duas ou três, a caneta escurece bastante.
+  ...shades("detoni-pen", "estimada", [
+    ["plp001db", "Slipper", "#ef7e9b", "rosa claro"],
+    ["plp002db", "Almond", "#d8878b", "rosa nude"],
+    ["plp003db", "Caramel", "#e09995", "rosa nude"],
+    ["plp005db", "Espresso", "#9d4642", "marrom avermelhado"],
+    ["plp006db", "Marsala", "#db8691", "rosa nude"],
   ]),
 ];
 

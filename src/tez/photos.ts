@@ -3540,4 +3540,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "detoni-lp-204": dto("204.png?v=1785976951"),
   "detoni-lp-205": dto("6_b1efd3d9-dd2f-4673-81fd-7907f8a5e29c.png?v=1793919657"),
   "detoni-lp-305": dto("37.png?v=1760884790"),
+  "detoni-pen-plp001db": dto("PrecisionSlipper.png?v=1782614734"),
+  "detoni-pen-plp002db": dto("PrecisionAlmond.png?v=1782614948"),
+  "detoni-pen-plp003db": dto("PrecisionCaramel.png?v=1782615031"),
+  "detoni-pen-plp005db": dto("PrecisionEspresso.png?v=1782615112"),
+  "detoni-pen-plp006db": dto("PrecisionMarsala.png?v=1782615243"),
 };
