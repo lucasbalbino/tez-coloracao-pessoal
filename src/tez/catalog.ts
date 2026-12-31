@@ -2636,6 +2636,13 @@ export const LINES = {
     desc: "Batom cremoso da coleção Chocolate.",
     bareNames: true,
   },
+  "avon-ctd": {
+    brand: "Avon",
+    name: "Color Trend Creamy D'licious",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido cremoso de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6232,6 +6239,23 @@ export const PRODUCTS: Product[] = [
   ...shades("avon-cthc", "estimada", [
     ["156971", "Chocolate ao Leite", "#a24443", "marrom avermelhado"],
     ["156972", "Chocolate Belga", "#8d4145", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ctd", "estimada", [
+    ["136168", "Docinho de Leite", "#814430", "marrom"],
+    ["136169", "Geladinho de Caramelo", "#822c35", "vermelho escuro"],
+    ["136170", "Brownie Trufado", "#7f392e", "marrom avermelhado"],
+    ["136171", "Merengue", "#db6e73", "rosa nude"],
+    ["136172", "Beijinho Doce", "#ff0164", "rosa morango"],
+    ["136173", "Rosé Suspiro", "#b0647e", "malva rosado"],
+    ["136174", "Cereja do Bolo", "#941444", "ameixa"],
+    ["136175", "Maçã do Amor", "#eb173c", "vermelho"],
+    ["136176", "Red Velvet", "#bb193d", "vermelho rosado"],
+    ["136177", "Cupcake", "#56142f", "vinho escuro"],
+    ["169809", "Pavê de Morango", "#b5796f", "nude rosado"],
+    ["169810", "Picolé de Uva", "#5d0f36", "ameixa escuro"],
+    ["169811", "Raspadinha de Groselha", "#9f0446", "vinho"],
   ]),
 ];
 
