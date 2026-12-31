@@ -2308,6 +2308,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-mld": {
+    brand: "O Boticário",
+    name: "Make B. Batom Líquido Diamond",
+    category: "BATOM LÍQUIDO · METÁLICO",
+    desc: "Batom líquido com brilho metalizado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5473,6 +5480,13 @@ export const PRODUCTS: Product[] = [
     ["b51173", "Rose Lover", "#a35d79", "malva"],
     ["b51183", "Soft Silk", "#b68576", "nude terracota"],
     ["b52867", "New Rose", "#ab5b5a", "marrom rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto frontal do frasco, recorte no centro do produto.
+  // CONFERIR: as partículas de brilho alteram a leitura, e nenhuma cor chega a 60% da área lida. Dar
+  // prioridade a estes dois.
+  ...shades("bot-mld", "estimada", [
+    ["b88556", "Dourado Luxury", "#c87861", "nude pêssego"],
+    ["b88554", "Rosa Platinum", "#984851", "malva escuro"],
   ]),
 ];
 

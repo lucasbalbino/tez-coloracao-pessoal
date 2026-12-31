@@ -1916,6 +1916,9 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mgl-b51183": [{ code: "7891033511839", source: "deduzido" }], // Soft Silk
   "bot-mgl-b52867": [{ code: "7891033528677", source: "deduzido" }], // New Rose
   "bot-mgl-b51180": [{ code: "7891033511808", source: "deduzido" }], // Crystal Icon
+  "bot-mld-b88556": [{ code: "7891033885565", source: "deduzido" }, { code: "7891033511761", source: "deduzido" }], // Dourado Luxury
+  "bot-mld-b88554": [{ code: "7891033885541", source: "deduzido" }, { code: "7891033511846", source: "deduzido" }], // Rosa Platinum
+  "bot-mld-b51185": [{ code: "7891033511853", source: "deduzido" }], // Furta-Cor Glow
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -2179,4 +2179,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mgl-b51183": qdbs("B51183/MAKE_B_GLOSS_LABIAL_Soft_Silk_B51183.jpg"),
   "bot-mgl-b52867": qdbs("B52867/MAKE_B_GLOSS_LABIAL_New_Rose_B52867.jpg"),
   "bot-mgl-b51180": qdbs("B51180/MAKE_B_GLOSS_LABIAL_Crystal_B51180.jpg"),
+  "bot-mld-b88556": qdb("B88556/68740400-100d-4593-90b5-e90f87ed83c1-b88556-1.jpg"),
+  "bot-mld-b88554": qdb("B88554/0fcaf11f-1d5f-4823-a1a0-aace47c75908-make-b-batom-liquido-diamond-platinum-b51184.jpg"),
+  "bot-mld-b51185": qdbs("B51185/MAKE_B_BATOM_LIQUIDO_DIAMOND_Glow_B51185.jpg"),
 };
