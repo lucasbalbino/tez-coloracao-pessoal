@@ -2176,6 +2176,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-icon-hbl6700-1": [{ code: "7900083016611", source: "marca" }], // Pop Perfection
   "rr-icon-hbl6700-2": [{ code: "7900083016628", source: "marca" }], // Comeback
   "rr-icon-hbl6700-3": [{ code: "7900083016635", source: "marca" }], // Red Carpet
+  "rr-btg-bg10": [{ code: "7900083017656", source: "marca" }], // Go to the Mall
+  "rr-btg-bg20": [{ code: "7900083017663", source: "marca" }], // Go to the Beach
+  "rr-btg-bg30": [{ code: "7900083017670", source: "marca" }], // Go to the Movies
+  "rr-btg-bg40": [{ code: "7900083017687", source: "marca" }], // Go to the Office
+  "rr-btg-bg50": [{ code: "7900083017694", source: "marca" }], // Go to the Gym
+  "rr-btg-bg60": [{ code: "7900083017700", source: "marca" }], // Go to the Party
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

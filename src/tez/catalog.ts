@@ -2872,6 +2872,13 @@ export const LINES = {
     desc: "Lápis labial de textura macia.",
     bareNames: true,
   },
+  "rr-btg": {
+    brand: "Ruby Rose",
+    name: "Balm To Go",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em pote, de textura cremosa.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6699,6 +6706,18 @@ export const PRODUCTS: Product[] = [
     ["hbl6700-1", "Pop Perfection", "#9b5a49", "nude terracota"],
     ["hbl6700-2", "Comeback", "#6c4433", "marrom"],
     ["hbl6700-3", "Red Carpet", "#862120", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A marca descreve a fórmula como neutra, mas as amostras têm cor intensa. Conferir quanto da cor
+  // fica nos lábios.
+  ...shades("rr-btg", "estimada", [
+    ["BG10", "Go to the Mall", "#cc6c4f", "nude terracota"],
+    ["BG20", "Go to the Beach", "#dd584d", "coral"],
+    ["BG30", "Go to the Movies", "#e40d3f", "vermelho rosado"],
+    ["BG40", "Go to the Office", "#862634", "vermelho escuro"],
+    ["BG50", "Go to the Gym", "#772324", "vermelho escuro"],
+    ["BG60", "Go to the Party", "#e6054d", "vermelho rosado"],
   ]),
 ];
 
