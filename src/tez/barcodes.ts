@@ -2272,6 +2272,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ocl-hb71004": [{ code: "6932159616624", source: "marca" }], // OCL04
   "rr-ocl-hb71005": [{ code: "6932159616631", source: "marca" }], // OCL05
   "rr-ocl-hb71006": [{ code: "6932159616648", source: "marca" }], // OCL06
+  "rr-mgl-hb72011": [{ code: "6932159615375", source: "marca" }], // Discreet
+  "rr-mgl-hb72012": [{ code: "6932159615382", source: "marca" }], // Lively
+  "rr-mgl-hb72013": [{ code: "6932159615399", source: "marca" }], // Naive
+  "rr-mgl-hb72014": [{ code: "6932159615405", source: "marca" }], // Timeless
+  "rr-mgl-hb72015": [{ code: "6932159615412", source: "marca" }], // Modern
+  "rr-mgl-hb72016": [{ code: "6932159615429", source: "marca" }], // Graceful
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

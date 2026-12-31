@@ -606,6 +606,7 @@ export const UNRATED: Unrated[] = [
     ["hb71005", "OCL05"],
     ["hb71006", "OCL06"],
   ]),
+  ...tones("rr-mgl", "amostra", [["hb72016", "Graceful"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

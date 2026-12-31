@@ -3004,6 +3004,14 @@ export const LINES = {
     desc: "Batom líquido de textura cremosa.",
     bareNames: true,
   },
+  "rr-mgl": {
+    brand: "Ruby Rose",
+    name: "Mood Colour Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss em bisnaga, com cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6964,6 +6972,16 @@ export const PRODUCTS: Product[] = [
   ...shades("rr-ocl", "estimada", [
     ["hb71001", "OCL01", "#26030a", "vinho escuro"],
     ["hb71002", "OCL02", "#5b342b", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: gota de produto na ponta da bisnaga.
+  // CONFERIR: A gota é grossa. O frasco e a camada grossa deixam a cor mais escura e mais intensa do que nos
+  // lábios. Graceful usa a foto do Modern, mas a bisnaga mostra outra cor. Ficou em estudo.
+  ...shades("rr-mgl", "estimada", [
+    ["hb72011", "Discreet", "#66221a", "marrom avermelhado"],
+    ["hb72012", "Lively", "#800105", "vermelho escuro"],
+    ["hb72013", "Naive", "#7b242d", "vermelho escuro"],
+    ["hb72014", "Timeless", "#7c242c", "vermelho escuro"],
+    ["hb72015", "Modern", "#6a1e43", "ameixa escuro"],
   ]),
 ];
 
