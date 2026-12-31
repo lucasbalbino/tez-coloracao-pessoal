@@ -1948,6 +1948,7 @@ export const EANS: Record<string, Ean[]> = {
   "bot-ipp-b02100": [{ code: "7891033021000", source: "deduzido" }], // Rosa
   "bot-ipp-b02215": [{ code: "7891033022151", source: "deduzido" }], // Rosa Telha
   "bot-ipp-b57766": [{ code: "7891033577668", source: "varejo" }], // Rosa Malva
+  "bot-isg-b50380": [{ code: "7891033503803", source: "deduzido" }], // Vermelho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -2388,6 +2388,13 @@ export const LINES = {
     desc: "Batom em bastão, com tons cremosos e matte.",
     bareNames: true,
   },
+  "bot-isg": {
+    brand: "O Boticário",
+    name: "Intense Stick Glossy",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão fino, com brilho de gloss.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5624,6 +5631,11 @@ export const PRODUCTS: Product[] = [
     ["b57766", "Rosa Malva", "#ce474e", "rosa coral"],
     ["vermelho", "Vermelho", "#b41927", "vermelho cereja"],
     ["magenta", "Magenta", "#76262d", "vinho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("bot-isg", "estimada", [
+    ["b50380", "Vermelho", "#e62c2f", "vermelho"],
   ]),
 ];
 
