@@ -3301,6 +3301,13 @@ export const LINES = {
     desc: "Batom líquido em bisnaga, de acabamento cremoso.",
     bareNames: true,
   },
+  "rr-skg": {
+    brand: "Ruby Rose",
+    name: "Shine Kisses Glitter",
+    category: "BATOM LÍQUIDO · MATTE COM BRILHO",
+    desc: "Batom líquido matte com partículas discretas de brilho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7681,6 +7688,29 @@ export const PRODUCTS: Product[] = [
     ["hb8229360", "360", "#c2706a", "marrom rosado"],
     ["hb8229361", "361", "#c30e25", "vermelho"],
     ["hb8229362", "362", "#af4748", "rosa queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: As partículas de brilho alteram a leitura da cor, principalmente no 367.
+  ...shades("rr-skg", "estimada", [
+    ["hb8223353", "353", "#f42132", "vermelho"],
+    ["hb8223354", "354", "#edb1b9", "rosa claro"],
+    ["hb8223355", "355", "#d33b50", "vermelho rosado"],
+    ["hb8223356", "356", "#c77067", "marrom rosado"],
+    ["hb8223357", "357", "#f660b1", "pink fúcsia"],
+    ["hb8223358", "358", "#f83636", "vermelho"],
+    ["hb8223359", "359", "#cb142a", "vermelho"],
+    ["hb8223360", "360", "#cd8a9b", "rosa nude"],
+    ["hb8223361", "361", "#f71a2b", "vermelho"],
+    ["hb8223362", "362", "#be4a50", "rosa queimado"],
+    ["hb8223363", "363", "#a72c55", "ameixa"],
+    ["hb8223364", "364", "#b51720", "vermelho"],
+    ["hb8223365", "365", "#f64a52", "coral"],
+    ["hb8223366", "366", "#b93643", "vermelho queimado"],
+    ["hb8223367", "367", "#f6328f", "pink"],
+    ["hb8223368", "368", "#cb7f90", "malva rosado"],
+    ["hb8223369", "369", "#d21727", "vermelho"],
+    ["hb8223370", "370", "#fb6aa4", "rosa pink"],
   ]),
 ];
 
