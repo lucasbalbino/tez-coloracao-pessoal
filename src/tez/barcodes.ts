@@ -3086,6 +3086,13 @@ export const EANS: Record<string, Ean[]> = {
   "detoni-oil-lo001db": [{ code: "7908380706686", source: "marca" }], // Fresh Citrus
   "detoni-oil-lo002db": [{ code: "7908380706693", source: "marca" }], // Ice Berry
   "detoni-oil-lo003db": [{ code: "7908380706679", source: "marca" }], // Cold Breeze
+  "nina-il-10000": [{ code: "7898098473201", source: "varejo" }], // Rubi
+  "nina-il-10001": [{ code: "7898683970313", source: "varejo" }], // Princípio
+  "nina-il-10002": [{ code: "7898697024972", source: "varejo" }], // Infinito
+  "nina-il-bride": [{ code: "7898098475069", source: "varejo" }], // Bride
+  "nina-il-10004": [{ code: "7898683970337", source: "varejo" }], // Essência
+  "nina-il-10005": [{ code: "7898098474987", source: "varejo" }], // Doce Desejo
+  "nina-il-10006": [{ code: "7898697024989", source: "varejo" }], // Magia
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -62,6 +62,7 @@ export const BRAND_INFO: Record<string, string> = {
   Vizzela: "Marca brasileira de maquiagem e cuidados com a pele.",
   "Contém 1g": "Marca brasileira de maquiagem.",
   "Detoni Beauty": "Marca brasileira de maquiagem vegana.",
+  "Nina Makeup": "Marca brasileira de maquiagem criada em Balsas, no Maranhão.",
 };
 
 export const LINES = {
@@ -3919,6 +3920,13 @@ export const LINES = {
     desc: "Óleo labial de brilho molhado e cor muito leve.",
     bareNames: true,
     sheer: true,
+  },
+  "nina-il": {
+    brand: "Nina Makeup",
+    name: "Instant Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e secagem rápida.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -9038,6 +9046,18 @@ export const PRODUCTS: Product[] = [
     ["rosenude", "Rose Nude", "#cf726b", "nude rosado"],
     ["lg004db", "Rich Brown", "#a24e38", "marrom avermelhado"],
     ["lg005db", "Ruby Lips", "#d04348", "vermelho rosado"],
+  ]),
+  // Cores lidas em ninamakeup.com.br e Lily Makeup Store em 31/12/2026: textura do produto na foto oficial; o Bride foi lido no frasco.
+  // CONFERIR: Bride foi lido no frasco e é a cor menos segura da linha; o código dele é nosso.
+  // Infinito é mais avermelhado na textura, usada aqui, do que no frasco (#be2f4e).
+  ...shades("nina-il", "estimada", [
+    ["10000", "Rubi", "#bf1111", "vermelho"],
+    ["10001", "Princípio", "#a16661", "marrom rosado"],
+    ["10002", "Infinito", "#cd1c35", "vermelho rosado"],
+    ["bride", "Bride", "#d38b91", "rosa nude"],
+    ["10004", "Essência", "#bc685f", "marrom rosado"],
+    ["10005", "Doce Desejo", "#ad6647", "nude terracota"],
+    ["10006", "Magia", "#c55253", "rosa queimado"],
   ]),
 ];
 

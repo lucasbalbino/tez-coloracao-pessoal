@@ -2,9 +2,9 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela, da Contém 1g e da Detoni Beauty: para
-// avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
-// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela e da Detoni Beauty vem de lojas.
+// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela, da Contém 1g, da Detoni Beauty e da Nina
+// Makeup: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
+// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela, da Detoni Beauty e da Nina Makeup vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -52,6 +52,9 @@ const c1g = (file: string) => (px: number) => `https://contem1g.com.br/cdn/shop/
 const dto = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0559/8933/8202/files/${file}&width=${px}`;
 /** Os tons da Detoni Beauty que saíram do site dela usam as fotos da loja da marca no Rappi. O tamanho é um só. */
 const rap = (file: string) => () => `https://images.rappi.com.br/products/${file}?e=webp&d=800x800&q=80`;
+const nin = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0631/7303/4045/files/${file}&width=${px}`;
+/** Os tons da Nina Makeup que saíram do site dela usam as fotos da Sunset e da Lily Makeup Store, de um tamanho só. */
+const lly = (file: string) => () => `https://cdn.awsli.com.br/1370/1370661/produto/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3571,4 +3574,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "detoni-oil-lo003db": dto("87.png?v=1760884763"),
   "detoni-oil-lo004db": dto("80.png?v=1760884763"),
   "detoni-oil-lo005db": dto("74.png?v=1760884764"),
+  "nina-il-10000": nin("BATOMLIQUIDORUBITEXTURA_d2f2edd0-ff21-47dc-aa77-472fb8b79980.png?v=1770655423"),
+  "nina-il-10001": nin("BATOMLIQUIDOPRINCIPIOTEXTURA.png?v=1770655509"),
+  "nina-il-10002": nin("WhatsAppImage2026-02-06at10.36.03.jpg?v=1770385068"),
+  "nina-il-bride": lly("254283107f687ffb150.jpg"),
+  "nina-il-10004": nin("BATOMLIQUIDOESSENCIATEXTURA.png?v=1770655540"),
+  "nina-il-10005": nin("BATOMLIQUIDODOCEDESEJOTEXTURA.png?v=1770655599"),
+  "nina-il-10006": nin("BATOMLIQUIDOMAGIATEXTURA.png?v=1770655571"),
 };
