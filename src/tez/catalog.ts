@@ -3409,6 +3409,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vzl-xo": {
+    brand: "Vizzela",
+    name: "Balm Labial Xoxo",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Bálsamo labial em bastão com FPS 20, em versões com e sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

@@ -697,6 +697,12 @@ export const UNRATED: Unrated[] = [
     ["3632", "As Brabas Corinthians"],
     ["3832", "Berry Together"],
   ]),
+  ...tones("vzl-xo", "amostra", [
+    ["196", "Beijão"],
+    ["198", "Apaixonado"],
+    ["199", "Selinho"],
+  ]),
+  ...tones("vzl-xo", "transparente", [["197", "Bitoquinha"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

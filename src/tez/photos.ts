@@ -3201,4 +3201,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-lo-1411": vzl("LipOilLimoncello_aberto_1.jpg?v=1771938375"),
   "vzl-lo-3632": vzl("9daf9141c154e8232cac1810b8eef7d3.jpg?v=1784203718"),
   "vzl-lo-3832": vzl("LipOil_BerryTogether_caixa_b4492fe5-14e4-48e8-8da1-8b7fb7fcf591.jpg?v=1794483677"),
+  "vzl-xo-196": vzl("196-1.jpg?v=1754324199"),
+  "vzl-xo-197": vzl("197-1.jpg?v=1754324214"),
+  "vzl-xo-198": vzl("198-1.jpg?v=1754324229"),
+  "vzl-xo-199": vzl("199-1.jpg?v=1754324244"),
 };
