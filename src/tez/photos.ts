@@ -3508,4 +3508,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "c1g-tl-buque": c1g("files/1_52.png?v=1784058462"),
   "c1g-tl-sepia": c1g("files/1_52_c16ea5e3-e218-424a-bb10-493f56592b41.png?v=1784058573"),
   "c1g-tl-cherry": c1g("files/1_52_8616ad63-a0e7-4daa-938a-01e030ee47f1.png?v=1784058599"),
+  "c1g-tb-fortuna": c1g("products/batom_tubby_fortuna_pack.jpg"),
+  "c1g-tb-electra": c1g("products/batom_tubby_electra_pack.jpg"),
+  "c1g-tb-frenetica": c1g("products/batom_tubby_frenetica_pack.jpg"),
+  "c1g-tb-ameixa-preta": c1g("products/batom_tubby_ameixa_preta_pack.jpg"),
+  "c1g-tb-eterno": c1g("products/batom_tubby_eterno_pack.jpg"),
+  "c1g-tb-wild-berry": c1g("products/batom_tubby_wild_berry_pack.jpg"),
 };

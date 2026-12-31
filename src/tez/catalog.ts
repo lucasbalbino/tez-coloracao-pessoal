@@ -3852,6 +3852,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "c1g-tb": {
+    brand: "Contém 1g",
+    name: "Batom Tubby",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em formato de lápis grosso, cremoso e de acabamento semimatte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8893,6 +8900,18 @@ export const PRODUCTS: Product[] = [
     ["buque", "Buquê", "#cb8284", "rosa nude"],
     ["sepia", "Sépia", "#a4574d", "nude terracota"],
     ["cherry", "Cherry", "#ca4e55", "vermelho rosado"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra chapada oficial, recorte no centro, com conversão para sRGB.
+  // CONFERIR: A linha saiu da loja, e as fotos podem sair do ar.
+  // Ameixa Preta: a amostra vai do cinza arroxeado ao vinho escuro; a leitura é a média do centro.
+  // Wild Berry: as lojas falam em roxo rosado, mas a amostra e a bala são vermelho rosado.
+  ...shades("c1g-tb", "estimada", [
+    ["fortuna", "Fortuna", "#aa4162", "malva rosa"],
+    ["electra", "Electra", "#f33554", "vermelho rosado"],
+    ["frenetica", "Frenética", "#ab5091", "roxo"],
+    ["ameixa-preta", "Ameixa Preta", "#432831", "ameixa escuro"],
+    ["eterno", "Eterno", "#ab6564", "marrom rosado"],
+    ["wild-berry", "Wild Berry", "#b03b4d", "vermelho rosado"],
   ]),
 ];
 

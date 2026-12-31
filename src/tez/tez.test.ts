@@ -446,7 +446,7 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   // No Batom Balão, da Vizzela, a loja da marca e o varejo trocam entre si os códigos destes dois.
   const vizzela = ["1338", "1339"].map((c) => `vzl-bi-${c}`);
   // Na Contém 1g, faltam os que não têm código publicado ou que as lojas trocam entre si.
-  const contem1g = ["c1g-mv-glam-orange", "c1g-mv-euforia"];
+  const contem1g = ["c1g-mv-glam-orange", "c1g-mv-euforia", "c1g-tb-electra"];
   assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
