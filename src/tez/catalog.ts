@@ -3509,6 +3509,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-pl": {
+    brand: "Vult",
+    name: "Vult Protetor Labial",
+    category: "BÁLSAMO LABIAL · HIDRATANTE",
+    desc: "Protetor labial em bastão com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8189,6 +8197,11 @@ export const PRODUCTS: Product[] = [
   ...shades("vult-fh", "estimada", [
     ["z58291", "Morango com Creme", "#eb3e36", "vermelho alaranjado"],
     ["z58290", "Caramelo", "#a75230", "laranja queimado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Melancia e Morango têm dois códigos de barras cada, os dois publicados por uma farmácia. Podem ser de versões diferentes.
+  ...shades("vult-pl", "estimada", [
+    ["z54899", "Amora", "#800030", "vinho"],
   ]),
 ];
 

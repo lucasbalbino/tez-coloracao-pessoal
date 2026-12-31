@@ -2798,6 +2798,10 @@ export const EANS: Record<string, Ean[]> = {
   "vult-fh-z59185": [{ code: "7899852027678", source: "varejo" }], // Fruit Mix
   "vult-fh-z58291": [{ code: "7899852027128", source: "marca" }], // Morango com Creme
   "vult-fh-z58290": [{ code: "7899852027111", source: "marca" }], // Caramelo
+  "vult-pl-96314": [{ code: "7899852020068", source: "varejo" }], // Menta
+  "vult-pl-96315": [{ code: "7899852020051", source: "varejo" }, { code: "7899852021669", source: "varejo" }], // Melancia
+  "vult-pl-96316": [{ code: "7899852020075", source: "varejo" }, { code: "7899852020280", source: "varejo" }], // Morango
+  "vult-pl-z54899": [{ code: "7899852025780", source: "marca" }], // Amora
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

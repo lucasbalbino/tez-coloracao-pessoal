@@ -3262,4 +3262,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-fh-z59185": qdb("Z59185/5b3a5671-bf8a-4e17-8cce-9596e7c3b41f-vult-fruittella-fruit-mix-hidratante-labial-8ml.png"),
   "vult-fh-z58291": qdb("Z58291/c373f490-c182-4a99-9ec2-c11462de839f-vult-fruittella-morango-com-creme-hidratante-labial-8ml.png"),
   "vult-fh-z58290": qdb("Z58290/cdc5fd49-8abb-415e-a3c5-a50e45875f06-vult-fruittella-caramelo-hidratante-labial-8ml.png"),
+  "vult-pl-96314": qdb("96314/56e35295-f3fc-4164-863c-037ae1ac98bc-96314-vult-balm-protetor-labial-menta-35g.png"),
+  "vult-pl-96315": qdb("96315/2cead690-ddda-41f5-bcb9-5fadc26846fd-96315-vult-balm-protetor-labial-melancia-35g.png"),
+  "vult-pl-96316": qdb("96316/78567105-3c84-4c26-925e-6920e7378b78-96316-vult-balm-protetor-labial-morango-35g.png"),
+  "vult-pl-z54899": qdb("Z54899/c088e7b6-e519-459b-ba4a-f37bd7c7d358-vult-54899-balm-labial-amora-frontal-01.jpg"),
 };
