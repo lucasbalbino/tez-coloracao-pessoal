@@ -665,6 +665,8 @@ export const UNRATED: Unrated[] = [
   ]),
   // CONFERIR: A marca cita seis versões; a loja só mantém a página do Morango.
   ...tones("rr-oil", "transparente", [["hb8221mrg", "Morango"]]),
+  ...tones("rr-wow", "amostra", [["hb821850", "50 Transparente"]]),
+  ...tones("rr-wow", "transparente", [["hb821852", "52 Dourado"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

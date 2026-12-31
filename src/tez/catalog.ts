@@ -3257,6 +3257,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-wow": {
+    brand: "Ruby Rose",
+    name: "Wow Shiny Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito de volume, com versões intensas e cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7526,6 +7534,22 @@ export const PRODUCTS: Product[] = [
     ["hb822781", "81", "#ab1d69", "pink magenta"],
     ["hb822782", "82", "#cc1c2c", "vermelho"],
     ["hb822783", "83", "#9a3f73", "roxo"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O brilho altera a leitura da cor. O 50 se chama Transparente, mas o gloss da foto é violeta.
+  // Ficou em estudo. O 52 é um dourado muito claro e entrou como quase sem cor. O 67 só tem foto do frasco.
+  ...shades("rr-wow", "estimada", [
+    ["hb821845", "45", "#d85a8d", "rosa pink"],
+    ["hb821846", "46 Marrom", "#803323", "marrom avermelhado"],
+    ["hb821847", "47 Nude Dourado", "#c87f66", "nude terracota"],
+    ["hb821848", "48 Vermelho Alaranjado", "#db362e", "vermelho alaranjado"],
+    ["hb821849", "49 Marrom Holográfico", "#8d5249", "marrom avermelhado"],
+    ["hb821851", "51 Nude Rosado", "#d98b7d", "nude pêssego"],
+    ["hb821853", "53 Nude", "#a45646", "nude terracota"],
+    ["hb821854", "54 Vermelho", "#cf2518", "vermelho"],
+    ["hb821865", "65 Malva", "#99484d", "marrom avermelhado"],
+    ["hb821866", "66 Glitter Rosa", "#c2335f", "pink magenta"],
+    ["hb821867", "67 Laranja", "#db673b", "laranja queimado"],
   ]),
 ];
 

@@ -2491,6 +2491,19 @@ export const EANS: Record<string, Ean[]> = {
   "rr-glz-hb822782": [{ code: "6972858360961", source: "marca" }], // 82
   "rr-glz-hb822783": [{ code: "6972858360978", source: "marca" }], // 83
   "rr-oil-hb8221mrg": [{ code: "6972858362163", source: "marca" }], // Morango
+  "rr-wow-hb821845": [{ code: "6295125029126", source: "marca" }], // 45
+  "rr-wow-hb821846": [{ code: "6295125029119", source: "marca" }], // 46 Marrom
+  "rr-wow-hb821847": [{ code: "6295125029096", source: "marca" }], // 47 Nude Dourado
+  "rr-wow-hb821848": [{ code: "6295125029102", source: "marca" }], // 48 Vermelho Alaranjado
+  "rr-wow-hb821849": [{ code: "6295125029133", source: "marca" }], // 49 Marrom Holográfico
+  "rr-wow-hb821850": [{ code: "6295125029140", source: "marca" }], // 50 Transparente
+  "rr-wow-hb821851": [{ code: "6295125029157", source: "marca" }], // 51 Nude Rosado
+  "rr-wow-hb821852": [{ code: "6295125029164", source: "marca" }], // 52 Dourado
+  "rr-wow-hb821853": [{ code: "6295125029188", source: "marca" }], // 53 Nude
+  "rr-wow-hb821854": [{ code: "6295125029171", source: "marca" }], // 54 Vermelho
+  "rr-wow-hb821865": [{ code: "6295125029195", source: "marca" }], // 65 Malva
+  "rr-wow-hb821866": [{ code: "6295125029201", source: "marca" }], // 66 Glitter Rosa
+  "rr-wow-hb821867": [{ code: "6295125031419", source: "marca" }], // 67 Laranja
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
