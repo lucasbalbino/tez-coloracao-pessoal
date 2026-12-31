@@ -2223,4 +2223,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-igl-b54235": qdb("B54235/78fe6b44-df33-46bb-a380-779f4535036c-bot-54235-intense-gloss-sweet-croc-frontal-01.jpg"),
   "bot-ibb-b01080": qdbs("B01080/INTENSE-GLOS-LAB-BUBBALOO-5ml_B01080_.jpg"),
   "bot-ibb-b50615": qdbs("B50615/INTENSE_GLOSS_BUBBALOO_MORANGO_B50615.jpg"),
+  "bot-iml-b51460": qdb("B51460/9c641c29-3418-49f2-ac2f-c20b9bc80559-bot-51460-intense-melissa-gloss-labial-transparente-frontal-01.jpg"),
+  "bot-iml-b51458": qdb("B51458/93c3c397-b433-4a12-bb74-8ad376368b63-bot-51458-intense-melissa-gloss-labial-vermelho-frontal-01.jpg"),
 };

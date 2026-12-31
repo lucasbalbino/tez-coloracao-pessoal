@@ -2432,6 +2432,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-iml": {
+    brand: "O Boticário",
+    name: "Intense Melissa",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss da coleção com a Melissa.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

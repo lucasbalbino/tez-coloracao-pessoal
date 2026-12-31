@@ -1962,6 +1962,8 @@ export const EANS: Record<string, Ean[]> = {
   "bot-igl-b54235": [{ code: "7891033542352", source: "deduzido" }], // Biscoito ou Bolacha
   "bot-ibb-b01080": [{ code: "7891033010806", source: "deduzido" }], // Tutti Frutti
   "bot-ibb-b50615": [{ code: "7891033506156", source: "deduzido" }], // Morango
+  "bot-iml-b51460": [{ code: "7891033514601", source: "deduzido" }], // Holográfico
+  "bot-iml-b51458": [{ code: "7891033514588", source: "deduzido" }], // Vermelho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

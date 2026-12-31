@@ -438,6 +438,9 @@ export const UNRATED: Unrated[] = [
     ["b01080", "Tutti Frutti"],
     ["b50615", "Morango"],
   ]),
+  // Só há foto do frasco, que em gloss não mostra a cor nos lábios.
+  ...tones("bot-iml", "amostra", [["b51458", "Vermelho"]]),
+  ...tones("bot-iml", "transparente", [["b51460", "Holográfico"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
