@@ -3093,6 +3093,11 @@ export const EANS: Record<string, Ean[]> = {
   "nina-il-10004": [{ code: "7898683970337", source: "varejo" }], // Essência
   "nina-il-10005": [{ code: "7898098474987", source: "varejo" }], // Doce Desejo
   "nina-il-10006": [{ code: "7898697024989", source: "varejo" }], // Magia
+  "nina-ll-10007": [{ code: "7898259690263", source: "marca" }], // Rubi
+  "nina-ll-10008": [{ code: "7898259690256", source: "varejo" }], // Essência
+  "nina-ll-10009": [{ code: "7898259690249", source: "varejo" }], // Princípio
+  "nina-ll-10010": [{ code: "7898259690423", source: "varejo" }], // Infinito
+  "nina-ll-10011": [{ code: "7898259690416", source: "varejo" }], // Doce Desejo
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

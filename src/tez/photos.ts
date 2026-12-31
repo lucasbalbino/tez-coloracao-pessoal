@@ -3581,4 +3581,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "nina-il-10004": nin("BATOMLIQUIDOESSENCIATEXTURA.png?v=1770655540"),
   "nina-il-10005": nin("BATOMLIQUIDODOCEDESEJOTEXTURA.png?v=1770655599"),
   "nina-il-10006": nin("BATOMLIQUIDOMAGIATEXTURA.png?v=1770655571"),
+  "nina-ll-10007": nin("lapis-rubi.png?v=1768309707"),
+  "nina-ll-10008": nin("lapis-essencia.png?v=1768309747"),
+  "nina-ll-10009": nin("lapis-principio.png?v=1768309779"),
+  "nina-ll-10010": nin("lapis-infinito.png?v=1768309817"),
+  "nina-ll-10011": nin("docedesejo.jpg?v=1770653929"),
 };

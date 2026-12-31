@@ -3928,6 +3928,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e secagem rápida.",
     bareNames: true,
   },
+  "nina-ll": {
+    brand: "Nina Makeup",
+    name: "Instant Lips Lápis",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis de contorno labial, de textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9058,6 +9065,15 @@ export const PRODUCTS: Product[] = [
     ["10004", "Essência", "#bc685f", "marrom rosado"],
     ["10005", "Doce Desejo", "#ad6647", "nude terracota"],
     ["10006", "Magia", "#c55253", "rosa queimado"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: traço do lápis na foto oficial.
+  // CONFERIR: O traço é mais escuro do que o resultado nos lábios, sobretudo no Princípio.
+  ...shades("nina-ll", "estimada", [
+    ["10007", "Rubi", "#931210", "vermelho escuro"],
+    ["10008", "Essência", "#8f4546", "marrom avermelhado"],
+    ["10009", "Princípio", "#693e37", "marrom escuro"],
+    ["10010", "Infinito", "#b8204e", "vermelho rosado"],
+    ["10011", "Doce Desejo", "#884c4f", "marrom avermelhado"],
   ]),
 ];
 
