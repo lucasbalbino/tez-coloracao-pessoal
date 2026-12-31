@@ -2402,6 +2402,13 @@ export const LINES = {
     desc: "Batom em bastão, de cor natural.",
     bareNames: true,
   },
+  "bot-isf": {
+    brand: "O Boticário",
+    name: "Intense Superfix Tint",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5648,6 +5655,15 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: só há a foto da bala, com sombra e brilho, e a leitura é pouco segura.
   ...shades("bot-isn", "estimada", [
     ["b52259", "Nude", "#9f6a6a", "marrom rosado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Vermelho 345 e Malva 535, que
+  // não têm essa amostra, a cor mediana do frasco.
+  ...shades("bot-isf", "estimada", [
+    ["b52159", "Rosa 245", "#dc7e8c", "rosa nude"],
+    ["b52154", "Vermelho 345", "#a03634", "vermelho queimado"],
+    ["b52156", "Vinho 425", "#762c29", "marrom avermelhado"],
+    ["b52150", "Malva 535", "#8a374a", "malva escuro"],
+    ["b52160", "Marrom 635", "#84524b", "marrom"],
   ]),
 ];
 

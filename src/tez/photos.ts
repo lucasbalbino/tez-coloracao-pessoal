@@ -2211,4 +2211,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-ipp-b02215": qdbs("B02215/INTENSE-BATOM-MATE-POP-ROSA-TELHA_B02215.jpg"),
   "bot-isg-b50380": qdb("B50380/d63533dd-962d-4754-9a67-a66f4b771602-bot-50380-intense-batom-gloss-stick-vermelho-frontal-01.jpg"),
   "bot-isn-b52259": qdb("B52259/34528cfb-4df1-48be-8d81-9e878063dc07-bot-52259-intense-batom-natural-nude-frontal-01.jpg"),
+  "bot-isf-b52159": qdb("B52159/f94309ee-8525-4359-93b4-3c1fe791d685-bot-52159-intense-superfix-tint-batom-rosa-245-frontal-01.jpg"),
+  "bot-isf-b52154": qdb("B52154/2a00b401-b747-44d7-8b47-2a2dcd14ddef-bot-52154-intense-batom-superfix-tint-vermelho-frontal-01.jpg"),
+  "bot-isf-b52156": qdb("B52156/8247bc5c-d2bc-4557-a0c8-3d0dcbff38e7-bot-52156-intense-superfix-tint-batom-vinho-245-v2-frontal-01.jpg"),
+  "bot-isf-b52150": qdb("B52150/4ab3b6f6-1f79-4dbd-9592-d456566161ee-b52150.jpg"),
+  "bot-isf-b52160": qdb("B52160/531d2be8-adbf-4960-a599-23d805f49853-bot-52160-intense-superfix-tint-batom-marrom-635-v2-frontal-01.jpg"),
 };
