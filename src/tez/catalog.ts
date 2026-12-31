@@ -3424,6 +3424,13 @@ export const LINES = {
     desc: "Produto cremoso para lábios, bochechas e olhos.",
     bareNames: true,
   },
+  "vzl-lb": {
+    brand: "Vizzela",
+    name: "Lápis de Boca Vizzela",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira, de acabamento matte cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7995,6 +8002,10 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: Espalhada, a cor fica mais leve do que na amostra cheia, que foi a lida.
   ...shades("vzl-ct", "estimada", [
     ["3837", "Red Mocha", "#95413d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br em 31/12/2026: foto da ponta do lápis, recorte no centro.
+  ...shades("vzl-lb", "estimada", [
+    ["3836", "Red Mocha", "#763636", "marrom avermelhado"],
   ]),
 ];
 
