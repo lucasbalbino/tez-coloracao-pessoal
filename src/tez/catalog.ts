@@ -2579,6 +2579,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-ltm": {
+    brand: "Avon",
+    name: "Lip Tint Marker",
+    category: "LIP TINT · CANETA",
+    desc: "Caneta de tinta labial com ponta para contornar e preencher.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6093,6 +6101,16 @@ export const PRODUCTS: Product[] = [
   ...shades("avon-lg", "estimada", [
     ["244434", "Cereja Cristal", "#ad3836", "vermelho queimado"],
     ["244435", "Rosa Encanto", "#b14859", "malva rosado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  // CONFERIR: Nude Rosado. A amostra é um vermelho escuro, distante do nome. A tinta constrói cor em camadas, e
+  // o resultado pode ser mais leve.
+  ...shades("avon-ltm", "estimada", [
+    ["238379", "Vinho", "#4a101e", "vinho escuro"],
+    ["238380", "Vermelho", "#c32f2f", "vermelho"],
+    ["238381", "Marrom", "#6c4933", "marrom"],
+    ["238382", "Nude Rosado", "#851a20", "vermelho escuro"],
   ]),
 ];
 
