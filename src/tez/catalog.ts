@@ -3957,6 +3957,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nina-cm": {
+    brand: "Nina Makeup",
+    name: "Coffee Make",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado em tons de café, de edição limitada.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9129,6 +9137,12 @@ export const PRODUCTS: Product[] = [
     ["10040", "Turmalina", "#c4564a", "nude terracota"],
     ["10041", "Quartzo Rosa", "#df818f", "rosa nude"],
     ["10296", "Morango do Amor", "#fd2435", "vermelho"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: gota do produto na foto oficial.
+  // CONFERIR: Só são vendidos em um kit com copo. Nos lábios, os dois ficam mais claros do que a gota.
+  ...shades("nina-cm", "estimada", [
+    ["10330", "Latte", "#5e2c25", "marrom escuro"],
+    ["10331", "Coffee", "#4d1e05", "marrom escuro"],
   ]),
 ];
 
