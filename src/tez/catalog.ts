@@ -3431,6 +3431,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e longa duração.",
     bareNames: true,
   },
+  "vult-cl": {
+    brand: "Vult",
+    name: "Velvet Camila Loures",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte aveludado, criado com Camila Loures.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8050,6 +8057,13 @@ export const PRODUCTS: Product[] = [
     ["z55597", "Rosa Queimado", "#9f4d63", "malva escuro"],
     ["z55598", "Vermelho Profundo", "#b41e2a", "vermelho cereja"],
     ["z55599", "Castanho Natural", "#b44b36", "laranja queimado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-cl", "estimada", [
+    ["103772", "Rosê Orlando", "#965553", "marrom rosado"],
+    ["103773", "Malva Madrid", "#8f3448", "vinho"],
+    ["z50786", "Avelã Punta Cana", "#7d3c3a", "marrom avermelhado"],
+    ["z53278", "Marrom Vegas", "#7a443a", "marrom avermelhado"],
   ]),
 ];
 
