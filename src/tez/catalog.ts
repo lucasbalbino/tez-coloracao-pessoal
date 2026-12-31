@@ -3828,6 +3828,15 @@ export const LINES = {
     desc: "Batom cremoso em bastão fino, de cor intensa e acabamento brilhante.",
     bareNames: true,
   },
+  "c1g-lg": {
+    brand: "Contém 1g",
+    name: "Lip Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de cor translúcida e acabamento brilhante.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8844,6 +8853,14 @@ export const PRODUCTS: Product[] = [
     ["toffee", "Toffee", "#953918", "marrom avermelhado"],
     ["moody", "Moody", "#ca425a", "rosa pink"],
     ["honey", "Honey", "#ce7a7a", "rosa nude"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial com os cinco tons, recorte na parte de cor cheia, fora das letras e do brilho.
+  // CONFERIR: A leitura é da camada cheia: nos lábios, a cor fica mais leve.
+  ...shades("c1g-lg", "estimada", [
+    ["golden-hour", "Golden Hour", "#e35f51", "coral"],
+    ["feitico", "Feitiço", "#bf223f", "vermelho cereja"],
+    ["sobrenatural", "Sobrenatural", "#802911", "marrom avermelhado"],
+    ["alteza", "Alteza", "#ff4f29", "laranja"],
   ]),
 ];
 

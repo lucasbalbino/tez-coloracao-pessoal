@@ -793,6 +793,7 @@ export const UNRATED: Unrated[] = [
     ["peach", "Peach Pie"],
     ["vanilla", "Vanilla Cake"],
   ]),
+  ...tones("c1g-lg", "amostra", [["sentinela", "Sentinela"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
