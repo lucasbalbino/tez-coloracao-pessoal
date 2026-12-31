@@ -2482,6 +2482,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ocf-hb559": [{ code: "7898671421353", source: "marca" }], // Sorvete de Baunilha
   "rr-ocf-hb560": [{ code: "7898671421360", source: "marca" }], // Blueberry
   "rr-ocf-hb561": [{ code: "7898671421377", source: "marca" }], // Bala de Coco
+  "rr-glz-hb822776": [{ code: "6972858360909", source: "marca" }], // 76
+  "rr-glz-hb822777": [{ code: "6972858360916", source: "marca" }], // 77
+  "rr-glz-hb822778": [{ code: "6972858360923", source: "marca" }], // 78
+  "rr-glz-hb822779": [{ code: "6972858360930", source: "marca" }], // 79
+  "rr-glz-hb822780": [{ code: "6972858360947", source: "marca" }], // 80
+  "rr-glz-hb822781": [{ code: "6972858360954", source: "marca" }], // 81
+  "rr-glz-hb822782": [{ code: "6972858360961", source: "marca" }], // 82
+  "rr-glz-hb822783": [{ code: "6972858360978", source: "marca" }], // 83
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

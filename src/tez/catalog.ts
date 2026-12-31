@@ -3241,6 +3241,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-glz": {
+    brand: "Ruby Rose",
+    name: "Feels Lip Glaze",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com cor e brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7496,6 +7504,20 @@ export const PRODUCTS: Product[] = [
     ["C30", "Peach", "#925046", "marrom avermelhado"],
     ["C40", "Berry", "#d997b3", "lilás"],
     ["C70", "Teddy", "#ca9898", "nude"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  // CONFERIR: O brilho altera a leitura da cor. Só há foto do frasco. A marca informa cor intensa, por isso os
+  // tons têm nota: conferir.
+  ...shades("rr-glz", "estimada", [
+    ["hb822776", "76", "#ea515e", "vermelho rosado"],
+    ["hb822777", "77", "#d67b78", "nude rosado"],
+    ["hb822778", "78", "#d75986", "rosa pink"],
+    ["hb822779", "79", "#cb423b", "vermelho"],
+    ["hb822780", "80", "#e93e36", "vermelho alaranjado"],
+    ["hb822781", "81", "#ab1d69", "pink magenta"],
+    ["hb822782", "82", "#cc1c2c", "vermelho"],
+    ["hb822783", "83", "#9a3f73", "roxo"],
   ]),
 ];
 

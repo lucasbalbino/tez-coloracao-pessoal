@@ -2943,4 +2943,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-ocf-hb559": rr("produto/16686855335211_zoom.jpg"),
   "rr-ocf-hb560": rr("produto/16553007463741_zoom.jpg"),
   "rr-ocf-hb561": rr("produto/16552116781278_zoom.jpg"),
+  "rr-glz-hb822776": rr("produto/16427079465394_zoom.jpg"),
+  "rr-glz-hb822777": rr("produto/16427079478563_zoom.jpg"),
+  "rr-glz-hb822778": rr("produto/16427079471684_zoom.jpg"),
+  "rr-glz-hb822779": rr("produto/16548687276711_zoom.jpg"),
+  "rr-glz-hb822780": rr("produto/16684551334906_zoom.jpg"),
+  "rr-glz-hb822781": rr("produto/16552359288108_zoom.jpg"),
+  "rr-glz-hb822782": rr("produto/16553007454104_zoom.jpg"),
+  "rr-glz-hb822783": rr("produto/16686180588918_zoom.jpg"),
 };
