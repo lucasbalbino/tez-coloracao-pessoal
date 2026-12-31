@@ -3206,4 +3206,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-hl-102627": qdb("102627/fa0af285-cc5f-48b9-9212-5693b722983d-102627-vult-batom-hidra-lips-capuccino-36g.png"),
   "vult-hl-102631": qdb("102631/559d2a1f-82ac-46fd-b890-b50d264b7121-84583-1.jpg"),
   "vult-hl-z54856": qdb("Z54856/10be2171-6db6-4584-83f1-9fdea23a6856-vult-54856-batom-hidra-lips-vinho-intenso.jpg"),
+  "vult-nh-z51041": qdb("Z51041/64abf0eb-69e4-4198-875a-e4811a653756-51041-1.jpg"),
+  "vult-nh-z51044": qdb("Z51044/0b511c5b-e23a-4ffe-b23b-d25451458acd-51044-1.jpg"),
+  "vult-nh-z51043": qdb("Z51043/71d08efb-042f-427d-adf3-54fa0170f39a-51043-1.jpg"),
+  "vult-nh-z51042": qdb("Z51042/d63b02b3-f0a5-4397-b1af-2c421044603a-vult-51042-batom-liquido-mate-nano-hd-castanho-claro-frontal-01.jpg"),
+  "vult-nh-z51047": qdb("Z51047/1a44d5ab-4bfa-49ec-b6f9-0934a4da6433-vult-51047-batom-liquido-mate-nano-hd-vermelho-rubi-frontal-01.jpg"),
+  "vult-nh-z51046": qdb("Z51046/baa32069-6f52-46c4-9e43-0711e68530e0-51046-1.jpg"),
+  "vult-nh-z51045": qdb("Z51045/f6caa34d-345f-4484-8e60-84703665fcbd-vult-51045-batom-liquido-mate-nano-hd-rosa-vintage-frontal-01.jpg"),
+  "vult-nh-z51048": qdb("Z51048/8ac892ff-6ddd-49a8-bf11-4f7f41c65ea9-51048-1.jpg"),
+  "vult-nh-z54062": qdb("Z54062/3b4fb12c-136b-4070-9263-8fac80ab7e2b-54062-1.jpg"),
 };

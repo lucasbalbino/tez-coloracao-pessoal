@@ -3410,6 +3410,13 @@ export const LINES = {
     desc: "Batom em bastão, cremoso e de alta pigmentação.",
     bareNames: true,
   },
+  "vult-nh": {
+    brand: "Vult",
+    name: "Nano HD",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado, em frasco de 5 ml.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7996,6 +8003,21 @@ export const PRODUCTS: Product[] = [
     ["102627", "Capuccino", "#8a302c", "vermelho escuro"],
     ["102631", "Ameixa", "#7b1816", "vermelho escuro"],
     ["z54856", "Vinho Intenso", "#5a0719", "vinho escuro"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Marrom Amêndoa: o código 7899852022468 foi deduzido. Os outros sete tons do lançamento usam os números seguidos de 7899852022444 a 7899852022512, e só falta a posição 2246. Conferir no Verified by GS1 (gs1br.org/consulta-gtin) ou na caixa.
+  // CONFERIR: Vermelho Rubi: a amostra oficial é mais clara e rosada que o frasco. Conferir no produto.
+  // CONFERIR: Código de barras deduzido, a confirmar no Verified by GS1: Marrom Amêndoa.
+  ...shades("vult-nh", "estimada", [
+    ["z51041", "Rosa Rosé", "#ae5f5a", "marrom rosado"],
+    ["z51044", "Castanho Escuro", "#7a403a", "marrom avermelhado"],
+    ["z51043", "Marrom Amêndoa", "#a5423c", "marrom avermelhado"],
+    ["z51042", "Marrom Castanho Claro", "#a55c4c", "nude terracota"],
+    ["z51047", "Vermelho Rubi", "#e7384c", "vermelho rosado"],
+    ["z51046", "Malva", "#a1365c", "malva escuro"],
+    ["z51045", "Rosa Vintage", "#873c50", "malva escuro"],
+    ["z51048", "Bordô", "#702e36", "vinho escuro"],
+    ["z54062", "Caramelo", "#b1543e", "nude terracota"],
   ]),
 ];
 
