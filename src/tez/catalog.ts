@@ -3912,6 +3912,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "detoni-oil": {
+    brand: "Detoni Beauty",
+    name: "Fresh Comfort Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho molhado e cor muito leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
