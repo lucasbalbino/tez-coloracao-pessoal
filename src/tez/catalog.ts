@@ -2828,6 +2828,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-jel": {
+    brand: "Ruby Rose",
+    name: "Lip Jelly",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em gel, em bastão.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

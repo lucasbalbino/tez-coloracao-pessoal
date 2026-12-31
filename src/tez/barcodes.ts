@@ -2137,6 +2137,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-wild-hbl6208-7": [{ code: "7900083021981", source: "marca" }], // Uncontrolled
   "rr-wild-hbl6208-8": [{ code: "7900083021998", source: "marca" }], // Savage
   "rr-but-hbl6533": [{ code: "7900083021561", source: "marca" }], // Lip Butter
+  "rr-jel-hbl6532-1": [{ code: "7900083021585", source: "marca" }], // Berries
+  "rr-jel-hbl6532-2": [{ code: "7900083021592", source: "marca" }], // Gummy Bear
+  "rr-jel-hbl6532-3": [{ code: "7900083021608", source: "marca" }], // Juicy
+  "rr-jel-hbl6532-4": [{ code: "7900083021615", source: "marca" }], // Purplegum
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

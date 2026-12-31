@@ -537,6 +537,14 @@ export const UNRATED: Unrated[] = [
     ["hbl6208-7", "Uncontrolled"],
   ]),
   ...tones("rr-but", "transparente", [["hbl6533", "Lip Butter"]]),
+  // CONFERIR: Só há foto do bastão. Purplegum é roxo no bastão e pode mudar de cor nos lábios: conferir se o
+  // motivo certo é "muda".
+  ...tones("rr-jel", "amostra", [
+    ["hbl6532-1", "Berries"],
+    ["hbl6532-2", "Gummy Bear"],
+    ["hbl6532-3", "Juicy"],
+    ["hbl6532-4", "Purplegum"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
