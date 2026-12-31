@@ -2799,6 +2799,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-aura": {
+    brand: "Ruby Rose",
+    name: "Wonder Balm Mágico Aura",
+    category: "BÁLSAMO LABIAL · MUDA DE COR",
+    desc: "Bálsamo labial que muda de cor em contato com os lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

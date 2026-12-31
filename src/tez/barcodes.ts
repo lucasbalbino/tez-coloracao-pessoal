@@ -2120,6 +2120,8 @@ export const EANS: Record<string, Ean[]> = {
   "rr-lum-hbl6414-10": [{ code: "7900083021882", source: "marca" }], // Clear
   "rr-lum-hbl6414-11": [{ code: "7900083023015", source: "marca" }], // Noctiluca
   "rr-lum-hbl6414-12": [{ code: "7900083023022", source: "marca" }], // Constelattion
+  "rr-aura-hbl6523-1": [{ code: "7900083021684", source: "marca" }], // Feel Ethereal
+  "rr-aura-hbl6523-2": [{ code: "7900083021691", source: "marca" }], // Prophecy Essence
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

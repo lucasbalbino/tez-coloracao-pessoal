@@ -526,6 +526,10 @@ export const UNRATED: Unrated[] = [
     ["hbl6414-4", "Star"],
     ["hbl6414-11", "Noctiluca"],
   ]),
+  ...tones("rr-aura", "muda", [
+    ["hbl6523-1", "Feel Ethereal"],
+    ["hbl6523-2", "Prophecy Essence"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
