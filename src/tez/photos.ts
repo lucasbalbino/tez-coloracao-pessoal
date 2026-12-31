@@ -3588,4 +3588,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "nina-ll-10011": nin("docedesejo.jpg?v=1770653929"),
   "nina-duo-30009": nin("lapisvinho.png?v=1794845073"),
   "nina-duo-30019": nin("lapis_marrom.png?v=1794843892"),
+  "nina-ik-10012": nin("BATOMBALA-STILL-BLESSED_1-2_textura_cc3f9e5a-1093-49fc-86fc-ff1e298061dd.png?v=1770656143"),
+  "nina-ik-10013": nin("BATOMBALA-STILL-COZY_1-2_textura_1546b7b8-f021-46cc-8bf2-2316204faa60.png?v=1770656209"),
+  "nina-ik-10014": nin("BATOMBALA-STILL-MARIAANTONIETA_2-2_textura.png?v=1769015347"),
+  "nina-ik-10015": nin("BATOMBALA-STILL-MOOD_1-2_textura.png?v=1769015581"),
+  "nina-ik-10016": nin("BATOMBALA-STILL-LADYDI_1-2_textura_dcffbcdc-41ba-4214-98b3-9cfe3d565fc2.png?v=1769112540"),
+  "nina-ik-10017": nin("BATOMBALA-STILL-MARIATHEREZA_1-2_textura.png?v=1769112761"),
+  "nina-ik-10018": nin("BATOMBALA-STILL-WUZETIAN_1-2_textura.png?v=1769112804"),
 };

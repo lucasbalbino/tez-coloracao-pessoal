@@ -3942,6 +3942,13 @@ export const LINES = {
     desc: "Lápis multifuncional para olhos e lábios.",
     bareNames: true,
   },
+  "nina-ik": {
+    brand: "Nina Makeup",
+    name: "Instant Kiss",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão, de alta cobertura e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9086,6 +9093,18 @@ export const PRODUCTS: Product[] = [
   ...shades("nina-duo", "estimada", [
     ["30009", "Vinho", "#710625", "vinho"],
     ["30019", "Marrom", "#622f20", "marrom escuro"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: textura do produto na foto oficial.
+  // CONFERIR: Mood e Lady Di: o texto do site não combina com as fotos, e valeram as fotos.
+  // Maria Antonieta é malva na textura, usada aqui, e coral na foto da bala.
+  ...shades("nina-ik", "estimada", [
+    ["10012", "Blessed", "#ca584b", "nude terracota"],
+    ["10013", "Cozy", "#a24e40", "marrom avermelhado"],
+    ["10014", "Maria Antonieta", "#a9494f", "marrom rosado"],
+    ["10015", "Mood", "#812c2e", "marrom avermelhado"],
+    ["10016", "Lady Di", "#bc4e51", "rosa queimado"],
+    ["10017", "Maria Thereza", "#872b2e", "vermelho escuro"],
+    ["10018", "Wu Zetian", "#8c2d36", "vinho"],
   ]),
 ];
 
