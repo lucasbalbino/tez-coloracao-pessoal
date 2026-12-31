@@ -2722,6 +2722,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-smile": {
+    brand: "Ruby Rose",
+    name: "Hello Kitty Smile!",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em gel, de acabamento brilhante e cor translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6389,6 +6397,15 @@ export const PRODUCTS: Product[] = [
     ["hbl6527-2", "Gently", "#990110", "vermelho"],
     ["hbl6527-3", "Kawaii", "#d24727", "laranja queimado"],
     ["hbl6527-4", "Hug", "#592c29", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do produto no pote, visto de cima, no centro.
+  // CONFERIR: A cor foi lida no pote. Nos lábios, o efeito é translúcido. Joyful é marrom no pote e quase
+  // preto na amostra espalhada: conferir.
+  ...shades("rr-smile", "estimada", [
+    ["hbl6528-1", "Cheerful", "#ff2f2f", "vermelho"],
+    ["hbl6528-2", "Joyful", "#7a3623", "marrom avermelhado"],
+    ["hbl6528-3", "Radiant", "#b4514b", "rosa queimado"],
+    ["hbl6528-4", "Sparkling", "#e6496d", "rosa morango"],
   ]),
 ];
 
