@@ -629,6 +629,14 @@ export const UNRATED: Unrated[] = [
     ["hb72004", "Moonstone"],
   ]),
   ...tones("rr-oob", "transparente", [["hb7300", "Hydra Oil"]]),
+  // CONFERIR: No frasco a tinta é quase preta, e a marca fala em cor suave. Falta uma amostra. A loja só
+  // numera os tons.
+  ...tones("rr-aqt", "amostra", [
+    ["hb5471", "1"],
+    ["hb5472", "2"],
+    ["hb5473", "3"],
+    ["hb5474", "4"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

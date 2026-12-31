@@ -3145,6 +3145,14 @@ export const LINES = {
     desc: "Duo de batom líquido matte em uma ponta e gloss com cor na outra.",
     bareNames: true,
   },
+  "rr-aqt": {
+    brand: "Ruby Rose",
+    name: "Aqua Tint",
+    category: "TINTA LABIAL · LÍQUIDA",
+    desc: "Tinta de pigmentação suave para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

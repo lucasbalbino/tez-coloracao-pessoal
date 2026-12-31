@@ -2397,6 +2397,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ldg-hbf56910": [{ code: "7900083007992", source: "marca" }], // LD10
   "rr-ldg-hbf56911": [{ code: "7900083008005", source: "marca" }], // LD11
   "rr-ldg-hbf56912": [{ code: "7900083008012", source: "marca" }], // LD12
+  "rr-aqt-hb5471": [{ code: "7900083002874", source: "marca" }], // 1
+  "rr-aqt-hb5472": [{ code: "7900083002881", source: "marca" }], // 2
+  "rr-aqt-hb5473": [{ code: "7900083002898", source: "marca" }], // 3
+  "rr-aqt-hb5474": [{ code: "7900083002904", source: "marca" }], // 4
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
