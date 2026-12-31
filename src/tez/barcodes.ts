@@ -3027,6 +3027,12 @@ export const EANS: Record<string, Ean[]> = {
   "c1g-lg-feitico": [{ code: "7908335404117", source: "marca" }], // Feitiço
   "c1g-lg-sobrenatural": [{ code: "7908335404148", source: "marca" }], // Sobrenatural
   "c1g-lg-alteza": [{ code: "7908335404100", source: "varejo" }], // Alteza
+  "c1g-ll-vermelho": [{ code: "7908335404629", source: "marca" }], // Vermelho
+  "c1g-ll-honey": [{ code: "7908335409082", source: "marca" }], // Honey
+  "c1g-ll-terracota": [{ code: "7908335404599", source: "marca" }], // Terracota
+  "c1g-ll-malva": [{ code: "7908335404605", source: "marca" }], // Malva
+  "c1g-ll-camurca": [{ code: "7908335404612", source: "marca" }], // Camurça
+  "c1g-ll-cafe": [{ code: "7908335404636", source: "marca" }], // Café
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

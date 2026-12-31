@@ -3837,6 +3837,13 @@ export const LINES = {
     genericName: true,
     sheer: true,
   },
+  "c1g-ll": {
+    brand: "Contém 1g",
+    name: "Lapiseira Retrátil para Lábios",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lapiseira retrátil em gel, para contornar ou preencher os lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8861,6 +8868,16 @@ export const PRODUCTS: Product[] = [
     ["feitico", "Feitiço", "#bf223f", "vermelho cereja"],
     ["sobrenatural", "Sobrenatural", "#802911", "marrom avermelhado"],
     ["alteza", "Alteza", "#ff4f29", "laranja"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: traço chapado oficial ao lado do produto, na foto da embalagem.
+  // CONFERIR: Malva e Camurça: as imagens da marca não concordam entre si. No traço, usado aqui, a Malva é marrom rosado; na embalagem, mais arroxeada.
+  ...shades("c1g-ll", "estimada", [
+    ["vermelho", "Vermelho", "#c12626", "vermelho"],
+    ["honey", "Honey", "#c06e6e", "rosa nude"],
+    ["terracota", "Terracota", "#9b3f34", "marrom avermelhado"],
+    ["malva", "Malva", "#9f5f55", "marrom rosado"],
+    ["camurca", "Camurça", "#6d503e", "marrom"],
+    ["cafe", "Café", "#56413c", "marrom escuro"],
   ]),
 ];
 

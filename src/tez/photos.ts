@@ -3499,4 +3499,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "c1g-lg-feitico": c1g("files/lipgloss_pack_feitico.jpg?v=1758717930"),
   "c1g-lg-sobrenatural": c1g("files/lipgloss_pack_sobrenatural.jpg?v=1758718041"),
   "c1g-lg-alteza": c1g("files/lipgloss_pack_alteza.jpg"),
+  "c1g-ll-vermelho": c1g("files/lapiseiralabial_pack_vermelho.jpg?v=1768475162"),
+  "c1g-ll-honey": c1g("files/1_30_0db26d8d-815d-4892-b3a7-2684da304d7a.png?v=1768475162"),
+  "c1g-ll-terracota": c1g("files/lapiseiralabial_pack_terracota.jpg?v=1768475162"),
+  "c1g-ll-malva": c1g("files/lapiseiralabial_pack_malva.jpg?v=1768475162"),
+  "c1g-ll-camurca": c1g("files/lapiseiralabial_pack_camurca.jpg?v=1768475162"),
+  "c1g-ll-cafe": c1g("files/lapiseiralabial_pack_cafe.jpg?v=1768475162"),
 };
