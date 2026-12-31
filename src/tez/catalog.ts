@@ -3372,6 +3372,12 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de acabamento matte suave.",
   },
+  "vzl-el": {
+    brand: "Vizzela",
+    name: "Lipliner Ela É",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lapiseira labial retrátil, de ponta fina.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7908,6 +7914,17 @@ export const PRODUCTS: Product[] = [
     ["06", "Intensa", "#be7474", "nude rosado"],
     ["07", "Maravilhosa", "#bb6f65", "nude pêssego"],
     ["08", "Determinada", "#76403e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br e melinda.com.br em 31/12/2026: foto da ponta da lapiseira, recorte no centro.
+  // CONFERIR: A ponta ocupa poucos pixels na foto. A mais incerta é a 06, que varia de #914945 a #aa6766.
+  ...shades("vzl-el", "estimada", [
+    ["01", "Delicada", "#a86552", "nude terracota"],
+    ["02", "Corajosa", "#773940", "vinho"],
+    ["03", "Sonhadora", "#cc5257", "rosa coral"],
+    ["05", "Livre", "#8f2e4a", "vinho"],
+    ["06", "Intensa", "#9e5755", "rosa queimado"],
+    ["07", "Maravilhosa", "#924e42", "marrom avermelhado"],
+    ["08", "Determinada", "#6b3c37", "marrom escuro"],
   ]),
 ];
 

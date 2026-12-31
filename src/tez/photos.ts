@@ -3175,4 +3175,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-eb-06": mel(350012),
   "vzl-eb-07": mel(349959),
   "vzl-eb-08": vzl("Lipstick_Determinada_aberto_44a62016-0476-4afa-8f13-3c3b9520b48b.jpg?v=1776269086"),
+  "vzl-el-01": vzl("Lipliner_Delicada_aberto_1cd1ae47-e42f-44c2-8f93-5066c740e586.jpg?v=1776257458"),
+  "vzl-el-02": vzl("Lipliner_Corajosa_aberto_8113444c-a798-4a17-81c7-0a7afbbc17b4.jpg?v=1776257432"),
+  "vzl-el-03": vzl("Lipliner_Sonhadora_aberto_b974bd4d-c600-4a53-9eac-69ec24045016.jpg?v=1776257432"),
+  "vzl-el-05": mel(349686),
+  "vzl-el-06": mel(349725),
+  "vzl-el-07": mel(349718),
+  "vzl-el-08": vzl("Lipliner_Determinada_aberto_73d72886-4f77-4400-9118-17b8f8655fe9.jpg?v=1776257432"),
 };
