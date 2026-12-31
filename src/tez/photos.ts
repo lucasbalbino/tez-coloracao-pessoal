@@ -2910,4 +2910,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-mdm-hb861416": rr("unidade/17230356731332_zoom.jpg"),
   "rr-mdm-hb861417": rr("unidade/17230357048984_zoom.jpg"),
   "rr-mdm-hb861418": rr("unidade/17230357081864_zoom.jpg"),
+  "rr-sfx-cs10": rr("produto/17226280063320_zoom.jpg"),
+  "rr-sfx-cs20": rr("produto/17226280082296_zoom.jpg"),
+  "rr-sfx-cs30": rr("produto/17226280066904_zoom.jpg"),
+  "rr-sfx-cs40": rr("produto/17226280103698_zoom.jpg"),
+  "rr-sfx-cs50": rr("produto/17226280049792_zoom.jpg"),
+  "rr-sfx-cs60": rr("produto/17226280074713_zoom.jpg"),
+  "rr-sfx-cs70": rr("produto/17226280098446_zoom.jpg"),
+  "rr-sfx-cs80": rr("produto/17226280059925_zoom.jpg"),
 };

@@ -3189,6 +3189,12 @@ export const LINES = {
     desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
     bareNames: true,
   },
+  "rr-sfx": {
+    brand: "Ruby Rose",
+    name: "Stay Fix",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7411,6 +7417,18 @@ export const PRODUCTS: Product[] = [
     ["hb861416", "CM16", "#a94556", "malva rosado"],
     ["hb861417", "CM17", "#6f2d22", "marrom avermelhado"],
     ["hb861418", "CM18", "#49151d", "vinho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-sfx", "estimada", [
+    ["CS10", "Maia", "#c78068", "nude terracota"],
+    ["CS20", "Vega", "#c27669", "marrom rosado"],
+    ["CS30", "Bellatrix", "#d1383b", "vermelho"],
+    ["CS40", "Navi", "#d48b81", "nude"],
+    ["CS50", "Rana", "#c86a6b", "rosa nude"],
+    ["CS60", "Electra", "#cc4241", "vermelho queimado"],
+    ["CS70", "Alya", "#ba585b", "rosa queimado"],
+    ["CS80", "Adhara", "#a4204c", "pink magenta"],
   ]),
 ];
 

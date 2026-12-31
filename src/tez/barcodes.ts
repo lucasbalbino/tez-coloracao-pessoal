@@ -2448,6 +2448,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-mdm-hb861416": [{ code: "7900083000313", source: "marca" }], // CM16
   "rr-mdm-hb861417": [{ code: "7900083000320", source: "marca" }], // CM17
   "rr-mdm-hb861418": [{ code: "7900083000337", source: "marca" }], // CM18
+  "rr-sfx-cs10": [{ code: "7898671424521", source: "marca" }], // Maia
+  "rr-sfx-cs20": [{ code: "7898671424477", source: "marca" }], // Vega
+  "rr-sfx-cs30": [{ code: "7898671424491", source: "marca" }], // Bellatrix
+  "rr-sfx-cs40": [{ code: "7898671424415", source: "marca" }], // Navi
+  "rr-sfx-cs50": [{ code: "7898671424460", source: "marca" }], // Rana
+  "rr-sfx-cs60": [{ code: "7898671424514", source: "marca" }], // Electra
+  "rr-sfx-cs70": [{ code: "7898671424484", source: "marca" }], // Alya
+  "rr-sfx-cs80": [{ code: "7898671424507", source: "marca" }], // Adhara
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
