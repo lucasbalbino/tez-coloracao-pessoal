@@ -3439,6 +3439,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vzl-gi": {
+    brand: "Vizzela",
+    name: "Brilha Brilha",
+    category: "GLOSS · BRILHO",
+    desc: "Gloss infantil com partículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

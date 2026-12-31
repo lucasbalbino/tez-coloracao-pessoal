@@ -703,6 +703,12 @@ export const UNRATED: Unrated[] = [
     ["199", "Selinho"],
   ]),
   ...tones("vzl-xo", "transparente", [["197", "Bitoquinha"]]),
+  ...tones("vzl-gi", "transparente", [
+    ["1332", "Aurora"],
+    ["1333", "Vagalume"],
+    ["1334", "Cometa"],
+    ["1335", "Estrelinha"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
