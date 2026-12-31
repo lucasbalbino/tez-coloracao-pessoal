@@ -2504,6 +2504,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-wow-hb821865": [{ code: "6295125029195", source: "marca" }], // 65 Malva
   "rr-wow-hb821866": [{ code: "6295125029201", source: "marca" }], // 66 Glitter Rosa
   "rr-wow-hb821867": [{ code: "6295125031419", source: "marca" }], // 67 Laranja
+  "rr-gt-hb554": [{ code: "7898671421049", source: "marca" }], // Fresh Red
+  "rr-gt-hb555": [{ code: "7898671421056", source: "marca" }], // Summer Coral
+  "rr-gt-hb556": [{ code: "7898671421063", source: "marca" }], // Cranberry Juice
+  "rr-gt-hb557": [{ code: "7898671421070", source: "marca" }], // Pitaya Pool
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

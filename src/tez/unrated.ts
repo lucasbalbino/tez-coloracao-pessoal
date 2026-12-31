@@ -667,6 +667,13 @@ export const UNRATED: Unrated[] = [
   ...tones("rr-oil", "transparente", [["hb8221mrg", "Morango"]]),
   ...tones("rr-wow", "amostra", [["hb821850", "50 Transparente"]]),
   ...tones("rr-wow", "transparente", [["hb821852", "52 Dourado"]]),
+  // CONFERIR: No frasco a tinta é muito mais escura do que nos lábios. Falta uma amostra.
+  ...tones("rr-gt", "amostra", [
+    ["hb554", "Fresh Red"],
+    ["hb555", "Summer Coral"],
+    ["hb556", "Cranberry Juice"],
+    ["hb557", "Pitaya Pool"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

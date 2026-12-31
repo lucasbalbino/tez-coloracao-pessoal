@@ -2965,4 +2965,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-wow-hb821865": rr("produto/16548903251874_zoom.jpg"),
   "rr-wow-hb821866": rr("produto/16548651265233_zoom.jpg"),
   "rr-wow-hb821867": rr("produto/16548903261065_zoom.jpg"),
+  "rr-gt-hb554": rr("produto/16552107279467_zoom.jpg"),
+  "rr-gt-hb555": rr("produto/16552107282269_zoom.jpg"),
+  "rr-gt-hb556": rr("produto/16548867255356_zoom.jpg"),
+  "rr-gt-hb557": rr("produto/16686855301656_zoom.jpg"),
 };

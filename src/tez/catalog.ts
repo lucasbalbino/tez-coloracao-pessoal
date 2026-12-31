@@ -3265,6 +3265,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-gt": {
+    brand: "Ruby Rose",
+    name: "Gel Tint",
+    category: "TINTA LABIAL · EM GEL",
+    desc: "Tinta em gel para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
