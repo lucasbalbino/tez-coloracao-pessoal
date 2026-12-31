@@ -2342,6 +2342,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ocs-hb70004": [{ code: "6932159616280", source: "marca" }], // OCS04
   "rr-ocs-hb70005": [{ code: "6932159616297", source: "marca" }], // OCS05
   "rr-ocs-hb70006": [{ code: "6932159616303", source: "marca" }], // OCS06
+  "rr-ogl-hb72001": [{ code: "6932159616457", source: "marca" }], // Malachite
+  "rr-ogl-hb72002": [{ code: "6932159616464", source: "marca" }], // Sunstone
+  "rr-ogl-hb72003": [{ code: "6932159616471", source: "marca" }], // Rose Quartz
+  "rr-ogl-hb72004": [{ code: "6932159616488", source: "marca" }], // Moonstone
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

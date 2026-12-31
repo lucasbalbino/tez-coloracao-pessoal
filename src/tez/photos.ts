@@ -2804,4 +2804,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-ocs-hb70004": rr("produto/17279673792217_zoom.jpg"),
   "rr-ocs-hb70005": rr("produto/17279673865782_zoom.jpg"),
   "rr-ocs-hb70006": rr("produto/17279673912638_zoom.jpg"),
+  "rr-ogl-hb72001": rr("produto/17226028028199_zoom.jpg"),
+  "rr-ogl-hb72002": rr("produto/17226028045307_zoom.jpg"),
+  "rr-ogl-hb72003": rr("produto/17226028065121_zoom.jpg"),
+  "rr-ogl-hb72004": rr("produto/17226028073559_zoom.jpg"),
 };

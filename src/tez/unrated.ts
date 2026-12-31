@@ -620,6 +620,14 @@ export const UNRATED: Unrated[] = [
   ...tones("rr-mpl", "amostra", [["hb573", "Gloss Plump"]]),
   ...tones("rr-slg", "amostra", [["sb60", "SB60 Loud Shine"]]),
   ...tones("rr-bling", "transparente", [["hbl6507-2", "Plush"]]),
+  // CONFERIR: Nas fotos os quatro tons parecem quase sem cor, e dois têm a mesma foto. Conferir se o motivo
+  // certo é "quase sem cor".
+  ...tones("rr-ogl", "amostra", [
+    ["hb72001", "Malachite"],
+    ["hb72002", "Sunstone"],
+    ["hb72003", "Rose Quartz"],
+    ["hb72004", "Moonstone"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

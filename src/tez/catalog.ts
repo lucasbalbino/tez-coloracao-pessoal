@@ -3086,6 +3086,14 @@ export const LINES = {
     desc: "Batom em bala, cremoso, de acabamento acetinado.",
     bareNames: true,
   },
+  "rr-ogl": {
+    brand: "Ruby Rose",
+    name: "Obsidian Glossy Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
