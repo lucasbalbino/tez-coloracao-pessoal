@@ -63,7 +63,7 @@ test("você quis dizer: acha marca, linha e tom com erro de digitação, e só q
   for (const [typed, expected] of [
     ["quico", "Kiko Milano"], ["kiko milao", "Kiko Milano"], ["berinice", "Quem Disse, Berenice?"], ["quemdisseberenice", "Quem Disse, Berenice?"],
     ["velvt", "Velvet Passion"], ["velvetpassion", "Velvet Passion"], ["kiko velvt", "Velvet Passion"], ["instamate", "Instamatte"],
-    ["capuccino", "Cappuccino"], ["magneta", "Magenta"], ["pesego", "pêssego"],
+    ["capuccino", "Cappuccino"], ["magneta", "Magenta"], ["pesego", "Pêssego"],
   ]) assert.equal(didYouMean(typed)[0], expected, typed);
   for (const typed of ["", "ki", "kiko", "Velvet Passion", "ruby woo mac", "maybelline", "xyz"]) assert.deepEqual(didYouMean(typed), [], typed);
   // Toda sugestão precisa levar a algum resultado.

@@ -2698,6 +2698,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-fresh": {
+    brand: "Avon",
+    name: "Fresh Summer Brilho Labial",
+    category: "BRILHO LABIAL · REFRESCANTE",
+    desc: "Brilho labial com aroma e efeito refrescante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
