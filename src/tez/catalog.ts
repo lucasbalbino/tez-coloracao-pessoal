@@ -3280,6 +3280,13 @@ export const LINES = {
     desc: "Batom em bala, de acabamento semimatte.",
     bareNames: true,
   },
+  "rr-mcool": {
+    brand: "Ruby Rose",
+    name: "Metalicool",
+    category: "BATOM LÍQUIDO · METÁLICO",
+    desc: "Batom líquido de efeito metalizado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7596,6 +7603,31 @@ export const PRODUCTS: Product[] = [
     ["hb8516314", "314", "#a54c66", "malva escuro"],
     ["hb8516315", "315", "#ae1c3c", "vermelho cereja"],
     ["hb8516316", "316", "#902c40", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: frasco de frente, faixa central entre os dois
+  // reflexos.
+  // CONFERIR: O efeito metálico e as letras do frasco alteram a leitura: conferir todos. HB82191 usa a foto do
+  // HB8219279 (Vermelho Intenso) e é chamado de vermelho no título e de nude rosado na descrição. Ficou em
+  // estudo. O nome dos tons vem do título da loja. Nos três sem nome, vem do campo Cor, que é o mesmo; o
+  // número os diferencia.
+  ...shades("rr-mcool", "estimada", [
+    ["hb821910", "10 Nude Rosado Metalizado", "#ce5d6d", "malva rosado"],
+    ["hb821913", "13 Nude Rosado Metalizado", "#b14351", "vermelho rosado"],
+    ["hb821961", "61 Nude Rosado Metalizado", "#db346e", "pink magenta"],
+    ["hb821963", "Pink Avermelhado Metalizado", "#cd3551", "vermelho rosado"],
+    ["hb8219190", "Marrom Escuro Metalizado", "#4c211a", "marrom escuro"],
+    ["hb8219202", "Rosa Bebê Metalizado", "#ca7eaa", "malva"],
+    ["hb8219210", "Roxo Metalizado", "#91205e", "pink magenta"],
+    ["hb8219211", "Nude Chocolate Metalizado", "#af5a68", "malva rosado"],
+    ["hb8219230", "Intenso Metalizado", "#731b28", "vermelho escuro"],
+    ["hb8219241", "241 Vinho Metalizado", "#791928", "vermelho escuro"],
+    ["hb8219242", "Nude Metalizado", "#c6848c", "nude rosado"],
+    ["hb8219253", "Marrom Intenso Metalizado", "#642021", "marrom avermelhado"],
+    ["hb8219256", "Bordô Metalizado", "#7e1832", "vinho"],
+    ["hb8219262", "Vinho Metalizado", "#ac1e45", "vinho"],
+    ["hb8219273", "Marrom Metalizado", "#964731", "marrom avermelhado"],
+    ["hb8219279", "Vermelho Intenso Metalizado", "#e0181e", "vermelho"],
+    ["hb8219296", "Nude Acinzentado Metalizado", "#8a4c57", "malva escuro"],
   ]),
 ];
 

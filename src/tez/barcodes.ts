@@ -2531,6 +2531,24 @@ export const EANS: Record<string, Ean[]> = {
   "rr-bm-hb8516314": [{ code: "6972858365119", source: "marca" }], // 314
   "rr-bm-hb8516315": [{ code: "6295125040596", source: "marca" }], // 315
   "rr-bm-hb8516316": [{ code: "6972858365201", source: "marca" }], // 316
+  "rr-mcool-hb82191": [{ code: "6295125033369", source: "marca" }], // Vermelho Metalizado
+  "rr-mcool-hb821910": [{ code: "6295125033345", source: "marca" }], // 10 Nude Rosado Metalizado
+  "rr-mcool-hb821913": [{ code: "6295125033499", source: "marca" }], // 13 Nude Rosado Metalizado
+  "rr-mcool-hb821961": [{ code: "6295125033505", source: "marca" }], // 61 Nude Rosado Metalizado
+  "rr-mcool-hb821963": [{ code: "6295125033451", source: "marca" }], // Pink Avermelhado Metalizado
+  "rr-mcool-hb8219190": [{ code: "6295125033413", source: "marca" }], // Marrom Escuro Metalizado
+  "rr-mcool-hb8219202": [{ code: "6295125033468", source: "marca" }], // Rosa Bebê Metalizado
+  "rr-mcool-hb8219210": [{ code: "6295125033437", source: "marca" }], // Roxo Metalizado
+  "rr-mcool-hb8219211": [{ code: "6295125033406", source: "marca" }], // Nude Chocolate Metalizado
+  "rr-mcool-hb8219230": [{ code: "6295125033475", source: "marca" }], // Intenso Metalizado
+  "rr-mcool-hb8219241": [{ code: "6295125033420", source: "marca" }], // 241 Vinho Metalizado
+  "rr-mcool-hb8219242": [{ code: "6295125033444", source: "marca" }], // Nude Metalizado
+  "rr-mcool-hb8219253": [{ code: "6295125033352", source: "marca" }], // Marrom Intenso Metalizado
+  "rr-mcool-hb8219256": [{ code: "6295125033376", source: "marca" }], // Bordô Metalizado
+  "rr-mcool-hb8219262": [{ code: "6295125033390", source: "marca" }], // Vinho Metalizado
+  "rr-mcool-hb8219273": [{ code: "6295125033383", source: "marca" }], // Marrom Metalizado
+  "rr-mcool-hb8219279": [{ code: "6295125033482", source: "marca" }], // Vermelho Intenso Metalizado
+  "rr-mcool-hb8219296": [{ code: "6295125033512", source: "marca" }], // Nude Acinzentado Metalizado
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
