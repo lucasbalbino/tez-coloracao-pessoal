@@ -2644,4 +2644,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-btg-bg40": rr("produto/17659788951723_zoom.png"),
   "rr-btg-bg50": rr("produto/17659792193883_zoom.png"),
   "rr-btg-bg60": rr("produto/17659794021589_zoom.png"),
+  "rr-glam-hbl6603-1": rr("produto/17586497441660_zoom.png"),
+  "rr-glam-hbl6603-2": rr("produto/17586498488632_zoom.png"),
+  "rr-glam-hbl6603-3": rr("produto/17588990305518_zoom.png"),
+  "rr-glam-hbl6603-4": rr("produto/17588989331817_zoom.png"),
+  "rr-glam-hbl6603-5": rr("produto/17586499984995_zoom.png"),
+  "rr-glam-hbl6603-6": rr("produto/17586500263822_zoom.png"),
 };

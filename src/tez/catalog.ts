@@ -2879,6 +2879,14 @@ export const LINES = {
     desc: "Bálsamo labial em pote, de textura cremosa.",
     sheer: true,
   },
+  "rr-glam": {
+    brand: "Ruby Rose",
+    name: "Popstar Glam Girl",
+    category: "GLOSS · TINTA",
+    desc: "Gloss com tinta, de brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6718,6 +6726,18 @@ export const PRODUCTS: Product[] = [
     ["BG40", "Go to the Office", "#862634", "vermelho escuro"],
     ["BG50", "Go to the Gym", "#772324", "vermelho escuro"],
     ["BG60", "Go to the Party", "#e6054d", "vermelho rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O brilho altera a leitura da cor. As fotos do frasco se repetem entre tons; valeram as amostras,
+  // que são diferentes.
+  ...shades("rr-glam", "estimada", [
+    ["hbl6603-1", "Obsessed", "#bb7562", "nude terracota"],
+    ["hbl6603-2", "Problem", "#8c3534", "marrom avermelhado"],
+    ["hbl6603-3", "Fancy", "#9f5150", "marrom rosado"],
+    ["hbl6603-4", "Heartbreaker", "#873f38", "marrom avermelhado"],
+    ["hbl6603-5", "Luxurious", "#74343f", "vinho escuro"],
+    ["hbl6603-6", "Single", "#8a3533", "marrom avermelhado"],
   ]),
 ];
 
