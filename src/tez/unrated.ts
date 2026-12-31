@@ -545,6 +545,12 @@ export const UNRATED: Unrated[] = [
     ["hbl6532-3", "Juicy"],
     ["hbl6532-4", "Purplegum"],
   ]),
+  ...tones("rr-fresh", "transparente", [
+    ["hbl6526-1", "1"],
+    ["hbl6526-2", "2"],
+    ["hbl6526-3", "3"],
+    ["hbl6526-5", "5"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

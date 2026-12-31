@@ -2141,6 +2141,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-jel-hbl6532-2": [{ code: "7900083021592", source: "marca" }], // Gummy Bear
   "rr-jel-hbl6532-3": [{ code: "7900083021608", source: "marca" }], // Juicy
   "rr-jel-hbl6532-4": [{ code: "7900083021615", source: "marca" }], // Purplegum
+  "rr-fresh-hbl6526-1": [{ code: "7900083021127", source: "marca" }], // 1
+  "rr-fresh-hbl6526-2": [{ code: "7900083021134", source: "marca" }], // 2
+  "rr-fresh-hbl6526-3": [{ code: "7900083021141", source: "marca" }], // 3
+  "rr-fresh-hbl6526-4": [{ code: "7900083021158", source: "marca" }], // 4
+  "rr-fresh-hbl6526-5": [{ code: "7900083021165", source: "marca" }], // 5
+  "rr-fresh-hbl6526-6": [{ code: "7900083021172", source: "marca" }], // 6
+  "rr-fresh-hbl6526-7": [{ code: "7900083021189", source: "marca" }], // 7
+  "rr-fresh-hbl6526-8": [{ code: "7900083021196", source: "marca" }], // 8
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

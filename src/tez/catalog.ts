@@ -2836,6 +2836,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-fresh": {
+    brand: "Ruby Rose",
+    name: "Fresh Lips",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de brilho natural.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6605,6 +6613,17 @@ export const PRODUCTS: Product[] = [
     ["hbl6208-3", "Free", "#8d4a41", "marrom avermelhado"],
     ["hbl6208-4", "Furious", "#4a1421", "vinho escuro"],
     ["hbl6208-8", "Savage", "#41201f", "marrom escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma gota grossa com partículas. Os tons 1, 2, 3 e 5 são claros demais e entraram
+  // como quase sem cor; os tons 4, 6, 7 e 8 têm nota, mas podem ficar quase sem cor nos lábios. A loja só
+  // identifica os tons por número.
+  ...shades("rr-fresh", "estimada", [
+    ["hbl6526-4", "4", "#e58f80", "rosa pêssego"],
+    ["hbl6526-6", "6", "#e78290", "rosa claro"],
+    ["hbl6526-7", "7", "#dc9bb3", "malva"],
+    ["hbl6526-8", "8", "#e76db0", "pink fúcsia"],
   ]),
 ];
 
