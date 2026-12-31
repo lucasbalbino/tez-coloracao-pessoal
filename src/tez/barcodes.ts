@@ -2278,6 +2278,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-mgl-hb72014": [{ code: "6932159615405", source: "marca" }], // Timeless
   "rr-mgl-hb72015": [{ code: "6932159615412", source: "marca" }], // Modern
   "rr-mgl-hb72016": [{ code: "6932159615429", source: "marca" }], // Graceful
+  "rr-jj-hb74001": [{ code: "6932159615023", source: "marca" }], // Rhodonite
+  "rr-jj-hb74002": [{ code: "6932159615030", source: "marca" }], // Onix
+  "rr-jj-hb74003": [{ code: "6932159615047", source: "marca" }], // Jasper
+  "rr-jj-hb74004": [{ code: "6932159615054", source: "marca" }], // Tiger Eye
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

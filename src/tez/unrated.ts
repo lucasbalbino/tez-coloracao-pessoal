@@ -607,6 +607,14 @@ export const UNRATED: Unrated[] = [
     ["hb71006", "OCL06"],
   ]),
   ...tones("rr-mgl", "amostra", [["hb72016", "Graceful"]]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra. Onix é preto na bisnaga: conferir se o motivo certo é "fantasia".
+  ...tones("rr-jj", "amostra", [
+    ["hb74001", "Rhodonite"],
+    ["hb74002", "Onix"],
+    ["hb74003", "Jasper"],
+    ["hb74004", "Tiger Eye"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

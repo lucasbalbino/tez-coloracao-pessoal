@@ -2740,4 +2740,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-mgl-hb72014": rr("produto/17307279519503_zoom.jpg"),
   "rr-mgl-hb72015": rr("produto/17418771621583_zoom.jpg"),
   "rr-mgl-hb72016": rr("produto/17307279524672_zoom.jpg"),
+  "rr-jj-hb74001": rr("unidade/17226253454292_zoom.jpg"),
+  "rr-jj-hb74002": rr("unidade/17226253517061_zoom.jpg"),
+  "rr-jj-hb74003": rr("unidade/17226253477714_zoom.jpg"),
+  "rr-jj-hb74004": rr("unidade/17291943338079_zoom.jpg"),
 };
