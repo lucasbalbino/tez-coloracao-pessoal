@@ -3606,6 +3606,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento acetinado.",
     bareNames: true,
   },
+  "vult-bs": {
+    brand: "Vult",
+    name: "Vult Basic",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão da linha Basic.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8368,6 +8375,22 @@ export const PRODUCTS: Product[] = [
   ...shades("vult-ma", "estimada", [
     ["55", "Cor 55", "#c86b7e", "malva rosado"],
     ["73", "Cor 73", "#8a6b8b", "malva"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Falta o tom 09.
+  // CONFERIR: O acabamento cremoso precisa ser conferido: a loja não o informa com clareza.
+  ...shades("vult-bs", "estimada", [
+    ["01", "Cor 01", "#a16a6f", "nude rosado"],
+    ["02", "Cor 02", "#682425", "marrom avermelhado"],
+    ["03", "Cor 03", "#965050", "marrom avermelhado"],
+    ["04", "Cor 04", "#7e020a", "vermelho escuro"],
+    ["05", "Cor 05", "#b66d66", "marrom rosado"],
+    ["06", "Cor 06", "#774431", "marrom"],
+    ["07", "Cor 07", "#7e3435", "marrom avermelhado"],
+    ["08", "Cor 08", "#ad6858", "nude terracota"],
+    ["10", "Cor 10", "#b37671", "nude rosado"],
+    ["11", "Cor 11", "#680102", "vermelho escuro"],
+    ["12", "Cor 12", "#ba664c", "nude terracota"],
   ]),
 ];
 
