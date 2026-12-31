@@ -3033,6 +3033,9 @@ export const EANS: Record<string, Ean[]> = {
   "c1g-ll-malva": [{ code: "7908335404605", source: "marca" }], // Malva
   "c1g-ll-camurca": [{ code: "7908335404612", source: "marca" }], // Camurça
   "c1g-ll-cafe": [{ code: "7908335404636", source: "marca" }], // Café
+  "c1g-tl-buque": [{ code: "7908335409556", source: "marca" }], // Buquê
+  "c1g-tl-sepia": [{ code: "7908335409563", source: "marca" }], // Sépia
+  "c1g-tl-cherry": [{ code: "7908335409570", source: "marca" }], // Cherry
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

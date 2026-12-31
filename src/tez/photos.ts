@@ -3505,4 +3505,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "c1g-ll-malva": c1g("files/lapiseiralabial_pack_malva.jpg?v=1768475162"),
   "c1g-ll-camurca": c1g("files/lapiseiralabial_pack_camurca.jpg?v=1768475162"),
   "c1g-ll-cafe": c1g("files/lapiseiralabial_pack_cafe.jpg?v=1768475162"),
+  "c1g-tl-buque": c1g("files/1_52.png?v=1784058462"),
+  "c1g-tl-sepia": c1g("files/1_52_c16ea5e3-e218-424a-bb10-493f56592b41.png?v=1784058573"),
+  "c1g-tl-cherry": c1g("files/1_52_8616ad63-a0e7-4daa-938a-01e030ee47f1.png?v=1784058599"),
 };

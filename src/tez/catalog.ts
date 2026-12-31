@@ -3844,6 +3844,14 @@ export const LINES = {
     desc: "Lapiseira retrátil em gel, para contornar ou preencher os lábios.",
     bareNames: true,
   },
+  "c1g-tl": {
+    brand: "Contém 1g",
+    name: "Caneta Tint Liner",
+    category: "LIP TINT · CANETA",
+    desc: "Caneta de tinta labial para contornar, preencher ou esfumar.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8878,6 +8886,13 @@ export const PRODUCTS: Product[] = [
     ["malva", "Malva", "#9f5f55", "marrom rosado"],
     ["camurca", "Camurça", "#6d503e", "marrom"],
     ["cafe", "Café", "#56413c", "marrom escuro"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial da cor em quadro cheio.
+  // CONFERIR: A cor muda com o número de camadas e com o tom dos lábios.
+  ...shades("c1g-tl", "estimada", [
+    ["buque", "Buquê", "#cb8284", "rosa nude"],
+    ["sepia", "Sépia", "#a4574d", "nude terracota"],
+    ["cherry", "Cherry", "#ca4e55", "vermelho rosado"],
   ]),
 ];
 
