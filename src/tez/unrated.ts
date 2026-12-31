@@ -686,6 +686,85 @@ export const UNRATED: Unrated[] = [
     ["hb8528str", "Strawberry Week"],
   ]),
   ...tones("rr-fps", "transparente", [["hb558", "FPS 15"]]),
+  ...tones("vult-is", "transparente", [
+    ["z90978", "Diamante Vai com Tudo"],
+  ]),
+  ...tones("vult-ml", "amostra", [
+    ["z59795", "Marsala Isso É Mais Que Um Batom"],
+  ]),
+  ...tones("vult-gl", "transparente", [
+    ["z54421", "Incolor"],
+  ]),
+  ...tones("vult-gl", "amostra", [
+    ["amora", "Amora"],
+  ]),
+  ...tones("vult-cs", "transparente", [
+    ["z54357", "Rosa Translúcido"],
+  ]),
+  ...tones("vult-bt", "transparente", [
+    ["z94739", "Translúcido com Glitter"],
+  ]),
+  ...tones("vult-fb", "transparente", [
+    ["z56826", "Fruit Mix"],
+  ]),
+  ...tones("vult-fb", "amostra", [
+    ["z56825", "Morango com Creme"],
+    ["z56824", "Caramelo"],
+  ]),
+  ...tones("vult-fh", "transparente", [
+    ["z59185", "Fruit Mix"],
+  ]),
+  ...tones("vult-pl", "transparente", [
+    ["96314", "Menta"],
+  ]),
+  ...tones("vult-pl", "amostra", [
+    ["96315", "Melancia"],
+    ["96316", "Morango"],
+  ]),
+  ...tones("vult-sb", "amostra", [
+    ["102687", "Cranberry"],
+  ]),
+  ...tones("vult-lo", "transparente", [
+    ["102757", "Lip Oil 2"],
+  ]),
+  ...tones("vult-ag", "amostra", [
+    ["z53678", "Violet"],
+  ]),
+  ...tones("vult-at", "amostra", [
+    ["68431", "Aqua Violet"],
+  ]),
+  ...tones("vult-lr", "amostra", [
+    ["37432", "Punk Blues"],
+  ]),
+  ...tones("vult-ms", "amostra", [
+    ["35979", "Cor 04"],
+    ["35980", "Cor 05"],
+    ["35987", "Cor 06"],
+    ["35981", "Cor 07"],
+    ["35982", "Cor 08"],
+    ["35985", "Cor 11"],
+    ["35986", "Cor 12"],
+    ["09", "Cor 09"],
+  ]),
+  ...tones("vult-hg", "amostra", [
+    ["96332", "Rosado"],
+    ["rubi", "Rubi"],
+  ]),
+  ...tones("vult-mc", "amostra", [
+    ["68", "Cor 68"],
+  ]),
+  ...tones("vult-mm", "amostra", [
+    ["03", "Cor 03"],
+    ["17", "Cor 17"],
+  ]),
+  ...tones("vult-lm", "amostra", [
+    ["09", "Cor 09"],
+    ["10", "Cor 10"],
+    ["11", "Cor 11"],
+  ]),
+  ...tones("vult-gv", "transparente", [
+    ["incolor", "Incolor"],
+  ]),
   ...tones("vzl-el", "amostra", [["04", "04 Guerreira"]]),
   ...tones("vzl-il", "transparente", [["03", "03 Crush"]]),
   ...tones("vzl-hl", "transparente", [["1343", "Crystal"]]),

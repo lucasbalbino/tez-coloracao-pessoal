@@ -60,6 +60,7 @@ const SECTIONS: LegalSection[] = [
       ["O Boticário", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Avon (Natura)", "As fotos dos batons desta marca são carregadas do servidor de imagens da Natura, usado pelo site da Avon, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Ruby Rose", "As fotos dos batons desta marca são carregadas do servidor de imagens da loja dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
+      ["Vult (Grupo Boticário)", "As fotos dos batons desta marca são carregadas do site dela e das lojas Época Cosméticos, Pague Menos e Amo Beleza, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Vizzela", "As fotos dos batons desta marca são carregadas do site dela e das lojas Melinda, Época Cosméticos e Sunset Cosméticos, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Eudora (Grupo Boticário)", "As fotos dos batons desta marca são carregadas do site dela e do Consulta Remédios, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
     ],
