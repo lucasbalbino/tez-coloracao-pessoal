@@ -3981,6 +3981,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nina-bg": {
+    brand: "Nina Makeup",
+    name: "Balm Glow Western",
+    category: "BÁLSAMO LABIAL · CINTILANTE",
+    desc: "Bálsamo multifuncional em bastão, com cor e brilho cintilante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9164,6 +9172,15 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: O brilho altera a leitura da cor.
   ...shades("nina-sc", "estimada", [
     ["10035", "Pink", "#ffa2a1", "rosa nude"],
+  ]),
+  // Cores lidas em ninamakeup.com.br em 31/12/2026: textura do produto na foto oficial, com as partículas suavizadas.
+  // CONFERIR: O brilho cintilante altera a leitura da cor. A ficha do Cowgirl diz Forrozeira por engano.
+  ...shades("nina-bg", "estimada", [
+    ["10258", "Forrozeira", "#873f35", "marrom avermelhado"],
+    ["10260", "Cowgirl", "#e42937", "vermelho"],
+    ["10261", "Rainha da Vaquejada", "#dc238e", "pink magenta"],
+    ["10262", "Céu Estrelado", "#8d4350", "malva escuro"],
+    ["10263", "Musa do Rodeio", "#ca4a58", "rosa queimado"],
   ]),
 ];
 

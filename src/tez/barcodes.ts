@@ -3125,6 +3125,11 @@ export const EANS: Record<string, Ean[]> = {
   "nina-sc-10035": [{ code: "7898590584818", source: "varejo" }], // Pink
   "nina-sc-10036": [{ code: "7898590584832", source: "varejo" }], // Mauve
   "nina-sc-10037": [{ code: "7898590584849", source: "varejo" }], // Night
+  "nina-bg-10258": [{ code: "7898763802589", source: "marca" }], // Forrozeira
+  "nina-bg-10260": [{ code: "7898763802602", source: "marca" }], // Cowgirl
+  "nina-bg-10261": [{ code: "7898763802619", source: "marca" }], // Rainha da Vaquejada
+  "nina-bg-10262": [{ code: "7898763802626", source: "marca" }], // Céu Estrelado
+  "nina-bg-10263": [{ code: "7898763802633", source: "marca" }], // Musa do Rodeio
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
