@@ -3107,6 +3107,18 @@ export const EANS: Record<string, Ean[]> = {
   "nina-ik-10016": [{ code: "7898098479906", source: "varejo" }], // Lady Di
   "nina-ik-10017": [{ code: "7898098479869", source: "varejo" }], // Maria Thereza
   "nina-ik-10018": [{ code: "7898098479876", source: "varejo" }], // Wu Zetian
+  "nina-ig-10022": [{ code: "7898697025573", source: "marca" }], // Sun Stone
+  "nina-ig-10023": [{ code: "7898697025580", source: "marca" }], // Angel
+  "nina-ig-10024": [{ code: "7898697025597", source: "marca" }], // Diamond
+  "nina-ig-pink": [{ code: "7898697025603", source: "varejo" }], // Pink
+  "nina-ig-10026": [{ code: "7898697025610", source: "marca" }], // Rubi
+  "nina-ig-10027": [{ code: "7898697025870", source: "marca" }], // Blessed
+  "nina-ig-10028": [{ code: "7898697026563", source: "marca" }], // Elza Soares
+  "nina-ig-10038": [{ code: "7898697027751", source: "marca" }], // Crystal
+  "nina-ig-10039": [{ code: "7898697027768", source: "marca" }], // Ametista
+  "nina-ig-10040": [{ code: "7898697027737", source: "marca" }], // Turmalina
+  "nina-ig-10041": [{ code: "7898697027744", source: "marca" }], // Quartzo Rosa
+  "nina-ig-10296": [{ code: "7898763802961", source: "varejo" }], // Morango do Amor
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

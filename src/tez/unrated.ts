@@ -817,6 +817,7 @@ export const UNRATED: Unrated[] = [
     ["lo002db", "Ice Berry"],
     ["lo004db", "Candy Frost"],
   ]),
+  ...tones("nina-ig", "amostra", [["pink", "Pink"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -3949,6 +3949,14 @@ export const LINES = {
     desc: "Batom em bastão, de alta cobertura e acabamento matte.",
     bareNames: true,
   },
+  "nina-ig": {
+    brand: "Nina Makeup",
+    name: "Instant Glow",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, com versões cremosas e cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9105,6 +9113,22 @@ export const PRODUCTS: Product[] = [
     ["10016", "Lady Di", "#bc4e51", "rosa queimado"],
     ["10017", "Maria Thereza", "#872b2e", "vermelho escuro"],
     ["10018", "Wu Zetian", "#8c2d36", "vinho"],
+  ]),
+  // Cores lidas em ninamakeup.com.br e Sunset Cosméticos em 31/12/2026: textura do produto na foto oficial, recorte na área de cor cheia.
+  // CONFERIR: As partículas espalham a leitura dos cintilantes: Sun Stone, Diamond, Elza Soares, Crystal, Ametista, Turmalina, Quartzo Rosa e Morango do Amor.
+  // O site descreve Crystal, Angel e Diamond como translúcidos, mas as fotos mostram cor cheia.
+  ...shades("nina-ig", "estimada", [
+    ["10022", "Sun Stone", "#fc9497", "rosa nude"],
+    ["10023", "Angel", "#d26562", "rosa coral"],
+    ["10024", "Diamond", "#f16e86", "rosa pink"],
+    ["10026", "Rubi", "#fe5b5b", "coral"],
+    ["10027", "Blessed", "#fa8b7b", "pêssego"],
+    ["10028", "Elza Soares", "#cd6a4c", "nude terracota"],
+    ["10038", "Crystal", "#c46a5c", "nude terracota"],
+    ["10039", "Ametista", "#e46399", "rosa pink"],
+    ["10040", "Turmalina", "#c4564a", "nude terracota"],
+    ["10041", "Quartzo Rosa", "#df818f", "rosa nude"],
+    ["10296", "Morango do Amor", "#fd2435", "vermelho"],
   ]),
 ];
 
