@@ -3253,4 +3253,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-mb-z59508": qdb("Z59508/75b026c8-0fcc-4c28-9227-a162085e25b4-vult-59508-multi-balm-morango-1.jpg"),
   "vult-mb-z59509": qdb("Z59509/c5e4924c-296a-4c9d-bb6c-1dc2a6bcba77-vult-59509-multi-balm-brigadeiro-1.jpg"),
   "vult-mb-z59510": qdb("Z59510/79302f86-102d-46a5-a2b3-75d5255eeb00-vult-59510-multi-balm-beijinho-1.jpg"),
+  "vult-hb-z86139": qdb("Z86139/14f39abe-218b-42a1-bb80-ea1cf8601555-vult-z86139-hydrabalm-cereja-1.jpg"),
+  "vult-hb-z86140": qdb("Z86140/aaaeed1e-1c40-4d39-8bb1-e8cf658a5f2f-vult-86140-hydrabalm-amora-1.jpg"),
+  "vult-hb-z86141": qdb("Z86141/2dd962c6-387a-4c98-8738-c3ec619397ee-vult-86141-hydrabalm-chocolate-1.jpg"),
 };

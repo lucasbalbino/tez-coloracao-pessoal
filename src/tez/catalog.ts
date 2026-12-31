@@ -3485,6 +3485,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "vult-hb": {
+    brand: "Vult",
+    name: "Hidra Balm Caldas",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Hidratante labial com cor e efeito gloss, em bisnaga.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8151,6 +8159,14 @@ export const PRODUCTS: Product[] = [
     ["z59508", "Vermelho Bala de Morango", "#981c26", "vermelho escuro"],
     ["z59509", "Marrom Brigadeiro", "#552420", "marrom escuro"],
     ["z59510", "Bordô Beijinho", "#6c1a31", "vinho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: A amostra oficial mostra a cor cheia; nos lábios, o tom é mais leve.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-hb", "estimada", [
+    ["z86139", "Calda de Cereja", "#db172b", "vermelho"],
+    ["z86140", "Calda de Amora", "#81103e", "vinho"],
+    ["z86141", "Calda de Chocolate", "#632824", "marrom avermelhado"],
   ]),
 ];
 
