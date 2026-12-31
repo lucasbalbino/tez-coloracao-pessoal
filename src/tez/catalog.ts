@@ -2528,6 +2528,14 @@ export const LINES = {
     desc: "Batom em bala cremoso com pigmentos perolados.",
     bareNames: true,
   },
+  "avon-ucg": {
+    brand: "Avon",
+    name: "Ultra Color Lip Gloss",
+    category: "GLOSS LABIAL · BRILHANTE",
+    desc: "Gloss líquido de acabamento espelhado, com FPS 10.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5933,6 +5941,18 @@ export const PRODUCTS: Product[] = [
     ["177777", "Nude Terracota Glow", "#b65c4a", "nude terracota"],
     ["177803", "Marrom Cobre", "#a24534", "marrom avermelhado"],
     ["177808", "Malva Luz", "#912736", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca; em Rosa Impacto, líquido no frasco da foto oficial.
+  // CONFERIR: Rosa Impacto. A amostra do site é coral, mas o frasco é magenta. Nos outros tons da linha, frasco
+  // e amostra coincidem, então valeu o frasco.
+  ...shades("avon-ucg", "estimada", [
+    ["135085", "Rosa Wow", "#cb3261", "pink magenta"],
+    ["135086", "Nude Glow", "#be535d", "rosa queimado"],
+    ["135087", "Marrom Must Have", "#8f4538", "marrom avermelhado"],
+    ["135548", "Nude Rubi", "#854a50", "malva escuro"],
+    ["169802", "Rosa Impacto", "#ab2658", "pink magenta"],
+    ["169803", "Vermelho Conquista", "#a02e44", "vinho"],
   ]),
 ];
 
