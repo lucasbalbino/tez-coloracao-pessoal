@@ -807,6 +807,7 @@ export const UNRATED: Unrated[] = [
     ["pbb003db", "Lampone"],
     ["pbb004db", "Fragola"],
   ]),
+  ...tones("detoni-lg", "transparente", [["lg001db", "Crystal Lips"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

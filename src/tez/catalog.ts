@@ -3904,6 +3904,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "detoni-lg": {
+    brand: "Detoni Beauty",
+    name: "Intense Shine Lip Gloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso, com FPS 15.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9013,6 +9021,15 @@ export const PRODUCTS: Product[] = [
     ["bl007db", "Rosewood", "#903b34", "marrom avermelhado"],
     ["rb009db", "Guava Pink", "#99403f", "marrom avermelhado"],
     ["rb010db", "Blackberry", "#612d32", "vinho escuro"],
+  ]),
+  // Cores lidas em detonibeauty.com.br e loja da Detoni Beauty no Rappi em 31/12/2026: foto de frente do frasco, recorte no centro do produto.
+  // CONFERIR: Rich Brown: na foto da textura é mais avermelhado (#a32d1b) do que no frasco, usado aqui.
+  // O código do Rose Nude é nosso: ele saiu do site da marca.
+  ...shades("detoni-lg", "estimada", [
+    ["lg002db", "Charming Pink", "#fb7e94", "rosa pink"],
+    ["rosenude", "Rose Nude", "#cf726b", "nude rosado"],
+    ["lg004db", "Rich Brown", "#a24e38", "marrom avermelhado"],
+    ["lg005db", "Ruby Lips", "#d04348", "vermelho rosado"],
   ]),
 ];
 

@@ -3082,6 +3082,7 @@ export const EANS: Record<string, Ean[]> = {
   "detoni-pbb-pbb002db": [{ code: "7908417507354", source: "marca" }], // Cioccolato Belga
   "detoni-pbb-pbb003db": [{ code: "7908417507330", source: "marca" }], // Lampone
   "detoni-pbb-pbb004db": [{ code: "7908417507361", source: "marca" }], // Fragola
+  "detoni-lg-lg005db": [{ code: "7898750180492", source: "marca" }], // Ruby Lips
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

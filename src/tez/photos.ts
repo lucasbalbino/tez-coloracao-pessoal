@@ -3561,4 +3561,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "detoni-pbb-pbb002db": dto("11_17a1bb86-4701-4f0a-948e-6486f65c6930.png?v=1760884796"),
   "detoni-pbb-pbb003db": dto("23.png?v=1760884797"),
   "detoni-pbb-pbb004db": dto("17_7420b8c4-df13-44d6-889f-e3ac7b6b0606.png?v=1760884797"),
+  "detoni-lg-lg001db": dto("24_9c5d514a-65ab-4aa8-b34a-4ddac06f146c.png?v=1760884762"),
+  "detoni-lg-lg002db": dto("27_95764823-47a2-45bd-92d9-2cc3bc4de519.png?v=1760884762"),
+  "detoni-lg-rosenude": rap("1724452267281_9eb76a3c-a867-4062-bb3b-1d964ad10a3d_30.png"),
+  "detoni-lg-lg004db": dto("33_3ea95f87-3624-4d2c-a9e4-bf795b34a2b2.png?v=1760884763"),
+  "detoni-lg-lg005db": dto("36.png?v=1760884793"),
 };
