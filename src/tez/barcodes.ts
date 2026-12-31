@@ -2384,6 +2384,7 @@ export const EANS: Record<string, Ean[]> = {
   "rr-bld-hbf56810": [{ code: "7900083002119", source: "marca" }], // D10
   "rr-bld-hbf56811": [{ code: "7900083002126", source: "marca" }], // D11
   "rr-bld-hbf56812": [{ code: "7900083002133", source: "marca" }], // D12
+  "rr-oob-hb7300": [{ code: "6932159614996", source: "marca" }], // Hydra Oil
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -3130,6 +3130,14 @@ export const LINES = {
     desc: "Duo de batom líquido em uma ponta e gloss transparente na outra.",
     bareNames: true,
   },
+  "rr-oob": {
+    brand: "Ruby Rose",
+    name: "Obsidian Hydra Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de acabamento natural.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

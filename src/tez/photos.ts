@@ -2846,4 +2846,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-bld-hbf56810": rr("unidade/17230392738496_zoom.jpg"),
   "rr-bld-hbf56811": rr("unidade/17230392637668_zoom.jpg"),
   "rr-bld-hbf56812": rr("unidade/17230392722840_zoom.jpg"),
+  "rr-oob-hb7300": rr("unidade/17226253146239_zoom.jpg"),
 };

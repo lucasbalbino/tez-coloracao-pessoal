@@ -628,6 +628,7 @@ export const UNRATED: Unrated[] = [
     ["hb72003", "Rose Quartz"],
     ["hb72004", "Moonstone"],
   ]),
+  ...tones("rr-oob", "transparente", [["hb7300", "Hydra Oil"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
