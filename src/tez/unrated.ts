@@ -480,6 +480,7 @@ export const UNRATED: Unrated[] = [
     ["280634", "Pêssego"],
     ["280636", "Summer Beats Pink Lemonade"],
   ]),
+  ...tones("rr-bold", "amostra", [["hbl6207-7", "Crema Touche"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

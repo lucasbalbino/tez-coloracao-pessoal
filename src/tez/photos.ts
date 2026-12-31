@@ -2,7 +2,7 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário e da Avon: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de
+// Eudora, d'O Boticário, da Avon e da Ruby Rose: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de
 // cada marca (ver "Antes de divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
@@ -37,6 +37,8 @@ const payot = (id: number, file: string) => (px: number) => `https://payottatix.
 const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/product_variation_images/full/${file}`;
 /** A Avon usa o servidor de imagens da Natura. */
 const avon = (file: string) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/${file}?sw=${px}&q=80`;
+/** Um tamanho só: o maior que a loja da Ruby Rose publica. */
+const rr = (file: string) => () => `https://static.cdnlive.com.br/uploads/724/${file}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -2494,4 +2496,15 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "avon-fresh-280633": avon("produtos/AVNBRA-280633_1.jpg"),
   "avon-fresh-280634": avon("produtos/AVNBRA-280634_1.jpg"),
   "avon-fresh-280636": avon("produtos/AVNBRA-280636_1.jpg"),
+  "rr-bold-hbl6207-1": rr("produto/17961356111938_zoom.jpeg"),
+  "rr-bold-hbl6207-2": rr("produto/17962140094001_zoom.jpeg"),
+  "rr-bold-hbl6207-3": rr("produto/17961482252382_zoom.jpeg"),
+  "rr-bold-hbl6207-4": rr("produto/17961356728870_zoom.jpeg"),
+  "rr-bold-hbl6207-5": rr("produto/17961358137389_zoom.jpeg"),
+  "rr-bold-hbl6207-6": rr("produto/17961357205557_zoom.jpeg"),
+  "rr-bold-hbl6207-7": rr("produto/17961357447239_zoom.jpeg"),
+  "rr-bold-hbl6207-8": rr("produto/17961486806736_zoom.jpeg"),
+  "rr-bold-hbl6207-9": rr("produto/17961491046041_zoom.jpeg"),
+  "rr-bold-hbl6207-10": rr("produto/17961484499320_zoom.jpeg"),
+  "rr-bold-hbl6207-12": rr("produto/17961354332713_zoom.jpeg"),
 };

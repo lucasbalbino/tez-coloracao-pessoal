@@ -2034,6 +2034,17 @@ export const EANS: Record<string, Ean[]> = {
   "avon-ctr-146983": [{ code: "7909189303328", source: "varejo" }], // Cobertura de Chocolate
   "avon-ctbm-174928": [{ code: "7909189351220", source: "varejo" }], // Moranguinho
   "avon-boiadeira-222051": [{ code: "7909189382712", source: "varejo" }], // Incolor
+  "rr-bold-hbl6207-1": [{ code: "7900083028669", source: "marca" }], // Rubis Classique
+  "rr-bold-hbl6207-2": [{ code: "7900083028676", source: "marca" }], // Cherry Lacqué
+  "rr-bold-hbl6207-3": [{ code: "7900083028683", source: "marca" }], // Amber Luxe
+  "rr-bold-hbl6207-4": [{ code: "7900083028690", source: "marca" }], // Rose Aura
+  "rr-bold-hbl6207-5": [{ code: "7900083028706", source: "marca" }], // Cacao Chic
+  "rr-bold-hbl6207-6": [{ code: "7900083028713", source: "marca" }], // Grand Rouge
+  "rr-bold-hbl6207-7": [{ code: "7900083028720", source: "marca" }], // Crema Touche
+  "rr-bold-hbl6207-8": [{ code: "7900083028737", source: "marca" }], // Blush Icon
+  "rr-bold-hbl6207-9": [{ code: "7900083028744", source: "marca" }], // Ballet Rosé
+  "rr-bold-hbl6207-10": [{ code: "7900083028751", source: "marca" }], // Bordeaux Couture
+  "rr-bold-hbl6207-12": [{ code: "7900083028775", source: "marca" }], // Pink Clair
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

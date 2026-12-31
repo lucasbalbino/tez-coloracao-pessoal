@@ -57,6 +57,7 @@ export const BRAND_INFO: Record<string, string> = {
   Eudora: "Marca brasileira de cosméticos do Grupo Boticário, que inclui a linha Niina Secrets.",
   "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
   Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
+  "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
 };
 
 export const LINES = {
@@ -2706,6 +2707,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-bold": {
+    brand: "Ruby Rose",
+    name: "Classic The Bold Lips",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte suave.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -2713,10 +2721,11 @@ export type LineId = keyof typeof LINES;
 /** Código, nome, hex e cor; num produto de duas cores, também o hex e a cor da outra ponta. */
 type Row = [string, string, string, string] | [string, string, string, string, string, string];
 
+/** O código entra no nome como na embalagem ("BM10") e no id sempre em minúsculas. */
 const shades = (line: LineId, shadeSource: Product["shadeSource"], rows: Row[]): Product[] => {
   const info: Line = LINES[line];
   return rows.map(([code, name, shade, color, shade2, color2]) => ({
-    id: `${line}-${code}`,
+    id: `${line}-${code.toLowerCase()}`,
     brand: info.brand,
     line: info.name,
     category: info.category,
@@ -6346,6 +6355,23 @@ export const PRODUCTS: Product[] = [
   ...shades("avon-sweets", "estimada", [
     ["256544", "K-Jelly", "#f35064", "rosa morango"],
     ["256545", "K-Pudim", "#7d3d3d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em 6 tons; frasco de frente em
+  // Ballet Rosé, Blush Icon, Amber Luxe e Bordeaux Couture.
+  // CONFERIR: Ballet Rosé, Blush Icon, Amber Luxe e Bordeaux Couture não têm amostra e foram lidos no frasco,
+  // que escurece a cor: conferir primeiro. Crema Touche: a amostra oficial é vermelha e o frasco é cor de
+  // ameixa. Sem saber qual vale, ficou em estudo.
+  ...shades("rr-bold", "estimada", [
+    ["hbl6207-1", "Rubis Classique", "#c23941", "vermelho rosado"],
+    ["hbl6207-2", "Cherry Lacqué", "#dd3a3f", "vermelho"],
+    ["hbl6207-3", "Amber Luxe", "#884347", "marrom avermelhado"],
+    ["hbl6207-4", "Rose Aura", "#ab5c62", "malva rosado"],
+    ["hbl6207-5", "Cacao Chic", "#8d4c4d", "marrom avermelhado"],
+    ["hbl6207-6", "Grand Rouge", "#d65e50", "rosa queimado"],
+    ["hbl6207-8", "Blush Icon", "#7e2b37", "vinho"],
+    ["hbl6207-9", "Ballet Rosé", "#b93956", "vermelho rosado"],
+    ["hbl6207-10", "Bordeaux Couture", "#92000d", "vermelho escuro"],
+    ["hbl6207-12", "Pink Clair", "#b85b78", "malva rosado"],
   ]),
 ];
 
