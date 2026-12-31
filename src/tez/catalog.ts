@@ -2666,6 +2666,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-ctbm": {
+    brand: "Avon",
+    name: "Color Trend Brilho Moranguinho",
+    category: "BRILHO LABIAL · DUAS CORES",
+    desc: "Brilho labial compacto com uma parte perolada e outra cremosa.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6292,6 +6300,10 @@ export const PRODUCTS: Product[] = [
     ["159439", "Ao Leite", "#914238", "marrom avermelhado"],
     ["159440", "Amargo", "#2e2523", "marrom escuro"],
     ["159441", "Belga", "#692b2a", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: produto aberto na foto oficial, uma leitura para cada metade.
+  ...shades("avon-ctbm", "estimada", [
+    ["174928", "Moranguinho", "#dd6a6b", "rosa coral", "#c5443f", "vermelho queimado"],
   ]),
 ];
 
