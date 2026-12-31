@@ -3223,4 +3223,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-nh4-rosa-cha": epo(513195, "batom-liquido-vult-nano-hd-rosa-cha.jpg"),
   "vult-nh4-rosa-vintage": epo(513198, "batom-liquido-vult-nano-hd-rosa-vintage.jpg"),
   "vult-nh4-vermelho-rubi": epo(513188, "batom-liquido-vult-nano-hd-vermelho-rubi.jpg"),
+  "vult-sf-z55597": qdb("Z55597/4ec1d710-4879-456d-8dc6-41bca0835ec4-7899852025926-super-fix-1.jpg"),
+  "vult-sf-z55598": qdb("Z55598/83a9a1b5-ac19-4579-b562-15b4fe5ffba0-7899852025933-super-fix-1.jpg"),
+  "vult-sf-z55599": qdb("Z55599/682d06f1-5dc1-47b4-bcbb-423dd75049bb-7899852025940-super-fix-1.jpg"),
 };

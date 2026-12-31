@@ -2761,6 +2761,9 @@ export const EANS: Record<string, Ean[]> = {
   "vult-nh4-rosa-cha": [{ code: "7899852020754", source: "varejo" }], // Rosa Chá
   "vult-nh4-rosa-vintage": [{ code: "7899852020792", source: "varejo" }], // Rosa Vintage
   "vult-nh4-vermelho-rubi": [{ code: "7899852020778", source: "varejo" }], // Vermelho Rubi
+  "vult-sf-z55597": [{ code: "7899852025926", source: "marca" }], // Rosa Queimado
+  "vult-sf-z55598": [{ code: "7899852025933", source: "marca" }], // Vermelho Profundo
+  "vult-sf-z55599": [{ code: "7899852025940", source: "marca" }], // Castanho Natural
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

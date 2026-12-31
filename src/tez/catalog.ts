@@ -3424,6 +3424,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte, na embalagem anterior, de 4 g.",
     bareNames: true,
   },
+  "vult-sf": {
+    brand: "Vult",
+    name: "Super Fix",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e longa duração.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8037,6 +8044,12 @@ export const PRODUCTS: Product[] = [
     ["rosa-cha", "Rosa Chá", "#9e5568", "malva rosado"],
     ["rosa-vintage", "Rosa Vintage", "#833646", "malva escuro"],
     ["vermelho-rubi", "Vermelho Rubi", "#cb2730", "vermelho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-sf", "estimada", [
+    ["z55597", "Rosa Queimado", "#9f4d63", "malva escuro"],
+    ["z55598", "Vermelho Profundo", "#b41e2a", "vermelho cereja"],
+    ["z55599", "Castanho Natural", "#b44b36", "laranja queimado"],
   ]),
 ];
 
