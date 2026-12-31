@@ -3814,6 +3814,13 @@ export const LINES = {
     bareNames: true,
     genericName: true,
   },
+  "c1g-uv": {
+    brand: "Contém 1g",
+    name: "Batom Líquido Ultra Velvet",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido leve, de textura cremosa e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8812,6 +8819,16 @@ export const PRODUCTS: Product[] = [
     ["medusa", "Medusa", "#d2231b", "vermelho alaranjado"],
     ["flamenco", "Flamenco", "#ea3147", "vermelho rosado"],
     ["profetica", "Profética", "#6a1c35", "vinho escuro"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial da textura, recorte no centro, com o brilho do relevo suavizado.
+  // CONFERIR: As amostras têm relevo e brilho. O mais incerto é o Alvoroço, que pode ser mais vermelho e intenso.
+  // A leitura do Mistério não considera o glitter.
+  ...shades("c1g-uv", "estimada", [
+    ["alvoroco", "Alvoroço", "#c03b4f", "vermelho rosado"],
+    ["sublime", "Sublime", "#ad6585", "malva"],
+    ["retro", "Retrô", "#a05d66", "malva rosado"],
+    ["nostalgia", "Nostalgia", "#ae7173", "marrom rosado"],
+    ["misterio", "Mistério", "#733257", "ameixa"],
   ]),
 ];
 
