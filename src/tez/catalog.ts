@@ -2409,6 +2409,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e longa duração.",
     bareNames: true,
   },
+  "bot-iaq": {
+    brand: "O Boticário",
+    name: "Intense Aquatint",
+    category: "BATOM LÍQUIDO · NATURAL",
+    desc: "Batom líquido de textura leve e acabamento natural.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
