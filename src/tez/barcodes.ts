@@ -2549,6 +2549,29 @@ export const EANS: Record<string, Ean[]> = {
   "rr-mcool-hb8219273": [{ code: "6295125033383", source: "marca" }], // Marrom Metalizado
   "rr-mcool-hb8219279": [{ code: "6295125033482", source: "marca" }], // Vermelho Intenso Metalizado
   "rr-mcool-hb8219296": [{ code: "6295125033512", source: "marca" }], // Nude Acinzentado Metalizado
+  "rr-fmt-hb822624": [{ code: "6972858363375", source: "marca" }], // 24
+  "rr-fmt-hb8226353": [{ code: "6295125035813", source: "marca" }], // 353
+  "rr-fmt-hb8226354": [{ code: "6295125035820", source: "marca" }], // 354
+  "rr-fmt-hb8226356": [{ code: "6972858363535", source: "marca" }], // 356
+  "rr-fmt-hb8226357": [{ code: "6295125035851", source: "marca" }], // 357
+  "rr-fmt-hb8226358": [{ code: "6295125035868", source: "marca" }], // 358
+  "rr-fmt-hb8226359": [{ code: "6295125035875", source: "marca" }], // 359
+  "rr-fmt-hb8226360": [{ code: "6295125035882", source: "marca" }], // 360
+  "rr-fmt-hb8226361": [{ code: "6295125035899", source: "marca" }], // 361
+  "rr-fmt-hb8226362": [{ code: "6972858363436", source: "marca" }], // 362
+  "rr-fmt-hb8226363": [{ code: "6295125035912", source: "marca" }], // 363
+  "rr-fmt-hb8226364": [{ code: "6972858363344", source: "marca" }], // 364
+  "rr-fmt-hb8226365": [{ code: "6295125035936", source: "marca" }], // 365
+  "rr-fmt-hb8226366": [{ code: "6295125035943", source: "marca" }], // 366
+  "rr-fmt-hb8226367": [{ code: "6295125035950", source: "marca" }], // 367
+  "rr-fmt-hb8226368": [{ code: "6295125035967", source: "marca" }], // 368
+  "rr-fmt-hb8226369": [{ code: "6295125035974", source: "marca" }], // 369
+  "rr-fmt-hb8226370": [{ code: "6295125035981", source: "marca" }], // 370
+  "rr-fmt-hb8226371": [{ code: "6972858363351", source: "marca" }], // 371
+  "rr-fmt-hb8226372": [{ code: "6972858363368", source: "marca" }], // 372
+  "rr-fmt-hb8226373": [{ code: "6972858363382", source: "marca" }], // 373
+  "rr-fmt-hb8226374": [{ code: "6972858363399", source: "marca" }], // 374
+  "rr-fmt-hb8226375": [{ code: "6972858363443", source: "marca" }], // 375
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

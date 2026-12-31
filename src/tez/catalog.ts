@@ -3287,6 +3287,13 @@ export const LINES = {
     desc: "Batom líquido de efeito metalizado.",
     bareNames: true,
   },
+  "rr-fmt": {
+    brand: "Ruby Rose",
+    name: "Feels Batom Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7628,6 +7635,33 @@ export const PRODUCTS: Product[] = [
     ["hb8219273", "Marrom Metalizado", "#964731", "marrom avermelhado"],
     ["hb8219279", "Vermelho Intenso Metalizado", "#e0181e", "vermelho"],
     ["hb8219296", "Nude Acinzentado Metalizado", "#8a4c57", "malva escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-fmt", "estimada", [
+    ["hb822624", "24", "#e87b5c", "coral alaranjado"],
+    ["hb8226353", "353", "#e72a42", "vermelho rosado"],
+    ["hb8226354", "354", "#e4bbc3", "rosa claro"],
+    ["hb8226356", "356", "#ca867e", "nude rosado"],
+    ["hb8226357", "357", "#da8aba", "lilás"],
+    ["hb8226358", "358", "#e73136", "vermelho"],
+    ["hb8226359", "359", "#db2a78", "pink magenta"],
+    ["hb8226360", "360", "#d5a2a9", "nude rosado"],
+    ["hb8226361", "361", "#e0181e", "vermelho"],
+    ["hb8226362", "362", "#d56d87", "rosa pink"],
+    ["hb8226363", "363", "#ca5d95", "pink magenta"],
+    ["hb8226364", "364", "#c71720", "vermelho"],
+    ["hb8226365", "365", "#ef7884", "rosa coral"],
+    ["hb8226366", "366", "#b04354", "vermelho rosado"],
+    ["hb8226367", "367", "#e7317e", "pink"],
+    ["hb8226368", "368", "#d5acb4", "rosa claro"],
+    ["hb8226369", "369", "#c9171d", "vermelho"],
+    ["hb8226370", "370", "#e394bb", "rosa claro"],
+    ["hb8226371", "371", "#ea5180", "pink"],
+    ["hb8226372", "372", "#ee86a4", "rosa claro"],
+    ["hb8226373", "373", "#f19c94", "rosa nude"],
+    ["hb8226374", "374", "#c0283f", "vermelho rosado"],
+    ["hb8226375", "375", "#e94174", "pink"],
   ]),
 ];
 
