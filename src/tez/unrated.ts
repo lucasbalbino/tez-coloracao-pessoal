@@ -457,6 +457,15 @@ export const UNRATED: Unrated[] = [
     ["244436", "Nude Castanho"],
   ]),
   ...tones("avon-lg", "transparente", [["244438", "Natural"]]),
+  ...tones("avon-ctr", "transparente", [
+    ["135103", "Drink de Amora"],
+    ["135104", "Menta Queridinha"],
+    ["135107", "Morango Vibes"],
+    ["135602", "Uva Lovers"],
+    ["146982", "Chiclete de Tutti Frutti"],
+    ["146983", "Cobertura de Chocolate"],
+    ["152792", "Glow de Baunilha"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

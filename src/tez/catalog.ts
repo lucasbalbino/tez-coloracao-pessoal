@@ -2650,6 +2650,14 @@ export const LINES = {
     desc: "Lápis de madeira para contornar olhos e boca.",
     bareNames: true,
   },
+  "avon-ctr": {
+    brand: "Avon",
+    name: "Color Trend Brilho Rollette",
+    category: "BRILHO LABIAL · ROLL-ON",
+    desc: "Brilho labial em roll-on, de cor muito leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
