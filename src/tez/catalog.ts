@@ -2865,6 +2865,13 @@ export const LINES = {
     desc: "Bálsamo labial em caneta com clique, de cor leve e brilho.",
     sheer: true,
   },
+  "rr-icon": {
+    brand: "Ruby Rose",
+    name: "Popstar Iconic",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de textura macia.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6686,6 +6693,12 @@ export const PRODUCTS: Product[] = [
     ["BM40", "Comfort Food", "#63291a", "marrom avermelhado"],
     ["BM50", "Streaming", "#da3029", "vermelho"],
     ["BM60", "Talkies", "#a00026", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: traço oficial em fundo branco.
+  ...shades("rr-icon", "estimada", [
+    ["hbl6700-1", "Pop Perfection", "#9b5a49", "nude terracota"],
+    ["hbl6700-2", "Comeback", "#6c4433", "marrom"],
+    ["hbl6700-3", "Red Carpet", "#862120", "vermelho escuro"],
   ]),
 ];
 

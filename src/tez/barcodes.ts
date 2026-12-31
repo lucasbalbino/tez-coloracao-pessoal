@@ -2173,6 +2173,9 @@ export const EANS: Record<string, Ean[]> = {
   "rr-gn-bm40": [{ code: "7900083019285", source: "marca" }], // Comfort Food
   "rr-gn-bm50": [{ code: "7900083019292", source: "marca" }], // Streaming
   "rr-gn-bm60": [{ code: "7900083019308", source: "marca" }], // Talkies
+  "rr-icon-hbl6700-1": [{ code: "7900083016611", source: "marca" }], // Pop Perfection
+  "rr-icon-hbl6700-2": [{ code: "7900083016628", source: "marca" }], // Comeback
+  "rr-icon-hbl6700-3": [{ code: "7900083016635", source: "marca" }], // Red Carpet
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
