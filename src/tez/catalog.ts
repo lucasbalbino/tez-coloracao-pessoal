@@ -2230,6 +2230,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento matte e embalagem refilável.",
     bareNames: true,
   },
+  "bot-mbc": {
+    brand: "O Boticário",
+    name: "Make B. Batom Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, de acabamento cremoso.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5321,6 +5328,16 @@ export const PRODUCTS: Product[] = [
     ["b81623", "Violet", "#8c2f4a", "vinho"],
     ["b81624", "Hot Brown", "#9e4644", "marrom avermelhado"],
     ["b81626", "Rose Fabulous", "#b75959", "rosa queimado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial em Fashion Berry e Nude Malva; nos
+  // outros, que não têm essa amostra, foto da textura, recorte no centro da amostra.
+  ...shades("bot-mbc", "estimada", [
+    ["b81614", "Fashion Berry", "#6b1930", "vinho"],
+    ["b88515", "Rosa Cashmere", "#dc7d8a", "rosa nude"],
+    ["b88516", "Nude Malva", "#ad4345", "vermelho queimado"],
+    ["b88517", "Revolution Brown", "#72403d", "marrom escuro"],
+    ["b88520", "Watermelon", "#d22c33", "vermelho"],
+    ["b88522", "Revolution Red", "#7e1e1f", "vermelho escuro"],
   ]),
 ];
 

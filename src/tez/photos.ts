@@ -2140,4 +2140,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mbm-b81623": qdbs("B81623/MakeB_BT_Mate_Violet_B81623.jpg"),
   "bot-mbm-b81624": qdbs("B81624/Make-B_BT_Mate_Hot-Brw_B81624.jpg"),
   "bot-mbm-b81626": qdbs("B81626/Make-B_BT_Mate_Ros-Fab_B81626.jpg"),
+  "bot-mbc-b81614": qdbs("B81614/MakeB_BT-CR_Fash-Berr_B81614.jpg"),
+  "bot-mbc-b88515": qdb("B88515/73f08239-7d69-42fd-8d46-f5fd6cccf7e3-b88515-batom-cremoso-rosa-cashmere-makeb-36g-1.jpg"),
+  "bot-mbc-b88516": qdb("B88516/3f85a5c1-8e49-43f0-94fa-7c94e5e7a8e8-makeb-bt-cr-nud-malv-b81608.jpg"),
+  "bot-mbc-b88517": qdb("B88517/cf8e9722-6753-4125-bb1c-9d5bae6d004f-makeb-bt-cr-rev-brw-b88517-pele-branca.jpg"),
+  "bot-mbc-b88520": qdb("B88520/40ea2c10-cc42-4ab8-a65b-432ea5759172-makeb-bt-cr-watermelon-b81613.jpg"),
+  "bot-mbc-b88522": qdb("B88522/7b63cd64-0861-4966-8830-9102d33b0c27-make-b-bt-cr-rev-red-b81610.jpg"),
 };

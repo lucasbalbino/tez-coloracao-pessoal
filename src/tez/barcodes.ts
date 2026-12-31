@@ -1875,6 +1875,12 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mbm-b81623": [{ code: "7891033816231", source: "deduzido" }], // Violet
   "bot-mbm-b81624": [{ code: "7891033816248", source: "deduzido" }], // Hot Brown
   "bot-mbm-b81626": [{ code: "7891033816262", source: "deduzido" }, { code: "7891033513833", source: "deduzido" }], // Rose Fabulous
+  "bot-mbc-b81614": [{ code: "7891033816149", source: "deduzido" }], // Fashion Berry
+  "bot-mbc-b88515": [{ code: "7891033885152", source: "marca" }, { code: "7891033816057", source: "deduzido" }], // Rosa Cashmere
+  "bot-mbc-b88516": [{ code: "7891033885169", source: "deduzido" }, { code: "7891033816088", source: "deduzido" }], // Nude Malva
+  "bot-mbc-b88517": [{ code: "7891033885176", source: "marca" }, { code: "7891033816026", source: "deduzido" }], // Revolution Brown
+  "bot-mbc-b88520": [{ code: "7891033885206", source: "marca" }, { code: "7891033816132", source: "deduzido" }], // Watermelon
+  "bot-mbc-b88522": [{ code: "7891033885220", source: "marca" }, { code: "7891033816101", source: "deduzido" }], // Revolution Red
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
