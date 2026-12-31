@@ -41,6 +41,8 @@ const avon = (file: string) => (px: number) => `https://production.na01.natura.c
 /** Um tamanho só: o maior que a loja da Ruby Rose publica. */
 const rr = (file: string) => () => `https://static.cdnlive.com.br/uploads/724/${file}`;
 const vzl = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0744/9201/8941/files/${file}&width=${px}`;
+/** Os tons da Vizzela que saíram da loja dela usam as fotos da Melinda, da Sunset e da Época Cosméticos. */
+const mel = (id: number) => (px: number) => `https://tdc0tj.vteximg.com.br/arquivos/ids/${id}-${px}-auto/vizzela.jpg`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3165,4 +3167,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vzl-dl-18": vzl("1037-1.jpg?v=1748376304"),
   "vzl-dl-19": vzl("1038-1.jpg?v=1748376303"),
   "vzl-dl-20": vzl("1039-1.jpg?v=1748376301"),
+  "vzl-eb-01": vzl("Lipstick_Delicada_aberto_311261f5-ea8c-4c88-b3d2-414667c617e8.jpg?v=1775563319"),
+  "vzl-eb-02": vzl("Lipstick_Corajosa_aberto_946e46be-e43b-4b32-bf54-3bd87582019d.jpg?v=1776269086"),
+  "vzl-eb-03": vzl("Lipstick_Sonhadora_aberto_18c8dfa7-383b-48fa-b112-c41d51976b01.jpg?v=1776269086"),
+  "vzl-eb-04": mel(350066),
+  "vzl-eb-05": mel(350002),
+  "vzl-eb-06": mel(350012),
+  "vzl-eb-07": mel(349959),
+  "vzl-eb-08": vzl("Lipstick_Determinada_aberto_44a62016-0476-4afa-8f13-3c3b9520b48b.jpg?v=1776269086"),
 };

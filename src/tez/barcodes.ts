@@ -2702,6 +2702,14 @@ export const EANS: Record<string, Ean[]> = {
   "vzl-dl-18": [{ code: "7898640658476", source: "marca" }], // Chihuahua
   "vzl-dl-19": [{ code: "7908517902080", source: "marca" }], // Border Collie
   "vzl-dl-20": [{ code: "7908517902097", source: "marca" }], // Caramelo
+  "vzl-eb-01": [{ code: "7908517900772", source: "marca" }], // Delicada
+  "vzl-eb-02": [{ code: "7908517900789", source: "marca" }], // Corajosa
+  "vzl-eb-03": [{ code: "7908517900796", source: "marca" }], // Sonhadora
+  "vzl-eb-04": [{ code: "7908517900802", source: "varejo" }], // Guerreira
+  "vzl-eb-05": [{ code: "7908517900901", source: "varejo" }], // Livre
+  "vzl-eb-06": [{ code: "7908517900918", source: "varejo" }], // Intensa
+  "vzl-eb-07": [{ code: "7908517900925", source: "varejo" }], // Maravilhosa
+  "vzl-eb-08": [{ code: "7908517900932", source: "marca" }], // Determinada
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

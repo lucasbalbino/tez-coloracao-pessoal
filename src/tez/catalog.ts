@@ -3366,6 +3366,12 @@ export const LINES = {
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido de acabamento matte, com tons que levam nomes de raças de cachorro.",
   },
+  "vzl-eb": {
+    brand: "Vizzela",
+    name: "Batom Bala Ela É",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte suave.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7890,6 +7896,18 @@ export const PRODUCTS: Product[] = [
     ["18", "Chihuahua", "#ad7d71", "nude"],
     ["19", "Border Collie", "#945551", "marrom avermelhado"],
     ["20", "Caramelo", "#74200e", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vizzela.com.br e melinda.com.br em 31/12/2026: foto da bala do batom, recorte na faixa central, sem o reflexo.
+  // CONFERIR: Os tons 04 a 07 vêm de fotos mais antigas, publicadas pela Melinda, em que a cor sai mais escura.
+  ...shades("vzl-eb", "estimada", [
+    ["01", "Delicada", "#af6657", "nude terracota"],
+    ["02", "Corajosa", "#7a343c", "vinho"],
+    ["03", "Sonhadora", "#cc5557", "rosa coral"],
+    ["04", "Guerreira", "#9a0e1b", "vermelho escuro"],
+    ["05", "Livre", "#cb416b", "rosa pink"],
+    ["06", "Intensa", "#be7474", "nude rosado"],
+    ["07", "Maravilhosa", "#bb6f65", "nude pêssego"],
+    ["08", "Determinada", "#76403e", "marrom avermelhado"],
   ]),
 ];
 
