@@ -3973,6 +3973,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nina-sc": {
+    brand: "Nina Makeup",
+    name: "Sweet Caramel Lip Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial marmorizado, de cor suave e translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9151,6 +9159,11 @@ export const PRODUCTS: Product[] = [
   ...shades("nina-cm", "estimada", [
     ["10330", "Latte", "#5e2c25", "marrom escuro"],
     ["10331", "Coffee", "#4d1e05", "marrom escuro"],
+  ]),
+  // Cores lidas em ninamakeup.com.br e Sunset Cosméticos em 31/12/2026: textura do produto na foto oficial.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("nina-sc", "estimada", [
+    ["10035", "Pink", "#ffa2a1", "rosa nude"],
   ]),
 ];
 

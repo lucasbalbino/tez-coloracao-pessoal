@@ -823,6 +823,10 @@ export const UNRATED: Unrated[] = [
     ["framboesa", "Framboesa"],
     ["nude", "Nude"],
   ]),
+  ...tones("nina-sc", "amostra", [
+    ["10036", "Mauve"],
+    ["10037", "Night"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
