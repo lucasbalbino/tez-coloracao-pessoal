@@ -2328,6 +2328,15 @@ export const EANS: Record<string, Ean[]> = {
   "rr-lgl-hb549-6": [{ code: "7900083003161", source: "marca" }], // LL06
   "rr-lgl-hb549-7": [{ code: "7900083003178", source: "marca" }], // LL07
   "rr-lgl-hb549-8": [{ code: "7900083003185", source: "marca" }], // LL08
+  "rr-fire-hb82341": [{ code: "6932159610868", source: "marca" }], // Firefly
+  "rr-fire-hb82341n": [{ code: "7900083013979", source: "marca" }], // Firefly N
+  "rr-fire-hb82342": [{ code: "6932159610875", source: "marca" }], // Flame
+  "rr-fire-hb82343": [{ code: "6932159610882", source: "marca" }], // Flashlight
+  "rr-fire-hb82344": [{ code: "6932159610899", source: "marca" }], // Bonfire
+  "rr-fire-hb82344n": [{ code: "7900083014006", source: "marca" }], // Firework Crush
+  "rr-fire-hb82345": [{ code: "6932159610905", source: "marca" }], // Shooting Star
+  "rr-fire-hb82346": [{ code: "6932159610912", source: "marca" }], // Firework
+  "rr-fire-hb82346n": [{ code: "7900083014020", source: "marca" }], // Supernova
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

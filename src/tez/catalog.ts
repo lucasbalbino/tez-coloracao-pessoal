@@ -3071,6 +3071,14 @@ export const LINES = {
     desc: "Lápis labial de madeira.",
     bareNames: true,
   },
+  "rr-fire": {
+    brand: "Ruby Rose",
+    name: "Lip Gloss HB8234",
+    category: "GLOSS · COM GLITTER",
+    desc: "Gloss de efeito molhado, com glitter.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7115,6 +7123,21 @@ export const PRODUCTS: Product[] = [
     ["hb549-6", "LL06", "#a23f3d", "marrom avermelhado"],
     ["hb549-7", "LL07", "#860139", "vinho"],
     ["hb549-8", "LL08", "#72132b", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O glitter torna a leitura pouco segura em todos os tons. Conferir primeiro Firework, Supernova e
+  // as duas versões do Firefly. Firefly aparece em duas embalagens (HB82341 e HB82341N), com códigos de barras
+  // e cores diferentes.
+  ...shades("rr-fire", "estimada", [
+    ["hb82341", "Firefly", "#d0733b", "caramelo"],
+    ["hb82341n", "Firefly N", "#fdbb76", "pêssego"],
+    ["hb82342", "Flame", "#fa9886", "rosa pêssego"],
+    ["hb82343", "Flashlight", "#db9266", "nude pêssego"],
+    ["hb82344", "Bonfire", "#a2422e", "laranja queimado"],
+    ["hb82344n", "Firework Crush", "#dd494b", "coral"],
+    ["hb82345", "Shooting Star", "#b74651", "vermelho queimado"],
+    ["hb82346", "Firework", "#d30b68", "pink magenta"],
+    ["hb82346n", "Supernova", "#9b5946", "nude terracota"],
   ]),
 ];
 

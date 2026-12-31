@@ -2790,4 +2790,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-lgl-hb549-6": rr("produto/17434260505421_zoom.jpg"),
   "rr-lgl-hb549-7": rr("produto/17434260527386_zoom.jpg"),
   "rr-lgl-hb549-8": rr("produto/17434260539563_zoom.jpg"),
+  "rr-fire-hb82341": rr("unidade/17229664455195_zoom.jpg"),
+  "rr-fire-hb82341n": rr("produto/17407539644707_zoom.jpg"),
+  "rr-fire-hb82342": rr("unidade/17229658661670_zoom.jpg"),
+  "rr-fire-hb82343": rr("unidade/17229658301941_zoom.jpg"),
+  "rr-fire-hb82344": rr("unidade/17229664474690_zoom.jpg"),
+  "rr-fire-hb82344n": rr("produto/17407539686128_zoom.jpg"),
+  "rr-fire-hb82345": rr("unidade/17229658222272_zoom.jpg"),
+  "rr-fire-hb82346": rr("unidade/17240895636711_zoom.jpg"),
+  "rr-fire-hb82346n": rr("produto/17407539703948_zoom.jpg"),
 };
