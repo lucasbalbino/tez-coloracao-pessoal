@@ -2922,6 +2922,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-tbs": {
+    brand: "Ruby Rose",
+    name: "Tint Blur Soft Focus",
+    category: "TINTA LABIAL · MATTE",
+    desc: "Tinta labial em gel, de acabamento matte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6791,6 +6798,15 @@ export const PRODUCTS: Product[] = [
     ["BL60", "Classic Cinema", "#771513", "vermelho escuro"],
     ["BL70", "Red Lips", "#a61014", "vermelho"],
     ["BL80", "Cosmopolitan", "#c20034", "vermelho cereja"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é uma camada grossa, muito escura. O frasco e a camada grossa deixam a cor mais escura
+  // e mais intensa do que nos lábios.
+  ...shades("rr-tbs", "estimada", [
+    ["hbl6601-1", "Eclipse", "#4a0004", "vinho escuro"],
+    ["hbl6601-2", "Enchanted", "#8c0013", "vermelho escuro"],
+    ["hbl6601-3", "Scarlet", "#610008", "vermelho escuro"],
   ]),
 ];
 
