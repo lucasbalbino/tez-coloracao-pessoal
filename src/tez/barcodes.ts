@@ -2848,6 +2848,8 @@ export const EANS: Record<string, Ean[]> = {
   "vult-mm-22": [{ code: "7899852002453", source: "varejo" }], // Cor 22
   "vult-mm-23": [{ code: "7899852002460", source: "varejo" }], // Cor 23
   "vult-mm-24": [{ code: "7899852002477", source: "varejo" }], // Cor 24
+  "vult-ma-55": [{ code: "7898417961556", source: "varejo" }], // Cor 55
+  "vult-ma-73": [{ code: "7899852000442", source: "varejo" }], // Cor 73
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

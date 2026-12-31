@@ -3599,6 +3599,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte e alta cobertura.",
     bareNames: true,
   },
+  "vult-ma": {
+    brand: "Vult",
+    name: "Make Up Acetinado",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão de acabamento acetinado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8355,6 +8362,12 @@ export const PRODUCTS: Product[] = [
     ["22", "Cor 22", "#9f504b", "marrom rosado"],
     ["23", "Cor 23", "#854f80", "roxo"],
     ["24", "Cor 24", "#533f4a", "roxo escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Linha incompleta: só estes dois tons ainda têm registro.
+  ...shades("vult-ma", "estimada", [
+    ["55", "Cor 55", "#c86b7e", "malva rosado"],
+    ["73", "Cor 73", "#8a6b8b", "malva"],
   ]),
 ];
 

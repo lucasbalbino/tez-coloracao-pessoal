@@ -3314,4 +3314,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-mm-22": epo(335062, "2453.jpg"),
   "vult-mm-23": epo(335063, "2460.jpg"),
   "vult-mm-24": epo(335064, "2477.jpg"),
+  "vult-ma-55": epo(207743, "make-up-vult-batom-55.jpg"),
+  "vult-ma-73": epo(207762, "make-up-vult-batom-73.jpg"),
 };
