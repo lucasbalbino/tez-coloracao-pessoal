@@ -2587,6 +2587,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "avon-ctm": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala de acabamento matte, com FPS 15.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6111,6 +6118,28 @@ export const PRODUCTS: Product[] = [
     ["238380", "Vermelho", "#c32f2f", "vermelho"],
     ["238381", "Marrom", "#6c4933", "marrom"],
     ["238382", "Nude Rosado", "#851a20", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ctm", "estimada", [
+    ["135592", "Batida de Vinho", "#7e1e26", "vermelho escuro"],
+    ["135593", "Drink Rosé", "#9b3e59", "vinho"],
+    ["135596", "Gelado de Chocolate", "#6e3c2f", "marrom"],
+    ["135598", "Rosa Bikini", "#b9397e", "pink magenta"],
+    ["135600", "Se Joga no Rosa", "#a24648", "marrom avermelhado"],
+    ["136114", "Nude Plenitude", "#a34b4e", "marrom rosado"],
+    ["198697", "Essência de Cranberry", "#711d2c", "vermelho escuro"],
+    ["198698", "Rose in Love", "#a4555b", "marrom rosado"],
+    ["198699", "Marrom Intenso", "#53201f", "marrom escuro"],
+    ["198700", "Rosa Rústico", "#9d464f", "malva escuro"],
+    ["198701", "Canela", "#713326", "marrom avermelhado"],
+    ["198702", "Spray de Pimenta", "#af1e1b", "vermelho"],
+    ["198703", "Classic Mocca", "#663227", "marrom avermelhado"],
+    ["198704", "Vinho Tinto", "#851d36", "vinho"],
+    ["198705", "Frapê de Groselha", "#85233a", "vinho"],
+    ["198706", "Atitude Rosa", "#b55266", "malva rosado"],
+    ["198707", "Rosa Fantasia", "#9f193e", "vinho"],
+    ["198708", "Nude Mousse", "#9f524c", "marrom rosado"],
   ]),
 ];
 
