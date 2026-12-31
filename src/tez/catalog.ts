@@ -2887,6 +2887,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-tgo": {
+    brand: "Ruby Rose",
+    name: "The Glossier One",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss com fundo de cor e acabamento luminoso.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6738,6 +6745,14 @@ export const PRODUCTS: Product[] = [
     ["hbl6603-4", "Heartbreaker", "#873f38", "marrom avermelhado"],
     ["hbl6603-5", "Luxurious", "#74343f", "vinho escuro"],
     ["hbl6603-6", "Single", "#8a3533", "marrom avermelhado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  ...shades("rr-tgo", "estimada", [
+    ["GB10", "Carrie", "#cf836c", "nude pêssego"],
+    ["GB20", "Jane", "#d88479", "nude rosado"],
+    ["GB30", "Emily", "#da7a7e", "rosa nude"],
+    ["GB60", "Annalise", "#7f2128", "vermelho escuro"],
   ]),
 ];
 

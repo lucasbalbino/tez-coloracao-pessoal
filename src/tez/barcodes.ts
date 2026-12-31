@@ -2188,6 +2188,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-glam-hbl6603-4": [{ code: "7900083015782", source: "marca" }], // Heartbreaker
   "rr-glam-hbl6603-5": [{ code: "7900083015799", source: "marca" }], // Luxurious
   "rr-glam-hbl6603-6": [{ code: "7900083015805", source: "marca" }], // Single
+  "rr-tgo-gb10": [{ code: "7900083019834", source: "marca" }], // Carrie
+  "rr-tgo-gb20": [{ code: "7900083019841", source: "marca" }], // Jane
+  "rr-tgo-gb30": [{ code: "7900083019858", source: "marca" }], // Emily
+  "rr-tgo-gb60": [{ code: "7900083019889", source: "marca" }], // Annalise
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
