@@ -680,6 +680,11 @@ export const UNRATED: Unrated[] = [
     ["hb8222pea", "Peachilicious"],
     ["hb8222sug", "Sugar Berry"],
   ]),
+  ...tones("rr-dlb", "muda", [
+    ["hb8528fro", "Froot Kiss"],
+    ["hb8528ki", "Kiwi Party"],
+    ["hb8528str", "Strawberry Week"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

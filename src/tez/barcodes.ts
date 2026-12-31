@@ -2678,6 +2678,9 @@ export const EANS: Record<string, Ean[]> = {
   "rr-gb-hb8222coco": [{ code: "6972858367137", source: "marca" }], // Coconut
   "rr-gb-hb8222pea": [{ code: "6972858367120", source: "marca" }], // Peachilicious
   "rr-gb-hb8222sug": [{ code: "6972858367144", source: "marca" }], // Sugar Berry
+  "rr-dlb-hb8528fro": [{ code: "6972858367076", source: "marca" }], // Froot Kiss
+  "rr-dlb-hb8528ki": [{ code: "6972858367083", source: "marca" }], // Kiwi Party
+  "rr-dlb-hb8528str": [{ code: "6972858367069", source: "marca" }], // Strawberry Week
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

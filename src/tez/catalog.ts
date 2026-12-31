@@ -3344,6 +3344,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-dlb": {
+    brand: "Ruby Rose",
+    name: "Dream Lips Balm Mágico",
+    category: "BÁLSAMO LABIAL · MUDA DE COR",
+    desc: "Bálsamo labial que ganha um tom rosado em contato com os lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
