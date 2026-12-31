@@ -3203,6 +3203,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-gsh": {
+    brand: "Ruby Rose",
+    name: "Shine Gloss",
+    category: "GLOSS · COM GLITTER",
+    desc: "Gloss com partículas de brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7437,6 +7445,18 @@ export const PRODUCTS: Product[] = [
     ["CS60", "Electra", "#cc4241", "vermelho queimado"],
     ["CS70", "Alya", "#ba585b", "rosa queimado"],
     ["CS80", "Adhara", "#a4204c", "pink magenta"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: ponta do aplicador com produto, recorte liso.
+  // CONFERIR: O glitter torna a leitura pouco segura: conferir todos. O tom 70 está sem foto acessível na loja
+  // e ficou em estudo.
+  ...shades("rr-gsh", "estimada", [
+    ["hb822468", "68", "#cca2aa", "nude"],
+    ["hb822469", "69", "#d84359", "vermelho rosado"],
+    ["hb822471", "71", "#f49e74", "pêssego"],
+    ["hb822472", "72", "#ec7179", "rosa coral"],
+    ["hb822473", "73", "#e84a49", "coral"],
+    ["hb822474", "74", "#e5568e", "pink magenta"],
+    ["hb822475", "75", "#e0569b", "pink fúcsia"],
   ]),
 ];
 

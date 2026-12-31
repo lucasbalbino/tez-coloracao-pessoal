@@ -2459,6 +2459,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-gtn-hb5651": [{ code: "7898671424323", source: "marca" }], // Natural Peach
   "rr-gtn-hb5652": [{ code: "7898671424316", source: "marca" }], // Natural Pink
   "rr-gtn-hb5653": [{ code: "7898671424330", source: "marca" }], // Natural Red
+  "rr-gsh-hb822468": [{ code: "6295125036773", source: "marca" }], // 68
+  "rr-gsh-hb822469": [{ code: "6295125036780", source: "marca" }], // 69
+  "rr-gsh-hb822470": [{ code: "6295125036797", source: "marca" }], // 70
+  "rr-gsh-hb822471": [{ code: "6295125036803", source: "marca" }], // 71
+  "rr-gsh-hb822472": [{ code: "6295125036810", source: "marca" }], // 72
+  "rr-gsh-hb822473": [{ code: "6295125036827", source: "marca" }], // 73
+  "rr-gsh-hb822474": [{ code: "6295125036834", source: "marca" }], // 74
+  "rr-gsh-hb822475": [{ code: "6295125036841", source: "marca" }], // 75
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

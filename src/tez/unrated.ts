@@ -643,6 +643,7 @@ export const UNRATED: Unrated[] = [
     ["hb5652", "Natural Pink"],
     ["hb5653", "Natural Red"],
   ]),
+  ...tones("rr-gsh", "amostra", [["hb822470", "70"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
