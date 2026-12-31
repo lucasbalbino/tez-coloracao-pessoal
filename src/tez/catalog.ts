@@ -2594,6 +2594,13 @@ export const LINES = {
     desc: "Batom em bala de acabamento matte, com FPS 15.",
     bareNames: true,
   },
+  "avon-ctmm": {
+    brand: "Avon",
+    name: "Color Trend Kiss Matte Moranguinho",
+    category: "BATOM · MATTE",
+    desc: "Batom matte da coleção Moranguinho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6140,6 +6147,13 @@ export const PRODUCTS: Product[] = [
     ["198706", "Atitude Rosa", "#b55266", "malva rosado"],
     ["198707", "Rosa Fantasia", "#9f193e", "vinho"],
     ["198708", "Nude Mousse", "#9f524c", "marrom rosado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ctmm", "estimada", [
+    ["188005", "Batida de Vinho", "#961826", "vermelho escuro"],
+    ["188006", "Nude Plenitude", "#a94c54", "malva rosado"],
+    ["188007", "Pink Dopamina", "#bf0048", "vermelho rosado"],
   ]),
 ];
 

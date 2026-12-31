@@ -2015,6 +2015,9 @@ export const EANS: Record<string, Ean[]> = {
   "avon-ctm-135596": [{ code: "7909189276233", source: "varejo" }], // Gelado de Chocolate
   "avon-ctm-198697": [{ code: "7909189276325", source: "varejo" }], // Essência de Cranberry
   "avon-ctm-198698": [{ code: "7909189276257", source: "varejo" }], // Rose in Love
+  "avon-ctmm-188005": [{ code: "7909189365104", source: "varejo" }], // Batida de Vinho
+  "avon-ctmm-188006": [{ code: "7909189365111", source: "varejo" }], // Nude Plenitude
+  "avon-ctmm-188007": [{ code: "7909189364978", source: "varejo" }], // Pink Dopamina
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
