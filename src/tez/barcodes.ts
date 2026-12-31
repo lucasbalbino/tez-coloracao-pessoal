@@ -2682,6 +2682,14 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dlb-hb8528ki": [{ code: "6972858367083", source: "marca" }], // Kiwi Party
   "rr-dlb-hb8528str": [{ code: "6972858367069", source: "marca" }], // Strawberry Week
   "rr-fps-hb558": [{ code: "7898671421629", source: "marca" }], // FPS 15
+  "vult-im-z90946": [{ code: "7899852031972", source: "varejo" }], // Nude Correria
+  "vult-im-z90944": [{ code: "7899852031958", source: "varejo" }], // Nude Despojado
+  "vult-im-z90951": [{ code: "7899852032023", source: "varejo" }], // Rosa da Bolsa
+  "vult-im-z90949": [{ code: "7899852032009", source: "varejo" }], // Rosa Tudo Dá Certo
+  "vult-im-z90950": [{ code: "7899852032016", source: "varejo" }], // Vinho Sextou
+  "vult-im-z90948": [{ code: "7899852031996", source: "varejo" }], // Vermelho Se Joga
+  "vult-im-z90945": [{ code: "7899852031965", source: "varejo" }], // Marrom Vapt Vult
+  "vult-im-z90947": [{ code: "7899852031989", source: "varejo" }], // Marrom Chegou e Ficou
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

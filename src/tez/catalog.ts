@@ -58,6 +58,7 @@ export const BRAND_INFO: Record<string, string> = {
   "O Boticário": "Marca brasileira de perfumaria e cosméticos do Grupo Boticário, com as linhas de maquiagem Make B. e Intense.",
   Avon: "Marca de cosméticos criada nos Estados Unidos em 1886, com as linhas Power Stay, Ultra Color e Color Trend.",
   "Ruby Rose": "Marca de maquiagem e cuidados com a pele vendida no Brasil.",
+  Vult: "Marca brasileira de maquiagem e cuidados pessoais do Grupo Boticário.",
 };
 
 export const LINES = {
@@ -3358,6 +3359,13 @@ export const LINES = {
     desc: "Bálsamo labial com FPS 15, sem cor.",
     bareNames: true,
     sheer: true,
+  },
+  "vult-im": {
+    brand: "Vult",
+    name: "Iconic Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte e alta cobertura.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -7859,6 +7867,17 @@ export const PRODUCTS: Product[] = [
     ["hb8225373", "373", "#e37459", "coral alaranjado", "#ec7e77", "rosa pêssego"],
     ["hb8225374", "374", "#871b2b", "vermelho escuro"],
     ["hb8225375", "375", "#ba436d", "ameixa"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-im", "estimada", [
+    ["z90946", "Nude Correria", "#b55b53", "nude terracota"],
+    ["z90944", "Nude Despojado", "#9e4935", "marrom avermelhado"],
+    ["z90951", "Rosa da Bolsa", "#b9515c", "rosa queimado"],
+    ["z90949", "Rosa Tudo Dá Certo", "#a94746", "marrom avermelhado"],
+    ["z90950", "Vinho Sextou", "#6c1d20", "vinho escuro"],
+    ["z90948", "Vermelho Se Joga", "#c32735", "vermelho"],
+    ["z90945", "Marrom Vapt Vult", "#904530", "marrom avermelhado"],
+    ["z90947", "Marrom Chegou e Ficou", "#662b23", "marrom avermelhado"],
   ]),
 ];
 

@@ -2,14 +2,15 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário, da Avon e da Ruby Rose: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de
-// cada marca (ver "Antes de divulgar" no README). Parte das fotos da Océane e da Eudora vem de lojas.
+// Eudora, d'O Boticário, da Avon, da Ruby Rose e da Vult: para avaliação, com acesso restrito. Divulgar o site
+// com elas depende da autorização de cada marca (ver "Antes de divulgar" no README). Parte das fotos da
+// Océane, da Eudora e da Vult vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
 const eva = (id: string) => (px: number) => `https://assets.joqhl8w6.on-eva.io/image/${px}/0/${id}.webp`;
 const us = (file: string) => (px: number) => `https://us.kikocosmetics.com/cdn/shop/files/${file}&width=${px}`;
-/** Serve também à Eudora e a O Boticário, do mesmo grupo. */
+/** Serve também à Eudora, a O Boticário e à Vult, do mesmo grupo. */
 const qdb = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/product/${file}`;
 /** As fotos mais antigas da loja ficam em outra pasta. */
 const qdbs = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/products/${file}`;
@@ -29,7 +30,7 @@ const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vtexi
 const oce = (id: number, file: string) => (px: number) => `https://oceane.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Fotos mais antigas da Beleza na Web, que usa o mesmo endereço da Quem Disse, Berenice?. */
 const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/5/${file}`;
-/** Os tons da Océane que saíram da loja dela usam as fotos da Época Cosméticos e da Beleza na Web. */
+/** Os tons da Océane e da Vult que saíram da loja da marca usam as fotos da Época Cosméticos. */
 const epo = (id: number, file: string) => (px: number) => `https://epocacosmeticos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arquivos/ids/${id}-${px}-auto`;
 const payot = (id: number, file: string) => (px: number) => `https://payottatix.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
@@ -3143,4 +3144,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-dlb-hb8528ki": rr("produto/17430110728979_zoom.jpg"),
   "rr-dlb-hb8528str": rr("produto/17430110725204_zoom.jpg"),
   "rr-fps-hb558": rr("produto/16552178954173_zoom.jpg"),
+  "vult-im-z90946": qdb("Z90946/bbb65e6f-5ef8-479f-950c-845f6b571615-vult-03-26-batom-iconic-matte-nude-correria-90946-1.jpg"),
+  "vult-im-z90944": qdb("Z90944/22745f92-5b4a-493c-89e7-dab3f82e9888-vult-03-26-batom-iconic-matte-nude-despojado-90944-1.jpg"),
+  "vult-im-z90951": qdb("Z90951/1adce059-a0df-40f7-9463-7af3fa505b26-vult-03-26-batom-iconic-matte-rosa-bolsa-90951-1.jpg"),
+  "vult-im-z90949": qdb("Z90949/a513235d-6e5c-4f61-b8a9-e46ee585e649-vult-03-26-batom-iconic-matte-rosa-tudo-90949-1.jpg"),
+  "vult-im-z90950": qdb("Z90950/b8011a95-9b4c-4b62-9c2d-05c94b1b3c01-vult-03-26-batom-iconic-matte-vinho-sextou-90950-1.jpg"),
+  "vult-im-z90948": qdb("Z90948/13b7b96e-a63f-428e-9e09-30e7d832589f-vult-03-26-batom-iconic-matte-vermelho-sejoga-90948-1.jpg"),
+  "vult-im-z90945": qdb("Z90945/9cb49f09-890c-499c-a737-61a5e0c6fbb9-vult-03-26-batom-iconic-matte-marrom-vapt-vult-90945-1.jpg"),
+  "vult-im-z90947": qdb("Z90947/7093fb6e-93e0-48d3-841c-6ab437bbe311-vult-03-26-batom-iconic-matte-marrom-ficou-90947-1.jpg"),
 };
