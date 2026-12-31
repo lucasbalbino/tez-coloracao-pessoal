@@ -2085,6 +2085,11 @@ export const EANS: Record<string, Ean[]> = {
   "rr-charm-hbl6001-22": [{ code: "7900083021097", source: "marca" }], // CL22
   "rr-charm-hbl6001-23": [{ code: "7900083021103", source: "marca" }], // CL23
   "rr-charm-hbl6001-24": [{ code: "7900083021110", source: "marca" }], // CL24
+  "rr-cool-hbl6531-ll10": [{ code: "7900083022322", source: "marca" }], // LL10
+  "rr-cool-hbl6531-ll30": [{ code: "7900083022346", source: "marca" }], // LL30
+  "rr-cool-hbl6531-ll40": [{ code: "7900083022353", source: "marca" }], // LL40
+  "rr-cool-hbl6531-ll50": [{ code: "7900083022360", source: "marca" }], // LL50
+  "rr-cool-hbl6531-ll60": [{ code: "7900083022377", source: "marca" }], // LL60
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

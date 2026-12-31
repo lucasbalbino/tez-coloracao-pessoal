@@ -2752,6 +2752,14 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento semimatte aveludado.",
     bareNames: true,
   },
+  "rr-cool": {
+    brand: "Ruby Rose",
+    name: "Cool Lips",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bisnaga, de textura leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6465,6 +6473,17 @@ export const PRODUCTS: Product[] = [
     ["hbl6001-22", "CL22", "#be222b", "vermelho"],
     ["hbl6001-23", "CL23", "#ac182f", "vermelho cereja"],
     ["hbl6001-24", "CL24", "#a82b2f", "vermelho queimado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A cor varia muito com a espessura; a leitura é da parte mais cheia. LL60 fica bem mais claro
+  // espalhado.
+  ...shades("rr-cool", "estimada", [
+    ["hbl6531-ll10", "LL10", "#a55a40", "nude terracota"],
+    ["hbl6531-ll30", "LL30", "#fb3731", "vermelho"],
+    ["hbl6531-ll40", "LL40", "#c7284b", "vermelho rosado"],
+    ["hbl6531-ll50", "LL50", "#ba122e", "vermelho cereja"],
+    ["hbl6531-ll60", "LL60", "#450d09", "vinho escuro"],
   ]),
 ];
 
