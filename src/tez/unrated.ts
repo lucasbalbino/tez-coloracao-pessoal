@@ -637,6 +637,12 @@ export const UNRATED: Unrated[] = [
     ["hb5473", "3"],
     ["hb5474", "4"],
   ]),
+  // CONFERIR: No frasco a tinta é muito mais escura do que nos lábios. Falta uma amostra.
+  ...tones("rr-gtn", "amostra", [
+    ["hb5651", "Natural Peach"],
+    ["hb5652", "Natural Pink"],
+    ["hb5653", "Natural Red"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

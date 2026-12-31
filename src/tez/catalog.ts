@@ -3195,6 +3195,14 @@ export const LINES = {
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido de acabamento matte.",
   },
+  "rr-gtn": {
+    brand: "Ruby Rose",
+    name: "Mood Gel Tint",
+    category: "TINTA LABIAL · EM GEL",
+    desc: "Tinta em gel para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

@@ -2456,6 +2456,9 @@ export const EANS: Record<string, Ean[]> = {
   "rr-sfx-cs60": [{ code: "7898671424514", source: "marca" }], // Electra
   "rr-sfx-cs70": [{ code: "7898671424484", source: "marca" }], // Alya
   "rr-sfx-cs80": [{ code: "7898671424507", source: "marca" }], // Adhara
+  "rr-gtn-hb5651": [{ code: "7898671424323", source: "marca" }], // Natural Peach
+  "rr-gtn-hb5652": [{ code: "7898671424316", source: "marca" }], // Natural Pink
+  "rr-gtn-hb5653": [{ code: "7898671424330", source: "marca" }], // Natural Red
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

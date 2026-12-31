@@ -2918,4 +2918,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-sfx-cs60": rr("produto/17226280074713_zoom.jpg"),
   "rr-sfx-cs70": rr("produto/17226280098446_zoom.jpg"),
   "rr-sfx-cs80": rr("produto/17226280059925_zoom.jpg"),
+  "rr-gtn-hb5651": rr("produto/17364375154327_zoom.jpg"),
+  "rr-gtn-hb5652": rr("produto/17207271969116_zoom.jpg"),
+  "rr-gtn-hb5653": rr("produto/17207271979346_zoom.jpg"),
 };
