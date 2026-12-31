@@ -3896,6 +3896,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "detoni-pbb": {
+    brand: "Detoni Beauty",
+    name: "Plumping Butter Balm",
+    category: "BÁLSAMO LABIAL · EFEITO VOLUME",
+    desc: "Bálsamo labial em bisnaga, de sensação refrescante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

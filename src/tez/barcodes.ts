@@ -3078,6 +3078,10 @@ export const EANS: Record<string, Ean[]> = {
   "detoni-rb-rb010db": [{ code: "7898750181062", source: "marca" }], // Blackberry
   "detoni-rb-rb011db": [{ code: "7898750181079", source: "marca" }], // Salted Butter
   "detoni-rb-rb012db": [{ code: "7898750181178", source: "marca" }], // Lolly Balm
+  "detoni-pbb-pbb001db": [{ code: "7908417507378", source: "marca" }], // Pistacchio
+  "detoni-pbb-pbb002db": [{ code: "7908417507354", source: "marca" }], // Cioccolato Belga
+  "detoni-pbb-pbb003db": [{ code: "7908417507330", source: "marca" }], // Lampone
+  "detoni-pbb-pbb004db": [{ code: "7908417507361", source: "marca" }], // Fragola
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -801,6 +801,12 @@ export const UNRATED: Unrated[] = [
     ["rb011db", "Salted Butter"],
   ]),
   ...tones("detoni-rb", "muda", [["rb012db", "Lolly Balm"]]),
+  ...tones("detoni-pbb", "amostra", [
+    ["pbb001db", "Pistacchio"],
+    ["pbb002db", "Cioccolato Belga"],
+    ["pbb003db", "Lampone"],
+    ["pbb004db", "Fragola"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

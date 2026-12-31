@@ -3557,4 +3557,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "detoni-rb-rb010db": dto("5_7f1088bc-8042-4b0f-8b0e-5267dd9ebf61.png?v=1793145166"),
   "detoni-rb-rb011db": dto("RichBalm-Produto.webp?v=1789752305"),
   "detoni-rb-rb012db": dto("7_fc974d68-15f6-4144-8e8f-3745b8508d12.png?v=1793919759"),
+  "detoni-pbb-pbb001db": dto("29.png?v=1760884797"),
+  "detoni-pbb-pbb002db": dto("11_17a1bb86-4701-4f0a-948e-6486f65c6930.png?v=1760884796"),
+  "detoni-pbb-pbb003db": dto("23.png?v=1760884797"),
+  "detoni-pbb-pbb004db": dto("17_7420b8c4-df13-44d6-889f-e3ac7b6b0606.png?v=1760884797"),
 };
