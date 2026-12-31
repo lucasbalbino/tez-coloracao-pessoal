@@ -746,6 +746,10 @@ export const UNRATED: Unrated[] = [
     ["35986", "Cor 12"],
     ["09", "Cor 09"],
   ]),
+  ...tones("vult-hg", "amostra", [
+    ["96332", "Rosado"],
+    ["rubi", "Rubi"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -2815,6 +2815,8 @@ export const EANS: Record<string, Ean[]> = {
   "vult-pa-102680": [{ code: "7899852021676", source: "varejo" }], // Vermelho Hippie
   "vult-pa-102682": [{ code: "7899852021683", source: "varejo" }], // Marrom Boêmio
   "vult-ms-09": [{ code: "7899852000176", source: "varejo" }], // Cor 09
+  "vult-hg-96332": [{ code: "7899852020334", source: "varejo" }], // Rosado
+  "vult-hg-rubi": [{ code: "7899852020327", source: "varejo" }], // Rubi
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

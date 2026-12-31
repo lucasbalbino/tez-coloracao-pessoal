@@ -3577,6 +3577,14 @@ export const LINES = {
     desc: "Batom em formato de lápis, de acabamento matte.",
     bareNames: true,
   },
+  "vult-hg": {
+    brand: "Vult",
+    name: "Hidragloss 24/7",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss hidratante, na embalagem anterior à Glossy Lips.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

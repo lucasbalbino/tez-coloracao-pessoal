@@ -40,6 +40,8 @@ const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/pro
 const avon = (file: string) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/${file}?sw=${px}&q=80`;
 /** Tons da Vult que só têm foto na loja da Amo Beleza. */
 const amo = (id: number, file: string) => (px: number) => `https://amobeleza.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
+/** Tons da Vult que só têm foto na loja da Pague Menos. */
+const pgm = (id: number, file: string) => (px: number) => `https://paguemenos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Um tamanho só: o maior que a loja da Ruby Rose publica. */
 const rr = (file: string) => () => `https://static.cdnlive.com.br/uploads/724/${file}`;
 
@@ -3281,4 +3283,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-pa-102680": epo(523700, "lapis-batom-vult-paz-e-amor--1-.jpg"),
   "vult-pa-102682": epo(523703, "lapis-batom-vult-paz-e-amor--1-.jpg"),
   "vult-lr-37422": qdb("37422/27ea986e-5fef-465e-a5b5-134e2f67ec52-37422-a.png"),
+  "vult-hg-96332": pgm(649505, "gloss-labial-hidragloss-rosado-vult-4g-secundaria1.jpg"),
+  "vult-hg-rubi": pgm(650780, "gloss-labial-hidragloss-rubi-vult-4g-secundaria1.jpg"),
 };
