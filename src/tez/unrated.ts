@@ -827,6 +827,11 @@ export const UNRATED: Unrated[] = [
     ["10036", "Mauve"],
     ["10037", "Night"],
   ]),
+  ...tones("nina-gx", "transparente", [
+    ["10044", "Sedna"],
+    ["10045", "Saturno"],
+    ["10046", "Marte"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

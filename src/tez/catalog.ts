@@ -3989,6 +3989,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "nina-gx": {
+    brand: "Nina Makeup",
+    name: "Lip Gloss Galaxy",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss translúcido com partículas de brilho, de edição limitada.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

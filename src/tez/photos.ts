@@ -3619,4 +3619,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "nina-bg-10261": nin("7898763802619_1.png?v=1769005857"),
   "nina-bg-10262": nin("7898763802626_1.png?v=1769006431"),
   "nina-bg-10263": nin("7898763802633_1.png?v=1769007067"),
+  "nina-gx-10044": nin("sednatextura_e587d18e-6652-414d-a933-57da2eca7edc.png?v=1770655978"),
+  "nina-gx-10045": nin("saturnotextura_e739fb53-3c29-421c-b5e3-78e6b8c8afa8.png?v=1770656011"),
+  "nina-gx-10046": nin("martetextura_c0c10970-e1f6-4cd2-a76e-a003c40e3c50.png?v=1770656048"),
 };
