@@ -2514,6 +2514,13 @@ export const LINES = {
     desc: "Batom em bala de acabamento cremoso, com FPS 50.",
     bareNames: true,
   },
+  "avon-ucm": {
+    brand: "Avon",
+    name: "Ultra Color Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala de acabamento matte, com FPS 30.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5886,6 +5893,30 @@ export const PRODUCTS: Product[] = [
     ["177790", "Malva Belo", "#740e36", "vinho"],
     ["177801", "Marrom Glam", "#75332d", "marrom avermelhado"],
     ["177806", "Nude Cappuccino", "#a64840", "marrom avermelhado"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-ucm", "estimada", [
+    ["177747", "Nude Terracota", "#b35138", "laranja queimado"],
+    ["177759", "Amora Paixão", "#6c1f31", "vinho"],
+    ["177763", "Rosa Carmim", "#b80a3d", "vermelho rosado"],
+    ["177767", "Rosa Chic", "#893739", "marrom avermelhado"],
+    ["177771", "Nude Sereno", "#ad5d52", "nude terracota"],
+    ["177774", "Nude Bronze", "#965446", "marrom rosado"],
+    ["177775", "Roxo Orquídea", "#801656", "roxo"],
+    ["177781", "Nude Diva", "#572820", "marrom escuro"],
+    ["177782", "Rosa Pink", "#cf1256", "pink magenta"],
+    ["177785", "Rosa Goiaba", "#a0013c", "vinho"],
+    ["177786", "Vermelho Rubi", "#b40723", "vermelho cereja"],
+    ["177788", "Nude Rose", "#ad564d", "nude terracota"],
+    ["177789", "Vermelho Alaranjado", "#ab2524", "vermelho"],
+    ["177791", "Vermelho Supremo", "#97162c", "vermelho escuro"],
+    ["177794", "Vinho Bordô", "#6f1828", "vinho escuro"],
+    ["177799", "Malva Rosado", "#a83c4b", "vermelho rosado"],
+    ["177811", "Nude Marrom", "#703330", "marrom avermelhado"],
+    ["177812", "Nude Marsala", "#92353d", "marrom avermelhado"],
+    ["177813", "Vermelho Malva", "#901727", "vermelho escuro"],
+    ["177814", "Vermelho Terracota", "#841f23", "vermelho escuro"],
   ]),
 ];
 
