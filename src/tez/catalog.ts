@@ -3570,6 +3570,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento metálico.",
     bareNames: true,
   },
+  "vult-ms": {
+    brand: "Vult",
+    name: "Matte Stick",
+    category: "BATOM · MATTE",
+    desc: "Batom em formato de lápis, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
