@@ -2844,6 +2844,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-dlay": {
+    brand: "Ruby Rose",
+    name: "Double Layer",
+    category: "BATOM LÍQUIDO · MATTE E GLOSS",
+    desc: "Duo de batom líquido em uma ponta e gloss transparente na outra.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6624,6 +6631,21 @@ export const PRODUCTS: Product[] = [
     ["hbl6526-6", "6", "#e78290", "rosa claro"],
     ["hbl6526-7", "7", "#dc9bb3", "malva"],
     ["hbl6526-8", "8", "#e76db0", "pink fúcsia"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A nota vale para o batom. O gloss da outra ponta é transparente. As amostras são iguais às da
+  // linha Lip Twice nos mesmos números: confirmar se as cores são as mesmas.
+  ...shades("rr-dlay", "estimada", [
+    ["hbl6102-dl10", "DL10", "#b32614", "vermelho"],
+    ["hbl6102-dl20", "DL20", "#b2493c", "vermelho queimado"],
+    ["hbl6102-dl30", "DL30", "#a9002b", "vermelho cereja"],
+    ["hbl6102-dl50", "DL50", "#94060e", "vermelho"],
+    ["hbl6102-dl60", "DL60", "#984b2f", "marrom avermelhado"],
+    ["hbl6102-dl70", "DL70", "#590916", "vinho escuro"],
+    ["hbl6102-dl80", "DL80", "#81382f", "marrom avermelhado"],
+    ["hbl6102-dl90", "DL90", "#930429", "vermelho escuro"],
+    ["hbl6102-dl110", "DL110", "#822841", "vinho"],
   ]),
 ];
 
