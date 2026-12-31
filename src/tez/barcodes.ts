@@ -2431,6 +2431,23 @@ export const EANS: Record<string, Ean[]> = {
   "rr-glq-hb5774": [{ code: "7900083002614", source: "marca" }], // BG04
   "rr-glq-hb5775": [{ code: "7900083002621", source: "marca" }], // BG05
   "rr-glq-hb5776": [{ code: "7900083002638", source: "marca" }], // BG06
+  "rr-mdm-hb86141": [{ code: "7900083000160", source: "marca" }], // CM01
+  "rr-mdm-hb86142": [{ code: "7900083000177", source: "marca" }], // CM02
+  "rr-mdm-hb86143": [{ code: "7900083000184", source: "marca" }], // CM03
+  "rr-mdm-hb86144": [{ code: "7900083000191", source: "marca" }], // CM04
+  "rr-mdm-hb86145": [{ code: "7900083000207", source: "marca" }], // CM05
+  "rr-mdm-hb86146": [{ code: "7900083000214", source: "marca" }], // CM06
+  "rr-mdm-hb86148": [{ code: "7900083000238", source: "marca" }], // CM08
+  "rr-mdm-hb86149": [{ code: "7900083000245", source: "marca" }], // CM09
+  "rr-mdm-hb861410": [{ code: "7900083000252", source: "marca" }], // CM10
+  "rr-mdm-hb861411": [{ code: "7900083000269", source: "marca" }], // CM11
+  "rr-mdm-hb861412": [{ code: "7900083000276", source: "marca" }], // CM12
+  "rr-mdm-hb861413": [{ code: "7900083000283", source: "marca" }], // CM13
+  "rr-mdm-hb861414": [{ code: "7900083000290", source: "marca" }], // CM14
+  "rr-mdm-hb861415": [{ code: "7900083000306", source: "marca" }], // CM15
+  "rr-mdm-hb861416": [{ code: "7900083000313", source: "marca" }], // CM16
+  "rr-mdm-hb861417": [{ code: "7900083000320", source: "marca" }], // CM17
+  "rr-mdm-hb861418": [{ code: "7900083000337", source: "marca" }], // CM18
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

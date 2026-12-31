@@ -3182,6 +3182,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-mdm": {
+    brand: "Ruby Rose",
+    name: "Mood Batom Duo Matte",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom em bala e batom líquido, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7381,6 +7388,29 @@ export const PRODUCTS: Product[] = [
     ["hb5774", "BG04", "#901712", "vermelho escuro"],
     ["hb5775", "BG05", "#781a35", "vinho"],
     ["hb5776", "BG06", "#bc665c", "nude terracota"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: A nota usa a bala. O lado líquido parece mais claro em alguns tons (CM16 e CM17 usam a mesma
+  // foto do líquido). CM01 é quase preto na bala: conferir.
+  ...shades("rr-mdm", "estimada", [
+    ["hb86141", "CM01", "#301a1d", "marrom escuro"],
+    ["hb86142", "CM02", "#70372c", "marrom avermelhado"],
+    ["hb86143", "CM03", "#97313b", "vermelho escuro"],
+    ["hb86144", "CM04", "#830201", "vermelho escuro"],
+    ["hb86145", "CM05", "#864132", "marrom avermelhado"],
+    ["hb86146", "CM06", "#7d0107", "vermelho escuro"],
+    ["hb86148", "CM08", "#980144", "vinho"],
+    ["hb86149", "CM09", "#920211", "vermelho escuro"],
+    ["hb861410", "CM10", "#873f33", "marrom avermelhado"],
+    ["hb861411", "CM11", "#690815", "vermelho escuro"],
+    ["hb861412", "CM12", "#c80130", "vermelho"],
+    ["hb861413", "CM13", "#d02822", "vermelho"],
+    ["hb861414", "CM14", "#f24e49", "coral"],
+    ["hb861415", "CM15", "#5f342a", "marrom escuro"],
+    ["hb861416", "CM16", "#a94556", "malva rosado"],
+    ["hb861417", "CM17", "#6f2d22", "marrom avermelhado"],
+    ["hb861418", "CM18", "#49151d", "vinho escuro"],
   ]),
 ];
 
