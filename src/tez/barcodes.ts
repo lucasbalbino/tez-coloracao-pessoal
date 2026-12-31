@@ -2098,6 +2098,10 @@ export const EANS: Record<string, Ean[]> = {
   "rr-time-hbl6701-4": [{ code: "7900083022704", source: "marca" }], // Boundless
   "rr-time-hbl6701-5": [{ code: "7900083022711", source: "marca" }], // Always
   "rr-time-hbl6701-6": [{ code: "7900083022728", source: "marca" }], // Forever
+  "rr-star-hbl6530-1": [{ code: "7900083021745", source: "marca" }], // Atlas
+  "rr-star-hbl6530-2": [{ code: "7900083021752", source: "marca" }], // Alya
+  "rr-star-hbl6530-3": [{ code: "7900083021769", source: "marca" }], // Polaris
+  "rr-star-hbl6530-4": [{ code: "7900083021776", source: "marca" }], // Capella
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

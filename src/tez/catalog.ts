@@ -2775,6 +2775,14 @@ export const LINES = {
     desc: "Lápis labial de textura cremosa.",
     bareNames: true,
   },
+  "rr-star": {
+    brand: "Ruby Rose",
+    name: "Wonder Starlight",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em caneta, de brilho translúcido.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

@@ -499,6 +499,13 @@ export const UNRATED: Unrated[] = [
     ["hbl6525-2", "Rise Flower"],
   ]),
   ...tones("rr-time", "fantasia", [["hbl6701-6", "Forever"]]),
+  // CONFERIR: O efeito é translúcido e só há foto da caneta. Atlas é incolor na foto.
+  ...tones("rr-star", "transparente", [["hbl6530-1", "Atlas"]]),
+  ...tones("rr-star", "amostra", [
+    ["hbl6530-2", "Alya"],
+    ["hbl6530-3", "Polaris"],
+    ["hbl6530-4", "Capella"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
