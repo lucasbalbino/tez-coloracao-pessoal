@@ -2989,6 +2989,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-rk": {
+    brand: "Ruby Rose",
+    name: "Radiant Kiss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6931,6 +6939,17 @@ export const PRODUCTS: Product[] = [
     ["hbl6200-4", "Self Love", "#c35e55", "nude terracota"],
     ["hbl6200-7", "Dream Big", "#d07377", "rosa nude"],
     ["hbl6200-8", "Chasing Dreams", "#c04c6f", "malva rosado"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("rr-rk", "estimada", [
+    ["hbl64001", "RK10", "#fe5744", "coral alaranjado"],
+    ["hbl64002", "RK20", "#b9856f", "nude terracota"],
+    ["hbl64003", "RK30", "#a46a58", "nude terracota"],
+    ["hbl64004", "RK40", "#b17b5d", "nude terracota"],
+    ["hbl64005", "RK50", "#a66258", "marrom rosado"],
+    ["hbl64006", "RK60", "#926756", "marrom taupe"],
   ]),
 ];
 

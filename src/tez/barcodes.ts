@@ -2260,6 +2260,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-chl-hbl6503-4": [{ code: "7900083012378", source: "marca" }], // CL40
   "rr-chl-hbl6503-5": [{ code: "7900083012385", source: "marca" }], // CL50
   "rr-chl-hbl6503-6": [{ code: "7900083012392", source: "marca" }], // CL60
+  "rr-rk-hbl64001": [{ code: "7900083011951", source: "marca" }], // RK10
+  "rr-rk-hbl64002": [{ code: "7900083011968", source: "marca" }], // RK20
+  "rr-rk-hbl64003": [{ code: "7900083011975", source: "marca" }], // RK30
+  "rr-rk-hbl64004": [{ code: "7900083011982", source: "marca" }], // RK40
+  "rr-rk-hbl64005": [{ code: "7900083011999", source: "marca" }], // RK50
+  "rr-rk-hbl64006": [{ code: "7900083012002", source: "marca" }], // RK60
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
