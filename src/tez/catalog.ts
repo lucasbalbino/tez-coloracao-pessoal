@@ -2300,6 +2300,14 @@ export const LINES = {
     desc: "Batom cremoso em bastão, da coleção Cereja Rouge.",
     bareNames: true,
   },
+  "bot-mgl": {
+    brand: "O Boticário",
+    name: "Make B. Gloss Labial",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, com uma versão sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5458,6 +5466,13 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em boticario.com.br em 30/12/2026: foto da textura, recorte no centro da amostra.
   ...shades("bot-mce", "estimada", [
     ["b58234", "Red Cherry", "#c51824", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: o brilho altera a leitura.
+  ...shades("bot-mgl", "estimada", [
+    ["b51173", "Rose Lover", "#a35d79", "malva"],
+    ["b51183", "Soft Silk", "#b68576", "nude terracota"],
+    ["b52867", "New Rose", "#ab5b5a", "marrom rosado"],
   ]),
 ];
 

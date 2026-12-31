@@ -400,6 +400,7 @@ export const UNRATED: Unrated[] = [
     ["b86339", "Lace Ballet"],
     ["b87271", "Lace Rose"],
   ]),
+  ...tones("bot-mgl", "transparente", [["b51180", "Crystal Icon"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

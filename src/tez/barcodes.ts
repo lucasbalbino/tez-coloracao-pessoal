@@ -1912,6 +1912,10 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mub-b87271": [{ code: "7891033872718", source: "deduzido" }], // Lace Rose
   "bot-mna-b86353": [{ code: "7891033863532", source: "marca" }], // Ai Que Loucura
   "bot-mce-b58234": [{ code: "7891033582341", source: "marca" }], // Red Cherry
+  "bot-mgl-b51173": [{ code: "7891033511730", source: "deduzido" }], // Rose Lover
+  "bot-mgl-b51183": [{ code: "7891033511839", source: "deduzido" }], // Soft Silk
+  "bot-mgl-b52867": [{ code: "7891033528677", source: "deduzido" }], // New Rose
+  "bot-mgl-b51180": [{ code: "7891033511808", source: "deduzido" }], // Crystal Icon
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
