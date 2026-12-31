@@ -2981,6 +2981,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-chl": {
+    brand: "Ruby Rose",
+    name: "Cherry Lips",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bisnaga, de cor suave e translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

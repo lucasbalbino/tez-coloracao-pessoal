@@ -590,6 +590,16 @@ export const UNRATED: Unrated[] = [
     ["hbl6502-1", "Eletric Red"],
     ["hbl6502-2", "Vintagem Rose"],
   ]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra.
+  ...tones("rr-chl", "amostra", [
+    ["hbl6503-1", "CL10"],
+    ["hbl6503-2", "CL20"],
+    ["hbl6503-3", "CL30"],
+    ["hbl6503-4", "CL40"],
+    ["hbl6503-5", "CL50"],
+    ["hbl6503-6", "CL60"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
