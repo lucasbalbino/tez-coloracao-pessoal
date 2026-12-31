@@ -2198,6 +2198,11 @@ export const EANS: Record<string, Ean[]> = {
   "rr-bes-bs10": [{ code: "7900083019001", source: "marca" }], // Close Friends
   "rr-bes-bs30": [{ code: "7900083019025", source: "marca" }], // Gossip
   "rr-bes-bs60": [{ code: "7900083019056", source: "marca" }], // Video Calls
+  "rr-ctg-bl30": [{ code: "7900083019926", source: "marca" }], // Love Letter
+  "rr-ctg-bl50": [{ code: "7900083019940", source: "marca" }], // Vinyl Record
+  "rr-ctg-bl60": [{ code: "7900083019957", source: "marca" }], // Classic Cinema
+  "rr-ctg-bl70": [{ code: "7900083019964", source: "marca" }], // Red Lips
+  "rr-ctg-bl80": [{ code: "7900083019971", source: "marca" }], // Cosmopolitan
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

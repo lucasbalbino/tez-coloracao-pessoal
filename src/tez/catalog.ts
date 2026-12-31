@@ -2908,6 +2908,12 @@ export const LINES = {
     category: "BATOM · ACETINADO",
     desc: "Batom em bastão, cremoso e luminoso.",
   },
+  "rr-ctg": {
+    brand: "Ruby Rose",
+    name: "Classic Thing",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de cobertura intensa.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6767,6 +6773,16 @@ export const PRODUCTS: Product[] = [
     ["GB20", "Jane", "#d88479", "nude rosado"],
     ["GB30", "Emily", "#da7a7e", "rosa nude"],
     ["GB60", "Annalise", "#7f2128", "vermelho escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: O acabamento matte foi deduzido da amostra: a marca não o informa.
+  ...shades("rr-ctg", "estimada", [
+    ["BL30", "Love Letter", "#84080f", "vermelho escuro"],
+    ["BL50", "Vinyl Record", "#9d4637", "marrom avermelhado"],
+    ["BL60", "Classic Cinema", "#771513", "vermelho escuro"],
+    ["BL70", "Red Lips", "#a61014", "vermelho"],
+    ["BL80", "Cosmopolitan", "#c20034", "vermelho cereja"],
   ]),
 ];
 
