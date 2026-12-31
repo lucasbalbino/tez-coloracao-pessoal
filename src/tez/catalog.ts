@@ -3613,6 +3613,13 @@ export const LINES = {
     desc: "Batom em bastão da linha Basic.",
     bareNames: true,
   },
+  "vult-lm": {
+    brand: "Vult",
+    name: "Vult Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de alta cobertura e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8391,6 +8398,17 @@ export const PRODUCTS: Product[] = [
     ["10", "Cor 10", "#b37671", "nude rosado"],
     ["11", "Cor 11", "#680102", "vermelho escuro"],
     ["12", "Cor 12", "#ba664c", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-lm", "estimada", [
+    ["01", "Cor 01", "#ac837d", "nude"],
+    ["02", "Cor 02", "#b89790", "nude"],
+    ["03", "Cor 03", "#b98b8d", "nude rosado"],
+    ["04", "Cor 04", "#a85174", "malva escuro"],
+    ["05", "Cor 05", "#973536", "vermelho queimado"],
+    ["06", "Cor 06", "#7e2827", "vermelho escuro"],
+    ["07", "Cor 07", "#884a4b", "marrom avermelhado"],
+    ["08", "Cor 08", "#663c40", "marrom escuro"],
   ]),
 ];
 

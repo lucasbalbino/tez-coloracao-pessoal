@@ -2861,6 +2861,14 @@ export const EANS: Record<string, Ean[]> = {
   "vult-bs-10": [{ code: "7899852013831", source: "varejo" }], // Cor 10
   "vult-bs-11": [{ code: "7899852013848", source: "varejo" }], // Cor 11
   "vult-bs-12": [{ code: "7899852013855", source: "varejo" }], // Cor 12
+  "vult-lm-01": [{ code: "7899852003658", source: "varejo" }], // Cor 01
+  "vult-lm-02": [{ code: "7899852003665", source: "varejo" }], // Cor 02
+  "vult-lm-03": [{ code: "7899852003672", source: "varejo" }], // Cor 03
+  "vult-lm-04": [{ code: "7899852003689", source: "varejo" }], // Cor 04
+  "vult-lm-05": [{ code: "7899852003696", source: "varejo" }], // Cor 05
+  "vult-lm-06": [{ code: "7899852003702", source: "varejo" }], // Cor 06
+  "vult-lm-07": [{ code: "7899852003719", source: "varejo" }], // Cor 07
+  "vult-lm-08": [{ code: "7899852003726", source: "varejo" }], // Cor 08
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
