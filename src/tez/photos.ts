@@ -3136,4 +3136,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-fduo-hb8225373": rr("produto/16684298951280_zoom.jpg"),
   "rr-fduo-hb8225374": rr("produto/16553222954041_zoom.jpg"),
   "rr-fduo-hb8225375": rr("produto/16552944655145_zoom.jpg"),
+  "rr-gb-hb8222coco": rr("produto/16552944709649_zoom.jpg"),
+  "rr-gb-hb8222pea": rr("produto/16553150948374_zoom.jpg"),
+  "rr-gb-hb8222sug": rr("produto/16684551006634_zoom.jpg"),
 };

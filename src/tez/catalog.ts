@@ -3336,6 +3336,14 @@ export const LINES = {
     desc: "Duo de batom líquido matte em uma ponta e metálico na outra.",
     bareNames: true,
   },
+  "rr-gb": {
+    brand: "Ruby Rose",
+    name: "Glossy Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial em bisnaga, de brilho incolor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

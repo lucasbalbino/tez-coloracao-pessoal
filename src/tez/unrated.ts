@@ -675,6 +675,11 @@ export const UNRATED: Unrated[] = [
     ["hb557", "Pitaya Pool"],
   ]),
   ...tones("rr-mcool", "amostra", [["hb82191", "Vermelho Metalizado"]]),
+  ...tones("rr-gb", "transparente", [
+    ["hb8222coco", "Coconut"],
+    ["hb8222pea", "Peachilicious"],
+    ["hb8222sug", "Sugar Berry"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
