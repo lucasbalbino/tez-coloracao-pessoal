@@ -2381,6 +2381,13 @@ export const LINES = {
     desc: "Batom cremoso em bastão, da coleção By Amor.",
     bareNames: true,
   },
+  "bot-ipp": {
+    brand: "O Boticário",
+    name: "Intense Pop!",
+    category: "BATOM · CREMOSO E MATTE",
+    desc: "Batom em bastão, com tons cremosos e matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5605,6 +5612,18 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
   ...shades("bot-iam", "estimada", [
     ["b54678", "Vermelho", "#c42b3d", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Rosa Malva, Vermelho e
+  // Magenta, a cartela de cores oficial da linha, recorte dentro de cada faixa.
+  // CONFERIR: Rosa Malva, Vermelho e Magenta saíram do site. Vermelho e Magenta não têm código da loja: o id
+  // é o nome.
+  ...shades("bot-ipp", "estimada", [
+    ["b02094", "Bege Amêndoa", "#64282a", "marrom escuro"],
+    ["b02100", "Rosa", "#b4445c", "rosa queimado"],
+    ["b02215", "Rosa Telha", "#8d4b57", "malva escuro"],
+    ["b57766", "Rosa Malva", "#ce474e", "rosa coral"],
+    ["vermelho", "Vermelho", "#b41927", "vermelho cereja"],
+    ["magenta", "Magenta", "#76262d", "vinho escuro"],
   ]),
 ];
 

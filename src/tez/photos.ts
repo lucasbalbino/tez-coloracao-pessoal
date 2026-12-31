@@ -2206,4 +2206,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-iar-b53849": qdb("B53849/f271020c-f845-4489-ba87-4f492b19b289-bot-53849-intense-arraso-vermelho-frontal-01.jpg"),
   "bot-iar-b53850": qdb("B53850/217c3767-9a72-400c-af31-c6cc07c10bdc-bot-53850-intense-arraso-rosa-frontal-01.jpg"),
   "bot-iam-b54678": qdb("B54678/60b790c6-9b8a-45bc-a078-be6244288b7e-bot-54678-intense-amor-batom-amor-vermelho-frontal-01.jpg"),
+  "bot-ipp-b02094": qdbs("B02094/INTENSE-BATOM-CREMOSO-POP-BEGE-AMENDOA_B02094.jpg"),
+  "bot-ipp-b02100": qdbs("B02100/INTENSE-BATOM-CREMOSO-POP-ROSA_B02100.jpg"),
+  "bot-ipp-b02215": qdbs("B02215/INTENSE-BATOM-MATE-POP-ROSA-TELHA_B02215.jpg"),
 };

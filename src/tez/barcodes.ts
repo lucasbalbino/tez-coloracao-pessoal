@@ -1944,6 +1944,10 @@ export const EANS: Record<string, Ean[]> = {
   "bot-iar-b53849": [{ code: "7891033538492", source: "deduzido" }], // Pôr do Sol
   "bot-iar-b53850": [{ code: "7891033538508", source: "deduzido" }], // Eu Sou Mais Eu
   "bot-iam-b54678": [{ code: "7891033546787", source: "marca" }], // Vermelho
+  "bot-ipp-b02094": [{ code: "7891033020942", source: "deduzido" }], // Bege Amêndoa
+  "bot-ipp-b02100": [{ code: "7891033021000", source: "deduzido" }], // Rosa
+  "bot-ipp-b02215": [{ code: "7891033022151", source: "deduzido" }], // Rosa Telha
+  "bot-ipp-b57766": [{ code: "7891033577668", source: "varejo" }], // Rosa Malva
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

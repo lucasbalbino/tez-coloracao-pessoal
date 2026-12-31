@@ -420,6 +420,8 @@ export const UNRATED: Unrated[] = [
   ]),
   // Saiu do site, sem foto nem código da loja: o id é o nome.
   ...tones("bot-iam", "amostra", [["marrom", "Marrom"]]),
+  // Sem foto nem código da loja: o id é o nome.
+  ...tones("bot-ipp", "amostra", [["bege-castanho", "Bege Castanho"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
