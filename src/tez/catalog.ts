@@ -3396,6 +3396,13 @@ export const LINES = {
     desc: "Lapiseira labial retrátil.",
     bareNames: true,
   },
+  "vult-ml": {
+    brand: "Vult",
+    name: "Matte Lips",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7946,6 +7953,24 @@ export const PRODUCTS: Product[] = [
     ["z95080", "Rosé", "#925b56", "marrom rosado"],
     ["z95104", "Vermelho Rubi", "#ba2d2c", "vermelho"],
     ["z95106", "Malva", "#a2354c", "vinho"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: "Marsala Isso É Mais Que Um Batom" é uma edição de campanha. A bala parece mais rosada que a do Marsala da linha e não há amostra oficial, então entra sem nota. A Beleza na Web escreve "Isso Não é Só Um Batom".
+  ...shades("vult-ml", "estimada", [
+    ["102659", "Rosé", "#ae555a", "malva rosado"],
+    ["102663", "Caramelo", "#b7594f", "nude terracota"],
+    ["102665", "Castanho", "#b55e5d", "rosa queimado"],
+    ["102660", "Canela", "#ba514c", "nude terracota"],
+    ["102661", "Avelã", "#ba5c4c", "nude terracota"],
+    ["102662", "Terracota", "#c2514c", "nude terracota"],
+    ["102664", "Rosa Fucsia", "#d1255e", "pink magenta"],
+    ["102666", "Rosa Magenta", "#ba365e", "pink magenta"],
+    ["102667", "Marsala", "#80262d", "vermelho escuro"],
+    ["102668", "Uva", "#5e2032", "vinho escuro"],
+    ["102626", "Vermelho Real", "#cc1220", "vermelho"],
+    ["102623", "Vermelho Carmim", "#b32c2d", "vermelho"],
+    ["z54854", "Rosa Paixão", "#ad423c", "vermelho queimado"],
+    ["z54853", "Marrom Chocolate", "#6b3125", "marrom avermelhado"],
   ]),
 ];
 
