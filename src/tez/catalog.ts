@@ -2629,6 +2629,13 @@ export const LINES = {
     desc: "Batom em bala cremoso e hidratante.",
     bareNames: true,
   },
+  "avon-cthc": {
+    brand: "Avon",
+    name: "Color Trend Kiss Hidra Chocolate",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso da coleção Chocolate.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6219,6 +6226,12 @@ export const PRODUCTS: Product[] = [
     ["135586", "Pipoca Doce", "#8e2826", "vermelho escuro"],
     ["135587", "Flamingo", "#c56245", "nude terracota"],
     ["135588", "Rosa Chiclete", "#db346c", "pink"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-cthc", "estimada", [
+    ["156971", "Chocolate ao Leite", "#a24443", "marrom avermelhado"],
+    ["156972", "Chocolate Belga", "#8d4145", "marrom avermelhado"],
   ]),
 ];
 

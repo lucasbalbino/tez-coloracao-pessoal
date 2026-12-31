@@ -2451,4 +2451,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "avon-cth-135586": avon("produtos/135586.jpg"),
   "avon-cth-135587": avon("produtos/135587.jpg"),
   "avon-cth-135588": avon("produtos/135588.jpg"),
+  "avon-cthc-156971": avon("produtos/800/156971.jpg"),
+  "avon-cthc-156972": avon("produtos/800/156972.jpg"),
 };
