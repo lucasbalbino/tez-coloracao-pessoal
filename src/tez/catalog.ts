@@ -3438,6 +3438,14 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte aveludado, criado com Camila Loures.",
     bareNames: true,
   },
+  "vult-gl": {
+    brand: "Vult",
+    name: "Glossy Lips 24/7",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de efeito molhado, com versões peroladas e incolor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8064,6 +8072,18 @@ export const PRODUCTS: Product[] = [
     ["103773", "Malva Madrid", "#8f3448", "vinho"],
     ["z50786", "Avelã Punta Cana", "#7d3c3a", "marrom avermelhado"],
     ["z53278", "Marrom Vegas", "#7a443a", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  // CONFERIR: Amora não está no site da marca, só no varejo. A amostra da loja é marrom-escura e o aplicador é rosa, então entra sem nota.
+  // CONFERIR: Vermelho Rubi: a amostra oficial é bem mais clara que a textura. Conferir no produto.
+  // CONFERIR: Pérola Cintilante: gloss perolado, com pouca cor nos lábios. Se ficar quase transparente, passa para `transparente`.
+  // CONFERIR: Acabamento com brilho: ele altera a leitura da cor na imagem.
+  ...shades("vult-gl", "estimada", [
+    ["z54898", "Pérola Cintilante", "#feb684", "pêssego"],
+    ["z53489", "Pêssego Cintilante", "#cd736b", "nude rosado"],
+    ["z50670", "Rosa", "#ba5d65", "malva rosado"],
+    ["z50671", "Vermelho Rubi", "#f74e53", "coral"],
+    ["z50672", "Bronze", "#7b2c32", "marrom avermelhado"],
   ]),
 ];
 

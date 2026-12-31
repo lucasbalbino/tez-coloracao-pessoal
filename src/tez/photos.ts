@@ -38,6 +38,8 @@ const payot = (id: number, file: string) => (px: number) => `https://payottatix.
 const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/product_variation_images/full/${file}`;
 /** A Avon usa o servidor de imagens da Natura. */
 const avon = (file: string) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/${file}?sw=${px}&q=80`;
+/** Tons da Vult que só têm foto na loja da Amo Beleza. */
+const amo = (id: number, file: string) => (px: number) => `https://amobeleza.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Um tamanho só: o maior que a loja da Ruby Rose publica. */
 const rr = (file: string) => () => `https://static.cdnlive.com.br/uploads/724/${file}`;
 
@@ -3230,4 +3232,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-cl-103773": qdb("103773/93f64c3e-f6d8-4e31-9490-5d73aa4b0ccc-z50785-principal.jpg"),
   "vult-cl-z50786": qdb("Z50786/fd8308f7-c264-4a98-9f43-0bbdf67b5f27-z50786-principal.jpg"),
   "vult-cl-z53278": qdb("Z53278/697ed95c-f0c9-4099-a681-8a0f64632335-z53278-principal.jpg"),
+  "vult-gl-z54421": qdb("Z54421/1b0d840a-a0e4-479a-998e-a913e1159880-54421-1.jpg"),
+  "vult-gl-z54898": qdb("Z54898/0555676d-27fc-4c13-9d94-5cf97515362e-7899852025827-z54898-gloss-labial-perola-cintilante-glossy-lips-5-2ml-frontal.jpg"),
+  "vult-gl-z53489": qdb("Z53489/e773acbe-f578-4533-a2a4-a4143babd345-53489-1.jpg"),
+  "vult-gl-z50670": qdb("Z50670/a8455452-a901-4454-b5f8-9732c637b235-vult-50670-glossy-lips-rosa-frontal-01.jpg"),
+  "vult-gl-z50671": qdb("Z50671/018c2723-5a82-4278-9580-d74b227df013-z50671-1.jpg"),
+  "vult-gl-z50672": qdb("Z50672/381e935a-f00a-4d41-8aa7-d3b3c9ca7b06-50672-1.jpg"),
+  "vult-gl-amora": amo(359853, "19628_1.jpg"),
 };

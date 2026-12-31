@@ -692,6 +692,12 @@ export const UNRATED: Unrated[] = [
   ...tones("vult-ml", "amostra", [
     ["z59795", "Marsala Isso É Mais Que Um Batom"],
   ]),
+  ...tones("vult-gl", "transparente", [
+    ["z54421", "Incolor"],
+  ]),
+  ...tones("vult-gl", "amostra", [
+    ["amora", "Amora"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
