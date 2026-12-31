@@ -3367,6 +3367,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte e alta cobertura.",
     bareNames: true,
   },
+  "vult-ic": {
+    brand: "Vult",
+    name: "Iconic Cream",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão, cremoso e de alta pigmentação.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7878,6 +7885,17 @@ export const PRODUCTS: Product[] = [
     ["z90948", "Vermelho Se Joga", "#c32735", "vermelho"],
     ["z90945", "Marrom Vapt Vult", "#904530", "marrom avermelhado"],
     ["z90947", "Marrom Chegou e Ficou", "#662b23", "marrom avermelhado"],
+  ]),
+  // Cores lidas em vult.com.br em 31/12/2026: amostra chapada oficial da cor, recorte central.
+  ...shades("vult-ic", "estimada", [
+    ["z90935", "Nude Tô de Boa", "#a35146", "nude terracota"],
+    ["z90934", "Rosa Quase Nude", "#b34c4f", "rosa queimado"],
+    ["z90936", "Rosa Vou de Vult", "#ac4352", "vermelho rosado"],
+    ["z90942", "Vinho Juro Por Tudo", "#4f202a", "vinho escuro"],
+    ["z90939", "Coral A Gente Se Fala", "#b7403a", "vermelho queimado"],
+    ["z90943", "Vermelho Sem Filtro", "#a02827", "vermelho queimado"],
+    ["z90938", "Marrom É Sobre Isso", "#874628", "marrom avermelhado"],
+    ["z90940", "Marrom Pausa Pro Café", "#95593d", "nude terracota"],
   ]),
 ];
 

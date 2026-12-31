@@ -2690,6 +2690,14 @@ export const EANS: Record<string, Ean[]> = {
   "vult-im-z90948": [{ code: "7899852031996", source: "varejo" }], // Vermelho Se Joga
   "vult-im-z90945": [{ code: "7899852031965", source: "varejo" }], // Marrom Vapt Vult
   "vult-im-z90947": [{ code: "7899852031989", source: "varejo" }], // Marrom Chegou e Ficou
+  "vult-ic-z90935": [{ code: "7899852031873", source: "varejo" }], // Nude Tô de Boa
+  "vult-ic-z90934": [{ code: "7899852031866", source: "varejo" }], // Rosa Quase Nude
+  "vult-ic-z90936": [{ code: "7899852031880", source: "varejo" }], // Rosa Vou de Vult
+  "vult-ic-z90942": [{ code: "7899852031934", source: "varejo" }], // Vinho Juro Por Tudo
+  "vult-ic-z90939": [{ code: "7899852031903", source: "varejo" }], // Coral A Gente Se Fala
+  "vult-ic-z90943": [{ code: "7899852031941", source: "varejo" }], // Vermelho Sem Filtro
+  "vult-ic-z90938": [{ code: "7899852031897", source: "varejo" }], // Marrom É Sobre Isso
+  "vult-ic-z90940": [{ code: "7899852031910", source: "varejo" }], // Marrom Pausa Pro Café
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

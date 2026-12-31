@@ -3152,4 +3152,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "vult-im-z90948": qdb("Z90948/13b7b96e-a63f-428e-9e09-30e7d832589f-vult-03-26-batom-iconic-matte-vermelho-sejoga-90948-1.jpg"),
   "vult-im-z90945": qdb("Z90945/9cb49f09-890c-499c-a737-61a5e0c6fbb9-vult-03-26-batom-iconic-matte-marrom-vapt-vult-90945-1.jpg"),
   "vult-im-z90947": qdb("Z90947/7093fb6e-93e0-48d3-841c-6ab437bbe311-vult-03-26-batom-iconic-matte-marrom-ficou-90947-1.jpg"),
+  "vult-ic-z90935": qdb("Z90935/404a54b0-5388-4d50-95db-1bf9b5309385-vult-03-26-batom-iconic-cream-201-nude-boa-90935-1.jpg"),
+  "vult-ic-z90934": qdb("Z90934/6a74758c-6df4-44e7-9af4-40847c170fa5-vult-03-26-batom-iconic-cream-202-rosa-nude-90934-1.jpg"),
+  "vult-ic-z90936": qdb("Z90936/90217609-a593-400d-978c-17fa0ae40da3-vult-03-26-batom-iconic-cream-203-rosa-vult-90936-1.jpg"),
+  "vult-ic-z90942": qdb("Z90942/de888b5c-5dc1-4113-b119-1fcc590fbcba-vult-03-26-batom-iconic-cream-204-vinho-90942-1.jpg"),
+  "vult-ic-z90939": qdb("Z90939/0c39892e-2a6c-4265-808f-2611d510f065-vult-03-26-batom-iconic-cream-205-coral-90939-1.jpg"),
+  "vult-ic-z90943": qdb("Z90943/52570a49-8a49-4e00-b171-07be0026cf1d-vult-03-26-batom-iconic-cream-206-vermelho-90943-1.jpg"),
+  "vult-ic-z90938": qdb("Z90938/2f8f1cc4-f32f-4ac2-9807-d00278af923b-vult-03-26-batom-iconic-cream-207-marrom-90938-1.jpg"),
+  "vult-ic-z90940": qdb("Z90940/2de91d6c-a35c-40f1-8c37-8b37d4e40e73-vult-03-26-batom-iconic-cream-208-marrom-cafe-90940-1.jpg"),
 };
