@@ -98,6 +98,7 @@ tem o login, os termos de uso e a política de privacidade abrem sem conta.
   navegador, a quem entra sem cartela; o registro fica em `storage.ts`. Sair da conta o apaga.
 - `src/tez/ColorScene.tsx` - a cena do passo 1 da apresentação: a pessoa e as cores.
 - `src/tez/Unveil.tsx` - a passagem para o site, quando a pessoa escolhe a cartela pela primeira vez.
+- `src/tez/PhotoCrop.tsx` - o enquadramento da foto do perfil, em "editar dados"; o recorte é feito em `photo.ts`.
 - `src/tez/Wheel.tsx` e `src/tez/PickSeason.tsx` - a roda e a tela de escolha da cartela.
 - `src/tez/data.ts` - as estações e as cores da marca (`INST`).
 - `src/tez/stories.ts` - o texto de cada cartela em `/cartela`.

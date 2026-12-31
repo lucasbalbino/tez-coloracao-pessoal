@@ -7,7 +7,8 @@ import { Avatar } from "./Avatar";
 import { FONT_MONO } from "./data";
 import { Button } from "./ds";
 import type { Theme } from "./logic";
-import { shrinkPhoto } from "./photo";
+import { centered, cropPhoto, openPhoto } from "./photo";
+import { PhotoCrop } from "./PhotoCrop";
 import { editErrors, today, type EditDraft } from "./profile";
 import { profileOf, type AppState } from "./useTez";
 
@@ -17,6 +18,8 @@ export function EditFields({ st, T, onChange }: { st: AppState; T: Theme; onChan
   const profile = profileOf(st);
   const file = useRef<HTMLInputElement>(null);
   const [photoState, setPhotoState] = useState<"idle" | "busy" | "error">("idle");
+  /** A foto que está sendo enquadrada, e a que valia antes dela. */
+  const [cropping, setCropping] = useState<{ image: HTMLCanvasElement; before: string; key: number } | null>(null);
 
   const label: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 13, letterSpacing: ".16em", color: T.muted };
   const input = (err?: string): React.CSSProperties => ({
@@ -31,8 +34,13 @@ export function EditFields({ st, T, onChange }: { st: AppState; T: Theme; onChan
     e.target.value = "";
     if (!picked) return;
     setPhotoState("busy");
-    shrinkPhoto(picked).then(
-      (ownPhoto) => { onChange({ ownPhoto }); setPhotoState("idle"); },
+    openPhoto(picked).then(
+      (image) => {
+        // Já começa valendo o centro da foto, mesmo que a pessoa não mexa em nada.
+        onChange({ ownPhoto: cropPhoto(image, centered(image)) });
+        setCropping({ image, before: cropping ? cropping.before : draft.ownPhoto, key: Date.now() });
+        setPhotoState("idle");
+      },
       () => setPhotoState("error"),
     );
   };
@@ -41,13 +49,20 @@ export function EditFields({ st, T, onChange }: { st: AppState; T: Theme; onChan
     <div style={{ display: "flex", flexDirection: "column", gap: 26 }}>
       <div>
         <span style={label}>FOTO DO PERFIL</span>
-        <div style={{ display: "flex", alignItems: "center", gap: 18, marginTop: 12 }}>
-          <div style={{ width: 84, height: 84, border: `1px solid ${T.line}`, background: T.surface, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-            <Avatar photo={draft.ownPhoto || profile.googlePhoto} fan={56} />
-          </div>
+        <div style={{ display: "flex", flexDirection: cropping ? "column" : "row", alignItems: cropping ? "stretch" : "center", gap: cropping ? 14 : 18, marginTop: 12 }}>
+          {cropping ? (
+            // Outra foto, outro recorte: a chave recomeça do centro.
+            <PhotoCrop key={cropping.key} image={cropping.image} T={T} onChange={(ownPhoto) => onChange({ ownPhoto })} />
+          ) : (
+            <div style={{ width: 84, height: 84, border: `1px solid ${T.line}`, background: T.surface, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+              <Avatar photo={draft.ownPhoto || profile.googlePhoto} fan={56} />
+            </div>
+          )}
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "4px 8px" }}>
             <Button size="sm" busy={photoState === "busy"} onClick={() => file.current?.click()}>{draft.ownPhoto || profile.googlePhoto ? "trocar foto" : "escolher foto"}</Button>
-            {draft.ownPhoto && (
+            {cropping ? (
+              <Button size="sm" variant="text" onClick={() => { onChange({ ownPhoto: cropping.before }); setCropping(null); }}>desfazer</Button>
+            ) : draft.ownPhoto && (
               <Button size="sm" variant="text" onClick={() => onChange({ ownPhoto: "" })}>{profile.googlePhoto ? "usar a do Google" : "remover"}</Button>
             )}
           </div>

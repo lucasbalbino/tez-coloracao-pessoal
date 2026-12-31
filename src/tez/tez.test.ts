@@ -9,6 +9,7 @@ import { daily, TITLES } from "./daily";
 import { INST, SEASONS, SWATCH_NAME } from "./data";
 import { STORIES } from "./stories";
 import { ALIGNED, analyze, compatible, contrast, describe, endsOf, makeTheme, mix, oneEndFits, ranking, GREAT, scoreOf, USABLE } from "./logic";
+import { centered, cropSide, fitCrop, MAX_ZOOM } from "./photo";
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
@@ -150,6 +151,22 @@ test("parecidos são do mesmo tipo de produto sempre que há cor próxima nele",
     if (list.every(same)) changed++;
   }
   assert.ok(changed > 0);
+});
+
+test("o recorte da foto nunca sai da imagem, começa no centro e respeita os limites", () => {
+  const wide = { width: 1600, height: 900 };
+  assert.deepEqual(centered(wide), { x: 800, y: 450, zoom: 1 });
+  assert.deepEqual(fitCrop(wide, centered(wide)), centered(wide));
+  // Sem aproximar, uma foto deitada só corre para os lados.
+  assert.deepEqual(fitCrop(wide, { x: 0, y: 0, zoom: 1 }), { x: 450, y: 450, zoom: 1 });
+  assert.deepEqual(fitCrop(wide, { x: 9999, y: 9999, zoom: 2 }), { x: 1375, y: 675, zoom: 2 });
+  assert.equal(fitCrop(wide, { x: 800, y: 450, zoom: 0.1 }).zoom, 1);
+  assert.equal(fitCrop(wide, { x: 800, y: 450, zoom: 99 }).zoom, MAX_ZOOM);
+  for (const img of [wide, { width: 900, height: 1600 }, { width: 500, height: 500 }])
+    for (const zoom of [1, 1.7, MAX_ZOOM]) for (const [x, y] of [[-50, 5000], [5000, -50], [300, 300]]) {
+      const c = fitCrop(img, { x, y, zoom }), half = cropSide(img, zoom) / 2;
+      assert.ok(c.x - half >= 0 && c.x + half <= img.width && c.y - half >= 0 && c.y + half <= img.height, JSON.stringify(c));
+    }
 });
 
 test("dados salvos inválidos são descartados", () => {
