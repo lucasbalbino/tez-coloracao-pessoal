@@ -2952,6 +2952,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-lux": {
+    brand: "Ruby Rose",
+    name: "Satin Lip Luxe",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bala, de acabamento acetinado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6858,6 +6865,15 @@ export const PRODUCTS: Product[] = [
     ["hbl6201-8", "SL08", "#945a46", "nude terracota"],
     ["hbl6201-9", "SL09", "#993a63", "ameixa"],
     ["hbl6201-10", "SL10", "#734945", "marrom"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto da bala do batom, recorte liso no centro da
+  // face.
+  // CONFERIR: As balas parecem escuras nas fotos: conferir LL10 e LL50.
+  ...shades("rr-lux", "estimada", [
+    ["hbl6000-1", "LL10", "#5a000b", "vermelho escuro"],
+    ["hbl6000-2", "LL20", "#702b34", "marrom avermelhado"],
+    ["hbl6000-3", "LL30", "#8b3244", "vinho"],
+    ["hbl6000-5", "LL50", "#4e2124", "vinho escuro"],
   ]),
 ];
 
