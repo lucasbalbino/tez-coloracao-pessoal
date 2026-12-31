@@ -12,7 +12,7 @@ import { ALIGNED, analyze, compatible, contrast, describe, endsOf, makeTheme, mi
 import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
-import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
+import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, productKind, OTHER_KIND, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, duoUse, tipKindOf, TIPS, type TipKind } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
@@ -123,11 +123,33 @@ test("parecidos são os mais próximos de outras marcas, uma por produto, e o so
     assert.deepEqual(similarTo(p, 4), four, p.id);
   }
   // A mesma cor em outra marca não fica atrás de uma cor distante.
-  const p = PRODUCTS[0], gap = (x: Product) => Math.min(...endsOf(x).map((e) => distance(e.shade, p.shade)));
+  const p = PRODUCTS[0], gap = (x: Product) => Math.min(...endsOf(x).map((e) => distance(e.shade, p.shade))) + (productKind(x.category) === productKind(p.category) ? 0 : OTHER_KIND);
   for (const x of similarTo(p, 4)) {
     const own = PRODUCTS.filter((y) => y.brand === x.brand);
     assert.equal(gap(x), Math.min(...own.map(gap)), x.id);
   }
+});
+
+test("parecidos são do mesmo tipo de produto sempre que há cor próxima nele", () => {
+  for (const { category } of Object.values(LINES)) assert.ok(productKind(category) || category === "PRIMER LABIAL · INCOLOR", category);
+  for (const [category, kind] of [
+    ["BATOM · MATTE", "batom"], ["BATOM EM LÁPIS · MATTE", "batom"], ["BATOM LÍQUIDO · MATTE", "batom líquido"], ["MOUSSE LABIAL · MATTE", "batom líquido"],
+    ["LÁPIS · OLHOS E LÁBIOS", "lápis"], ["BÁLSAMO · MULTIFUNCIONAL", "multifuncional"], ["BÁLSAMO LABIAL · COM COR", "bálsamo"], ["CANETA LABIAL · TINT", "tinta"],
+  ]) assert.equal(productKind(category), kind, category);
+  let changed = 0;
+  // Um produto de cada linha basta para passar por todos os tipos.
+  for (const p of new Map(PRODUCTS.map((x) => [`${x.brand} ${x.line}`, x])).values()) {
+    const list = similarTo(p, 4), same = (x: Product) => productKind(x.category) === productKind(p.category);
+    const far = (x: Product) => Math.min(...endsOf(x).flatMap((a) => endsOf(p).map((b) => distance(a.shade, b.shade))));
+    // Os do mesmo tipo vêm na frente, a não ser que a cor deles já seja bem distante.
+    const first = list.findIndex((x) => !same(x));
+    if (first >= 0) for (const x of list.slice(first)) if (same(x)) assert.ok(far(x) >= OTHER_KIND, `${p.id} ${x.id}`);
+    // Outro tipo só entra se faltarem marcas com cor próxima no mesmo.
+    const near = new Set(PRODUCTS.filter((x) => x.brand !== p.brand && same(x) && far(x) < OTHER_KIND).map((x) => x.brand));
+    assert.ok(list.filter(same).length >= Math.min(4, near.size), p.id);
+    if (list.every(same)) changed++;
+  }
+  assert.ok(changed > 0);
 });
 
 test("dados salvos inválidos são descartados", () => {
