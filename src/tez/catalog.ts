@@ -2557,6 +2557,13 @@ export const LINES = {
     desc: "Batom em bala de acabamento cremoso, com FPS 15.",
     bareNames: true,
   },
+  "avon-hm": {
+    brand: "Avon",
+    name: "Hydramatic Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala matte com núcleo hidratante.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6024,6 +6031,26 @@ export const PRODUCTS: Product[] = [
     ["135526", "Vermelho Puro", "#cf2a37", "vermelho"],
     ["135531", "Vermelho Maçã", "#ac1d3b", "vermelho rosado"],
     ["135533", "Vinho Fino", "#8d2226", "vermelho escuro"],
+  ]),
+  // Cores lidas em avon.com.br em 30/12/2026: amostra de cor oficial de cada tom, lida em pixels no arquivo
+  // original do site da marca.
+  ...shades("avon-hm", "estimada", [
+    ["135076", "Malva Marsala", "#682639", "ameixa escuro"],
+    ["135077", "Nude Irresistível", "#8a494a", "marrom avermelhado"],
+    ["135078", "Vermelho Obsessão", "#bd061e", "vermelho"],
+    ["135510", "Nude Bordô", "#510622", "vinho escuro"],
+    ["135511", "Nude Intenso", "#5f181a", "marrom avermelhado"],
+    ["135512", "Nude Suave", "#a5604e", "nude terracota"],
+    ["135514", "Vermelho Icônico", "#962629", "vermelho escuro"],
+    ["135517", "Vinho Autoral", "#551126", "vinho escuro"],
+    ["148279", "Rosa Blush", "#ca556f", "malva rosado"],
+    ["148280", "Rosa Rosê", "#862a3b", "vinho"],
+    ["148281", "Vermelho Cereja", "#5d1027", "vinho escuro"],
+    ["152748", "Malva Queimado", "#852f3a", "vinho"],
+    ["152749", "Magenta Suave", "#88064c", "ameixa"],
+    ["200630", "Marrom Intenso", "#421824", "vinho escuro"],
+    ["200631", "Rosa Framboesa", "#77193e", "vinho"],
+    ["200632", "Rose Sutil", "#852f48", "vinho"],
   ]),
 ];
 
