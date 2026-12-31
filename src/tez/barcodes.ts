@@ -2167,6 +2167,12 @@ export const EANS: Record<string, Ean[]> = {
   "rr-ltw-hbl6101-lt90": [{ code: "7900083019445", source: "marca" }], // LT90
   "rr-ltw-hbl6101-lt100": [{ code: "7900083019452", source: "marca" }], // LT100
   "rr-ltw-hbl6101-lt110": [{ code: "7900083019469", source: "marca" }], // LT110
+  "rr-gn-bm10": [{ code: "7900083019254", source: "marca" }], // Preparty
+  "rr-gn-bm20": [{ code: "7900083019261", source: "marca" }], // Snacks
+  "rr-gn-bm30": [{ code: "7900083019278", source: "marca" }], // Game Mess
+  "rr-gn-bm40": [{ code: "7900083019285", source: "marca" }], // Comfort Food
+  "rr-gn-bm50": [{ code: "7900083019292", source: "marca" }], // Streaming
+  "rr-gn-bm60": [{ code: "7900083019308", source: "marca" }], // Talkies
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -2858,6 +2858,13 @@ export const LINES = {
     desc: "Duo de batom líquido e batom em bala, na mesma cor.",
     bareNames: true,
   },
+  "rr-gn": {
+    brand: "Ruby Rose",
+    name: "Girl's Night",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em caneta com clique, de cor leve e brilho.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6667,6 +6674,18 @@ export const PRODUCTS: Product[] = [
     ["hbl6101-lt90", "LT90", "#930429", "vermelho escuro"],
     ["hbl6101-lt100", "LT100", "#6b3320", "marrom"],
     ["hbl6101-lt110", "LT110", "#812740", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia.
+  // CONFERIR: A amostra é opaca, mas a marca fala em toque de cor delicado: a cor pode ficar mais leve nos
+  // lábios. BM60 Talkies tem reflexo roxo na amostra: conferir.
+  ...shades("rr-gn", "estimada", [
+    ["BM10", "Preparty", "#9f554b", "marrom rosado"],
+    ["BM20", "Snacks", "#8b4641", "marrom avermelhado"],
+    ["BM30", "Game Mess", "#763318", "marrom avermelhado"],
+    ["BM40", "Comfort Food", "#63291a", "marrom avermelhado"],
+    ["BM50", "Streaming", "#da3029", "vermelho"],
+    ["BM60", "Talkies", "#a00026", "vermelho escuro"],
   ]),
 ];
 
