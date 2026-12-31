@@ -2851,6 +2851,13 @@ export const LINES = {
     desc: "Duo de batom líquido em uma ponta e gloss transparente na outra.",
     bareNames: true,
   },
+  "rr-ltw": {
+    brand: "Ruby Rose",
+    name: "Lip Twice",
+    category: "BATOM · LÍQUIDO E BALA",
+    desc: "Duo de batom líquido e batom em bala, na mesma cor.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6646,6 +6653,20 @@ export const PRODUCTS: Product[] = [
     ["hbl6102-dl80", "DL80", "#81382f", "marrom avermelhado"],
     ["hbl6102-dl90", "DL90", "#930429", "vermelho escuro"],
     ["hbl6102-dl110", "DL110", "#822841", "vinho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial em fundo branco, na parte de cor
+  // cheia, no lado do batom líquido.
+  // CONFERIR: A amostra da bala é a mesma cor, em outra textura; vale a do líquido.
+  ...shades("rr-ltw", "estimada", [
+    ["hbl6101-lt10", "LT10", "#b22613", "vermelho"],
+    ["hbl6101-lt20", "LT20", "#b2493c", "vermelho queimado"],
+    ["hbl6101-lt30", "LT30", "#aa002b", "vermelho cereja"],
+    ["hbl6101-lt50", "LT50", "#94060d", "vermelho"],
+    ["hbl6101-lt70", "LT70", "#590916", "vinho escuro"],
+    ["hbl6101-lt80", "LT80", "#934135", "marrom avermelhado"],
+    ["hbl6101-lt90", "LT90", "#930429", "vermelho escuro"],
+    ["hbl6101-lt100", "LT100", "#6b3320", "marrom"],
+    ["hbl6101-lt110", "LT110", "#812740", "vinho"],
   ]),
 ];
 

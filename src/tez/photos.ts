@@ -2620,4 +2620,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rr-dlay-hbl6102-dl80": rr("produto/17720402571076_zoom.jpeg"),
   "rr-dlay-hbl6102-dl90": rr("produto/17720403404385_zoom.jpeg"),
   "rr-dlay-hbl6102-dl110": rr("produto/17720404318789_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt10": rr("produto/17719540298444_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt20": rr("produto/17719551757522_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt30": rr("produto/17719561324038_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt50": rr("produto/17719571474253_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt70": rr("produto/17719573364472_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt80": rr("produto/17719574165822_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt90": rr("produto/17719575119638_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt100": rr("produto/17719576556348_zoom.jpeg"),
+  "rr-ltw-hbl6101-lt110": rr("produto/17719578127807_zoom.jpeg"),
 };

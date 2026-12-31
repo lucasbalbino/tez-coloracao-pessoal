@@ -2158,6 +2158,15 @@ export const EANS: Record<string, Ean[]> = {
   "rr-dlay-hbl6102-dl80": [{ code: "7900083019551", source: "marca" }], // DL80
   "rr-dlay-hbl6102-dl90": [{ code: "7900083019568", source: "marca" }], // DL90
   "rr-dlay-hbl6102-dl110": [{ code: "7900083019582", source: "marca" }], // DL110
+  "rr-ltw-hbl6101-lt10": [{ code: "7900083019360", source: "marca" }], // LT10
+  "rr-ltw-hbl6101-lt20": [{ code: "7900083019377", source: "marca" }], // LT20
+  "rr-ltw-hbl6101-lt30": [{ code: "7900083019384", source: "marca" }], // LT30
+  "rr-ltw-hbl6101-lt50": [{ code: "7900083019407", source: "marca" }], // LT50
+  "rr-ltw-hbl6101-lt70": [{ code: "7900083019421", source: "marca" }], // LT70
+  "rr-ltw-hbl6101-lt80": [{ code: "7900083019438", source: "marca" }], // LT80
+  "rr-ltw-hbl6101-lt90": [{ code: "7900083019445", source: "marca" }], // LT90
+  "rr-ltw-hbl6101-lt100": [{ code: "7900083019452", source: "marca" }], // LT100
+  "rr-ltw-hbl6101-lt110": [{ code: "7900083019469", source: "marca" }], // LT110
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
