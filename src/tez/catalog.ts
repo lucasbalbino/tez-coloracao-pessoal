@@ -2902,6 +2902,12 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-bes": {
+    brand: "Ruby Rose",
+    name: "Satin Besties",
+    category: "BATOM · ACETINADO",
+    desc: "Batom em bastão, cremoso e luminoso.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

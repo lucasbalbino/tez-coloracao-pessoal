@@ -557,6 +557,13 @@ export const UNRATED: Unrated[] = [
     ["hbl6406-4", "Just Dance"],
     ["hbl6406-6", "One More Time"],
   ]),
+  // CONFERIR: Nos três tons, a amostra oficial não bate com a bala (Close Friends é nude na bala e vermelho na
+  // amostra). As fotos parecem trocadas; os três ficaram em estudo.
+  ...tones("rr-bes", "amostra", [
+    ["bs10", "BS10 Close Friends"],
+    ["bs30", "BS30 Gossip"],
+    ["bs60", "BS60 Video Calls"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
