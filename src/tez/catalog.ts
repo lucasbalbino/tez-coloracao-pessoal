@@ -2272,6 +2272,13 @@ export const LINES = {
     desc: "Batom líquido de cor intensa.",
     bareNames: true,
   },
+  "bot-mov": {
+    brand: "O Boticário",
+    name: "Make B. One Velvet Sublime",
+    category: "BATOM LÍQUIDO · AVELUDADO",
+    desc: "Batom líquido de acabamento aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5412,6 +5419,11 @@ export const PRODUCTS: Product[] = [
     ["b59051", "Red Velvet", "#5f1013", "vinho escuro"],
     ["b59052", "Pink Hibiscus", "#81313a", "vinho"],
     ["b59053", "Caramel Classic", "#6e2b1b", "marrom avermelhado"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  ...shades("bot-mov", "estimada", [
+    ["b57444", "Deep Carmine", "#be3d38", "vermelho queimado"],
+    ["b57445", "French Rose", "#c55e61", "rosa queimado"],
   ]),
 ];
 

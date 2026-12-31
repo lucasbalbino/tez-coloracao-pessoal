@@ -1904,6 +1904,8 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mrt-b59051": [{ code: "7891033590513", source: "deduzido" }], // Red Velvet
   "bot-mrt-b59052": [{ code: "7891033590520", source: "deduzido" }], // Pink Hibiscus
   "bot-mrt-b59053": [{ code: "7891033590537", source: "deduzido" }], // Caramel Classic
+  "bot-mov-b57444": [{ code: "7891033574445", source: "deduzido" }], // Deep Carmine
+  "bot-mov-b57445": [{ code: "7891033574452", source: "deduzido" }], // French Rose
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
