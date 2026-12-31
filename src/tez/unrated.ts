@@ -584,6 +584,12 @@ export const UNRATED: Unrated[] = [
     ["hbl6203-4", "DK04"],
     ["hbl6203-11", "DK11"],
   ]),
+  // CONFERIR: Só há foto da embalagem, e a cor nela não é a que fica nos lábios. Os tons ficam em estudo até
+  // haver uma amostra. Eletric Red e Vintagem Rose são as grafias da loja: conferir na embalagem.
+  ...tones("rr-lgw", "amostra", [
+    ["hbl6502-1", "Eletric Red"],
+    ["hbl6502-2", "Vintagem Rose"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

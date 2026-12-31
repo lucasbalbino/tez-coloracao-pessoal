@@ -2252,6 +2252,8 @@ export const EANS: Record<string, Ean[]> = {
   "rr-pfl-hbl6200-4": [{ code: "7900083014075", source: "marca" }], // Self Love
   "rr-pfl-hbl6200-7": [{ code: "7900083014105", source: "marca" }], // Dream Big
   "rr-pfl-hbl6200-8": [{ code: "7900083014112", source: "marca" }], // Chasing Dreams
+  "rr-lgw-hbl6502-1": [{ code: "7900083012026", source: "marca" }], // Eletric Red
+  "rr-lgw-hbl6502-2": [{ code: "7900083012033", source: "marca" }], // Vintagem Rose
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -2973,6 +2973,14 @@ export const LINES = {
     desc: "Batom líquido com aplicador.",
     bareNames: true,
   },
+  "rr-lgw": {
+    brand: "Ruby Rose",
+    name: "Lip Glow",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
