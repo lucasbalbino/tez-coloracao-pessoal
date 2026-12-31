@@ -3042,6 +3042,13 @@ export const LINES = {
     desc: "Batom líquido de textura cremosa.",
     bareNames: true,
   },
+  "rr-tbm": {
+    brand: "Ruby Rose",
+    name: "Feels Mood Tinted Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, com cor e brilho suave.",
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -7050,6 +7057,13 @@ export const PRODUCTS: Product[] = [
     ["hb566s16", "Relief", "#a4251b", "vermelho"],
     ["hb566s17", "Fun", "#a9091a", "vermelho"],
     ["hb566s18", "Wish", "#ba1f21", "vermelho"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: amostra oficial espalhada, sobre fundo lilás.
+  // CONFERIR: A bala é mais escura que a amostra; valeu a amostra.
+  ...shades("rr-tbm", "estimada", [
+    ["T20", "Rose", "#d55557", "rosa queimado"],
+    ["T30", "Red", "#c82a31", "vermelho"],
+    ["T40", "Nude", "#954625", "marrom"],
   ]),
 ];
 

@@ -2311,6 +2311,9 @@ export const EANS: Record<string, Ean[]> = {
   "rr-mlq-hb566s16": [{ code: "7898671427713", source: "marca" }], // Relief
   "rr-mlq-hb566s17": [{ code: "7898671427720", source: "marca" }], // Fun
   "rr-mlq-hb566s18": [{ code: "7898671427737", source: "marca" }], // Wish
+  "rr-tbm-t20": [{ code: "6932159605178", source: "marca" }], // Rose
+  "rr-tbm-t30": [{ code: "6932159605185", source: "marca" }], // Red
+  "rr-tbm-t40": [{ code: "6932159605192", source: "marca" }], // Nude
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
