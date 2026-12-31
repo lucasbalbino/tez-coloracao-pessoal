@@ -2282,6 +2282,16 @@ export const EANS: Record<string, Ean[]> = {
   "rr-jj-hb74002": [{ code: "6932159615030", source: "marca" }], // Onix
   "rr-jj-hb74003": [{ code: "6932159615047", source: "marca" }], // Jasper
   "rr-jj-hb74004": [{ code: "6932159615054", source: "marca" }], // Tiger Eye
+  "rr-ct-hb82331": [{ code: "6932159610714", source: "marca" }], // Happier
+  "rr-ct-hb82332": [{ code: "6932159610721", source: "marca" }], // Lonely
+  "rr-ct-hb82335": [{ code: "6932159610752", source: "marca" }], // Confident
+  "rr-ct-hb82336": [{ code: "6932159610769", source: "marca" }], // Fever
+  "rr-ct-hb82337": [{ code: "6932159610783", source: "marca" }], // Shivers
+  "rr-ct-hb82338": [{ code: "6932159610790", source: "marca" }], // Trust
+  "rr-ct-hb82339": [{ code: "6932159610806", source: "marca" }], // Feelings
+  "rr-ct-hb823310": [{ code: "6932159610813", source: "marca" }], // Cold
+  "rr-ct-hb823311": [{ code: "6932159610820", source: "marca" }], // Heartbreaker
+  "rr-ct-hb823312": [{ code: "6932159610837", source: "marca" }], // Intentions
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

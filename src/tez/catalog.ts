@@ -3020,6 +3020,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rr-ct": {
+    brand: "Ruby Rose",
+    name: "Cream Tint HB8233",
+    category: "TINTA LABIAL · CREMOSA",
+    desc: "Tinta cremosa para lábios, olhos e bochechas.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -6990,6 +6997,20 @@ export const PRODUCTS: Product[] = [
     ["hb72013", "Naive", "#7b242d", "vermelho escuro"],
     ["hb72014", "Timeless", "#7c242c", "vermelho escuro"],
     ["hb72015", "Modern", "#6a1e43", "ameixa escuro"],
+  ]),
+  // Cores lidas em rubyrosemaquiagem.com.br em 31/12/2026: foto do frasco de frente, recorte liso sem letras
+  // nem reflexo.
+  ...shades("rr-ct", "estimada", [
+    ["hb82331", "Happier", "#e12555", "vermelho rosado"],
+    ["hb82332", "Lonely", "#a46a67", "marrom rosado"],
+    ["hb82335", "Confident", "#b73128", "vermelho"],
+    ["hb82336", "Fever", "#643136", "marrom avermelhado"],
+    ["hb82337", "Shivers", "#7a3f4e", "marrom avermelhado"],
+    ["hb82338", "Trust", "#ab6c6a", "nude rosado"],
+    ["hb82339", "Feelings", "#b26269", "malva rosado"],
+    ["hb823310", "Cold", "#936158", "marrom rosado"],
+    ["hb823311", "Heartbreaker", "#d03b3d", "vermelho"],
+    ["hb823312", "Intentions", "#ad5d5a", "marrom rosado"],
   ]),
 ];
 
