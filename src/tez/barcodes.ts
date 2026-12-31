@@ -1881,6 +1881,13 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mbc-b88517": [{ code: "7891033885176", source: "marca" }, { code: "7891033816026", source: "deduzido" }], // Revolution Brown
   "bot-mbc-b88520": [{ code: "7891033885206", source: "marca" }, { code: "7891033816132", source: "deduzido" }], // Watermelon
   "bot-mbc-b88522": [{ code: "7891033885220", source: "marca" }, { code: "7891033816101", source: "deduzido" }], // Revolution Red
+  "bot-mbg-b52742": [{ code: "7891033527427", source: "deduzido" }], // Raspberry
+  "bot-mbg-b55490": [{ code: "7891033554904", source: "deduzido" }], // Blackberry
+  "bot-mbg-b57438": [{ code: "7891033574384", source: "deduzido" }], // Coral
+  "bot-mbg-b88518": [{ code: "7891033885183", source: "marca" }, { code: "7891033816125", source: "deduzido" }], // Soft Nude
+  "bot-mbg-b88519": [{ code: "7891033885190", source: "deduzido" }, { code: "7891033816286", source: "deduzido" }], // Nude
+  "bot-mbg-b88521": [{ code: "7891033885213", source: "marca" }, { code: "7891033816293", source: "deduzido" }], // Rose
+  "bot-mbg-b88527": [{ code: "7891033885275", source: "marca" }, { code: "7891033816316", source: "deduzido" }], // Wine
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

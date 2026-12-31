@@ -2237,6 +2237,13 @@ export const LINES = {
     desc: "Batom em bastão, de acabamento cremoso.",
     bareNames: true,
   },
+  "bot-mbg": {
+    brand: "O Boticário",
+    name: "Make B. Batom Glossy",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão, de cor com brilho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5338,6 +5345,19 @@ export const PRODUCTS: Product[] = [
     ["b88517", "Revolution Brown", "#72403d", "marrom escuro"],
     ["b88520", "Watermelon", "#d22c33", "vermelho"],
     ["b88522", "Revolution Red", "#7e1e1f", "vermelho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial; em Rose e Wine, que não têm essa
+  // amostra, foto da textura, recorte no centro da amostra.
+  // CONFERIR: o brilho altera a leitura. O tom Nude é vermelho escuro em todas as fotos oficiais: vale a cor,
+  // não o nome. O site escreve "Raspyberry" e "Blackbarry"; aqui vale a grafia dos arquivos oficiais.
+  ...shades("bot-mbg", "estimada", [
+    ["b52742", "Raspberry", "#d83844", "vermelho rosado"],
+    ["b55490", "Blackberry", "#5a1c27", "vinho escuro"],
+    ["b57438", "Coral", "#b82a1e", "vermelho"],
+    ["b88518", "Soft Nude", "#a45751", "marrom rosado"],
+    ["b88519", "Nude", "#911220", "vermelho escuro"],
+    ["b88521", "Rose", "#d25963", "rosa queimado"],
+    ["b88527", "Wine", "#a81b29", "vermelho"],
   ]),
 ];
 

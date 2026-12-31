@@ -2146,4 +2146,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "bot-mbc-b88517": qdb("B88517/cf8e9722-6753-4125-bb1c-9d5bae6d004f-makeb-bt-cr-rev-brw-b88517-pele-branca.jpg"),
   "bot-mbc-b88520": qdb("B88520/40ea2c10-cc42-4ab8-a65b-432ea5759172-makeb-bt-cr-watermelon-b81613.jpg"),
   "bot-mbc-b88522": qdb("B88522/7b63cd64-0861-4966-8830-9102d33b0c27-make-b-bt-cr-rev-red-b81610.jpg"),
+  "bot-mbg-b52742": qdb("B52742/782602da-f615-4b6c-84cb-c42a05e40cc6-bot-52742-make-b-batom-glossy-rosa-raspberry-frontal-01.jpg"),
+  "bot-mbg-b55490": qdb("B55490/84a368c7-143e-40f9-9efc-08a221b3133a-bot-55490-make-b-batom-glossy-vinho-blackberry-frontal-01.jpg"),
+  "bot-mbg-b57438": qdb("B57438/34e94100-f5b2-4dfc-a7c2-1ad93aeab235-bot-57438-make-b-batom-glossy-coral-frontal-01.jpg"),
+  "bot-mbg-b88518": qdb("B88518/dffaa418-930f-448b-aa03-441eb60bd73d-b88518-make-b-bat-cr-c-ac-pol-soft-nude-v2-36g-1.jpg"),
+  "bot-mbg-b88519": qdb("B88519/ca3dbce9-2635-42ff-ac72-6ce7a6d40508-b88519-make-b-bat-glossy-c-ac-pol-nude-v2-36g-1.jpg"),
+  "bot-mbg-b88521": qdb("B88521/6ea08232-7586-4031-b706-fd070bfb3341-bot-88521-make-b-glossy-rose-01.jpg"),
+  "bot-mbg-b88527": qdb("B88527/c583cd41-57c9-447f-ad06-06d5d6e9670a-b88527-batom-glossy-vinho-wine-makeb-36g-1.jpg"),
 };
