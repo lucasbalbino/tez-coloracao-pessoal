@@ -3,6 +3,10 @@
 //
 // O tipo sai da categoria do catálogo ("BATOM LÍQUIDO · MATTE"). Uma categoria nova
 // precisa caber em um deles (ver tez.test.ts). Nenhuma dica se repete entre tipos.
+import type { Product } from "./catalog";
+import { axesOf } from "./color";
+import { endsOf, GREAT, oneEndFits, scoreOf } from "./logic";
+
 export const TIPS = {
   /** Batom em bala ou em lápis, cremoso, acetinado ou brilhante. */
   cremoso: [
@@ -168,4 +172,27 @@ let last = "";
 export function drawTip(category: string): string {
   const list = TIPS[tipKindOf(category) ?? "cremoso"].filter((t) => t !== last);
   return (last = list[Math.floor(Math.random() * list.length)]);
+}
+
+/**
+ * Como usar as duas cores de um produto, no quadro de compatibilidade: qual ponta
+ * vai onde, pelo tipo do produto, pela claridade das duas e pela cartela. As pontas
+ * são as de `endsOf`, numeradas como na página. Só para produto com `shade2`.
+ */
+export function duoUse(p: Product, season: string): string {
+  const ends = endsOf(p).map((e, i) => ({ name: `a ponta ${i + 1} (${e.color})`, light: axesOf(e.shade).light, fits: scoreOf(e, season) >= GREAT }));
+  const [dark, light] = [...ends].sort((a, b) => a.light - b.light);
+  const best = oneEndFits(p, season) ? ends.find((e) => e.fits) : undefined;
+  const only = best ? ` Se for usar uma só, fique com ${best.name}, que combina mais com você.` : "";
+  // O catálogo não diz qual das duas é a metálica: a dica fala do acabamento, não da cor.
+  if (/ · MATTE E METÁLICO$/.test(p.category))
+    return `Passe o lado matte na boca toda e espere secar. Depois, dê um toque do metálico só no centro dos lábios, para iluminar.${only}`;
+  if (tipKindOf(p.category) === "multi")
+    return `Use ${dark.name} nos lábios e nas bochechas. Deixe ${light.name}, mais clara, para as pálpebras ou para um ponto de luz no centro da boca.${only}`;
+  if (tipKindOf(p.category) === "gloss")
+    return `Espalhe ${dark.name} pela boca toda. Depois, toque ${light.name}, mais clara, só no centro, para dar volume.${only}`;
+  // Se só a mais escura combina com a pessoa, é ela que ocupa a maior parte da boca.
+  if (best === dark)
+    return `Contorne e preencha a boca com ${dark.name}, que combina mais com você. Use ${light.name}, mais clara, só no centro, para iluminar.`;
+  return `Faça o contorno com ${dark.name}, mais escura, e preencha com ${light.name}. Esfumace o encontro das duas com a ponta do dedo.${best ? ` A do preenchimento é a que combina mais com você.` : ""}`;
 }

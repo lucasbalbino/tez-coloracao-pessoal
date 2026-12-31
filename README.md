@@ -95,7 +95,8 @@ tem o login, os termos de uso e a política de privacidade abrem sem conta.
 - `src/tez/posts.ts` - as edições da curadoria: no máximo uma resenha por linha, com uma nota para cada cartela.
   As capas ficam em `public/curadoria/` (Unsplash, uso livre).
 - `src/tez/tips.ts` - as dicas sorteadas na página do produto, uma lista para cada tipo (batom cremoso, líquido matte,
-  lápis, gloss...). O tipo sai da categoria do catálogo.
+  lápis, gloss...). O tipo sai da categoria do catálogo. Também a dica de como usar as duas cores de um
+  produto duplo, no quadro de compatibilidade.
 - `src/tez/AxisCards.tsx` - temperatura, profundidade e intensidade no quadro de compatibilidade: cada uma abre o seu
   termômetro, o motivo e a escala do cálculo.
 - `src/tez/catalog.ts` - os produtos. `shadeSource: "estimada"` marca as cores lidas da tela no

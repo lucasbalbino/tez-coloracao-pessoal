@@ -13,7 +13,7 @@ import { PHOTOS } from "./photos";
 import { parseNote, POSTS } from "./posts";
 import { needsAccount, parseRoute, PATHS } from "./route";
 import { lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, trainingPair, varietyFor, type ColorGroup } from "./search";
-import { drawTip, tipKindOf, TIPS, type TipKind } from "./tips";
+import { drawTip, duoUse, tipKindOf, TIPS, type TipKind } from "./tips";
 import { photoOf } from "./backend";
 import { neighborsOf, relationOf } from "./relations";
 import { firstPerson } from "./shareStory";
@@ -581,6 +581,27 @@ test("produto de duas cores tem duas notas, e a menor vale para ordenar e sugeri
     PRODUCTS.pop();
   }
   for (const p of PRODUCTS) assert.equal(!p.shade2, !p.color2, p.id);
+});
+
+test("produto de duas cores diz como usar cada uma, em toda cartela", () => {
+  const duos = PRODUCTS.filter((p) => p.shade2);
+  assert.ok(duos.length);
+  for (const p of duos) for (const { key } of SEASONS) {
+    const tip = duoUse(p, key), ends = endsOf(p);
+    // Cada cor aparece com o número da ponta, menos no metálico, em que só se sabe o acabamento.
+    if (!p.category.endsWith("MATTE E METÁLICO")) ends.forEach((e, i) => assert.ok(tip.includes(`ponta ${i + 1} (${e.color})`), `${p.id} ${key}`));
+    // Quando só uma combina, a dica diz qual é; quando não, não promete.
+    assert.equal(/combina mais com você/.test(tip), oneEndFits(p, key), `${p.id} ${key}`);
+  }
+  // Lápis: a mais escura contorna e a mais clara preenche, em qualquer ordem no catálogo.
+  const pencil = PRODUCT_BY_ID["kiko-mds-04"];
+  const swapped: Product = { ...pencil, shade: pencil.shade2!, color: pencil.color2!, shade2: pencil.shade, color2: pencil.color };
+  const neither = SEASONS.find((s) => !oneEndFits(pencil, s.key))!.key;
+  assert.match(duoUse(pencil, neither), /contorno com a ponta 1 \(vermelho escuro\).+preencha com a ponta 2 \(malva rosado\)/);
+  assert.match(duoUse(swapped, neither), /contorno com a ponta 2 \(vermelho escuro\).+preencha com a ponta 1 \(malva rosado\)/);
+  // Se só a mais escura combina, é ela que preenche.
+  const darkOnly = SEASONS.find((s) => oneEndFits(pencil, s.key) && scoreOf(endsOf(pencil)[0], s.key) >= GREAT)!.key;
+  assert.match(duoUse(pencil, darkOnly), /preencha a boca com a ponta 1/);
 });
 
 test("leitor: com nota baixa sugere a mesma linha, depois o catálogo, e nada quando a nota serve", () => {
