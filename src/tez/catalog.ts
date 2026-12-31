@@ -3806,6 +3806,14 @@ export const LINES = {
     desc: "Batom em bastão de textura aveludada e acabamento matte.",
     bareNames: true,
   },
+  "c1g-lm": {
+    brand: "Contém 1g",
+    name: "Lip Mousse",
+    category: "MOUSSE LABIAL · MATTE",
+    desc: "Mousse para lábios, bochechas e pálpebras, de acabamento matte difuso.",
+    bareNames: true,
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -8790,6 +8798,20 @@ export const PRODUCTS: Product[] = [
     ["violet-kiss", "Violet Kiss", "#913677", "roxo"],
     ["glam-orange", "Glam Orange", "#b8572d", "laranja queimado"],
     ["euforia", "Euforia", "#852c50", "ameixa"],
+  ]),
+  // Cores lidas em contem1g.com.br em 31/12/2026: amostra oficial da textura, recorte no centro, com o brilho do relevo suavizado.
+  // CONFERIR: Flamenco: a amostra vai do vermelho rosado ao pink; a leitura é da parte cheia.
+  // No servidor da marca, os arquivos de Baile, Flamenco e Profética têm os nomes trocados. Não corrija a foto pelo nome.
+  ...shades("c1g-lm", "estimada", [
+    ["atemporal", "Atemporal", "#852528", "vermelho queimado"],
+    ["baile", "Baile", "#d33a58", "rosa pink"],
+    ["vintage", "Vintage", "#501b0d", "marrom escuro"],
+    ["chiffon", "Chiffon", "#bf767b", "malva rosado"],
+    ["toast", "Toast", "#904b3b", "marrom avermelhado"],
+    ["red-velvet", "Red Velvet", "#a61110", "vermelho"],
+    ["medusa", "Medusa", "#d2231b", "vermelho alaranjado"],
+    ["flamenco", "Flamenco", "#ea3147", "vermelho rosado"],
+    ["profetica", "Profética", "#6a1c35", "vinho escuro"],
   ]),
 ];
 

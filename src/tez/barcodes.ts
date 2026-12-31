@@ -3004,6 +3004,15 @@ export const EANS: Record<string, Ean[]> = {
   "c1g-mv-perigo": [{ code: "7908335403592", source: "varejo" }], // Perigo
   "c1g-mv-grito": [{ code: "7908335403608", source: "varejo" }], // Grito
   "c1g-mv-violet-kiss": [{ code: "7908335404537", source: "varejo" }], // Violet Kiss
+  "c1g-lm-atemporal": [{ code: "7908335403530", source: "marca" }], // Atemporal
+  "c1g-lm-baile": [{ code: "7908335403479", source: "marca" }], // Baile
+  "c1g-lm-vintage": [{ code: "7908335403516", source: "marca" }], // Vintage
+  "c1g-lm-chiffon": [{ code: "7908335410309", source: "marca" }], // Chiffon
+  "c1g-lm-toast": [{ code: "7908335410316", source: "marca" }], // Toast
+  "c1g-lm-red-velvet": [{ code: "7908335410293", source: "marca" }], // Red Velvet
+  "c1g-lm-medusa": [{ code: "7908335403523", source: "varejo" }], // Medusa
+  "c1g-lm-flamenco": [{ code: "7908335403509", source: "varejo" }], // Flamenco
+  "c1g-lm-profetica": [{ code: "7908335403486", source: "varejo" }], // Profética
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

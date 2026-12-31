@@ -3476,4 +3476,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "c1g-mv-violet-kiss": c1g("files/violet_kiss_3.png"),
   "c1g-mv-glam-orange": c1g("files/glam_orange_3.png"),
   "c1g-mv-euforia": c1g("files/euforia_3.png"),
+  "c1g-lm-atemporal": c1g("files/lipmousse_pack_atemporal.jpg?v=1765371486"),
+  "c1g-lm-baile": c1g("files/lipmousse_baile.png?v=1792185688"),
+  "c1g-lm-vintage": c1g("files/lipmousse_pack_vintage.jpg?v=1765371486"),
+  "c1g-lm-chiffon": c1g("files/lip_mousse_rosado_1000x1000_df9b1207-7cfa-4ff9-8de8-d765ba82f867.png?v=1792505409"),
+  "c1g-lm-toast": c1g("files/lip_mousse_marrom_1000x1000_cc39f9b7-183d-422e-b212-8d5e0489c7ed.png?v=1792506554"),
+  "c1g-lm-red-velvet": c1g("files/lip_mousse_terracota_1000x1000_74f53962-ba71-493a-9bde-57277f03c13b.png?v=1792506590"),
+  "c1g-lm-medusa": c1g("files/lipmousse_pack_medusa.jpg"),
+  "c1g-lm-flamenco": c1g("files/lipmousse_pack_baile.jpg"),
+  "c1g-lm-profetica": c1g("files/lipmousse_pack_flamenco.jpg"),
 };
