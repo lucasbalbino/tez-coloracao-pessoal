@@ -2323,6 +2323,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-mlc": {
+    brand: "O Boticário",
+    name: "Make B. Lip Chronology",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, com toque de cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5501,6 +5509,12 @@ export const PRODUCTS: Product[] = [
   ...shades("bot-mmt", "estimada", [
     ["b51190", "Rosewater", "#f37298", "rosa pink"],
     ["b88585", "Grape Wine", "#541122", "vinho escuro"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: amostra chapada oficial da ficha de cada tom.
+  // CONFERIR: nos lábios, a cor tende a ficar mais leve que a amostra.
+  ...shades("bot-mlc", "estimada", [
+    ["b87102", "Color Repair Vermelho", "#c5141c", "vermelho"],
+    ["b87103", "Color Repair Rosa", "#d01b4e", "vermelho rosado"],
   ]),
 ];
 

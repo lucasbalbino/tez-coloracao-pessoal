@@ -1921,6 +1921,8 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mld-b51185": [{ code: "7891033511853", source: "deduzido" }], // Furta-Cor Glow
   "bot-mmt-b51190": [{ code: "7891033511907", source: "deduzido" }], // Rosewater
   "bot-mmt-b88585": [{ code: "7891033885855", source: "deduzido" }, { code: "7891033511914", source: "deduzido" }], // Grape Wine
+  "bot-mlc-b87102": [{ code: "7891033871025", source: "deduzido" }], // Color Repair Vermelho
+  "bot-mlc-b87103": [{ code: "7891033871032", source: "deduzido" }], // Color Repair Rosa
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
