@@ -2339,6 +2339,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "bot-mlp": {
+    brand: "O Boticário",
+    name: "Make B. Lápis Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis para o contorno dos lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -5528,6 +5535,13 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: a leitura é de uma gota; espalhado, o produto fica mais leve.
   ...shades("bot-msc", "estimada", [
     ["b87824", "Vermelho", "#9f1822", "vermelho"],
+  ]),
+  // Cores lidas em boticario.com.br em 30/12/2026: foto do produto, recorte na ponta do lápis.
+  // CONFERIR: saiu da loja, e as fotos vêm do blog oficial. Pode ter havido outros tons.
+  ...shades("bot-mlp", "estimada", [
+    ["b71497", "Brown", "#874338", "marrom avermelhado"],
+    ["b71498", "Nude Malva", "#994d4a", "marrom avermelhado"],
+    ["b71496", "Red Supreme", "#7a2225", "vermelho escuro"],
   ]),
 ];
 

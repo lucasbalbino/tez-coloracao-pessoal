@@ -1924,6 +1924,9 @@ export const EANS: Record<string, Ean[]> = {
   "bot-mlc-b87102": [{ code: "7891033871025", source: "deduzido" }], // Color Repair Vermelho
   "bot-mlc-b87103": [{ code: "7891033871032", source: "deduzido" }], // Color Repair Rosa
   "bot-msc-b87824": [{ code: "7891033878246", source: "marca" }], // Vermelho
+  "bot-mlp-b71497": [{ code: "7891033714971", source: "deduzido" }], // Brown
+  "bot-mlp-b71498": [{ code: "7891033714988", source: "deduzido" }], // Nude Malva
+  "bot-mlp-b71496": [{ code: "7891033714964", source: "deduzido" }], // Red Supreme
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
