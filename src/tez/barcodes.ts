@@ -3196,6 +3196,10 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-tg-100601": [{ code: "7894222020501", source: "marca" }], // Margarita de Morango
   "dailus-tg-100713": [{ code: "7894222028866", source: "marca" }], // Batida de Amora
   "dailus-tg-67307": [{ code: "7894222020495", source: "varejo" }], // Pink Lemonade
+  "dailus-tm-100943": [{ code: "7894222044361", source: "marca" }], // Criei Fanfic - Rosinha
+  "dailus-tm-100944": [{ code: "7894222044378", source: "marca" }], // Dei Block - Vermelhinho
+  "dailus-tm-100942": [{ code: "7894222044354", source: "marca" }], // Ficante Premium - Roxinho
+  "dailus-tm-100941": [{ code: "7894222044347", source: "marca" }], // Terapia em Dia - Marronzinho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

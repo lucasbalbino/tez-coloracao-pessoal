@@ -4093,6 +4093,14 @@ export const LINES = {
     genericName: true,
     sheer: true,
   },
+  "dailus-tm": {
+    brand: "Dailus",
+    name: "Lip Tint Multifuncional",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

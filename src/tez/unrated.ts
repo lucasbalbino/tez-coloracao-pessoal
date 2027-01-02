@@ -858,6 +858,12 @@ export const UNRATED: Unrated[] = [
     ["100713", "Batida de Amora"],
     ["67307", "Pink Lemonade"],
   ]),
+  ...tones("dailus-tm", "amostra", [
+    ["100943", "Criei Fanfic - Rosinha"],
+    ["100944", "Dei Block - Vermelhinho"],
+    ["100942", "Ficante Premium - Roxinho"],
+    ["100941", "Terapia em Dia - Marronzinho"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
