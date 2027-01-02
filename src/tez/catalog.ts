@@ -4468,6 +4468,13 @@ export const LINES = {
     desc: "Batom líquido de textura cremosa e acabamento matte.",
     bareNames: true,
   },
+  "fenty-slp": {
+    brand: "Fenty Beauty",
+    name: "Stunna Lip Paint",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de longa duração e acabamento matte suave.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10157,6 +10164,19 @@ export const PRODUCTS: Product[] = [
     ["66282", "The MVP", "#a22232", "vermelho queimado"],
     ["68521", "Truth Fairy", "#8d4f4a", "marrom avermelhado"],
     ["68569", "Wicked Whine", "#672831", "vinho escuro"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra; em RiRi, Uninterested e Unlawful, frasco de frente.
+  // CONFERIR: RiRi, Uninterested e Unlawful não têm esfregaço oficial e foram lidos no frasco.
+  ...shades("fenty-slp", "estimada", [
+    ["79800", "RiRi", "#b25d64", "malva rosado"],
+    ["28454v1", "Unbutton", "#d8917e", "nude pêssego"],
+    ["22360", "Uncensored", "#ba0411", "vermelho"],
+    ["30585", "Uncuffed", "#bc6a68", "marrom rosado"],
+    ["46703", "Underdawg", "#490d11", "vinho escuro"],
+    ["79794", "Uninterested", "#ce836c", "nude pêssego"],
+    ["79817", "Unlawful", "#1f0a07", "marrom escuro"],
+    ["30615", "Unlocked", "#e42860", "vermelho rosado"],
+    ["30592v1", "Unveil", "#a26652", "nude terracota"],
   ]),
 ];
 

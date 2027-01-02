@@ -3626,6 +3626,15 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-ivl-66282": [{ code: "0840026666282", source: "marca" }], // The MVP
   "fenty-ivl-68521": [{ code: "0840026668521", source: "marca" }], // Truth Fairy
   "fenty-ivl-68569": [{ code: "0840026668569", source: "marca" }], // Wicked Whine
+  "fenty-slp-79800": [{ code: "0840026679800", source: "marca" }], // RiRi
+  "fenty-slp-28454v1": [{ code: "0816657028454", source: "marca" }], // Unbutton
+  "fenty-slp-22360": [{ code: "0840026670906", source: "marca" }], // Uncensored
+  "fenty-slp-30585": [{ code: "0840026670913", source: "marca" }], // Uncuffed
+  "fenty-slp-46703": [{ code: "0840026646703", source: "marca" }], // Underdawg
+  "fenty-slp-79794": [{ code: "0840026679794", source: "marca" }], // Uninterested
+  "fenty-slp-79817": [{ code: "0840026679817", source: "marca" }], // Unlawful
+  "fenty-slp-30615": [{ code: "0810763030615", source: "marca" }], // Unlocked
+  "fenty-slp-30592v1": [{ code: "0840026670920", source: "marca" }], // Unveil
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
