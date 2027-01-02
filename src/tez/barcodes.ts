@@ -3687,6 +3687,22 @@ export const EANS: Record<string, Ean[]> = {
   "rare-kwl-fgpkwl0003f1": [{ code: "0840122905049", source: "marca" }], // Lively
   "rare-kwl-fgpkwl0004f1": [{ code: "0840122905056", source: "marca" }], // Worthy
   "rare-kwl-fgpkwl0005f1": [{ code: "0840122905063", source: "marca" }], // Humble
+  "rare-kwp-fgpkwl016lf1": [{ code: "0840122909955", source: "marca" }], // Sweet
+  "rare-kwp-fgpkwl017lf1": [{ code: "0840122909962", source: "marca" }], // Lovely
+  "rare-kwp-fgpkwl018lf1": [{ code: "0840122909979", source: "marca" }], // Intuitive
+  "rare-kwp-fgpkwl019lf1": [{ code: "0840122909986", source: "marca" }], // Proud
+  "rare-kwp-fgpkwl020lf1": [{ code: "0840122909993", source: "marca" }], // Alluring
+  "rare-kwp-fgpkwl001lf1": [{ code: "0840122905179", source: "marca" }], // Talented
+  "rare-kwp-fgpkwl002lf1": [{ code: "0840122905186", source: "marca" }], // Creative
+  "rare-kwp-fgpkwl003lf1": [{ code: "0840122905193", source: "marca" }], // Lively
+  "rare-kwp-fgpkwl004lf1": [{ code: "0840122905209", source: "marca" }], // Worthy
+  "rare-kwp-fgpkwl005lf1": [{ code: "0840122905216", source: "marca" }], // Humble
+  "rare-kwp-fgpkwl006lf1": [{ code: "0840122905223", source: "marca" }], // Fun
+  "rare-kwp-fgpkwl007lf1": [{ code: "0840122905230", source: "marca" }], // Wise
+  "rare-kwp-fgpkwl008lf1": [{ code: "0840122905247", source: "marca" }], // Bold
+  "rare-kwp-fgpkwl009lf1": [{ code: "0840122905254", source: "marca" }], // Gifted
+  "rare-kwp-fgpkwl010lf1": [{ code: "0840122905261", source: "marca" }], // Strong
+  "rare-kwp-fgpkwl012lf1": [{ code: "0840122906473", source: "marca" }], // Devoted
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

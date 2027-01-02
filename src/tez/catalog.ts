@@ -4537,6 +4537,13 @@ export const LINES = {
     desc: "Batom cremoso de alta pigmentação e acabamento matte suave.",
     bareNames: true,
   },
+  "rare-kwp": {
+    brand: "Rare Beauty",
+    name: "Kind Words Matte Lip Liner",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial cremoso, à prova d'água e de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10292,6 +10299,27 @@ export const PRODUCTS: Product[] = [
     ["fgpkwl0003f1", "Lively", "#c35f61", "rosa queimado"],
     ["fgpkwl0004f1", "Worthy", "#b46c62", "marrom rosado"],
     ["fgpkwl0005f1", "Humble", "#bc6461", "marrom rosado"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: amostra chapada oficial.
+  ...shades("rare-kwp", "estimada", [
+    ["fgpkwl016lf1", "Sweet", "#c56c68", "marrom rosado"],
+    ["fgpkwl017lf1", "Lovely", "#8f5056", "malva escuro"],
+    ["fgpkwl018lf1", "Intuitive", "#603f38", "marrom escuro"],
+    ["fgpkwl019lf1", "Proud", "#63262e", "vinho escuro"],
+    ["fgpkwl020lf1", "Alluring", "#300b08", "vinho escuro"],
+    ["fgpkwl001lf1", "Talented", "#b96c4e", "nude terracota"],
+    ["fgpkwl002lf1", "Creative", "#bc7060", "nude terracota"],
+    ["fgpkwl003lf1", "Lively", "#c05c58", "rosa queimado"],
+    ["fgpkwl004lf1", "Worthy", "#ba6d60", "nude terracota"],
+    ["fgpkwl005lf1", "Humble", "#bb6560", "marrom rosado"],
+    ["fgpkwl006lf1", "Fun", "#b85e4c", "nude terracota"],
+    ["fgpkwl007lf1", "Wise", "#844438", "marrom avermelhado"],
+    ["fgpkwl008lf1", "Bold", "#a54644", "marrom avermelhado"],
+    ["fgpkwl009lf1", "Gifted", "#82433a", "marrom avermelhado"],
+    ["fgpkwl010lf1", "Strong", "#62342a", "marrom escuro"],
+    ["fgpkwl012lf1", "Devoted", "#c1101a", "vermelho"],
+    ["kit-admired", "Admired", "#a04b48", "marrom rosado"],
+    ["kit-darling", "Darling", "#944944", "marrom avermelhado"],
   ]),
 ];
 
