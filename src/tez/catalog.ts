@@ -4490,6 +4490,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-phs": {
+    brand: "Fenty Beauty",
+    name: "Poutsicle",
+    category: "TINTA LABIAL · LÍQUIDA",
+    desc: "Tinta labial que entra com brilho e deixa uma cor suave.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10202,6 +10210,16 @@ export const PRODUCTS: Product[] = [
     ["45119", "Goji Gang", "#b25d64", "malva rosado"],
     ["45188", "Retro Rose", "#f08f94", "rosa nude"],
     ["45171", "Vamps Who Brunch", "#76425e", "ameixa escuro"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra.
+  // CONFERIR: A cor que fica depois de secar é mais suave do que a do esfregaço.
+  ...shades("fenty-phs", "estimada", [
+    ["57617", "Berry Banger", "#6a142f", "vinho"],
+    ["70166", "Fuchsia Wife", "#99003e", "vinho"],
+    ["70173", "Gem and I", "#870054", "pink magenta"],
+    ["57587", "Mai Type", "#c6344e", "vermelho rosado"],
+    ["57600", "Strawberry Sangria", "#af0024", "vermelho cereja"],
+    ["57594", "Zesty Bestie", "#cb1d10", "vermelho"],
   ]),
 ];
 

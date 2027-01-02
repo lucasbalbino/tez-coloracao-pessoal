@@ -3643,6 +3643,12 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-ssl-45195": [{ code: "0840026645195", source: "marca" }], // Quartz Candy
   "fenty-ssl-45188": [{ code: "0840026645188", source: "marca" }], // Retro Rose
   "fenty-ssl-45171": [{ code: "0840026645171", source: "marca" }], // Vamps Who Brunch
+  "fenty-phs-57617": [{ code: "0840026657617", source: "marca" }], // Berry Banger
+  "fenty-phs-70166": [{ code: "0840026670166", source: "marca" }], // Fuchsia Wife
+  "fenty-phs-70173": [{ code: "0840026670173", source: "marca" }], // Gem and I
+  "fenty-phs-57587": [{ code: "0840026657587", source: "marca" }], // Mai Type
+  "fenty-phs-57600": [{ code: "0840026657600", source: "marca" }], // Strawberry Sangria
+  "fenty-phs-57594": [{ code: "0840026657594", source: "marca" }], // Zesty Bestie
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

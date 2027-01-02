@@ -4146,4 +4146,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fenty-ssl-45195": fty("products/FB40026_FB4091.jpg?v=1762198214"),
   "fenty-ssl-45188": fty("products/FB40026_FB4090.jpg?v=1762198216"),
   "fenty-ssl-45171": fty("products/FB40026_FB4089.jpg?v=1762198216"),
+  "fenty-phs-57617": fty("products/57617.jpg?v=1762198934"),
+  "fenty-phs-70166": fty("products/70166.jpg?v=1762272800"),
+  "fenty-phs-70173": fty("products/70173.jpg?v=1762272800"),
+  "fenty-phs-57587": fty("products/57587.jpg?v=1762198930"),
+  "fenty-phs-57600": fty("products/57600.jpg?v=1762198933"),
+  "fenty-phs-57594": fty("products/57594.jpg?v=1762198930"),
 };
