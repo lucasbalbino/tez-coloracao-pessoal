@@ -4246,6 +4246,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fran-st": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Stick Tint Balm",
+    category: "BÁLSAMO · MULTIFUNCIONAL",
+    desc: "Bálsamo em bastão com cor, para lábios, bochechas e olhos.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9665,6 +9673,12 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: a textura do Lip Bunny tem partículas de brilho, que alteram a leitura (sem reduzir a foto, #6f4138).
   ...shades("fran-gl", "estimada", [
     ["40104", "Lip Bunny", "#764943", "marrom"],
+  ]),
+  // Cores lidas em franbyfr.com.br e Época Cosméticos em 02/01/2027: topo do bastão na arte oficial de cada tom, com o mesmo recorte.
+  // CONFERIR: a borda da amostra do Pink é mais viva e mais rosa (#c70556); é o primeiro a confirmar.
+  ...shades("fran-st", "estimada", [
+    ["90101", "Pink", "#c24463", "vermelho rosado"],
+    ["90102", "Wine", "#a02636", "vermelho queimado"],
   ]),
 ];
 

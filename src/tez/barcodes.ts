@@ -3416,6 +3416,8 @@ export const EANS: Record<string, Ean[]> = {
   "fran-gl-40104": [{ code: "7898724572643", source: "marca" }], // Lip Bunny
   "fran-gl-40106": [{ code: "7898724573503", source: "marca" }], // Franboesa
   "fran-gl-40108": [{ code: "7898724573718", source: "marca" }], // Lip Bunny Triple
+  "fran-st-90101": [{ code: "7898969501880", source: "varejo" }], // Pink
+  "fran-st-90102": [{ code: "7898969501897", source: "marca" }], // Wine
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
