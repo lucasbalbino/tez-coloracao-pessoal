@@ -4677,6 +4677,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mari-gs": {
+    brand: "Mari Maria",
+    name: "Ginger Glow Batom Stick",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte e textura cremosa.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10618,6 +10625,14 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: mediana do traço do produto no varejo, sem os reflexos brancos.
   ...shades("mari-gl", "estimada", [
     ["yummy", "Yummy", "#bc6b6d", "nude rosado"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: traço do produto no varejo.
+  ...shades("mari-gs", "estimada", [
+    ["bold", "Bold", "#d50859", "pink magenta"],
+    ["brave", "Brave", "#b31822", "vermelho"],
+    ["proud", "Proud", "#6c403e", "marrom escuro"],
+    ["show", "Show", "#8d5444", "marrom"],
+    ["true", "True", "#ad645a", "marrom rosado"],
   ]),
 ];
 

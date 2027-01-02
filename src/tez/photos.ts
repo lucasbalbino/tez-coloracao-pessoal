@@ -4336,4 +4336,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mari-gl-yummy": qdb("MP279026/720d762f-8146-4363-a9ec-3cbba7d351d5-mp279026-gloss-labial-mari-maria-makeup-glassy-lips-yummy-4ml.png"),
   "mari-fk-bergamota": qdb("20054640/2d94ba6a-2c6d-4ce9-9dea-135b0fd404e1-20054640-mari-maria-fire-kiss-gl-lab-bergam-45g.png"),
   "mari-fk-bubble-gum": qdb("20054639/0c31f382-9b66-4194-a1fe-057b4b0b06c6-20054639-mari-maria-fire-kiss-gl-lab-bub-gum-45g.png"),
+  "mari-gs-bold": qdb("20056310/7d13ecea-6021-48fa-9eba-cf40d04884cd-20056310-mari-maria-ging-glow-bat-stick-bold-11g.png"),
+  "mari-gs-brave": qdb("20056309/6f2ed6d2-02cf-4a2a-b7f7-762afbaae9e8-20056309-mari-maria-gin-glow-bat-stick-brave-11g.png"),
+  "mari-gs-proud": qdb("20056311/87f91fd1-6dbd-4b79-a87b-deb44326146b-20056311-mari-maria-gin-glow-bat-stick-proud-11g.png"),
+  "mari-gs-show": qdb("20056312/8a12c318-b5e1-4ed6-b112-60163401375f-20056312-mari-maria-gin-glow-bat-stick-show-11g.png"),
+  "mari-gs-true": qdb("20056313/f33e9d33-6dce-4226-b088-f0e2acefd99c-20056313-mari-maria-ging-glow-bat-stick-true-11g.png"),
 };
