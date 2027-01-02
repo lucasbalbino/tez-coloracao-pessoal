@@ -925,6 +925,8 @@ export const UNRATED: Unrated[] = [
     ["08", "08 Marsalla Rústico"],
     ["10", "10 Sangria Frutada"],
   ]),
+  ...tones("dailus-qc", "amostra", [["02", "02 Love"]]),
+  ...tones("dailus-qc", "transparente", [["04", "04 Crystal Ice"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

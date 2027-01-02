@@ -3324,6 +3324,8 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-ql-08": [{ code: "7894222009254", source: "varejo" }], // Marsalla Rústico
   "dailus-ql-10": [{ code: "7894222009261", source: "varejo" }], // Sangria Frutada
   "dailus-ql-12": [{ code: "7894222009278", source: "varejo" }], // Nude Grey
+  "dailus-qc-02": [{ code: "7894222009285", source: "varejo" }], // Love
+  "dailus-qc-04": [{ code: "7894222009292", source: "varejo" }], // Crystal Ice
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

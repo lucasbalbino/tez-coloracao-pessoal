@@ -4167,6 +4167,12 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de acabamento matte.",
   },
+  "dailus-qc": {
+    brand: "Dailus",
+    name: "Coisas de Quem Ama Cintilante",
+    category: "BATOM · PEROLADO",
+    desc: "Batom em bastão cintilante.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
