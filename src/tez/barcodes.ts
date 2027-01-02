@@ -3360,6 +3360,40 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-cm-60": [{ code: "7894222005126", source: "varejo" }], // Cheirosa
   "dailus-cm-62": [{ code: "7894222005133", source: "varejo" }], // Poderosa
   "dailus-cm-64": [{ code: "7894222005140", source: "varejo" }], // Doce
+  "dailus-ck-02": [{ code: "7894222000299", source: "varejo" }], // Coral
+  "dailus-ck-04": [{ code: "7894222000305", source: "varejo" }], // Salmon
+  "dailus-ck-06": [{ code: "7894222000312", source: "varejo" }], // Laranja
+  "dailus-ck-08": [{ code: "7894222000329", source: "varejo" }], // Lilás
+  "dailus-ck-10": [{ code: "7894222000336", source: "varejo" }], // Rosa
+  "dailus-ck-12": [{ code: "7894222000343", source: "varejo" }], // Violeta
+  "dailus-ck-14": [{ code: "7894222000350", source: "varejo" }], // Grape
+  "dailus-ck-18": [{ code: "7894222000374", source: "varejo" }], // Cereja
+  "dailus-ck-20": [{ code: "7894222000381", source: "varejo" }], // Amora
+  "dailus-ck-22": [{ code: "7894222000398", source: "varejo" }], // Natural
+  "dailus-ck-24": [{ code: "7894222000404", source: "varejo" }], // Rosa Antigo
+  "dailus-ck-34": [{ code: "7894222000459", source: "varejo" }], // Framboesa
+  "dailus-ck-36": [{ code: "7894222000466", source: "varejo" }], // Russet
+  "dailus-ck-40": [{ code: "7894222000497", source: "varejo" }], // Vinho
+  "dailus-ck-42": [{ code: "7894222000503", source: "varejo" }], // Truffa
+  "dailus-ck-46": [{ code: "7894222000527", source: "varejo" }], // Canela
+  "dailus-ck-48": [{ code: "7894222000534", source: "varejo" }], // Chocolate
+  "dailus-ck-50": [{ code: "7894222000541", source: "varejo" }], // Caramelo
+  "dailus-ck-54": [{ code: "7894222000565", source: "varejo" }], // Telha
+  "dailus-ck-62": [{ code: "7894222000602", source: "varejo" }], // Marrom Perolado
+  "dailus-ck-66": [{ code: "7894222000626", source: "varejo" }], // Uva
+  "dailus-ck-68": [{ code: "7894222000633", source: "varejo" }], // Pink
+  "dailus-ck-70": [{ code: "7894222000640", source: "varejo" }], // Goiaba
+  "dailus-ck-72": [{ code: "7894222000961", source: "varejo" }], // Pitanga
+  "dailus-ck-74": [{ code: "7894222001265", source: "varejo" }], // Berinjela
+  "dailus-ck-76": [{ code: "7894222001289", source: "varejo" }], // Carmim
+  "dailus-ck-84": [{ code: "7894222001494", source: "varejo" }], // Tomate
+  "dailus-ck-88": [{ code: "7894222002781", source: "varejo" }], // Laranja Flúor
+  "dailus-ck-90": [{ code: "7894222002798", source: "varejo" }], // Angel
+  "dailus-ck-92": [{ code: "7894222002804", source: "varejo" }], // Pêssego
+  "dailus-ck-94": [{ code: "7894222002811", source: "varejo" }], // Lilac
+  "dailus-ck-96": [{ code: "7894222002972", source: "varejo" }], // Nude
+  "dailus-ck-98": [{ code: "7894222002989", source: "varejo" }], // Eletric
+  "dailus-ck-100": [{ code: "7894222002996", source: "varejo" }], // Up Kisses
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

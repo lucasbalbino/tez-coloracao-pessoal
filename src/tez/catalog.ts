@@ -4185,6 +4185,12 @@ export const LINES = {
     category: "BATOM · MATTE",
     desc: "Batom em bastão de acabamento matte.",
   },
+  "dailus-ck": {
+    brand: "Dailus",
+    name: "Color Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de acabamento cremoso, com brilho.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9565,6 +9571,19 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
   ...shades("dailus-cm", "estimada", [
     ["16", "My Dreams", "#f85c8d", "pink"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: bala do batom, na face sem reflexo.
+  // CONFERIR: A bala tem muito reflexo: só têm nota os tons em que as fotos das duas lojas concordam.
+  ...shades("dailus-ck", "estimada", [
+    ["14", "Grape", "#ff7ab9", "pink fúcsia"],
+    ["18", "Cereja", "#8d000c", "vermelho escuro"],
+    ["22", "Natural", "#e4897d", "nude pêssego"],
+    ["40", "Vinho", "#c24454", "rosa queimado"],
+    ["66", "Uva", "#a83e4d", "vermelho rosado"],
+    ["72", "Pitanga", "#ff6177", "rosa morango"],
+    ["74", "Berinjela", "#8e5363", "malva escuro"],
+    ["84", "Tomate", "#ec372e", "vermelho"],
+    ["100", "Up Kisses", "#d36a98", "rosa pink"],
   ]),
 ];
 
