@@ -3683,4 +3683,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-tb-100714": dls("7894222028880_1_070f3325-5725-4a21-af57-57280104369e.png?v=1751914875"),
   "dailus-tb-100715": dls("7894222028897_1_c33c014b-8c0a-4d47-8dda-721412cb7159.png?v=1751914850"),
   "dailus-tb-100716": dls("7894222028903_1_9d62a9cc-29b8-45bb-84fe-e67108227a53.png?v=1753124767"),
+  "dailus-tg-100599": dls("7894222020488_1.webp?v=1751917116"),
+  "dailus-tg-100601": dls("7894222020501_1.png?v=1751917246"),
+  "dailus-tg-100713": dls("7894222028866_1_1.webp?v=1753124766"),
+  "dailus-tg-67307": qdb("67307/4a4e3425-c49a-40bd-8984-cb6e5e17b106-dailus-tim-tim-04-pink-lemonade-lip-tint-4ml.png"),
 };

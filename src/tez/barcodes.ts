@@ -3192,6 +3192,10 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-tb-100714": [{ code: "7894222028880", source: "marca" }], // Frozen de Melancia
   "dailus-tb-100715": [{ code: "7894222028897", source: "marca" }], // Margarita de Morango
   "dailus-tb-100716": [{ code: "7894222028903", source: "marca" }], // Batida de Amora
+  "dailus-tg-100599": [{ code: "7894222020488", source: "marca" }], // Frozen de Melancia
+  "dailus-tg-100601": [{ code: "7894222020501", source: "marca" }], // Margarita de Morango
+  "dailus-tg-100713": [{ code: "7894222028866", source: "marca" }], // Batida de Amora
+  "dailus-tg-67307": [{ code: "7894222020495", source: "varejo" }], // Pink Lemonade
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

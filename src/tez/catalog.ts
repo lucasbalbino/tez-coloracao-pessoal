@@ -4084,6 +4084,15 @@ export const LINES = {
     genericName: true,
     sheer: true,
   },
+  "dailus-tg": {
+    brand: "Dailus",
+    name: "Lip Tint Gel",
+    category: "LIP TINT · EM GEL",
+    desc: "Lip tint em gel, de cor translúcida.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9349,6 +9358,12 @@ export const PRODUCTS: Product[] = [
     ["100714", "Frozen de Melancia", "#d72c29", "vermelho"],
     ["100715", "Margarita de Morango", "#b7071f", "vermelho"],
     ["100716", "Batida de Amora", "#8e1b2d", "vermelho escuro"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, na parte de cor cheia.
+  // CONFERIR: A amostra é uma camada grossa; nos lábios, a cor tende a ficar bem mais clara.
+  ...shades("dailus-tg", "estimada", [
+    ["100599", "Frozen de Melancia", "#ba1401", "vermelho"],
+    ["100601", "Margarita de Morango", "#9b0008", "vermelho"],
   ]),
 ];
 

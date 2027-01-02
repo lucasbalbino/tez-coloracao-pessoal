@@ -854,6 +854,10 @@ export const UNRATED: Unrated[] = [
     ["100849", "Cereja"],
     ["100850", "Uva"],
   ]),
+  ...tones("dailus-tg", "amostra", [
+    ["100713", "Batida de Amora"],
+    ["67307", "Pink Lemonade"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
