@@ -3649,6 +3649,22 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-phs-57587": [{ code: "0840026657587", source: "marca" }], // Mai Type
   "fenty-phs-57600": [{ code: "0840026657600", source: "marca" }], // Strawberry Sangria
   "fenty-phs-57594": [{ code: "0840026657594", source: "marca" }], // Zesty Bestie
+  "fenty-tol-57129": [{ code: "0840026657129", source: "marca" }], // Apri'caught
+  "fenty-tol-57136": [{ code: "0840026657136", source: "marca" }], // Bored Heaux
+  "fenty-tol-57143": [{ code: "0840026657143", source: "marca" }], // Brown'd Out
+  "fenty-tol-57150": [{ code: "0840026657150", source: "marca" }], // Bubble-tini
+  "fenty-tol-57174": [{ code: "0840026657174", source: "marca" }], // Coal Blooded
+  "fenty-tol-68750": [{ code: "0840026668750", source: "marca" }], // Extra Thigh
+  "fenty-tol-68767": [{ code: "0840026668767", source: "marca" }], // I Woodn't
+  "fenty-tol-68774": [{ code: "0840026668774", source: "marca" }], // Pnut Butta
+  "fenty-tol-57099": [{ code: "0840026657099", source: "marca" }], // RiRi
+  "fenty-tol-82510": [{ code: "0840026682510", source: "marca" }], // Rose Amber
+  "fenty-tol-57105": [{ code: "0840026657105", source: "marca" }], // Rubbabandz
+  "fenty-tol-57112": [{ code: "0840026657112", source: "marca" }], // Satin Panty
+  "fenty-tol-57082": [{ code: "0840026657082", source: "marca" }], // The MVP
+  "fenty-tol-57167": [{ code: "0840026657167", source: "marca" }], // They So Vine
+  "fenty-tol-68736": [{ code: "0840026668736", source: "marca" }], // Thugz Blush Too
+  "fenty-tol-68743": [{ code: "0840026668743", source: "marca" }], // Whiskey
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -4498,6 +4498,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-tol": {
+    brand: "Fenty Beauty",
+    name: "Trace'd Out",
+    category: "LÁPIS LABIAL · MATTE",
+    desc: "Lápis labial cremoso, de longa duração e acabamento matte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10220,6 +10227,25 @@ export const PRODUCTS: Product[] = [
     ["57587", "Mai Type", "#c6344e", "vermelho rosado"],
     ["57600", "Strawberry Sangria", "#af0024", "vermelho cereja"],
     ["57594", "Zesty Bestie", "#cb1d10", "vermelho"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: faixa de cor chapada da tabela oficial de tons.
+  ...shades("fenty-tol", "estimada", [
+    ["57129", "Apri'caught", "#de7d6d", "nude rosado"],
+    ["57136", "Bored Heaux", "#582838", "vinho escuro"],
+    ["57143", "Brown'd Out", "#572622", "marrom escuro"],
+    ["57150", "Bubble-tini", "#bc5c68", "malva rosado"],
+    ["57174", "Coal Blooded", "#382e2d", "marrom escuro"],
+    ["68750", "Extra Thigh", "#81403e", "marrom avermelhado"],
+    ["68767", "I Woodn't", "#5b3f34", "marrom escuro"],
+    ["68774", "Pnut Butta", "#bd7962", "nude terracota"],
+    ["57099", "RiRi", "#ab6367", "nude rosado"],
+    ["82510", "Rose Amber", "#623c3b", "marrom escuro"],
+    ["57105", "Rubbabandz", "#9d5b4b", "nude terracota"],
+    ["57112", "Satin Panty", "#813a34", "marrom avermelhado"],
+    ["57082", "The MVP", "#a7071f", "vermelho cereja"],
+    ["57167", "They So Vine", "#741938", "vinho"],
+    ["68736", "Thugz Blush Too", "#9e504c", "marrom rosado"],
+    ["68743", "Whiskey", "#4b2e2a", "marrom escuro"],
   ]),
 ];
 
