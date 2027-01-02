@@ -3505,6 +3505,12 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-mhd-90": [{ code: "7896032633957", source: "varejo" }], // 90 Marrom Acobreado
   "tracta-bvr-rozan": [{ code: "7896032688094", source: "varejo" }], // Rozan
   "tracta-bvr-lourdes": [{ code: "7896032688100", source: "varejo" }], // Lourdes
+  "tracta-bbt-camila": [{ code: "7896032632417", source: "varejo" }], // Camila
+  "tracta-bbt-evelyn": [{ code: "7896032635234", source: "varejo" }], // Evelyn
+  "tracta-bbt-helisa": [{ code: "7896032635159", source: "varejo" }], // Helisa
+  "tracta-bbt-paula": [{ code: "7896032636828", source: "varejo" }], // Paula
+  "tracta-bbt-raquel": [{ code: "7896032636835", source: "varejo" }], // Raquel
+  "tracta-bbt-thamires": [{ code: "7896032635241", source: "varejo" }], // Thamires
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

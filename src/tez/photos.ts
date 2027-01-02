@@ -4007,4 +4007,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-mhd-90": epo(221273, "7896032633957.jpg"),
   "tracta-bvr-rozan": epo(595217, "batom-tracta-by-vanessa-rozan---4-.jpg"),
   "tracta-bvr-lourdes": epo(595221, "batom-tracta-by-vanessa-rozan---3-.jpg"),
+  "tracta-bbt-camila": crm("6f618bc08bda3494ad306751e24d4f3f2f900f39.jpg?1680269522"),
+  "tracta-bbt-evelyn": crm("a6847be5bd09bc442a470d8ebccf65584772af77.jpg?1680272153"),
+  "tracta-bbt-helisa": crm("98f5ce1c8221793d3c10a141113f4f1b2f915946.jpg?1680270096"),
+  "tracta-bbt-paula": crm("729ba683a549d9dfa7ba3aee7deaa6cb8d3d58c2.jpg?1680270623"),
+  "tracta-bbt-raquel": crm("8ae4d3471007fe1f62e7bfad94f3f5523aaab61a.jpg?1680270857"),
+  "tracta-bbt-thamires": crm("e9a71a99e7426aa93d8da03ce21b8cd653d3a710.jpg?1680271872"),
 };

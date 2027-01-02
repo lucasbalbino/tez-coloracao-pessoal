@@ -1047,6 +1047,7 @@ export const UNRATED: Unrated[] = [
     ["fabulous-bridal", "Fabulous Bridal"],
     ["honey-moon", "Honey Moon"],
   ]),
+  ...tones("tracta-bbt", "amostra", [["camila", "Camila"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

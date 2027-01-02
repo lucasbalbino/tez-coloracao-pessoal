@@ -4316,6 +4316,13 @@ export const LINES = {
     desc: "Batom em bala semimatte, criado com o maquiador Junior Mendes.",
     bareNames: true,
   },
+  "tracta-bbt": {
+    brand: "Tracta",
+    name: "Batom Líquido Matte by Bruna Tavares",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido matte da antiga parceria da Tracta com Bruna Tavares.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9856,6 +9863,16 @@ export const PRODUCTS: Product[] = [
   ...shades("tracta-bvr", "estimada", [
     ["rozan", "Rozan", "#7d282f", "vermelho escuro"],
     ["lourdes", "Lourdes", "#722837", "vinho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: foto frontal do frasco, recorte no produto.
+  // CONFERIR: Linha antiga, anterior à marca Bruna Tavares. Decidir se ela fica na Tracta ou na Bruna Tavares.
+  // CONFERIR: Camila só tem foto da caixa.
+  ...shades("tracta-bbt", "estimada", [
+    ["evelyn", "Evelyn", "#986962", "marrom taupe"],
+    ["helisa", "Helisa", "#673551", "ameixa escuro"],
+    ["paula", "Paula", "#ab8276", "nude"],
+    ["raquel", "Raquel", "#6d3d4d", "ameixa escuro"],
+    ["thamires", "Thamires", "#766169", "malva escuro"],
   ]),
 ];
 
