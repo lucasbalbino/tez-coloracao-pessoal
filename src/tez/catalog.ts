@@ -64,6 +64,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Detoni Beauty": "Marca brasileira de maquiagem vegana.",
   "Nina Makeup": "Marca brasileira de maquiagem criada em Balsas, no Maranhão.",
   Dailus: "Marca brasileira de maquiagem e esmaltes.",
+  "Fran by Franciny Ehlke": "Marca brasileira de maquiagem criada por Franciny Ehlke com a empresa MBOOM.",
 };
 
 export const LINES = {
@@ -4204,6 +4205,14 @@ export const LINES = {
     category: "BATOM",
     desc: "Batom em bastão.",
     bareNames: true,
+  },
+  "fran-blm": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Batom Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, com aplicador em formato de flecha.",
+    bareNames: true,
+    genericName: true,
   },
 } satisfies Record<string, Line>;
 
@@ -9605,6 +9614,14 @@ export const PRODUCTS: Product[] = [
     ["04", "Marrom", "#8b4230", "marrom avermelhado"],
     ["06", "Terracota", "#b35c4a", "nude terracota"],
     ["08", "Tea Rose", "#d96e7a", "rosa nude"],
+  ]),
+  // Cores lidas em franbyfr.com.br em 02/01/2027: foto oficial da textura de cada tom, com o mesmo recorte na faixa central.
+  // CONFERIR: o frasco do Xoxo é mais claro e rosado (#b85a58) do que a textura usada; é o primeiro a confirmar.
+  ...shades("fran-blm", "estimada", [
+    ["30101", "Xoxo", "#b43c3b", "vermelho queimado"],
+    ["30102", "Delicate", "#b1363a", "vermelho queimado"],
+    ["30103", "Clarice", "#961e24", "vermelho escuro"],
+    ["30104", "Sensualizani", "#a80c18", "vermelho"],
   ]),
 ];
 

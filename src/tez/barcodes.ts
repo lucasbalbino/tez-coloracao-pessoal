@@ -3402,6 +3402,10 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-pg-saint-tropez": [{ code: "7894222007649", source: "varejo" }], // Saint-Tropez
   "dailus-pg-bali": [{ code: "7894222007595", source: "varejo" }], // Bali
   "dailus-pg-dubai": [{ code: "7894222007632", source: "varejo" }], // Dubai
+  "fran-blm-30101": [{ code: "7898969501071", source: "marca" }], // Xoxo
+  "fran-blm-30102": [{ code: "7898969501088", source: "marca" }], // Delicate
+  "fran-blm-30103": [{ code: "7898969501095", source: "marca" }, { code: "7898969501842", source: "varejo" }], // Clarice
+  "fran-blm-30104": [{ code: "7898969501118", source: "marca" }, { code: "7898969501835", source: "varejo" }], // Sensualizani
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

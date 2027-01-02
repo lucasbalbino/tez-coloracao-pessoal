@@ -3,8 +3,8 @@
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
 // Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela, da Contém 1g, da Detoni Beauty, da Nina
-// Makeup e da Dailus: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
-// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela, da Detoni Beauty, da Nina Makeup e da Dailus vem de lojas.
+// Makeup, da Dailus e da Fran by Franciny Ehlke: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
+// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela, da Detoni Beauty, da Nina Makeup, da Dailus e da Fran by Franciny Ehlke vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -30,7 +30,7 @@ const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vtexi
 const oce = (id: number, file: string) => (px: number) => `https://oceane.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Fotos mais antigas da Beleza na Web, que usa o mesmo endereço da Quem Disse, Berenice?. */
 const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/5/${file}`;
-/** Os tons da Océane e da Vult que saíram da loja da marca usam as fotos da Época Cosméticos. */
+/** Os tons da Océane, da Vult e da Fran by Franciny Ehlke que saíram da loja da marca usam as fotos da Época Cosméticos. */
 const epo = (id: number, file: string) => (px: number) => `https://epocacosmeticos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arquivos/ids/${id}-${px}-auto`;
 const payot = (id: number, file: string) => (px: number) => `https://payottatix.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
@@ -57,6 +57,7 @@ const nin = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1
 const lly = (file: string) => () => `https://cdn.awsli.com.br/1370/1370661/produto/${file}`;
 /** Os tons da Dailus que saíram do site dela usam as fotos da Beleza na Web (`qdb`) e do Consulta Remédios (`crm`). */
 const dls = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0936/1702/9411/files/${file}&width=${px}`;
+const frn = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0629/2058/9446/files/${file}?width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3898,4 +3899,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-pg-saint-tropez": crm("d975bbe651140192566897926cdb012fe5e95b50.jpg"),
   "dailus-pg-bali": crm("5036c8fa29f8e968bbd0769d4736d30bfe60e818.jpg"),
   "dailus-pg-dubai": crm("f97009fad5de7b1bb78d7b14c9132b495aca1681.jpg"),
+  "fran-blm-30101": frn("7898969501071_1.jpg"),
+  "fran-blm-30102": frn("7898969501088_1.jpg"),
+  "fran-blm-30103": frn("7898969501095_1.jpg"),
+  "fran-blm-30104": frn("7898969501118_1.jpg"),
 };

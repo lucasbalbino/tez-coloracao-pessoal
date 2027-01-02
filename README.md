@@ -65,6 +65,8 @@ npm run deploy
 - [ ] Autorização da Dailus para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons que saíram do site vêm da
       Beleza na Web e do Consulta Remédios: confirmar também com essas lojas. Confirmar se as linhas com Mentos e
       Fla.Mimos dependem de mais alguém.
+- [ ] Autorização da Fran by Franciny Ehlke para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons que saíram
+      do site vêm da Época Cosméticos: confirmar também com essa loja.
 - [ ] Autorização das vinte e duas marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
