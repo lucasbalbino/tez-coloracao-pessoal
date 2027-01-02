@@ -3803,6 +3803,9 @@ export const EANS: Record<string, Ean[]> = {
   "mari-ic-101238": [{ code: "7898767911683", source: "varejo" }], // Vanilla
   "mari-ic-101239": [{ code: "7898767911706", source: "varejo" }], // Chocolate
   "mari-ic-101240": [{ code: "7898767911744", source: "varejo" }], // Strawberry
+  "mari-sl-101091": [{ code: "7898767911218", source: "varejo" }], // Cocoa Kiss
+  "mari-sl-101092": [{ code: "7898767911195", source: "varejo" }], // Mocha Mousse
+  "mari-sl-101093": [{ code: "7898767911201", source: "varejo" }], // Toffee Temptation
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -4639,6 +4639,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mari-sl": {
+    brand: "Mari Maria",
+    name: "Simple Lips",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil, de alta pigmentação.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10551,6 +10558,13 @@ export const PRODUCTS: Product[] = [
   ...shades("mari-ic", "estimada", [
     ["101239", "Chocolate", "#652310", "marrom avermelhado"],
     ["101240", "Strawberry", "#cb2558", "pink magenta"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: massa do produto na foto oficial.
+  // CONFERIR: Em Toffee Temptation vale a massa, bem mais escura do que a embalagem.
+  ...shades("mari-sl", "estimada", [
+    ["101091", "Cocoa Kiss", "#351a17", "marrom escuro"],
+    ["101092", "Mocha Mousse", "#9d5747", "marrom rosado"],
+    ["101093", "Toffee Temptation", "#9a452d", "marrom avermelhado"],
   ]),
 ];
 
