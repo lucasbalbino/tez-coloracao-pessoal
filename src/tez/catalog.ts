@@ -4437,6 +4437,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbb": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Burst",
+    category: "GLOSS · TINTA",
+    desc: "Gloss em gel que deixa uma tinta leve nos lábios.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10101,6 +10109,12 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: Berry Jelly é o único com cor bem visível no esfregaço; os outros parecem quase incolores. Conferir em um tester.
   ...shades("fenty-gbi", "estimada", [
     ["78865", "Berry Jelly", "#ff7aac", "rosa pink"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: textura oficial ampliada.
+  // CONFERIR: A cor se intensifica depois da aplicação: a leitura é a do produto recém-aplicado.
+  ...shades("fenty-gbb", "estimada", [
+    ["82862", "In a Jam", "#a51562", "pink magenta"],
+    ["82879", "Pink Blink", "#d1116a", "pink magenta"],
   ]),
 ];
 
