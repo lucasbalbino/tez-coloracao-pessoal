@@ -4356,6 +4356,14 @@ export const LINES = {
     genericName: true,
     sheer: true,
   },
+  "tracta-pwg": {
+    brand: "Tracta",
+    name: "Power Gloss",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss de efeito volumoso e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9926,6 +9934,10 @@ export const PRODUCTS: Product[] = [
     ["bourbon", "Bourbon", "#c59a94", "nude"],
     ["marrasquino", "Marrasquino", "#e6425a", "vermelho rosado"],
     ["rum", "Rum", "#dba893", "nude"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja.
+  ...shades("tracta-pwg", "estimada", [
+    ["flerte", "Flerte", "#ff1f31", "vermelho"],
   ]),
 ];
 

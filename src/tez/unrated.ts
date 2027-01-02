@@ -1059,6 +1059,10 @@ export const UNRATED: Unrated[] = [
     ["aqua", "Aqua"],
     ["espumante", "Espumante"],
   ]),
+  ...tones("tracta-pwg", "transparente", [
+    ["tule", "Tule"],
+    ["estelar", "Estelar"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
