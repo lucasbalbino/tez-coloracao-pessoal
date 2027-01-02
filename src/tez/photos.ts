@@ -4096,4 +4096,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fenty-gbs-72689": fty("files/FB_FALL24_T2PRODUCT_ECOMM_GBSTICK_SPICEDCOLD_OPEN_1200x1500_72DPI.jpg?v=1762285106"),
   "fenty-gbs-72702": fty("files/FB_FALL24_T2PRODUCT_ECOMM_GBSTICK_MVP_OPEN_1200x1500_72DPI.jpg?v=1762285107"),
   "fenty-gbs-68033": fty("files/FB_FALL24_T2PRODUCT_ECOMM_GBSTICK_TWOLIPKISS_OPEN_1200x1500_72DPI.jpg?v=1762285101"),
+  "fenty-gbc-65711": fty("products/FB50008_FB5020_0a7fd4d3-ae7d-46df-8df2-c88e261d6f18.jpg?v=1762273654"),
+  "fenty-gbc-65698": fty("products/FB50008_FB5001_7ae023b7-f90e-4180-9a19-fb1b27b82345.jpg?v=1762273653"),
+  "fenty-gbc-65728": fty("products/FB50008_FB5021_0a6fc4ac-f066-4b9f-9e90-3913ce8a7177.jpg?v=1762273653"),
+  "fenty-gbc-65704": fty("products/FB50008_FB5019_0824f09a-5ac4-466b-a70b-7a3384796985.jpg?v=1762273656"),
+  "fenty-gbc-65681": fty("products/FB50008_FB5018_2dc3c1e2-4858-4415-9c98-8ec642b8da63.jpg?v=1762273654"),
 };

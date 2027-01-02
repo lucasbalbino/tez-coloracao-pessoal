@@ -4413,6 +4413,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbc": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Cream",
+    category: "GLOSS · CREMOSO",
+    desc: "Gloss cremoso, de cor mais presente e brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10054,6 +10062,14 @@ export const PRODUCTS: Product[] = [
     ["72689", "Sp'ice Cold", "#814f4c", "marrom"],
     ["72702", "The MVP", "#a30b15", "vermelho"],
     ["68033", "Two'Lip Kiss", "#cb8168", "nude terracota"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra.
+  ...shades("fenty-gbc", "estimada", [
+    ["65711", "Cookie Jar", "#aa4e34", "laranja queimado"],
+    ["65698", "Fenty Glow", "#d67568", "nude rosado"],
+    ["65728", "Fruit Snackz", "#881f20", "vermelho escuro"],
+    ["65704", "Honey Waffles", "#c77151", "nude terracota"],
+    ["65681", "Mauve Wive$", "#cb839b", "malva"],
   ]),
 ];
 
