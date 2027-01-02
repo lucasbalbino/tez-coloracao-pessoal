@@ -3691,4 +3691,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-tm-100944": dls("800X915-VERMELINHO-01.png?v=1797451558"),
   "dailus-tm-100942": dls("800X915-ROXINHO-01.png?v=1797451482"),
   "dailus-tm-100941": dls("800X915-MARRONZINHO-01.png?v=1797449985"),
+  "dailus-mo-100778": qdb("20061506/7aa3e51b-0112-4ce5-a8a8-632f14386f84-dailus-feat-mentos-lip-oil-plump-ice-cherry-brilho-labial-4ml.png"),
+  "dailus-mo-100780": qdb("20061508/ed6cf5e1-bd97-4b60-9e82-6aa743bbfbcf-dailus-feat-mentos-lip-oil-plump-ice-grape-brilho-labial-4ml.png"),
+  "dailus-mo-100779": qdb("20061507/4e31f8bb-8a52-4907-b924-f07bc2f00123-dailus-feat-mentos-lip-oil-plump-ice-apple-brilho-labial-4ml.png"),
 };

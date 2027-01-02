@@ -864,6 +864,11 @@ export const UNRATED: Unrated[] = [
     ["100942", "Ficante Premium - Roxinho"],
     ["100941", "Terapia em Dia - Marronzinho"],
   ]),
+  ...tones("dailus-mo", "amostra", [
+    ["100778", "Ice Cherry"],
+    ["100780", "Ice Grape"],
+  ]),
+  ...tones("dailus-mo", "transparente", [["100779", "Ice Apple"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
