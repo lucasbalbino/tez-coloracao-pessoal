@@ -4130,6 +4130,12 @@ export const LINES = {
     desc: "Batom líquido de acabamento brilhante, em tons de nude.",
     genericName: true,
   },
+  "dailus-pd": {
+    brand: "Dailus",
+    name: "PRO 12 Horas",
+    category: "BATOM LÍQUIDO · METÁLICO E MATTE",
+    desc: "Batom líquido de alta cobertura, com tons matte e metálicos.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9451,6 +9457,23 @@ export const PRODUCTS: Product[] = [
     ["14", "Edição Especial", "#eb8d7e", "rosa pêssego"],
     ["16", "Nada Ofusca Meu Brilho", "#f5967e", "rosa pêssego"],
     ["20", "Resisto, Logo Existo", "#a75c52", "nude terracota"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web.
+  // CONFERIR: 74 Fru Fru e 76 Saia de Tule têm a mesma foto na loja: uma das duas está errada.
+  // O brilho dos metálicos (66, 108, 118 e 122) altera a leitura.
+  ...shades("dailus-pd", "estimada", [
+    ["66", "Cereja Retrô", "#914450", "malva escuro"],
+    ["68", "Ballet", "#af3036", "vermelho queimado"],
+    ["70", "Sapatilha", "#833c48", "malva escuro"],
+    ["78", "Colan Marsalla", "#af5e60", "marrom rosado"],
+    ["80", "Mascavo", "#854e54", "malva escuro"],
+    ["82", "Sissone", "#b56262", "rosa queimado"],
+    ["90", "Jetés", "#764242", "marrom rosado"],
+    ["102", "Cabaré", "#b94050", "vermelho queimado"],
+    ["104", "Pecado", "#9b2444", "vinho"],
+    ["108", "Violet Metalic", "#703e6e", "roxo"],
+    ["118", "Winter", "#a17876", "marrom taupe"],
+    ["122", "Clicquot", "#b76058", "nude terracota"],
   ]),
 ];
 

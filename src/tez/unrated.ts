@@ -870,6 +870,22 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("dailus-mo", "transparente", [["100779", "Ice Apple"]]),
   ...tones("dailus-nm", "amostra", [["10", "10 Não Me Compare"]]),
+  ...tones("dailus-pd", "amostra", [
+    ["62", "62 Cobre Metalic"],
+    ["64", "64 Marrom Brilhantina"],
+    ["72", "72 Bailarina"],
+    ["74", "74 Fru Fru"],
+    ["76", "76 Saia de Tule"],
+    ["86", "86 Balancé"],
+    ["94", "94 Tiara de Seda"],
+    ["110", "110 Magnific"],
+    ["112", "112 Sugar"],
+    ["114", "114 Cherry Metalic"],
+    ["116", "116 Summer Metalic"],
+    ["120", "120 Whisky"],
+    ["124", "124 Burlesque"],
+    ["126", "126 Grey Trend"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

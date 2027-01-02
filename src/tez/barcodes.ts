@@ -3243,6 +3243,32 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-nb-14": [{ code: "7894222021461", source: "varejo" }], // Edição Especial
   "dailus-nb-16": [{ code: "7894222021485", source: "varejo" }], // Nada Ofusca Meu Brilho
   "dailus-nb-20": [{ code: "7894222021522", source: "varejo" }], // Resisto, Logo Existo
+  "dailus-pd-62": [{ code: "7894222009391", source: "varejo" }], // Cobre Metalic
+  "dailus-pd-64": [{ code: "7894222009407", source: "varejo" }], // Marrom Brilhantina
+  "dailus-pd-66": [{ code: "7894222009414", source: "varejo" }], // Cereja Retrô
+  "dailus-pd-68": [{ code: "7894222009421", source: "varejo" }], // Ballet
+  "dailus-pd-70": [{ code: "7894222009438", source: "varejo" }], // Sapatilha
+  "dailus-pd-72": [{ code: "7894222009445", source: "varejo" }], // Bailarina
+  "dailus-pd-74": [{ code: "7894222009452", source: "varejo" }], // Fru Fru
+  "dailus-pd-76": [{ code: "7894222009469", source: "varejo" }], // Saia de Tule
+  "dailus-pd-78": [{ code: "7894222009476", source: "varejo" }], // Colan Marsalla
+  "dailus-pd-80": [{ code: "7894222009483", source: "varejo" }], // Mascavo
+  "dailus-pd-82": [{ code: "7894222009544", source: "varejo" }], // Sissone
+  "dailus-pd-86": [{ code: "7894222009568", source: "varejo" }], // Balancé
+  "dailus-pd-90": [{ code: "7894222009582", source: "varejo" }], // Jetés
+  "dailus-pd-94": [{ code: "7894222009605", source: "varejo" }], // Tiara de Seda
+  "dailus-pd-102": [{ code: "7894222009643", source: "varejo" }], // Cabaré
+  "dailus-pd-104": [{ code: "7894222009650", source: "varejo" }], // Pecado
+  "dailus-pd-108": [{ code: "7894222009674", source: "varejo" }], // Violet Metalic
+  "dailus-pd-110": [{ code: "7894222009681", source: "varejo" }], // Magnific
+  "dailus-pd-112": [{ code: "7894222009698", source: "varejo" }], // Sugar
+  "dailus-pd-114": [{ code: "7894222009704", source: "varejo" }], // Cherry Metalic
+  "dailus-pd-116": [{ code: "7894222009711", source: "varejo" }], // Summer Metalic
+  "dailus-pd-118": [{ code: "7894222009728", source: "varejo" }], // Winter
+  "dailus-pd-120": [{ code: "7894222009735", source: "varejo" }], // Whisky
+  "dailus-pd-122": [{ code: "7894222009742", source: "varejo" }], // Clicquot
+  "dailus-pd-124": [{ code: "7894222009759", source: "varejo" }], // Burlesque
+  "dailus-pd-126": [{ code: "7894222009766", source: "varejo" }], // Grey Trend
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
