@@ -4669,6 +4669,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mari-fk": {
+    brand: "Mari Maria",
+    name: "Fire Kiss",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss com partículas de brilho e efeito de volume.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

@@ -3819,6 +3819,8 @@ export const EANS: Record<string, Ean[]> = {
   "mari-gl-jello": [{ code: "7896032661707", source: "varejo" }, { code: "7896032604148", source: "varejo" }], // Jello
   "mari-gl-sugar": [{ code: "7896032661714", source: "varejo" }, { code: "7896032604117", source: "varejo" }], // Sugar
   "mari-gl-yummy": [{ code: "7896032661721", source: "varejo" }], // Yummy
+  "mari-fk-bergamota": [{ code: "7897840300284", source: "varejo" }], // Bergamota
+  "mari-fk-bubble-gum": [{ code: "7897840300277", source: "varejo" }], // Bubble Gum
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

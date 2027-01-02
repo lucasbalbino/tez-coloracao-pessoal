@@ -1132,6 +1132,8 @@ export const UNRATED: Unrated[] = [
     ["jello", "Jello"],
     ["sugar", "Sugar"],
   ]),
+  ...tones("mari-fk", "amostra", [["bergamota", "Bergamota"]]),
+  ...tones("mari-fk", "transparente", [["bubble-gum", "Bubble Gum"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
