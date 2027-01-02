@@ -58,6 +58,7 @@ const lly = (file: string) => () => `https://cdn.awsli.com.br/1370/1370661/produ
 /** Os tons da Dailus que saíram do site dela usam as fotos da Beleza na Web (`qdb`) e do Consulta Remédios (`crm`). */
 const dls = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0936/1702/9411/files/${file}&width=${px}`;
 const frn = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0629/2058/9446/files/${file}?width=${px}`;
+const fty = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0341/3458/9485/${file}&width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -4041,4 +4042,24 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-ldl-04": epo(222402, "7896032627567-1.jpg"),
   "tracta-ldl-incolor": epo(245092, "7696.jpg"),
   "tracta-lbm-hidratante": epo(338615, "9743-2.jpg"),
+  "fenty-gbu-42842": fty("files/FB_SPR20_II_T2PRODUCT_CONCRETE_GLOSS_BOMB_UNIV_LUMINIZER_SWEET_MOUTH_CLOSED_1200x1500_53833880-a9f0-4616-836f-4e552c64546f.jpg?v=1762198235"),
+  "fenty-gbu-71576": fty("files/FB_HOL23_T2PRODUCT_ECOMM_GBUNIVERSAL_CLF_CLOSED_1200x1500_72DPI.jpg?v=1762281002"),
+  "fenty-gbu-88208": fty("files/FB_FALL26_T2PRODUCT_ECOMM_LE_MIDNIGHT-DIAMONDS-COLLECTION_GLOSSBOMB_CAVIAR-CRYSTALZ_1200X1500_72DPI.jpg?v=1784236782"),
+  "fenty-gbu-66879": fty("files/FB_F23_T2PRODUCT_ECOMM_GLOSSBOMB_CHAMPSTAMP_1200x1500_72DPI.jpg?v=1762279954"),
+  "fenty-gbu-78643": fty("files/FB_POSTHOL25_T2PRODUCT_ECOMM_GLOSSBOMB_CHERRYAMOUR_1200X1500_72DPI.jpg?v=1783552212"),
+  "fenty-gbu-88130": fty("files/FB_FALL26_T2PRODUCT_ECOMM_LE_MIDNIGHT-DIAMONDS-COLLECTION_GLOSSBOMB_DIAMOND-MILK_1200X1500_72DPI.jpg?v=1784236782"),
+  "fenty-gbu-22513": fty("files/FB3006_PROD_GLOSS_BOMB_FENTY_GLOW_CLOSED_72_1.jpg?v=1762198594"),
+  "fenty-gbu-30578": fty("files/FB_HOLII18_PRODUCT_GLOSS_BOMB_FU_Y_CLOSED_FULLRES_1200X1500_72DPI.jpg?v=1762198482"),
+  "fenty-gbu-62369": fty("files/FB_SPR24_T2PRODUCT_ECOMM_ROBLOX_GB_UNIVERSAL_FUCHSIAFLEX_CLOSED_002_sRGB300.jpg?v=1762283281"),
+  "fenty-gbu-80196": fty("files/FB_SMR24_T2PRODUCT_ECOMM_GB_GIMME-SPACE_1200X1500_72DPI.jpg?v=1756419922"),
+  "fenty-gbu-45584": fty("files/FB_SPR20_II_T2PRODUCT_CONCRETE_CLEAR_GLOSS_BOMB_CLOSED_1200x1500_14fd1a9f-9d29-4c29-bbf1-ba4a22343ab8.jpg?v=1762198209"),
+  "fenty-gbu-80288": fty("files/FB_FALL25_T2PRODUCT_EDITORIAL_GLOSSBOMB_GRAPE-SPLASH_PRODUCT_BULK_RHEENACAP_1200X1500_72DP.jpg?v=1762294612"),
+  "fenty-gbu-42859": fty("files/FB_SPR20_II_T2PRODUCT_CONCRETE_GLOSS_BOMB_UNIV_LUMINIZER_CLOSED_HOTCHOCOLIT_CLOSED_1200x1500_2ccee84f-60bc-41b9-aedb-7542c79adecf.jpg?v=1762198235"),
+  "fenty-gbu-70623": fty("files/FB_F23_T2PRODUCT_CONCRETE_GLOSSBOMB_HOT_CHOCOLIT_FANTASY_CLOSED_1200X1500_sRGB722_1.jpg?v=1762273639"),
+  "fenty-gbu-80202": fty("files/FB_SMR24_T2PRODUCT_ECOMM_GB_MANGO-MARGZ_1200X1500_72DPI.jpg?v=1762295432"),
+  "fenty-gbu-68590": fty("files/FB_SPR26_T2PRODUCT_ECOMM_GLOSSBOMB_PINK-DRAGONFLY_1200X1500_72DPI.jpg?v=1779295717"),
+  "fenty-gbu-69528": fty("files/FB_F23_T2PRODUCT_CONCRETE_GLOSSBOMB_RIRI_CLOSED_4x5_sRGB72.jpg?v=1762272780"),
+  "fenty-gbu-81223": fty("files/FB_FALL25_T2PRODUCT_ECOMM_GB_ROSE-AMBER_1200X1500_72DPI.jpg?v=1756417210"),
+  "fenty-gbu-81896": fty("files/FB_SPR26_T2PRODUCT_ECOMM_LE-WATTAMOMENT_GB-OG_WATTABITCH_1200x1500_72DPI.jpg?v=1769721467"),
+  "fenty-gbu-87706": fty("files/FB_SPR26_T2PRODUCT_ECOMM_LE-WATTAMOMENT_GB-OG_WATTABRAT_1200x1500_72DPI_NOBOX.jpg?v=1774988171"),
 };

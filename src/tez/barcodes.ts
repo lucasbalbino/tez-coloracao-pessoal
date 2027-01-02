@@ -3539,6 +3539,26 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-ldl-04": [{ code: "7896032627567", source: "varejo" }], // Nude
   "tracta-ldl-incolor": [{ code: "7896032637696", source: "varejo" }], // Incolor
   "tracta-lbm-hidratante": [{ code: "7896032649743", source: "varejo" }], // Hidratante
+  "fenty-gbu-42842": [{ code: "0840026671545", source: "marca" }], // $weet Mouth
+  "fenty-gbu-71576": [{ code: "0840026671576", source: "marca" }], // CLF Candy Soda
+  "fenty-gbu-88208": [{ code: "0840026688208", source: "marca" }], // Caviar Crystalz
+  "fenty-gbu-66879": [{ code: "0840026666879", source: "marca" }], // Champ Stamp Fantasy
+  "fenty-gbu-78643": [{ code: "0840026678643", source: "marca" }], // Cherry Amor
+  "fenty-gbu-88130": [{ code: "0840026688130", source: "marca" }], // Diamond Milk
+  "fenty-gbu-22513": [{ code: "0840026671569", source: "marca" }], // Fenty Glow
+  "fenty-gbu-30578": [{ code: "0840026671552", source: "marca" }], // Fu$y
+  "fenty-gbu-62369": [{ code: "0840026662369", source: "marca" }], // Fuchsia Flex
+  "fenty-gbu-80196": [{ code: "0840026680196", source: "marca" }], // Gimme Space
+  "fenty-gbu-45584": [{ code: "0840026677318", source: "marca" }], // Glass Slipper
+  "fenty-gbu-80288": [{ code: "0840026680288", source: "marca" }], // Grape Splash
+  "fenty-gbu-42859": [{ code: "0840026677301", source: "marca" }], // Hot Chocolit
+  "fenty-gbu-70623": [{ code: "0840026670623", source: "marca" }], // Hot Chocolit Fantasy
+  "fenty-gbu-80202": [{ code: "0840026680202", source: "marca" }], // Mango Margz
+  "fenty-gbu-68590": [{ code: "0840026668590", source: "marca" }], // Pink Dragonfly
+  "fenty-gbu-69528": [{ code: "0840026671538", source: "marca" }], // RiRi
+  "fenty-gbu-81223": [{ code: "0840026681223", source: "marca" }], // Rose Amber
+  "fenty-gbu-81896": [{ code: "0840026681896", source: "marca" }], // Wattab!*%#
+  "fenty-gbu-87706": [{ code: "0840026687706", source: "marca" }], // Wattabrat
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

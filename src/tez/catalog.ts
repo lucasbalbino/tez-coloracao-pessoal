@@ -66,6 +66,7 @@ export const BRAND_INFO: Record<string, string> = {
   Dailus: "Marca brasileira de maquiagem e esmaltes.",
   "Fran by Franciny Ehlke": "Marca brasileira de maquiagem criada por Franciny Ehlke com a empresa MBOOM.",
   Tracta: "Marca brasileira de maquiagem da Farmaervas.",
+  "Fenty Beauty": "Marca de maquiagem criada por Rihanna em 2017.",
 };
 
 export const LINES = {
@@ -4386,6 +4387,14 @@ export const LINES = {
     desc: "Bálsamo labial em bastão, sem cor.",
     bareNames: true,
     genericName: true,
+    sheer: true,
+  },
+  "fenty-gbu": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Universal Lip Luminizer",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss de brilho intenso, com versões cintilantes e uma transparente.",
+    bareNames: true,
     sheer: true,
   },
 } satisfies Record<string, Line>;
@@ -9969,6 +9978,28 @@ export const PRODUCTS: Product[] = [
     ["02", "Vermelho", "#b10302", "vermelho"],
     ["03", "Vinho", "#691121", "vinho escuro"],
     ["04", "Nude", "#945039", "marrom avermelhado"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra; em Gimme Space, Mango Margz, Rose Amber, Wattab!*%# e Wattabrat, textura oficial ampliada; em Cherry Amor e Pink Dragonfly, frasco de frente.
+  // CONFERIR: Cherry Amor e Pink Dragonfly não têm esfregaço oficial e foram lidos no frasco, que costuma ser mais escuro do que o gloss aplicado.
+  // CONFERIR: Gimme Space e Grape Splash têm reflexos de outras cores: a leitura é a cor média.
+  ...shades("fenty-gbu", "estimada", [
+    ["42842", "$weet Mouth", "#f8babe", "rosa claro"],
+    ["71576", "CLF Candy Soda", "#e29390", "rosa nude"],
+    ["66879", "Champ Stamp Fantasy", "#f0b39d", "nude pêssego"],
+    ["78643", "Cherry Amor", "#4c201d", "marrom escuro"],
+    ["22513", "Fenty Glow", "#e39981", "nude pêssego"],
+    ["30578", "Fu$y", "#e696a1", "rosa nude"],
+    ["62369", "Fuchsia Flex", "#ad205d", "pink magenta"],
+    ["80196", "Gimme Space", "#d7937e", "nude pêssego"],
+    ["80288", "Grape Splash", "#e6a0a5", "rosa nude"],
+    ["42859", "Hot Chocolit", "#81544b", "marrom"],
+    ["70623", "Hot Chocolit Fantasy", "#6f342e", "marrom avermelhado"],
+    ["80202", "Mango Margz", "#f6906a", "pêssego"],
+    ["68590", "Pink Dragonfly", "#b54650", "vermelho queimado"],
+    ["69528", "RiRi", "#b8515f", "malva rosado"],
+    ["81223", "Rose Amber", "#6f4547", "marrom"],
+    ["81896", "Wattab!*%#", "#de106c", "pink magenta"],
+    ["87706", "Wattabrat", "#e289a2", "rosa claro"],
   ]),
 ];
 
