@@ -3187,6 +3187,8 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-gt-100776": [{ code: "7894222037769", source: "marca" }], // Gold Glitter
   "dailus-gt-100777": [{ code: "7894222037776", source: "marca" }], // Pink Glass
   "dailus-lg-100712": [{ code: "7894222028842", source: "marca" }], // Incolor
+  "dailus-lo-100849": [{ code: "7894222042541", source: "marca" }], // Cereja
+  "dailus-lo-100850": [{ code: "7894222042558", source: "marca" }], // Uva
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

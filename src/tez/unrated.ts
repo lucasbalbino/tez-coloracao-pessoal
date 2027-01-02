@@ -850,6 +850,10 @@ export const UNRATED: Unrated[] = [
     ["100777", "Pink Glass"],
   ]),
   ...tones("dailus-lg", "transparente", [["100712", "Incolor"]]),
+  ...tones("dailus-lo", "amostra", [
+    ["100849", "Cereja"],
+    ["100850", "Uva"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

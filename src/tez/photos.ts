@@ -3678,4 +3678,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-gt-100776": qdb("MP100587/9e5367a8-83c6-4813-ba04-01691b5ee073-mp100587-dailus-lip-glitter-6ml-gold-glitter.png"),
   "dailus-gt-100777": qdb("MP100582/9d17f4d9-1a67-4ebf-997a-b64f0870943d-mp100582-dailus-lip-glitter-6ml-pink-glass.png"),
   "dailus-lg-100712": dls("7894222028842_1--1.png?v=1751774497"),
+  "dailus-lo-100849": dls("800x915-LIP-OIL-CEREJA-01.jpg?v=1756216611"),
+  "dailus-lo-100850": dls("800x915-LIP-OIL-UVA-01.jpg?v=1756216340"),
 };

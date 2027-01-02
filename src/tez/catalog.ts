@@ -4067,6 +4067,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "dailus-lo": {
+    brand: "Dailus",
+    name: "Lip Oil Plump",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
