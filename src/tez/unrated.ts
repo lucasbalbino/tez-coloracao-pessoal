@@ -1112,6 +1112,7 @@ export const UNRATED: Unrated[] = [
     ["fgpsu50021f1", "Dazzle"],
     ["kit-flash", "Flash"],
   ]),
+  ...tones("rare-fcb", "transparente", [["fgpsp40008f1", "Easygoing"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

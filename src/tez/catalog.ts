@@ -4575,6 +4575,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rare-fcb": {
+    brand: "Rare Beauty",
+    name: "Find Comfort Lip Butter",
+    category: "BÁLSAMO LABIAL · COR SUAVE",
+    desc: "Manteiga labial hidratante, com versões de cor suave.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10402,6 +10410,13 @@ export const PRODUCTS: Product[] = [
     ["kit-revive", "Revive", "#f17165", "coral"],
     ["kit-limitless", "Limitless", "#ec6699", "rosa pink"],
     ["kit-twinkle", "Twinkle", "#b05a70", "malva rosado"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial, parte de cor mais cheia.
+  // CONFERIR: O esfregaço é muito translúcido: nos lábios, a cor fica mais suave do que a lida.
+  ...shades("rare-fcb", "estimada", [
+    ["fgpsp40010f1", "Loved", "#d88a7a", "nude pêssego"],
+    ["fgpsp40009f1", "Friendly", "#915138", "caramelo"],
+    ["fgpsp40011f1", "Uplifting", "#844545", "marrom avermelhado"],
   ]),
 ];
 

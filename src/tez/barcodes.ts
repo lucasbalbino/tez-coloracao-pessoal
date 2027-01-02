@@ -3736,6 +3736,10 @@ export const EANS: Record<string, Ean[]> = {
   "rare-plg-fgpsu50024f1": [{ code: "0840122908644", source: "marca" }], // Glimmer
   "rare-plg-fgpsu50025f1": [{ code: "0840122908651", source: "marca" }], // Spark
   "rare-plg-fgpsu50026f1": [{ code: "0840122908668", source: "marca" }], // Blaze
+  "rare-fcb-fgpsp40008f1": [{ code: "0840122906817", source: "marca" }], // Easygoing
+  "rare-fcb-fgpsp40010f1": [{ code: "0840122906930", source: "marca" }], // Loved
+  "rare-fcb-fgpsp40009f1": [{ code: "0840122906923", source: "marca" }], // Friendly
+  "rare-fcb-fgpsp40011f1": [{ code: "0840122906947", source: "marca" }], // Uplifting
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

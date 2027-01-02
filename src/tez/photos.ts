@@ -4249,4 +4249,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rare-plg-kit-limitless": rare("files/BEIS-RB-26-LIMITLESS-CHEEK-_-LIP-SET-SWATCH-1-1440x1952.jpg?v=1791389945"),
   "rare-plg-kit-twinkle": rare("files/SHADE-GRID-HOL26-PL-LUMINIZING-LIP-GLOSS-TWINKLE.jpg?v=1788553499"),
   "rare-plg-kit-flash": rare("files/SHADE-GRID-HOL26-PL-LUMINIZING-LIP-GLOSS-FLASH.jpg?v=1788549085"),
+  "rare-fcb-fgpsp40008f1": rare("files/ECOMM-FC-LIP-BUTTER-EASYGOING-CLOSED.jpg?v=1764718812"),
+  "rare-fcb-fgpsp40010f1": rare("files/ECOMM-FC-LIP-BUTTER-LOVED-CLOSED.jpg?v=1764719620"),
+  "rare-fcb-fgpsp40009f1": rare("files/ECOMM-FC-LIP-BUTTER-FRIENDLY-CLOSED.jpg?v=1764718812"),
+  "rare-fcb-fgpsp40011f1": rare("files/ECOMM-FC-LIP-BUTTER-UPLIFTING-CLOSED.jpg?v=1764718812"),
 };
