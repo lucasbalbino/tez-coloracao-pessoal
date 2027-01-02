@@ -4567,6 +4567,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rare-plg": {
+    brand: "Rare Beauty",
+    name: "Positive Light Luminizing Lip Gloss",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss de brilho espelhado com partículas cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10383,6 +10391,17 @@ export const PRODUCTS: Product[] = [
     ["fgpfa60002f1", "Dream", "#bf656e", "malva rosado"],
     ["fgpfa60003f1", "Muse", "#ac5553", "rosa queimado"],
     ["kit-heart", "Heart", "#892c3f", "vinho"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: amostra oficial do produto, cor que predomina fora do brilho.
+  ...shades("rare-plg", "estimada", [
+    ["fgpsu50022f1", "Beam", "#f9826f", "pêssego"],
+    ["fgpsu50023f1", "Flicker", "#f0768b", "rosa pink"],
+    ["fgpsu50024f1", "Glimmer", "#b65a60", "malva rosado"],
+    ["fgpsu50025f1", "Spark", "#934e41", "marrom avermelhado"],
+    ["fgpsu50026f1", "Blaze", "#693b2e", "marrom"],
+    ["kit-revive", "Revive", "#f17165", "coral"],
+    ["kit-limitless", "Limitless", "#ec6699", "rosa pink"],
+    ["kit-twinkle", "Twinkle", "#b05a70", "malva rosado"],
   ]),
 ];
 
