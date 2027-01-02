@@ -4453,6 +4453,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbk": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Stackz",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss com três camadas de cor no mesmo frasco.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

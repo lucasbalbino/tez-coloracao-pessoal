@@ -1089,6 +1089,8 @@ export const UNRATED: Unrated[] = [
     ["78896", "Ice'd Pineapple"],
     ["78872", "Melon Chillz"],
   ]),
+  ...tones("fenty-gbk", "amostra", [["82930", "Fu$y Fusion"]]),
+  ...tones("fenty-gbk", "fantasia", [["80271", "Unicorn Blizzard"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
