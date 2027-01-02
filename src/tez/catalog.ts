@@ -4026,6 +4026,14 @@ export const LINES = {
     desc: "Lápis labial apontável, de textura macia.",
     bareNames: true,
   },
+  "dailus-cc": {
+    brand: "Dailus",
+    name: "Gloss Choco Cherry",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido, com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

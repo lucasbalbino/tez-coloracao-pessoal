@@ -3661,4 +3661,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-lc-100913": dls("800X915-CEREJA-SILVESTRE-01.png?v=1784726542"),
   "dailus-lc-100914": dls("800X915-MOCHA-01.png?v=1784728909"),
   "dailus-lc-100915": dls("800X915-PUDIM-CHOCOLATE-01.png?v=1784732309"),
+  "dailus-cc-100868": dls("800x915-BOMBOM-CEREJA-01.webp?v=1754057001"),
+  "dailus-cc-100869": dls("800x915-CEREJA-SILVESTRE-01.webp?v=1754057001"),
+  "dailus-cc-100870": dls("800x915-MOCHA-MOUSSE-01.webp?v=1754057000"),
+  "dailus-cc-100871": dls("800x915-PUDIM-CHOCOLATE-01.webp?v=1754057000"),
 };

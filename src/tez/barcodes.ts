@@ -3170,6 +3170,10 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-lc-100913": [{ code: "7894222043685", source: "marca" }], // Cereja Silvestre
   "dailus-lc-100914": [{ code: "7894222043692", source: "marca" }], // Mocha Mousse
   "dailus-lc-100915": [{ code: "7894222043708", source: "marca" }], // Pudim de Chocolate
+  "dailus-cc-100868": [{ code: "7894222042886", source: "marca" }], // Bombom de Cereja
+  "dailus-cc-100869": [{ code: "7894222042893", source: "marca" }], // Cereja Silvestre
+  "dailus-cc-100870": [{ code: "7894222042909", source: "marca" }], // Mocha Mousse
+  "dailus-cc-100871": [{ code: "7894222042916", source: "marca" }], // Pudim de Chocolate
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
