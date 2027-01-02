@@ -1055,6 +1055,10 @@ export const UNRATED: Unrated[] = [
     ["rubi", "Rubi"],
     ["vinho-tinto", "Vinho Tinto"],
   ]),
+  ...tones("tracta-lgl", "transparente", [
+    ["aqua", "Aqua"],
+    ["espumante", "Espumante"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

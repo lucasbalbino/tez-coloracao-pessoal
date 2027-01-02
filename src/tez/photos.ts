@@ -4025,4 +4025,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-gin-desejo": epo(392180, "gloss-labial-tracta-intenso-desejo--4-.jpg"),
   "tracta-gin-encanto": epo(392184, "gloss-labial-tracta-intenso-encanto--1-.jpg"),
   "tracta-gin-segredo": epo(392188, "gloss-labial-tracta-intenso-segredo--1-.jpg"),
+  "tracta-lgl-aqua": epo(266119, "aqua.jpg"),
+  "tracta-lgl-bourbon": epo(266122, "bourbon.jpg"),
+  "tracta-lgl-marrasquino": epo(266129, "marrasquino.jpg"),
+  "tracta-lgl-rum": epo(266133, "rum.jpg"),
+  "tracta-lgl-espumante": epo(266584, "gloss-labial-tracta-lipgloss.jpg"),
 };

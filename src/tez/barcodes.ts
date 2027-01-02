@@ -3523,6 +3523,11 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-gin-desejo": [{ code: "7896032656338", source: "varejo" }], // Desejo
   "tracta-gin-encanto": [{ code: "7896032656345", source: "varejo" }], // Encanto
   "tracta-gin-segredo": [{ code: "7896032656352", source: "varejo" }], // Segredo
+  "tracta-lgl-aqua": [{ code: "7896032643321", source: "varejo" }], // Aqua
+  "tracta-lgl-bourbon": [{ code: "7896032643338", source: "varejo" }], // Bourbon
+  "tracta-lgl-marrasquino": [{ code: "7896032643352", source: "varejo" }], // Marrasquino
+  "tracta-lgl-rum": [{ code: "7896032643369", source: "varejo" }], // Rum
+  "tracta-lgl-espumante": [{ code: "7896032643345", source: "varejo" }], // Espumante
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

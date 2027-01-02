@@ -4347,6 +4347,15 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "tracta-lgl": {
+    brand: "Tracta",
+    name: "Lipgloss",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss leve de efeito molhado, com alguns tons perolados.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9911,6 +9920,12 @@ export const PRODUCTS: Product[] = [
     ["desejo", "Desejo", "#e03941", "vermelho"],
     ["encanto", "Encanto", "#c94f7e", "rosa pink"],
     ["segredo", "Segredo", "#c06d77", "malva rosado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja.
+  ...shades("tracta-lgl", "estimada", [
+    ["bourbon", "Bourbon", "#c59a94", "nude"],
+    ["marrasquino", "Marrasquino", "#e6425a", "vermelho rosado"],
+    ["rum", "Rum", "#dba893", "nude"],
   ]),
 ];
 
