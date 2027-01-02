@@ -1093,6 +1093,16 @@ export const UNRATED: Unrated[] = [
   ...tones("fenty-gbk", "fantasia", [["80271", "Unicorn Blizzard"]]),
   ...tones("fenty-sts", "amostra", [["81971", "Uncensored"]]),
   ...tones("fenty-ssl", "transparente", [["45195", "Quartz Candy"]]),
+  ...tones("fenty-tlo", "transparente", [
+    ["58836", "Barbados Cherry"],
+    ["ffs00062", "Black Cherry"],
+    ["ffs00068", "Cacao"],
+    ["ffs00146", "Cinnamon Sugar"],
+    ["ffs00063", "Coconut"],
+    ["ffs00061", "Dragon Fruit"],
+    ["68347", "Kalahari Melon"],
+    ["ffs00065", "Passion Fruit"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

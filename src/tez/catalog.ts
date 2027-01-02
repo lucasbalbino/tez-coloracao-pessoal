@@ -4505,6 +4505,14 @@ export const LINES = {
     desc: "Lápis labial cremoso, de longa duração e acabamento matte aveludado.",
     bareNames: true,
   },
+  "fenty-tlo": {
+    brand: "Fenty Beauty",
+    name: "Fenty Treatz",
+    category: "ÓLEO LABIAL · BRILHO",
+    desc: "Óleo labial hidratante que aplica sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

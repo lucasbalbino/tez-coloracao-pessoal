@@ -3665,6 +3665,14 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-tol-57167": [{ code: "0840026657167", source: "marca" }], // They So Vine
   "fenty-tol-68736": [{ code: "0840026668736", source: "marca" }], // Thugz Blush Too
   "fenty-tol-68743": [{ code: "0840026668743", source: "marca" }], // Whiskey
+  "fenty-tlo-58836": [{ code: "0840026658836", source: "marca" }], // Barbados Cherry
+  "fenty-tlo-ffs00062": [{ code: "0840026685009", source: "marca" }], // Black Cherry
+  "fenty-tlo-ffs00068": [{ code: "0840026685061", source: "marca" }], // Cacao
+  "fenty-tlo-ffs00146": [{ code: "0197426000599", source: "marca" }], // Cinnamon Sugar
+  "fenty-tlo-ffs00063": [{ code: "0840026685016", source: "marca" }], // Coconut
+  "fenty-tlo-ffs00061": [{ code: "0840026684996", source: "marca" }], // Dragon Fruit
+  "fenty-tlo-68347": [{ code: "0840026668347", source: "marca" }], // Kalahari Melon
+  "fenty-tlo-ffs00065": [{ code: "0840026685030", source: "marca" }], // Passion Fruit
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
