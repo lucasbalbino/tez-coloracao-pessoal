@@ -4551,6 +4551,14 @@ export const LINES = {
     desc: "Creme labial de textura aerada e acabamento matte.",
     bareNames: true,
   },
+  "rare-spo": {
+    brand: "Rare Beauty",
+    name: "Soft Pinch Tinted Lip Oil",
+    category: "ÓLEO LABIAL · COM COR",
+    desc: "Gel que vira óleo, com brilho e uma tinta que permanece nos lábios.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10341,6 +10349,20 @@ export const PRODUCTS: Product[] = [
     ["fgplsc0012f2", "Daring", "#b17590", "malva"],
     ["fgplsc0010f2", "Heroic", "#b41451", "pink magenta"],
     ["fgplsc0011f2", "Transform", "#880327", "vermelho escuro"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: amostra oficial do produto, cor que predomina fora do brilho.
+  // CONFERIR: As miniaturas têm código de barras próprio e ficaram fora.
+  ...shades("rare-spo", "estimada", [
+    ["fgpspo0006f1", "Hope", "#e07f89", "rosa nude"],
+    ["fgpspo0003f1", "Happy", "#e06976", "rosa coral"],
+    ["fgpspo0004f1", "Joy", "#d66257", "nude terracota"],
+    ["fgpspo0007f1", "Wonder", "#c45a6d", "malva rosado"],
+    ["fgpspo0001f1", "Serenity", "#be4e46", "vermelho queimado"],
+    ["fgpspo0008f1", "Honesty", "#ab5c46", "nude terracota"],
+    ["fgpspo0005f1", "Delight", "#9a4340", "marrom avermelhado"],
+    ["fgpspo0002f1", "Affection", "#7b2c4c", "ameixa escuro"],
+    ["kit-worth", "Worth", "#e36d62", "rosa coral"],
+    ["kit-beloved", "Beloved", "#b03532", "vermelho queimado"],
   ]),
 ];
 
