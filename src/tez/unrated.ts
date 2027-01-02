@@ -1009,6 +1009,12 @@ export const UNRATED: Unrated[] = [
     ["40101", "Glossip Girl"],
     ["40102", "Glossip Gold"],
   ]),
+  ...tones("fran-lc", "amostra", [
+    ["50101", "LipChilli"],
+    ["lovechilli", "LoveChilli"],
+  ]),
+  ...tones("fran-lc", "transparente", [["chilli23", "Chilli23"]]),
+  ...tones("fran-lc", "muda", [["50204", "GreenChilli"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

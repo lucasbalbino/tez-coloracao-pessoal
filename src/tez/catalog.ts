@@ -4222,6 +4222,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fran-lc": {
+    brand: "Fran by Franciny Ehlke",
+    name: "LipChilli",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss com sensação de ardência e efeito de volume, em versões transparentes, com brilho e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9630,6 +9638,12 @@ export const PRODUCTS: Product[] = [
     ["30102", "Delicate", "#b1363a", "vermelho queimado"],
     ["30103", "Clarice", "#961e24", "vermelho escuro"],
     ["30104", "Sensualizani", "#a80c18", "vermelho"],
+  ]),
+  // Cores lidas em franbyfr.com.br, Época Cosméticos e Pague Menos em 02/01/2027: amostra oficial do produto: textura no Pink Chilli; parte cheia da amostra do Kit ChilliCake no ChocoChilli.
+  // CONFERIR: o brilho da textura clareia o Pink Chilli; o ChocoChilli é a camada cheia, e nos lábios deve ficar bem mais claro.
+  ...shades("fran-lc", "estimada", [
+    ["50202", "Pink Chilli", "#eab3c9", "rosa claro"],
+    ["50203", "ChocoChilli", "#5e2a1a", "marrom avermelhado"],
   ]),
 ];
 

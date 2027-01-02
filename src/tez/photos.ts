@@ -3905,4 +3905,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fran-blm-30104": frn("7898969501118_1.jpg"),
   "fran-gp-40101": frn("7898969501132_1.jpg"),
   "fran-gp-40102": frn("7898969501149_1.jpg"),
+  "fran-lc-50101": epo(4560806, "17975276467351.jpg"),
+  "fran-lc-50202": frn("7898724570632-1.jpg"),
+  "fran-lc-50203": frn("chocochilli_fran_by_franciny_ehlke_edicao_limitada_mbo-50203_000-01.jpg"),
+  "fran-lc-50204": epo(598918, "7898724571356-0.jpg"),
 };
