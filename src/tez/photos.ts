@@ -3672,4 +3672,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-gy-100806": dls("800x915---site---lip-glossy---candy-aberto.png?v=1753124726"),
   "dailus-gy-100807": dls("800x915---site---lip-glossy---cake-aberto.png?v=1753124725"),
   "dailus-gy-100805": dls("800x915---site---lip-glossy---cookie---fechado.png?v=1753124724"),
+  "dailus-gt-100842": dls("800x915_PINKGLAM_1_png.png?v=1751774261"),
+  "dailus-gt-100843": dls("800x915_PEACHGLOW_1--1-_png.png?v=1751774170"),
+  "dailus-gt-100775": dls("800x915_HOLOBOMB_1_png.png?v=1751774077"),
+  "dailus-gt-100776": qdb("MP100587/9e5367a8-83c6-4813-ba04-01691b5ee073-mp100587-dailus-lip-glitter-6ml-gold-glitter.png"),
+  "dailus-gt-100777": qdb("MP100582/9d17f4d9-1a67-4ebf-997a-b64f0870943d-mp100582-dailus-lip-glitter-6ml-pink-glass.png"),
 };

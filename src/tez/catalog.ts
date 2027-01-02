@@ -4050,6 +4050,15 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "dailus-gt": {
+    brand: "Dailus",
+    name: "Lip Glitter",
+    category: "GLOSS · COM GLITTER",
+    desc: "Gloss brilhante com partículas de glitter.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9302,6 +9311,12 @@ export const PRODUCTS: Product[] = [
     ["100806", "Candy", "#eb7572", "rosa coral"],
     ["100807", "Cake", "#cb676c", "rosa nude"],
     ["100805", "Cookie", "#ba7366", "nude terracota"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: textura do gloss no fundo da foto oficial.
+  // CONFERIR: O brilho e as partículas alteram a leitura da cor.
+  ...shades("dailus-gt", "estimada", [
+    ["100842", "Pink Glam", "#b80174", "pink magenta"],
+    ["100843", "Peach Glow", "#df9599", "rosa nude"],
   ]),
 ];
 

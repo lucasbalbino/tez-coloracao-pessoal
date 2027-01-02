@@ -844,6 +844,11 @@ export const UNRATED: Unrated[] = [
     ["100874", "Morangão"],
     ["100875", "Cobertura Crocante"],
   ]),
+  ...tones("dailus-gt", "transparente", [
+    ["100775", "Holo Bomb"],
+    ["100776", "Gold Glitter"],
+    ["100777", "Pink Glass"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
