@@ -4000,4 +4000,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-b15-01": epo(411434, "batom-labial-hidratante-tracta-fps15-ametista-01.jpg"),
   "tracta-b15-02": crm("fd1366e0ecbc11706467660156632b0d855c7136.jpg?1654000759"),
   "tracta-b15-06": crm("179767277040c1a54aec0dd48c31c2a89a10a338.jpg?1654001804"),
+  "tracta-mhd-24": crm("beb442dd44a28a7351a9c44761e22c9c7942102a.jpg?1634576185"),
+  "tracta-mhd-47": epo(221156, "7896032624283.jpg"),
+  "tracta-mhd-48": epo(223367, "batom-tracta-matte-hd.jpg"),
+  "tracta-mhd-62": epo(221132, "7896032627185.jpg"),
+  "tracta-mhd-90": epo(221273, "7896032633957.jpg"),
 };

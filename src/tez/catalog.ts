@@ -4295,6 +4295,13 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom cremoso em bala, com fator de proteção solar 15.",
   },
+  "tracta-mhd": {
+    brand: "Tracta",
+    name: "Batom Matte HD",
+    category: "BATOM · MATTE",
+    desc: "Batom em bala de acabamento matte e alta cobertura.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9819,6 +9826,16 @@ export const PRODUCTS: Product[] = [
     ["01", "Ametista", "#ab3153", "ameixa"],
     ["02", "Atração", "#854950", "malva escuro"],
     ["06", "Musa", "#8d242a", "vermelho escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja; no 24, foto da bala.
+  // CONFERIR: O 24 é vendido só pelo número e foi lido na bala, por falta de amostra chapada.
+  // CONFERIR: O número faz parte do nome porque nem todo tom tem nome próprio.
+  ...shades("tracta-mhd", "estimada", [
+    ["24", "24", "#c40b1a", "vermelho"],
+    ["47", "47 Cor de Boca II", "#a65951", "marrom rosado"],
+    ["48", "48 Cor de Boca", "#865245", "marrom"],
+    ["62", "62 Marsala", "#814142", "marrom avermelhado"],
+    ["90", "90 Marrom Acobreado", "#a7756c", "nude terracota"],
   ]),
 ];
 

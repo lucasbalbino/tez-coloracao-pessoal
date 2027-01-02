@@ -3498,6 +3498,11 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-b15-01": [{ code: "7896032660816", source: "varejo" }], // Ametista
   "tracta-b15-02": [{ code: "7896032660823", source: "varejo" }], // Atração
   "tracta-b15-06": [{ code: "7896032660878", source: "varejo" }], // Musa
+  "tracta-mhd-24": [{ code: "7896032623347", source: "varejo" }], // 24
+  "tracta-mhd-47": [{ code: "7896032624283", source: "varejo" }], // 47 Cor de Boca II
+  "tracta-mhd-48": [{ code: "7896032624290", source: "varejo" }], // 48 Cor de Boca
+  "tracta-mhd-62": [{ code: "7896032627185", source: "varejo" }], // 62 Marsala
+  "tracta-mhd-90": [{ code: "7896032633957", source: "varejo" }], // 90 Marrom Acobreado
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
