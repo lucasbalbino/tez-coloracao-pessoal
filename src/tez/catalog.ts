@@ -4276,6 +4276,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte e alta cobertura.",
     genericName: true,
   },
+  "tracta-sfm": {
+    brand: "Tracta",
+    name: "Soft Matte",
+    category: "BATOM LÍQUIDO · SEMIMATTE",
+    desc: "Batom líquido de acabamento semimatte e toque aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9762,6 +9769,23 @@ export const PRODUCTS: Product[] = [
     ["70", "Maravilha", "#772e44", "ameixa escuro"],
     ["72", "Poema", "#af2e67", "pink magenta"],
     ["73", "Sensação", "#ef9bb2", "rosa claro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja.
+  ...shades("tracta-sfm", "estimada", [
+    ["stronger", "Stronger", "#b95852", "rosa queimado"],
+    ["romantic", "Romantic", "#b25f5b", "marrom rosado"],
+    ["pretty", "Pretty", "#e90042", "vermelho rosado"],
+    ["vintage", "Vintage", "#bf766f", "marrom rosado"],
+    ["wood", "Wood", "#803d35", "marrom avermelhado"],
+    ["kiss", "Kiss", "#890824", "vermelho escuro"],
+    ["sexy", "Sexy", "#621d20", "marrom avermelhado"],
+    ["savage", "Savage", "#8f2b37", "vermelho escuro"],
+    ["destiny", "Destiny", "#a8595e", "marrom rosado"],
+    ["poison", "Poison", "#d20027", "vermelho"],
+    ["divine", "Divine", "#dd2e7d", "pink"],
+    ["energy", "Energy", "#b5011e", "vermelho"],
+    ["dangerous", "Dangerous", "#771220", "vermelho escuro"],
+    ["provocative", "Provocative", "#8b3a36", "marrom avermelhado"],
   ]),
 ];
 

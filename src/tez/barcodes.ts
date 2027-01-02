@@ -3471,6 +3471,20 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-blm-70": [{ code: "7896032656475", source: "varejo" }], // Maravilha
   "tracta-blm-72": [{ code: "7896032656499", source: "varejo" }], // Poema
   "tracta-blm-73": [{ code: "7896032656505", source: "varejo" }], // Sensação
+  "tracta-sfm-stronger": [{ code: "7896032680272", source: "varejo" }], // Stronger
+  "tracta-sfm-romantic": [{ code: "7896032680302", source: "varejo" }], // Romantic
+  "tracta-sfm-pretty": [{ code: "7896032680326", source: "varejo" }], // Pretty
+  "tracta-sfm-vintage": [{ code: "7896032699533", source: "varejo" }], // Vintage
+  "tracta-sfm-wood": [{ code: "7896032699557", source: "varejo" }], // Wood
+  "tracta-sfm-kiss": [{ code: "7896032699564", source: "varejo" }], // Kiss
+  "tracta-sfm-sexy": [{ code: "7896032680388", source: "varejo" }], // Sexy
+  "tracta-sfm-savage": [{ code: "7896032680333", source: "varejo" }], // Savage
+  "tracta-sfm-destiny": [{ code: "7896032680357", source: "varejo" }], // Destiny
+  "tracta-sfm-poison": [{ code: "7896032699588", source: "varejo" }], // Poison
+  "tracta-sfm-divine": [{ code: "7896032699595", source: "varejo" }], // Divine
+  "tracta-sfm-energy": [{ code: "7896032699618", source: "varejo" }], // Energy
+  "tracta-sfm-dangerous": [{ code: "7896032699649", source: "varejo" }], // Dangerous
+  "tracta-sfm-provocative": [{ code: "7896032699670", source: "varejo" }], // Provocative
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
