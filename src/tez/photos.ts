@@ -4013,4 +4013,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-bbt-paula": crm("729ba683a549d9dfa7ba3aee7deaa6cb8d3d58c2.jpg?1680270623"),
   "tracta-bbt-raquel": crm("8ae4d3471007fe1f62e7bfad94f3f5523aaab61a.jpg?1680270857"),
   "tracta-bbt-thamires": crm("e9a71a99e7426aa93d8da03ce21b8cd653d3a710.jpg?1680271872"),
+  "tracta-tin-brownie": epo(348087, "2170-2.jpg"),
+  "tracta-tin-maca-do-amor": epo(348088, "2194-2.jpg"),
+  "tracta-tin-rosa-choque": epo(348089, "2156-2.jpg"),
+  "tracta-tin-rubi": epo(348112, "2187-2.jpg"),
+  "tracta-tin-vinho-tinto": epo(348111, "2255-2.jpg"),
 };

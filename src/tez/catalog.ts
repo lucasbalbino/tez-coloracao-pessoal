@@ -4323,6 +4323,14 @@ export const LINES = {
     desc: "Batom líquido matte da antiga parceria da Tracta com Bruna Tavares.",
     bareNames: true,
   },
+  "tracta-tin": {
+    brand: "Tracta",
+    name: "Lip Tint Tracta",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Tinta líquida para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
