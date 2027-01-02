@@ -4421,6 +4421,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbo": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Oil",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Mistura de óleo e gloss, com partículas cintilantes.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10070,6 +10078,16 @@ export const PRODUCTS: Product[] = [
     ["65728", "Fruit Snackz", "#881f20", "vermelho escuro"],
     ["65704", "Honey Waffles", "#c77151", "nude terracota"],
     ["65681", "Mauve Wive$", "#cb839b", "malva"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial na tabela de combinações da marca.
+  // CONFERIR: O esfregaço oficial dos óleos é pequeno: releia se a marca publicar um maior.
+  // CONFERIR: Miss Jellyfish é lilás cintilante e entrou como cor de efeito.
+  ...shades("fenty-gbo", "estimada", [
+    ["78506", "Fenty Glow", "#b65b44", "nude terracota"],
+    ["78469", "Fro$ted Bunz", "#af4815", "laranja queimado"],
+    ["78490", "Fu$y", "#e17f84", "rosa nude"],
+    ["78544", "Razzberry Jamz", "#aa3a67", "ameixa"],
+    ["78520", "Rose Amber", "#98686f", "malva escuro"],
   ]),
 ];
 

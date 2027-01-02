@@ -3598,6 +3598,13 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-gbc-65728": [{ code: "0840026665728", source: "marca" }], // Fruit Snackz
   "fenty-gbc-65704": [{ code: "0840026665704", source: "marca" }], // Honey Waffles
   "fenty-gbc-65681": [{ code: "0840026665681", source: "marca" }], // Mauve Wive$
+  "fenty-gbo-78483": [{ code: "0840026678483", source: "marca" }], // $uperfine $uga
+  "fenty-gbo-78506": [{ code: "0840026678506", source: "marca" }], // Fenty Glow
+  "fenty-gbo-78469": [{ code: "0840026678469", source: "marca" }], // Fro$ted Bunz
+  "fenty-gbo-78490": [{ code: "0840026678490", source: "marca" }], // Fu$y
+  "fenty-gbo-78537": [{ code: "0840026678537", source: "marca" }], // Miss Jellyfish
+  "fenty-gbo-78544": [{ code: "0840026678544", source: "marca" }], // Razzberry Jamz
+  "fenty-gbo-78520": [{ code: "0840026678520", source: "marca" }], // Rose Amber
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

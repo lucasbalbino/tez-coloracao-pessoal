@@ -1081,6 +1081,8 @@ export const UNRATED: Unrated[] = [
     ["78667", "How Many Carats?!"],
     ["78445", "Shimmering Icy Amethy$t"],
   ]),
+  ...tones("fenty-gbo", "transparente", [["78483", "$uperfine $uga"]]),
+  ...tones("fenty-gbo", "fantasia", [["78537", "Miss Jellyfish"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
