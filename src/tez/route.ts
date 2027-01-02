@@ -79,9 +79,22 @@ export function parseRoute(url: string): Route {
   return { name: "notfound" };
 }
 
-/** Só a entrada, que tem o login, e as páginas legais abrem sem conta. */
-const OPEN: Route["name"][] = ["welcome", "privacy", "terms", "notfound"];
+/** O conteúdo que abre sem conta. Nessas páginas o login é uma janela (LoginDialog.tsx). */
+const BROWSE: Route["name"][] = ["product", "post", "curation", "search", "scanner"];
+export const canBrowse = (r: Route) => BROWSE.includes(r.name);
+
+/** Também abrem sem conta a entrada, que tem o login, e as páginas legais. */
+const OPEN: Route["name"][] = [...BROWSE, "welcome", "privacy", "terms", "notfound"];
 export const needsAccount = (r: Route) => !OPEN.includes(r.name);
+
+/** A página guardada para depois do login, se o login pode ser uma janela sobre ela. */
+export const browsePath = (next: string | null) => (next && canBrowse(parseRoute(next)) ? next : null);
+
+/**
+ * Para onde a roda e a apresentação levam quem acabou de entrar sem cartela. Nunca
+ * de volta a elas mesmas: o botão da roda pareceria não funcionar.
+ */
+export const afterPick = (next: string | null) => (next && !["pick", "intro"].includes(parseRoute(next).name) ? next : null);
 
 // ── histórico ──────────────────────────────────────────────────────────────────
 const listeners = new Set<() => void>();

@@ -44,16 +44,17 @@ import { AppShell } from "./tez/Shell";
 import { Byline, Cover, EditionBody, EditionForSeason, EditionProducts, LatestWaiting, NoEditions } from "./tez/Edition";
 import { postMeta, type Post } from "./tez/posts";
 import { FEATURES } from "./tez/features";
-import { linkTo, PATHS } from "./tez/route";
+import { currentUrl, linkTo, PATHS } from "./tez/route";
 import { byScore, lineQuery, ofColor, searchProducts, similarTo, searchPicks, homePicks } from "./tez/search";
-import { Copyright } from "./tez/LegalPage";
+import { Copyright, OpenFooter } from "./tez/LegalPage";
+import { LoginDialog } from "./tez/LoginDialog";
 import { Privacy } from "./tez/Privacy";
 import { Terms } from "./tez/Terms";
 import { NoResults, NotFound } from "./tez/Notice";
 import { ResultAnchor } from "./tez/ResultAnchor";
 import { AccountExit, EntryIntro, Gate, LegalLinks, LoginForm, SeasonSaveError } from "./tez/AccountParts";
 import { EditFields } from "./tez/EditFields";
-import { useTez, profileOf, editChanged, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
+import { useTez, isGuest, profileOf, editChanged, NOTIF_DEFS, SUPPORT_ROWS, type Tez } from "./tez/useTez";
 import { birthdayText } from "./tez/profile";
 import { Scanner } from "./tez/Scanner";
 import { useIsDesktop } from "./tez/useIsDesktop";
@@ -69,6 +70,8 @@ export default function App() {
       <Opening season={tez.logoSeason}>
         <Site {...tez} />
         {tez.st.screen === "app" && tez.st.scanner && <Scanner {...tez} />}
+        {/* Depois do leitor, para abrir por cima dele. */}
+        {tez.st.screen === "app" && tez.st.login?.at === currentUrl() && isGuest(tez.st) && <LoginDialog {...tez} />}
       </Opening>
       {tez.st.unveil && <Unveil season={tez.st.unveil} onDone={() => tez.set({ unveil: null })} />}
     </>
@@ -179,14 +182,15 @@ function AppScreen({ st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions
       {/* A key devolve a rolagem ao topo quando a tela muda. */}
       <div key={[st.tab, st.openProduct, st.openPost, st.openCartela, !!st.edit].join()} data-pull style={{ flex: 1, overflow: "auto", minHeight: 0 }}>
         {body}
+        {isGuest(st) && <OpenFooter T={T} side={GUTTER} />}
       </div>
 
-      <BottomNav tab={st.tab} T={T} fm={fm} />
+      <BottomNav tab={st.tab} T={T} fm={fm} onLogin={isGuest(st) ? actions.openLogin : undefined} />
     </div>
   );
 }
 
-function BottomNav({ tab, T, fm }: any) {
+function BottomNav({ tab, T, fm, onLogin }: any) {
   const item = (active: boolean): React.CSSProperties => ({
     display: "flex",
     flexDirection: "column",
@@ -203,18 +207,22 @@ function BottomNav({ tab, T, fm }: any) {
   });
   const glyph = (g: string) => <span style={{ fontFamily: fm, fontSize: 15, lineHeight: 1 }}>{g}</span>;
   const label = (l: string) => <span style={{ fontFamily: fm, fontSize: 12, letterSpacing: ".04em" }}>{l}</span>;
+  const person = (
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="8" cy="5.2" r="2.7" />
+      <path d="M2.8 13.4c0-2.9 2.3-4.5 5.2-4.5s5.2 1.6 5.2 4.5" />
+    </svg>
+  );
   return (
     <nav className="tez-safe-bottom" style={{ position: "relative", zIndex: 1, display: "flex", borderTop: `1px solid ${T.line}`, background: T.bg, flexShrink: 0 }}>
       <a {...linkTo(PATHS.home)} style={item(tab === "home")}>{glyph("◆")}{label("INÍCIO")}</a>
       <a {...linkTo(PATHS.search())} style={item(tab === "search")}>{glyph("◎")}{label("BUSCA")}</a>
       <a {...linkTo(PATHS.curation)} style={item(tab === "curation")}>{glyph("▦")}{label("CURADORIA")}</a>
-      <a {...linkTo(PATHS.account)} style={item(tab === "account")}>
-        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round">
-          <circle cx="8" cy="5.2" r="2.7" />
-          <path d="M2.8 13.4c0-2.9 2.3-4.5 5.2-4.5s5.2 1.6 5.2 4.5" />
-        </svg>
-        {label("CONTA")}
-      </a>
+      {onLogin ? (
+        <button type="button" onClick={onLogin} style={{ ...item(false), border: 0, borderTop: "3px solid transparent", borderRadius: 0, background: "none", font: "inherit" }}>{person}{label("ENTRAR")}</button>
+      ) : (
+        <a {...linkTo(PATHS.account)} style={item(tab === "account")}>{person}{label("CONTA")}</a>
+      )}
     </nav>
   );
 }
@@ -283,7 +291,7 @@ function Search({ st, T, fd, fm, ct, actions }: any) {
       <ColorFilter active={st.color} T={T} />
       <BrandFilter query={st.submittedQuery} T={T} />
 
-      {st.submittedQuery && !results.length && <ResultAnchor offset={GUTTER} style={{ marginTop: 32 }}><NoResults query={st.submittedQuery} T={T} fd={fd} onSearch={actions.doSearch} /></ResultAnchor>}
+      {st.submittedQuery && !results.length && <ResultAnchor offset={GUTTER} style={{ marginTop: 32 }}><NoResults query={st.submittedQuery} T={T} fd={fd} onSearch={actions.doSearch} onLogin={isGuest(st) ? actions.openLogin : undefined} /></ResultAnchor>}
       {results.length > 0 && (
         <ResultAnchor offset={GUTTER} style={{ marginTop: section() }}>
           <div style={{ display: "flex", alignItems: "center", gap: 9, marginBottom: afterLabel() }}>

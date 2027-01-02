@@ -81,8 +81,11 @@ npm run deploy
 3. Em Authentication → Providers, ligue o Google com o Client ID e o Secret do Google Cloud.
 4. Copie `.env.example` para `.env.local`, preencha a URL e a chave *publishable*, e publique de novo.
 
-Os valores entram no site durante o `npm run build`, que falha sem eles: só a entrada, que
-tem o login, os termos de uso e a política de privacidade abrem sem conta.
+Os valores entram no site durante o `npm run build`, que falha sem eles.
+
+Abrem sem conta: `/produto/*`, `/curadoria`, `/curadoria/*`, `/busca`, `/leitor`, a entrada (`/`) e as
+páginas legais. Exigem conta: `/inicio`, `/estacao`, `/cartela`, `/conta` e `/boas-vindas`. A lista está em
+`route.ts`. Nas páginas abertas, o login é uma janela sobre a página, e a pessoa volta para ela depois de entrar.
 
 ## Curadoria
 
@@ -162,6 +165,8 @@ sempre que uma cor do catálogo mudar ou um produto sair dele.
 - `src/tez/backend.ts` - conta, perfil e edições da curadoria no Supabase. É o único arquivo do site que fala com ele. A cartela vem sempre da conta.
 - `src/tez/features.ts` - o que está ligado. Notificações e suporte têm layout pronto, mas
   ficam ocultos até funcionarem. A busca por foto aparece como "em breve".
+- `src/tez/LoginDialog.tsx` - a janela de entrar das páginas abertas. Abre pelo "Entrar", por qualquer "escolher
+  cartela" e pelo convite da busca sem resultado.
 - `src/tez/daily.ts` - o título do Início, um por dia.
 - `src/tez/EntryStage.tsx` e `src/tez/Strokes.tsx` - a entrada: batons do catálogo riscados na
   tela, quatro tons para cada cartela.
@@ -191,8 +196,8 @@ sempre que uma cor do catálogo mudar ou um produto sair dele.
   voltar de um produto reabrir o resultado. `camera.ts` liga, lê e desliga a câmera; `barcodeReader.ts`
   carrega a biblioteca (`barcode-detector`) só quando a câmera abre. O `.wasm` sai do próprio site e vem de
   `zxing-wasm`, que precisa ter **a mesma versão** que a `barcode-detector` pede: atualize as duas juntas.
-- `src/tez/MissingProduct.tsx` - no aviso de busca sem resultado, a pessoa informa o produto que
-  procurava. Os pedidos ficam na tabela `product_requests` e são lidos no painel do Supabase.
+- `src/tez/MissingProduct.tsx` - no aviso de busca sem resultado, quem tem conta informa o produto que
+  procurava; quem não tem vê um convite para entrar. Os pedidos ficam na tabela `product_requests` e são lidos no painel do Supabase.
 - `src/tez/color.ts` - a nota: cor do tom → temperatura, profundidade e intensidade → distância
   até cada cartela. Os alvos das cartelas são uma proposta, a revisar com uma consultora.
 

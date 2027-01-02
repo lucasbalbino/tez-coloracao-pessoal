@@ -23,11 +23,16 @@ export interface Account {
 const returned = typeof window === "undefined" ? "" : window.location.hash.slice(1) + "&" + window.location.search.slice(1);
 export const loginFailed = !!new URLSearchParams(returned).get("error");
 
-// Baixada à parte, para a tela de entrada não esperar por ela.
+// Baixada à parte, para a tela não esperar por ela.
 let client: Promise<SupabaseClient> | undefined;
 const db = () =>
-  (client ??= import("@supabase/supabase-js").then(({ createClient }) =>
-    createClient(import.meta.env.VITE_SUPABASE_URL, import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY),
+  (client ??= import("@supabase/supabase-js").then(
+    ({ createClient }) => createClient(import.meta.env.VITE_SUPABASE_URL, import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY),
+    (e) => {
+      // Sem isto a falha ficaria guardada e "tentar de novo" nunca funcionaria.
+      client = undefined;
+      throw e;
+    },
   ));
 
 /** A foto do Google, no tamanho em que aparece no site; vazia se não vier uma. */
@@ -55,7 +60,7 @@ export async function saveProfile(id: string, patch: { name?: string; season?: s
   check(await (await db()).from("profiles").upsert({ id, ...patch }));
 }
 
-/** Guarda o produto que a pessoa procurava e não encontrou. O site não lê esses pedidos. */
+/** Guarda o produto que a pessoa procurava e não encontrou. Só com conta. O site não lê esses pedidos. */
 export async function reportMissing(query: string, product: string) {
   check(await (await db()).from("product_requests").insert({ query: clip(query), product: clip(product) }));
 }

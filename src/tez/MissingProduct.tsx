@@ -1,5 +1,6 @@
 // Tez - dentro do aviso de busca sem resultado: a pessoa conta qual produto
-// procurava. O pedido fica guardado no Supabase (ver backend.ts).
+// procurava. O pedido fica guardado no Supabase (ver backend.ts), que só aceita os de
+// quem tem conta: sem ela, no lugar do formulário vai o convite para entrar.
 import React, { useState } from "react";
 import { ErrorText } from "./AccountParts";
 import { reportMissing } from "./backend";
@@ -8,7 +9,8 @@ import { Button } from "./ds";
 import type { Theme } from "./logic";
 import { MISSING_MAX, missingDraft } from "./search";
 
-export function MissingProduct({ query, T, wide }: { query: string; T: Theme; wide: boolean }) {
+/** `onLogin` só vem quando a pessoa está sem conta. */
+export function MissingProduct({ query, T, wide, onLogin }: { query: string; T: Theme; wide: boolean; onLogin?: () => void }) {
   const [state, setState] = useState<"closed" | "open" | "busy" | "sent" | "error">("closed");
   const [product, setProduct] = useState(() => missingDraft(query));
   const text: React.CSSProperties = { fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, textWrap: "pretty" };
@@ -22,7 +24,12 @@ export function MissingProduct({ query, T, wide }: { query: string; T: Theme; wi
 
   return (
     <div style={{ marginTop: 24, paddingTop: 24, borderTop: `1px solid ${T.line}` }}>
-      {state === "sent" ? (
+      {onLogin ? (
+        <>
+          <div style={{ ...text, marginBottom: 16 }}>Não achou mesmo? Entre para contar para nós qual é o produto.</div>
+          <Button full={!wide} onClick={onLogin}>entrar</Button>
+        </>
+      ) : state === "sent" ? (
         <div role="status" style={{ ...text, color: T.ink }}>Recebemos a sua indicação. Ela nos ajuda a escolher os próximos produtos do Tez.</div>
       ) : state === "closed" ? (
         <>

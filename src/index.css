@@ -148,6 +148,16 @@ body {
 }
 @media (prefers-reduced-motion: reduce) { .tez-share-strip, .tez-share-slide, .tez-share-tone span::before, .tez-share-tone svg { transition: none; } }
 
+/* Entrar (LoginDialog.tsx): sobe de baixo no celular; janela no centro a partir de 768 px. */
+.tez-login { width: 100vw; max-width: none; height: fit-content; max-height: calc(100dvh - 24px); margin: auto 0 0; padding: 0; border: 0; outline: none; overflow-y: auto; overscroll-behavior: contain; border-radius: 20px 20px 0 0; animation: tezSheet 0.32s ease-out; }
+.tez-login-body { position: relative; padding: 28px 20px calc(28px + env(safe-area-inset-bottom)); }
+@media (min-width: 768px) {
+  body:has(.tez-login) { overflow: hidden; }
+  .tez-login { width: 460px; max-height: calc(100dvh - 48px); margin: auto; border-radius: 20px; animation-name: tezUp; }
+  .tez-login-body { padding: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .tez-login { animation: none; } }
+
 /* Roda das estações. */
 .tez-slice { transition: transform 0.25s ease, opacity 0.25s ease; }
 .tez-slice-btn { cursor: pointer; }

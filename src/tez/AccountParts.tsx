@@ -83,7 +83,7 @@ export function LoginForm({ st, T, actions }: Part) {
   );
 }
 
-/** No lugar do conteúdo enquanto não sabemos quem está logado. */
+/** Nas páginas que exigem conta, no lugar do conteúdo enquanto não sabemos quem está logado. */
 export function Gate({ st, T }: Pick<Part, "st" | "T">) {
   return (
     <div style={{ flex: 1, minHeight: "60vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 14, padding: 24, textAlign: "center" }}>
