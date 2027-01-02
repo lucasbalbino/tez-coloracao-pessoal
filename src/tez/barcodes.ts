@@ -3799,6 +3799,7 @@ export const EANS: Record<string, Ean[]> = {
   "mari-lc-100981": [{ code: "7898767911508", source: "varejo" }], // Brigadeiro
   "mari-lc-100982": [{ code: "7898767911515", source: "varejo" }], // Doce de Leite
   "mari-lc-100983": [{ code: "7898767911522", source: "varejo" }], // Goiabada
+  "mari-lo-100968": [{ code: "7898767913281", source: "marca" }], // Lip Orange
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

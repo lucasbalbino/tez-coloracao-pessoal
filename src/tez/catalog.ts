@@ -4623,6 +4623,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mari-lo": {
+    brand: "Mari Maria",
+    name: "Lip Orange",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial em roll-on, de brilho luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

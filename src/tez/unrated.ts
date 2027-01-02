@@ -1126,6 +1126,7 @@ export const UNRATED: Unrated[] = [
     ["100978", "Banana"],
     ["100967", "Bubble Gum"],
   ]),
+  ...tones("mari-lo", "transparente", [["100968", "Lip Orange"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
