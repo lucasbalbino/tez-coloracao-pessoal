@@ -3569,6 +3569,30 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-gbh-57532": [{ code: "0840026657532", source: "marca" }], // Lemon Lava
   "fenty-gbh-83043": [{ code: "0840026683043", source: "marca" }], // Purple Pepp'r
   "fenty-gbh-69412": [{ code: "0840026669412", source: "marca" }], // RiRi Heat
+  "fenty-gbs-83944": [{ code: "0840026683944", source: "deduzido" }], // $weet Whiskey
+  "fenty-gbs-83937": [{ code: "0840026683937", source: "marca" }], // Birthday Suit
+  "fenty-gbs-76809": [{ code: "0840026676809", source: "marca" }], // Black'r Berry
+  "fenty-gbs-68026": [{ code: "0840026668026", source: "marca" }], // Blaz'd Donut
+  "fenty-gbs-88123": [{ code: "0840026688123", source: "marca" }], // Caviar Crystalz
+  "fenty-gbs-68040": [{ code: "0840026668040", source: "marca" }], // Fenty Glow
+  "fenty-gbs-68064": [{ code: "0840026668064", source: "marca" }], // High'Biscus
+  "fenty-gbs-72696": [{ code: "0840026672696", source: "marca" }], // Hot Chocolit
+  "fenty-gbs-78667": [{ code: "0840026678667", source: "marca" }], // How Many Carats?!
+  "fenty-gbs-68057": [{ code: "0840026668057", source: "marca" }], // Is it Fu$y
+  "fenty-gbs-83920": [{ code: "0840026683920", source: "marca" }], // Lu$t Bunny
+  "fenty-gbs-83951": [{ code: "0840026683951", source: "deduzido" }], // Midnight Ballerina
+  "fenty-gbs-72665": [{ code: "0840026672665", source: "marca" }], // RiRi
+  "fenty-gbs-82527": [{ code: "0840026682527", source: "marca" }], // Rose Amber
+  "fenty-gbs-78452": [{ code: "0840026678452", source: "marca" }], // Shimmering C U In Maui
+  "fenty-gbs-78384": [{ code: "0840026678384", source: "marca" }], // Shimmering Fenty Glow
+  "fenty-gbs-78438": [{ code: "0840026678438", source: "marca" }], // Shimmering Flamingo Fling
+  "fenty-gbs-78377": [{ code: "0840026678377", source: "marca" }], // Shimmering Fu$y
+  "fenty-gbs-78407": [{ code: "0840026678407", source: "marca" }], // Shimmering Hot Chocolit
+  "fenty-gbs-78445": [{ code: "0840026678445", source: "marca" }], // Shimmering Icy Amethy$t
+  "fenty-gbs-72672": [{ code: "0840026672672", source: "marca" }], // Sorta Selfi$h
+  "fenty-gbs-72689": [{ code: "0840026672689", source: "marca" }], // Sp'ice Cold
+  "fenty-gbs-72702": [{ code: "0840026672702", source: "marca" }], // The MVP
+  "fenty-gbs-68033": [{ code: "0840026668033", source: "marca" }], // Two'Lip Kiss
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

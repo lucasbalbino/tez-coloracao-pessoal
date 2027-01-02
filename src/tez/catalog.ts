@@ -4405,6 +4405,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbs": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Stix",
+    category: "GLOSS · EM BASTÃO",
+    desc: "Gloss em bastão, de brilho alto e cor que pode ser construída em camadas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10020,6 +10028,32 @@ export const PRODUCTS: Product[] = [
     ["57983", "Lavender Savage", "#cf638f", "rosa pink"],
     ["83043", "Purple Pepp'r", "#3c102f", "vinho escuro"],
     ["69412", "RiRi Heat", "#a4535d", "malva escuro"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: faixa de cor chapada da tabela oficial de tons; em The MVP e nos tons Shimmering, esfregaço oficial.
+  // CONFERIR: How Many Carats?!, Caviar Crystalz e Shimmering Icy Amethy$t são branco com brilho, preto com brilho e lilás: entraram como cor de efeito.
+  // CONFERIR: A loja publica o mesmo código de barras (840026683951) em $weet Whiskey e Midnight Ballerina. Os dois códigos deste arquivo foram deduzidos pela regra da Fenty Beauty (8400266 + número do produto), que acerta os demais tons numerados da loja. Confirmar em gs1br.org/consulta-gtin.
+  ...shades("fenty-gbs", "estimada", [
+    ["83944", "$weet Whiskey", "#2e150e", "marrom escuro"],
+    ["83937", "Birthday Suit", "#e49c84", "nude pêssego"],
+    ["76809", "Black'r Berry", "#451413", "vinho escuro"],
+    ["68026", "Blaz'd Donut", "#c3847a", "nude rosado"],
+    ["68040", "Fenty Glow", "#aa5d49", "nude terracota"],
+    ["68064", "High'Biscus", "#9f2c44", "vinho"],
+    ["72696", "Hot Chocolit", "#401e15", "marrom escuro"],
+    ["68057", "Is it Fu$y", "#b8676e", "nude rosado"],
+    ["83920", "Lu$t Bunny", "#bd6c5d", "nude terracota"],
+    ["83951", "Midnight Ballerina", "#1c0a18", "vinho escuro"],
+    ["72665", "RiRi", "#7b303c", "vinho"],
+    ["82527", "Rose Amber", "#6f4644", "marrom"],
+    ["78452", "Shimmering C U In Maui", "#e57767", "rosa pêssego"],
+    ["78384", "Shimmering Fenty Glow", "#e3977e", "nude pêssego"],
+    ["78438", "Shimmering Flamingo Fling", "#fba8ce", "rosa claro"],
+    ["78377", "Shimmering Fu$y", "#da7c86", "rosa nude"],
+    ["78407", "Shimmering Hot Chocolit", "#592f21", "marrom escuro"],
+    ["72672", "Sorta Selfi$h", "#90543a", "caramelo"],
+    ["72689", "Sp'ice Cold", "#814f4c", "marrom"],
+    ["72702", "The MVP", "#a30b15", "vermelho"],
+    ["68033", "Two'Lip Kiss", "#cb8168", "nude terracota"],
   ]),
 ];
 

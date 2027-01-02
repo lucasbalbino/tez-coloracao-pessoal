@@ -1076,6 +1076,11 @@ export const UNRATED: Unrated[] = [
     ["62536", "Glass Slipper"],
     ["57532", "Lemon Lava"],
   ]),
+  ...tones("fenty-gbs", "fantasia", [
+    ["88123", "Caviar Crystalz"],
+    ["78667", "How Many Carats?!"],
+    ["78445", "Shimmering Icy Amethy$t"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
