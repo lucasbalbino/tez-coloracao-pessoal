@@ -4631,6 +4631,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mari-ic": {
+    brand: "Mari Maria",
+    name: "Ice Creamy",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial cremoso, em bisnaga, inspirado em sorvete napolitano.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10537,6 +10545,12 @@ export const PRODUCTS: Product[] = [
     ["100981", "Brigadeiro", "#502b1c", "marrom escuro"],
     ["100982", "Doce de Leite", "#8b4e30", "caramelo"],
     ["100983", "Goiabada", "#84090c", "vermelho escuro"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: mediana da amostra oficial inteira, sem os reflexos brancos.
+  // CONFERIR: A amostra é uma gota grossa: nos lábios, a cor fica mais leve do que a lida.
+  ...shades("mari-ic", "estimada", [
+    ["101239", "Chocolate", "#652310", "marrom avermelhado"],
+    ["101240", "Strawberry", "#cb2558", "pink magenta"],
   ]),
 ];
 
