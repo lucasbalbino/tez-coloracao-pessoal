@@ -3394,6 +3394,14 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-ck-96": [{ code: "7894222002972", source: "varejo" }], // Nude
   "dailus-ck-98": [{ code: "7894222002989", source: "varejo" }], // Eletric
   "dailus-ck-100": [{ code: "7894222002996", source: "varejo" }], // Up Kisses
+  "dailus-pg-avenue": [{ code: "7894222007564", source: "varejo" }], // Avenue
+  "dailus-pg-maldivas": [{ code: "7894222007601", source: "varejo" }], // Maldivas
+  "dailus-pg-florenca": [{ code: "7894222007618", source: "varejo" }], // Florença
+  "dailus-pg-bora-bora": [{ code: "7894222007656", source: "varejo" }], // Bora Bora
+  "dailus-pg-champs-elysees": [{ code: "7894222007571", source: "varejo" }], // Champs-Élysées
+  "dailus-pg-saint-tropez": [{ code: "7894222007649", source: "varejo" }], // Saint-Tropez
+  "dailus-pg-bali": [{ code: "7894222007595", source: "varejo" }], // Bali
+  "dailus-pg-dubai": [{ code: "7894222007632", source: "varejo" }], // Dubai
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

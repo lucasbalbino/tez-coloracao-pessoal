@@ -3890,4 +3890,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-lr-04": qdb("59198/c62c6037-6c50-48ff-8cfe-78a8665fce76-59198-dailus-04-marrom-lapis-labial-retrail.png"),
   "dailus-lr-06": qdb("59199/710e027b-abe1-4126-a778-491d37f84a65-59199-dailus-06-terra-cota-lapis-labial-retrail.png"),
   "dailus-lr-08": qdb("59200/f51fe779-a353-4cff-a644-1319a3f569c8-59200-dailus-08-tea-rose-lapis-labial-retrail.png"),
+  "dailus-pg-avenue": crm("593b6b78036a81c6e0f32a1f0a97fa88b75fc96c.jpg"),
+  "dailus-pg-maldivas": crm("133126d0a68a2cf8e78d026707e3f94ad9f400c4.jpg"),
+  "dailus-pg-florenca": crm("85c3982d0ea498d525ff29cdb984efc534b36266.jpg"),
+  "dailus-pg-bora-bora": crm("75922410f7b0fe7b31ded3aeaf8b9fe095971851.jpg"),
+  "dailus-pg-champs-elysees": crm("d6f685a9d3bf0d7be8cc96db6bbb5ba78be5ae24.jpg"),
+  "dailus-pg-saint-tropez": crm("d975bbe651140192566897926cdb012fe5e95b50.jpg"),
+  "dailus-pg-bali": crm("5036c8fa29f8e968bbd0769d4736d30bfe60e818.jpg"),
+  "dailus-pg-dubai": crm("f97009fad5de7b1bb78d7b14c9132b495aca1681.jpg"),
 };

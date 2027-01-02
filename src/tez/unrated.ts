@@ -995,6 +995,16 @@ export const UNRATED: Unrated[] = [
     ["96", "96 Nude"],
     ["98", "98 Eletric"],
   ]),
+  ...tones("dailus-pg", "amostra", [
+    ["avenue", "Avenue"],
+    ["maldivas", "Maldivas"],
+    ["florenca", "Florença"],
+    ["bora-bora", "Bora Bora"],
+    ["champs-elysees", "Champs-Élysées"],
+    ["saint-tropez", "Saint-Tropez"],
+    ["bali", "Bali"],
+    ["dubai", "Dubai"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

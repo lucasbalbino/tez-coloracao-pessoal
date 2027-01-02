@@ -4198,6 +4198,13 @@ export const LINES = {
     desc: "Lapiseira labial retrátil.",
     genericName: true,
   },
+  "dailus-pg": {
+    brand: "Dailus",
+    name: "Pop Glam",
+    category: "BATOM",
+    desc: "Batom em bastão.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
