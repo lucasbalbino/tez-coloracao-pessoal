@@ -1113,6 +1113,11 @@ export const UNRATED: Unrated[] = [
     ["kit-flash", "Flash"],
   ]),
   ...tones("rare-fcb", "transparente", [["fgpsp40008f1", "Easygoing"]]),
+  ...tones("mari-bm", "amostra", [
+    ["baby-nude", "Baby Nude"],
+    ["drama-nude", "Drama Nude"],
+    ["light-nude", "Light Nude"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

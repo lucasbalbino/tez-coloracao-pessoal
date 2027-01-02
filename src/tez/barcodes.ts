@@ -3775,6 +3775,17 @@ export const EANS: Record<string, Ean[]> = {
   "mari-cm-red-carpet": [{ code: "7896032610187", source: "varejo" }, { code: "7897840300109", source: "varejo" }], // Red Carpet
   "mari-cm-rose-nude": [{ code: "7897840300208", source: "varejo" }], // Rose Nude
   "mari-cm-sexy": [{ code: "7896032610293", source: "varejo" }], // Sexy
+  "mari-bm-ashy": [{ code: "7896032651074", source: "varejo" }], // Ashy
+  "mari-bm-atomic": [{ code: "7896032651098", source: "varejo" }], // Atomic
+  "mari-bm-blazing": [{ code: "7896032651111", source: "varejo" }], // Blazing
+  "mari-bm-candy": [{ code: "7896032651081", source: "varejo" }], // Candy
+  "mari-bm-drama-nude": [{ code: "7896032656222", source: "varejo" }], // Drama Nude
+  "mari-bm-eletric": [{ code: "7896032651104", source: "varejo" }], // Eletric
+  "mari-bm-frosty": [{ code: "7896032651128", source: "varejo" }], // Frosty
+  "mari-bm-hazel-nude": [{ code: "7896032656239", source: "varejo" }], // Hazel Nude
+  "mari-bm-light-nude": [{ code: "7896032656246", source: "varejo" }], // Light Nude
+  "mari-bm-must-nude": [{ code: "7896032656253", source: "varejo" }], // Must Nude
+  "mari-bm-rose-nude": [{ code: "7896032656260", source: "varejo" }], // Rose Nude
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

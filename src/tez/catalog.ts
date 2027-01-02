@@ -4599,6 +4599,14 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte aveludado.",
     bareNames: true,
   },
+  "mari-bm": {
+    brand: "Mari Maria",
+    name: "Batom Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, no frasco de tampa rosada.",
+    bareNames: true,
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10477,6 +10485,19 @@ export const PRODUCTS: Product[] = [
     ["red-carpet", "Red Carpet", "#810f20", "vermelho escuro"],
     ["rose-nude", "Rose Nude", "#dc8890", "rosa nude"],
     ["sexy", "Sexy", "#d3105d", "pink magenta"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 31/12/2026: traço do produto no varejo; Atomic pela foto do frasco e do aplicador.
+  // CONFERIR: Atomic foi lido na foto do frasco e do aplicador. Os tons de mesmo nome da Creamy Matte têm cores diferentes: não unificar.
+  ...shades("mari-bm", "estimada", [
+    ["ashy", "Ashy", "#d78577", "nude pêssego"],
+    ["atomic", "Atomic", "#d21b58", "pink magenta"],
+    ["blazing", "Blazing", "#d5192e", "vermelho"],
+    ["candy", "Candy", "#f24e4b", "coral"],
+    ["eletric", "Eletric", "#ce67bc", "lilás"],
+    ["frosty", "Frosty", "#ca606b", "malva rosado"],
+    ["hazel-nude", "Hazel Nude", "#c8605d", "rosa queimado"],
+    ["must-nude", "Must Nude", "#a4425f", "malva escuro"],
+    ["rose-nude", "Rose Nude", "#df6272", "rosa coral"],
   ]),
 ];
 
