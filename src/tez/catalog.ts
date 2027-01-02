@@ -4254,6 +4254,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fran-ll": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Loveliner",
+    category: "LÁPIS LABIAL",
+    desc: "Lápis labial apontável em tom rosado, vendido no Love Kit.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

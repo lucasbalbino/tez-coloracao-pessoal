@@ -1029,6 +1029,7 @@ export const UNRATED: Unrated[] = [
     ["juicy", "Juicy Lips"],
     ["cookie", "Cookie Lips"],
   ]),
+  ...tones("fran-ll", "amostra", [["01", "Tom único"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
