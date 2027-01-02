@@ -3997,4 +3997,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-bhi-99": crm("5a75203fa2d15a1e76e73b04b49f315119dbfb53.JPG?1553178422"),
   "tracta-bhi-100": crm("ed27c86d0d8bc49d657d7276b47417079aea05f2.jpg?1549366325"),
   "tracta-bhi-102": crm("2aa6cf3b238eeafd874fc01efc6bd8e6ebdd4024.JPG?1548953186"),
+  "tracta-b15-01": epo(411434, "batom-labial-hidratante-tracta-fps15-ametista-01.jpg"),
+  "tracta-b15-02": crm("fd1366e0ecbc11706467660156632b0d855c7136.jpg?1654000759"),
+  "tracta-b15-06": crm("179767277040c1a54aec0dd48c31c2a89a10a338.jpg?1654001804"),
 };

@@ -4289,6 +4289,12 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom cremoso em bala, de alta cobertura.",
   },
+  "tracta-b15": {
+    brand: "Tracta",
+    name: "Batom Hidratante FPS 15",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bala, com fator de proteção solar 15.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9806,6 +9812,13 @@ export const PRODUCTS: Product[] = [
     ["99", "Buquê", "#903b4e", "vinho"],
     ["100", "Love", "#cf1623", "vermelho"],
     ["102", "Pétala", "#942a71", "roxo"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: foto da bala do batom.
+  // CONFERIR: 03 Charme, 04 Diva e 05 Classic só têm foto na Beleza na Web, que bloqueou a leitura.
+  ...shades("tracta-b15", "estimada", [
+    ["01", "Ametista", "#ab3153", "ameixa"],
+    ["02", "Atração", "#854950", "malva escuro"],
+    ["06", "Musa", "#8d242a", "vermelho escuro"],
   ]),
 ];
 
