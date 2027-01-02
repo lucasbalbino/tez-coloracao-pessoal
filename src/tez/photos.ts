@@ -3,8 +3,8 @@
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
 // Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela, da Contém 1g, da Detoni Beauty, da Nina
-// Makeup, da Dailus, da Fran by Franciny Ehlke, da Tracta, da Fenty Beauty e da Rare Beauty: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
-// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela, da Detoni Beauty, da Nina Makeup, da Dailus e da Fran by Franciny Ehlke e todas as da Tracta vêm de lojas.
+// Makeup, da Dailus, da Fran by Franciny Ehlke, da Tracta, da Fenty Beauty, da Rare Beauty e da Mari Maria: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
+// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela, da Detoni Beauty, da Nina Makeup, da Dailus, da Fran by Franciny Ehlke e da Mari Maria e todas as da Tracta vêm de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
