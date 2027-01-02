@@ -67,6 +67,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Fran by Franciny Ehlke": "Marca brasileira de maquiagem criada por Franciny Ehlke com a empresa MBOOM.",
   Tracta: "Marca brasileira de maquiagem da Farmaervas.",
   "Fenty Beauty": "Marca de maquiagem criada por Rihanna em 2017.",
+  "Rare Beauty": "Marca de maquiagem criada por Selena Gomez em 2020.",
 };
 
 export const LINES = {
@@ -4528,6 +4529,13 @@ export const LINES = {
     desc: "Bastão para bochechas e lábios, com cor que reage à pele.",
     bareNames: true,
     sheer: true,
+  },
+  "rare-kwl": {
+    brand: "Rare Beauty",
+    name: "Kind Words Matte Lipstick",
+    category: "BATOM · MATTE",
+    desc: "Batom cremoso de alta pigmentação e acabamento matte suave.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -10270,6 +10278,20 @@ export const PRODUCTS: Product[] = [
     ["57167", "They So Vine", "#741938", "vinho"],
     ["68736", "Thugz Blush Too", "#9e504c", "marrom rosado"],
     ["68743", "Whiskey", "#4b2e2a", "marrom escuro"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: amostra oficial do produto, cor que predomina fora do brilho.
+  ...shades("rare-kwl", "estimada", [
+    ["fgpkwl0001f1", "Talented", "#b5694e", "nude terracota"],
+    ["fgpkwl0002f1", "Creative", "#c07065", "marrom rosado"],
+    ["fgpkwl0006f1", "Fun", "#b76250", "nude terracota"],
+    ["fgpkwl0007f1", "Wise", "#834338", "marrom avermelhado"],
+    ["fgpkwl0008f1", "Bold", "#a0403d", "marrom avermelhado"],
+    ["fgpkwl0009f1", "Gifted", "#86413b", "marrom avermelhado"],
+    ["fgpkwl0010f1", "Strong", "#602f25", "marrom escuro"],
+    ["fgpkwl0012f1", "Devoted", "#cd1d26", "vermelho"],
+    ["fgpkwl0003f1", "Lively", "#c35f61", "rosa queimado"],
+    ["fgpkwl0004f1", "Worthy", "#b46c62", "marrom rosado"],
+    ["fgpkwl0005f1", "Humble", "#bc6461", "marrom rosado"],
   ]),
 ];
 

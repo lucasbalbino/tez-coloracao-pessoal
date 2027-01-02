@@ -71,6 +71,7 @@ npm run deploy
       ar: todas vêm da Época Cosméticos e do Consulta Remédios, confirmar também com essas lojas. Confirmar se as linhas
       com Vanessa Rozan, Junior Mendes e Bruna Tavares dependem de mais alguém.
 - [ ] Autorização da Fenty Beauty para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização da Rare Beauty para as fotos (`src/tez/photos.ts`), ou trocá-las.
 - [ ] Autorização das vinte e três marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.

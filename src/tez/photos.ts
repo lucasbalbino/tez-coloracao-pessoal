@@ -59,6 +59,7 @@ const lly = (file: string) => () => `https://cdn.awsli.com.br/1370/1370661/produ
 const dls = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0936/1702/9411/files/${file}&width=${px}`;
 const frn = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0629/2058/9446/files/${file}?width=${px}`;
 const fty = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0341/3458/9485/${file}&width=${px}`;
+const rare = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0314/1143/7703/${file}&width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -4179,4 +4180,15 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fenty-lxb-ffs00186": fty("files/FS_SUM26_T2PRODUCT_ECOMM_LUXBALM_1200X1500_72DPI.jpg?v=1782411820"),
   "fenty-lxb-ffs00156": fty("files/FS_SUM26_T2PRODUCT_SILO_LE_LUXBALM_COCONUT_1200X1500_72DPI.jpg?v=1782411821"),
   "fenty-msa-69535": fty("files/FB_F23_T2PRODUCT_ECOMM_MATCH_STIX_COLOR-ADAPTIVE_OPEN_1200X1500_72DPI.jpg?v=1762272797"),
+  "rare-kwl-fgpkwl0001f1": rare("products/kind-words-matte-lipstick-talented.jpg?v=1762280633"),
+  "rare-kwl-fgpkwl0002f1": rare("products/kind-words-matte-lipstick-creative.jpg?v=1655866772"),
+  "rare-kwl-fgpkwl0006f1": rare("products/kind-words-matte-lipstick-fun.jpg?v=1655866807"),
+  "rare-kwl-fgpkwl0007f1": rare("products/kind-words-matte-lipstick-wise.jpg?v=1655866826"),
+  "rare-kwl-fgpkwl0008f1": rare("products/kind-words-matte-lipstick-bold.jpg?v=1655866832"),
+  "rare-kwl-fgpkwl0009f1": rare("products/kind-words-matte-lipstick-gifted.jpg?v=1655866838"),
+  "rare-kwl-fgpkwl0010f1": rare("products/kind-words-matte-lipstick-strong.jpg?v=1655866843"),
+  "rare-kwl-fgpkwl0012f1": rare("files/ECOMM-KW-MATTE-LIPSTICK-DEVOTED_f25774e7-cfef-45ea-9960-a0d4de0a0847.jpg?v=1718383975"),
+  "rare-kwl-fgpkwl0003f1": rare("products/kind-words-matte-lipstick-lively.jpg?v=1655866783"),
+  "rare-kwl-fgpkwl0004f1": rare("products/kind-words-matte-lipstick-worthy.jpg?v=1655866789"),
+  "rare-kwl-fgpkwl0005f1": rare("products/kind-words-matte-lipstick-humble.jpg?v=1655866795"),
 };

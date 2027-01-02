@@ -3676,6 +3676,17 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-lxb-ffs00186": [{ code: "0197426001596", source: "marca" }], // Barbados Cherry
   "fenty-lxb-ffs00156": [{ code: "0197426000766", source: "marca" }], // Coconut
   "fenty-msa-69535": [{ code: "0840026683098", source: "marca" }], // Strawberry Pop
+  "rare-kwl-fgpkwl0001f1": [{ code: "0840122905025", source: "marca" }], // Talented
+  "rare-kwl-fgpkwl0002f1": [{ code: "0840122905032", source: "marca" }], // Creative
+  "rare-kwl-fgpkwl0006f1": [{ code: "0840122905070", source: "marca" }], // Fun
+  "rare-kwl-fgpkwl0007f1": [{ code: "0840122905087", source: "marca" }], // Wise
+  "rare-kwl-fgpkwl0008f1": [{ code: "0840122905094", source: "marca" }], // Bold
+  "rare-kwl-fgpkwl0009f1": [{ code: "0840122905100", source: "marca" }], // Gifted
+  "rare-kwl-fgpkwl0010f1": [{ code: "0840122905117", source: "marca" }], // Strong
+  "rare-kwl-fgpkwl0012f1": [{ code: "0840122906343", source: "marca" }], // Devoted
+  "rare-kwl-fgpkwl0003f1": [{ code: "0840122905049", source: "marca" }], // Lively
+  "rare-kwl-fgpkwl0004f1": [{ code: "0840122905056", source: "marca" }], // Worthy
+  "rare-kwl-fgpkwl0005f1": [{ code: "0840122905063", source: "marca" }], // Humble
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
