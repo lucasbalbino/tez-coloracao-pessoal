@@ -4136,6 +4136,13 @@ export const LINES = {
     category: "BATOM LÍQUIDO · METÁLICO E MATTE",
     desc: "Batom líquido de alta cobertura, com tons matte e metálicos.",
   },
+  "dailus-pr": {
+    brand: "Dailus",
+    name: "PRO",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

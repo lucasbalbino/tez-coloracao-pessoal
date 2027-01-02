@@ -3269,6 +3269,34 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-pd-122": [{ code: "7894222009742", source: "varejo" }], // Clicquot
   "dailus-pd-124": [{ code: "7894222009759", source: "varejo" }], // Burlesque
   "dailus-pd-126": [{ code: "7894222009766", source: "varejo" }], // Grey Trend
+  "dailus-pr-02": [{ code: "7894222005362", source: "varejo" }], // Arabesque
+  "dailus-pr-04": [{ code: "7894222005379", source: "varejo" }], // Atitude
+  "dailus-pr-06": [{ code: "7894222005386", source: "varejo" }], // Sissone
+  "dailus-pr-08": [{ code: "7894222005393", source: "varejo" }], // Ballet
+  "dailus-pr-10": [{ code: "7894222005409", source: "varejo" }], // Plié
+  "dailus-pr-12": [{ code: "7894222007205", source: "varejo" }], // Allegro
+  "dailus-pr-14": [{ code: "7894222007212", source: "varejo" }], // Balancé
+  "dailus-pr-16": [{ code: "7894222007229", source: "varejo" }], // Basque
+  "dailus-pr-20": [{ code: "7894222007243", source: "varejo" }], // Sapatilha
+  "dailus-pr-22": [{ code: "7894222007359", source: "varejo" }], // Laço de Fita
+  "dailus-pr-24": [{ code: "7894222007366", source: "varejo" }], // Bailarina
+  "dailus-pr-26": [{ code: "7894222007373", source: "varejo" }], // Meia Ponta
+  "dailus-pr-28": [{ code: "7894222007380", source: "varejo" }], // Fru Fru
+  "dailus-pr-30": [{ code: "7894222007458", source: "varejo" }], // Coquê Alto
+  "dailus-pr-32": [{ code: "7894222007403", source: "varejo" }], // Saia de Tule
+  "dailus-pr-34": [{ code: "7894222007410", source: "varejo" }], // Tiara de Seda
+  "dailus-pr-36": [{ code: "7894222007427", source: "varejo" }], // Arte nos Pés
+  "dailus-pr-38": [{ code: "7894222007434", source: "varejo" }], // Espetáculo
+  "dailus-pr-40": [{ code: "7894222007441", source: "varejo" }], // Silhueta
+  "dailus-pr-44": [{ code: "7894222008301", source: "varejo" }], // Marshmallow
+  "dailus-pr-46": [{ code: "7894222008318", source: "varejo" }], // Fuchsia
+  "dailus-pr-48": [{ code: "7894222008325", source: "varejo" }], // Mascavo
+  "dailus-pr-50": [{ code: "7894222008332", source: "varejo" }], // Shock
+  "dailus-pr-52": [{ code: "7894222008349", source: "varejo" }], // Cabaré
+  "dailus-pr-54": [{ code: "7894222008356", source: "varejo" }], // Pecado
+  "dailus-pr-56": [{ code: "7894222008363", source: "varejo" }], // Confete
+  "dailus-pr-58": [{ code: "7894222008370", source: "varejo" }], // Boneca
+  "dailus-pr-60": [{ code: "7894222008387", source: "varejo" }], // Vamp
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
