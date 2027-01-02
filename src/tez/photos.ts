@@ -3903,4 +3903,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fran-blm-30102": frn("7898969501088_1.jpg"),
   "fran-blm-30103": frn("7898969501095_1.jpg"),
   "fran-blm-30104": frn("7898969501118_1.jpg"),
+  "fran-gp-40101": frn("7898969501132_1.jpg"),
+  "fran-gp-40102": frn("7898969501149_1.jpg"),
 };

@@ -1005,6 +1005,10 @@ export const UNRATED: Unrated[] = [
     ["bali", "Bali"],
     ["dubai", "Dubai"],
   ]),
+  ...tones("fran-gp", "transparente", [
+    ["40101", "Glossip Girl"],
+    ["40102", "Glossip Gold"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

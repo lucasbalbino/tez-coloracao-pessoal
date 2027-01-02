@@ -4214,6 +4214,14 @@ export const LINES = {
     bareNames: true,
     genericName: true,
   },
+  "fran-gp": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Glossip",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss transparente com partículas peroladas e aplicador em formato de flecha.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

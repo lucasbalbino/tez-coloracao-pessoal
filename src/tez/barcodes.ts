@@ -3406,6 +3406,8 @@ export const EANS: Record<string, Ean[]> = {
   "fran-blm-30102": [{ code: "7898969501088", source: "marca" }], // Delicate
   "fran-blm-30103": [{ code: "7898969501095", source: "marca" }, { code: "7898969501842", source: "varejo" }], // Clarice
   "fran-blm-30104": [{ code: "7898969501118", source: "marca" }, { code: "7898969501835", source: "varejo" }], // Sensualizani
+  "fran-gp-40101": [{ code: "7898969501132", source: "marca" }], // Glossip Girl
+  "fran-gp-40102": [{ code: "7898969501149", source: "marca" }], // Glossip Gold
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
