@@ -4019,6 +4019,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento matte aveludado.",
     bareNames: true,
   },
+  "dailus-lc": {
+    brand: "Dailus",
+    name: "Lápis para Contorno Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial apontável, de textura macia.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9251,6 +9258,19 @@ export const PRODUCTS: Product[] = [
     ["100798", "Desenrolada", "#b26d73", "malva rosado"],
     ["100800", "Destemida", "#9a564f", "marrom rosado"],
     ["100801", "Decidida", "#752d31", "marrom avermelhado"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: ponta do lápis, no meio-tom entre a luz e a sombra.
+  // CONFERIR: Bombom de Cereja, Cereja Silvestre, Mocha Mousse e Pudim de Chocolate são as leituras mais incertas.
+  ...shades("dailus-lc", "estimada", [
+    ["100808", "Latte", "#c88b7f", "nude"],
+    ["100809", "Taupe", "#975c57", "marrom rosado"],
+    ["100810", "Mauva", "#946162", "marrom rosado"],
+    ["100811", "Rosé", "#a4656b", "nude rosado"],
+    ["100812", "Cacau", "#7d4b48", "marrom"],
+    ["100912", "Bombom de Cereja", "#893747", "vinho"],
+    ["100913", "Cereja Silvestre", "#a6314d", "vinho"],
+    ["100914", "Mocha Mousse", "#dc8e7e", "nude pêssego"],
+    ["100915", "Pudim de Chocolate", "#5b302c", "marrom escuro"],
   ]),
 ];
 

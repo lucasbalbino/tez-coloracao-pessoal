@@ -3161,6 +3161,15 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-vm-100798": [{ code: "7894222039572", source: "marca" }], // Desenrolada
   "dailus-vm-100800": [{ code: "7894222039657", source: "marca" }], // Destemida
   "dailus-vm-100801": [{ code: "7894222039664", source: "marca" }], // Decidida
+  "dailus-lc-100808": [{ code: "7894222040714", source: "marca" }], // Latte
+  "dailus-lc-100809": [{ code: "7894222040721", source: "marca" }], // Taupe
+  "dailus-lc-100810": [{ code: "7894222040738", source: "marca" }], // Mauva
+  "dailus-lc-100811": [{ code: "7894222040745", source: "marca" }], // Rosé
+  "dailus-lc-100812": [{ code: "7894222040752", source: "marca" }], // Cacau
+  "dailus-lc-100912": [{ code: "7894222043678", source: "marca" }], // Bombom de Cereja
+  "dailus-lc-100913": [{ code: "7894222043685", source: "marca" }], // Cereja Silvestre
+  "dailus-lc-100914": [{ code: "7894222043692", source: "marca" }], // Mocha Mousse
+  "dailus-lc-100915": [{ code: "7894222043708", source: "marca" }], // Pudim de Chocolate
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

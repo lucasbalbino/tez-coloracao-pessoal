@@ -3652,4 +3652,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-vm-100798": dls("800x915---SITE---ABERTO---VEGANO-13.png?v=1753124794"),
   "dailus-vm-100800": dls("800x915---SITE---ABERTO---VEGANO-14.png?v=1753124793"),
   "dailus-vm-100801": dls("800x915---SITE---ABERTO---VEGANO-15_d2d07b7a-9746-4959-a423-8bf8185ceb7c.png?v=1754079288"),
+  "dailus-lc-100808": dls("800X915_CONTORNO-LABIAL_LATTE_1_672c7fb8-d46b-4993-a3e9-4f3e15a34fff.png?v=1754168387"),
+  "dailus-lc-100809": dls("800X915_CONTORNO-LABIAL_TAUPE_1_6589d13a-7136-4d3c-a66b-2a12fccc17d5.png?v=1754168387"),
+  "dailus-lc-100810": dls("800X915_CONTORNO-LABIAL_MALVA_1_0729f22a-f404-4960-9067-b9f1d2d1b54d.png?v=1754168387"),
+  "dailus-lc-100811": dls("800X915_CONTORNO-LABIAL_ROSE_1_7b323f2c-fc4f-4717-a05a-e158c0e3bde8.png?v=1754168386"),
+  "dailus-lc-100812": dls("800X915_CONTORNO-LABIAL_CACAU_1_a72f8b14-6e10-409b-b546-4dfe34c26ac9.png?v=1754168386"),
+  "dailus-lc-100912": dls("800X915-BOMBOM-CEREJA-01.png?v=1784731511"),
+  "dailus-lc-100913": dls("800X915-CEREJA-SILVESTRE-01.png?v=1784726542"),
+  "dailus-lc-100914": dls("800X915-MOCHA-01.png?v=1784728909"),
+  "dailus-lc-100915": dls("800X915-PUDIM-CHOCOLATE-01.png?v=1784732309"),
 };
