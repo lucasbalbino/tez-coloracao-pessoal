@@ -4339,6 +4339,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "tracta-gin": {
+    brand: "Tracta",
+    name: "Gloss Labial Intenso",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de cor intensa e acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9897,6 +9905,12 @@ export const PRODUCTS: Product[] = [
     ["101", "Goiabada", "#ca4e73", "rosa pink"],
     ["102", "Pipoca Doce", "#d7539e", "pink magenta"],
     ["103", "Maçã do Amor", "#c53978", "pink magenta"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja.
+  ...shades("tracta-gin", "estimada", [
+    ["desejo", "Desejo", "#e03941", "vermelho"],
+    ["encanto", "Encanto", "#c94f7e", "rosa pink"],
+    ["segredo", "Segredo", "#c06d77", "malva rosado"],
   ]),
 ];
 
