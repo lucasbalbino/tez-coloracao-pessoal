@@ -3786,6 +3786,16 @@ export const EANS: Record<string, Ean[]> = {
   "mari-bm-light-nude": [{ code: "7896032656246", source: "varejo" }], // Light Nude
   "mari-bm-must-nude": [{ code: "7896032656253", source: "varejo" }], // Must Nude
   "mari-bm-rose-nude": [{ code: "7896032656260", source: "varejo" }], // Rose Nude
+  "mari-lj-100971": [{ code: "7908198707554", source: "varejo" }], // Açaí
+  "mari-lj-100972": [{ code: "7908198707561", source: "varejo" }], // Blueberry
+  "mari-lj-100973": [{ code: "7908198707608", source: "marca" }], // Melancia
+  "mari-lj-100974": [{ code: "7908198707585", source: "marca" }], // Morango
+  "mari-lj-100975": [{ code: "7908198707592", source: "varejo" }], // Tangerina
+  "mari-lj-100976": [{ code: "7898767911485", source: "varejo" }], // Coco
+  "mari-lj-100977": [{ code: "7898767911492", source: "varejo" }], // Menta
+  "mari-lj-100978": [{ code: "7898767913618", source: "varejo" }], // Banana
+  "mari-lj-100979": [{ code: "7898767913625", source: "marca" }], // Pitaya
+  "mari-lj-100967": [{ code: "7898767913632", source: "marca" }], // Bubble Gum
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

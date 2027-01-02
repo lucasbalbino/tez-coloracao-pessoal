@@ -1118,6 +1118,14 @@ export const UNRATED: Unrated[] = [
     ["drama-nude", "Drama Nude"],
     ["light-nude", "Light Nude"],
   ]),
+  ...tones("mari-lj", "amostra", [["100971", "Açaí"]]),
+  ...tones("mari-lj", "transparente", [
+    ["100972", "Blueberry"],
+    ["100976", "Coco"],
+    ["100977", "Menta"],
+    ["100978", "Banana"],
+    ["100967", "Bubble Gum"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

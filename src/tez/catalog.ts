@@ -4607,6 +4607,14 @@ export const LINES = {
     bareNames: true,
     genericName: true,
   },
+  "mari-lj": {
+    brand: "Mari Maria",
+    name: "Lip Juice",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de efeito gloss, em versões com cor e quase sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10498,6 +10506,14 @@ export const PRODUCTS: Product[] = [
     ["hazel-nude", "Hazel Nude", "#c8605d", "rosa queimado"],
     ["must-nude", "Must Nude", "#a4425f", "malva escuro"],
     ["rose-nude", "Rose Nude", "#df6272", "rosa coral"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: mediana da amostra oficial inteira, sem os reflexos brancos.
+  // CONFERIR: A amostra é uma camada grossa: nos lábios, a cor fica bem mais leve do que a lida.
+  ...shades("mari-lj", "estimada", [
+    ["100973", "Melancia", "#fc467d", "pink"],
+    ["100974", "Morango", "#ef0020", "vermelho"],
+    ["100975", "Tangerina", "#fe3a00", "vermelho alaranjado"],
+    ["100979", "Pitaya", "#ff2999", "pink"],
   ]),
 ];
 
