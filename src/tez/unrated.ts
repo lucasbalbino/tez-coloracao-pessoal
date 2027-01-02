@@ -1031,6 +1031,10 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("fran-ll", "amostra", [["01", "Tom único"]]),
   ...tones("fran-cl", "amostra", [["01", "Tom único"]]),
+  ...tones("tracta-blm", "amostra", [
+    ["67", "67 Rosa Fantasy"],
+    ["68", "68 Framboesa"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -30,11 +30,11 @@ const vic = (id: number, file: string) => (px: number) => `https://vbeaute.vtexi
 const oce = (id: number, file: string) => (px: number) => `https://oceane.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 /** Fotos mais antigas da Beleza na Web, que usa o mesmo endereço da Quem Disse, Berenice?. */
 const blz = (file: string) => (px: number) => `https://cdn.gbmedia.com.br/images/w_${px}/v1/imagens/5/${file}`;
-/** Os tons da Océane, da Vult e da Fran by Franciny Ehlke que saíram da loja da marca usam as fotos da Época Cosméticos. */
+/** Os tons da Océane, da Vult e da Fran by Franciny Ehlke que saíram da loja da marca usam as fotos da Época Cosméticos; os da Tracta também. */
 const epo = (id: number, file: string) => (px: number) => `https://epocacosmeticos.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
 const mky = (id: number) => (px: number) => `https://marykay.vtexassets.com/arquivos/ids/${id}-${px}-auto`;
 const payot = (id: number, file: string) => (px: number) => `https://payottatix.vteximg.com.br/arquivos/ids/${id}-${px}-auto/${file}`;
-/** Os tons da Eudora que saíram da loja dela usam as fotos do Consulta Remédios. O tamanho é um só. */
+/** Os tons da Eudora que saíram da loja dela usam as fotos do Consulta Remédios; os da Tracta também. O tamanho é um só. */
 const crm = (file: string) => () => `https://uploads.consultaremedios.com.br/product_variation_images/full/${file}`;
 /** A Avon usa o servidor de imagens da Natura. */
 const avon = (file: string) => (px: number) => `https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/${file}?sw=${px}&q=80`;
@@ -3920,4 +3920,57 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fran-st-90102": frn("7898969501897-0.jpg"),
   "fran-ll-01": epo(1097549, "17570081032013.jpg"),
   "fran-cl-01": frn("choeyes-fran-by-franciny-ehlke-02.jpg"),
+  "tracta-blm-01": crm("335e51674a9b5e1362051cdbd091b4047c034d5e.jpg?1553621868"),
+  "tracta-blm-02": crm("aae92c4f6f8201ea6bef9cbba890dcd42c02cb24.jpg?1553629013"),
+  "tracta-blm-04": crm("0de00a10d16c3ed0068616d25d1dbb909bd60a57.jpg?1553622737"),
+  "tracta-blm-05": crm("1dbc2492d8eecfb0fcce3300cfde58f0df734762.jpg?1553628873"),
+  "tracta-blm-06": crm("eabf48c474a5ec24666a45079a84938350c12d2b.jpg?1635954893"),
+  "tracta-blm-08": crm("58ed8a5231035ca870a06134f46909114a8fd8e8.jpg?1553617019"),
+  "tracta-blm-09": crm("faeb9802c8d88ee4b74cf1b08bee99f013675d92.jpg?1553622886"),
+  "tracta-blm-11": crm("e6e52937c8bc32fb60c3284baaeda96f6e51a2a8.jpg?1553624854"),
+  "tracta-blm-14": crm("38b6cf372299c28d1750a78694d56580fe27891d.jpg?1553617190"),
+  "tracta-blm-16": crm("020b33288e29355d7c8f134506994490f0355d6f.jpg?1553617424"),
+  "tracta-blm-24": crm("ef73ed933eb3cf19fc95dcbdb966540fd64c9317.jpg?1553623046"),
+  "tracta-blm-25": crm("e9d952c1b2e23fffcb25010882396e82818b87f1.jpg?1553628370"),
+  "tracta-blm-27": crm("d5f36e0aaad06c557935f76d991a67ac1469cc3a.jpg?1553624680"),
+  "tracta-blm-28": crm("163a855e603c22dd99cb1fde1c3e461168ad9f3e.jpg?1629208790"),
+  "tracta-blm-29": crm("0be2cb0e59a0b4848b9cd6389e51367efa2dcc37.jpg?1553621723"),
+  "tracta-blm-30": crm("1136297761a3953859cb729ff0303927b802d2fe.jpg?1553625407"),
+  "tracta-blm-31": crm("534937dc6da2cbc310634c1d6753f4814e7a4768.jpg?1553625199"),
+  "tracta-blm-33": crm("cba2304b5618690bf23d6a4d577445a76f8f5a4a.jpg?1553623199"),
+  "tracta-blm-34": crm("26433c153623bfbc502c1dc627e8833043522047.jpg?1629208639"),
+  "tracta-blm-35": crm("d434804b719ce7bc07a75a57f71b488b262135b8.png?1548939139"),
+  "tracta-blm-36": crm("7f552c931a8fcfe6f7ca38c243e4b58770e4f780.jpg?1553625029"),
+  "tracta-blm-37": crm("c77a587f98cfdcba547219d86b2af79ec12aa622.jpg?1555077981"),
+  "tracta-blm-39": crm("091027839a033983134ec7183b0f7533fbbe3273.jpg?1553627944"),
+  "tracta-blm-40": crm("f6632b655996e1e03b406f4d4e2d2cd83c95ed28.jpg?1553625854"),
+  "tracta-blm-41": crm("1f198b1cae3588c2f2ed9a1d72372c7a2e827efd.jpg?1553622022"),
+  "tracta-blm-42": crm("fca149566704bc835cf4b4151b3e91d79b7a78fa.jpg?1553623975"),
+  "tracta-blm-43": crm("1cd471712f11d8650fc1f5bd267808744eba83ac.jpg?1597756555"),
+  "tracta-blm-44": crm("811c243e8dc81026e93fe0642b826bbbb4248f4f.jpg?1553864355"),
+  "tracta-blm-45": crm("89a4285f9a3dca851c875593bc6415333a6454cd.jpg?1553622226"),
+  "tracta-blm-46": crm("dc5397a3087307b063bbbc757a59b7c4229837be.jpg?1553625610"),
+  "tracta-blm-47": crm("f1e325a6531ef5b2f24daf41074705e7f6143ac5.jpg?1553617308"),
+  "tracta-blm-48": crm("7294f851e05b009b1b457eed7173b642e93baa3a.jpg?1553627803"),
+  "tracta-blm-49": crm("3ac0b406ef1ebdea6f6e30025a45624c682c49ff.jpg?1553624461"),
+  "tracta-blm-50": crm("9afef12d1973cdd642dfd2ac8fb83c8a42751c92.jpg?1553623710"),
+  "tracta-blm-51": crm("b55e219e2939ce812f9c1921b77493c67fb1773f.jpg?1558632535"),
+  "tracta-blm-52": crm("26e7f3768a156abde6198a65fdebca60756be0e0.jpg?1558631873"),
+  "tracta-blm-53": epo(330342, "7602.jpg"),
+  "tracta-blm-54": crm("3cd0368b75616094474c6b62db2445ad4a2174f4.jpg?1558632370"),
+  "tracta-blm-55": crm("2357a24e85e119c6cd654796d6cdf02d1cf7792d.jpg?1558632057"),
+  "tracta-blm-56": crm("64663afee7ca9e83db0076513998f15456a8e308.jpg?1558631624"),
+  "tracta-blm-57": crm("d792b156b9a5da55ab058ae11a866ced7dc42533.jpg?1558631341"),
+  "tracta-blm-58": crm("019d73a21f19bd1e4fee5dc4f099ad638a7a17af.jpg?1582720708"),
+  "tracta-blm-59": crm("2fbf92d94fd2cf4fcce13b3a939e81b8a2d7c47f.jpg?1582721030"),
+  "tracta-blm-60": crm("e141f73ba8456a161b80c339801d12cfbb77d1e3.jpg?1582720903"),
+  "tracta-blm-61": crm("98f69414f54ff91b3cfcdc4d9ccbf2b230150ae8.jpg?1582313816"),
+  "tracta-blm-62": crm("5d8599e7abca737375b61ce6b367e93bd81ea5be.jpg?1582313659"),
+  "tracta-blm-63": crm("d4268baaa685d1a5cc49a8f0e72a2f3923d37e06.jpg?1582314052"),
+  "tracta-blm-64": crm("2a06633accbe1f3bd51729b417add41ed553214d.jpg?1582314229"),
+  "tracta-blm-65": crm("1ffd4d7095e241997368f206bf22c092575e2290.jpg?1582721167"),
+  "tracta-blm-66": crm("2f72b66afd7d8cb2525b57e5a7099cfe4b7a3f8c.jpg?1657113538"),
+  "tracta-blm-70": crm("dd79eb6d233593b404776417bccf4772344273e4.jpg?1642444985"),
+  "tracta-blm-72": crm("70d6b5e7abd38cf9198c6f63f420d2547d06428e.jpg?1657132122"),
+  "tracta-blm-73": crm("412df15164766c495c6e3c78f4fa711d2684a658.jpg?1657137428"),
 };

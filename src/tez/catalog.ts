@@ -65,6 +65,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Nina Makeup": "Marca brasileira de maquiagem criada em Balsas, no Maranhão.",
   Dailus: "Marca brasileira de maquiagem e esmaltes.",
   "Fran by Franciny Ehlke": "Marca brasileira de maquiagem criada por Franciny Ehlke com a empresa MBOOM.",
+  Tracta: "Marca brasileira de maquiagem da Farmaervas.",
 };
 
 export const LINES = {
@@ -4267,6 +4268,13 @@ export const LINES = {
     category: "LÁPIS · OLHOS E LÁBIOS",
     desc: "Lápis marrom apontável para olhos e contorno dos lábios.",
     bareNames: true,
+  },
+  "tracta-blm": {
+    brand: "Tracta",
+    name: "Batom Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte e alta cobertura.",
+    genericName: true,
   },
 } satisfies Record<string, Line>;
 
@@ -9693,6 +9701,67 @@ export const PRODUCTS: Product[] = [
   ...shades("fran-st", "estimada", [
     ["90101", "Pink", "#c24463", "vermelho rosado"],
     ["90102", "Wine", "#a02636", "vermelho queimado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: foto frontal do frasco, recorte no produto.
+  // CONFERIR: A cor foi lida no frasco porque só metade dos tons tem amostra chapada. Nos tons com as duas referências, as cores ficam próximas, mas não iguais; as maiores diferenças são em Marilyn, Coral e Desejo.
+  // CONFERIR: 05 Amei! e 08 Tweet têm quase a mesma cor nas duas lojas: conferir se uma das fotos não está trocada.
+  // CONFERIR: 67 Rosa Fantasy e 68 Framboesa existem na Beleza na Web, que bloqueou a leitura das fotos.
+  // CONFERIR: Uma loja cita ainda Affleck, Arraso, Beckham Metal, Brad Metal, Britney, Cauã Metal, Fashion e Pink, sem número, foto ou código. Parecem descontinuados e ficaram fora até haver uma fonte.
+  // CONFERIR: Na Beleza na Web, o 66 aparece como Rosa Vibrante e o 70 como Rosa Intenso; aqui valem os nomes Fama e Maravilha.
+  ...shades("tracta-blm", "estimada", [
+    ["01", "Moda", "#812542", "vinho"],
+    ["02", "Adoro", "#972d32", "vermelho queimado"],
+    ["04", "Nude", "#ae6c68", "nude rosado"],
+    ["05", "Amei!", "#96302b", "vermelho queimado"],
+    ["06", "Curtir", "#5e1f2c", "vinho escuro"],
+    ["08", "Tweet", "#96312b", "vermelho queimado"],
+    ["09", "Face", "#c33c4f", "vermelho rosado"],
+    ["11", "Rihanna", "#5d1f32", "vinho escuro"],
+    ["14", "Lady", "#8b4027", "marrom avermelhado"],
+    ["16", "Taylor", "#721f35", "vinho"],
+    ["24", "Angelina", "#b96852", "nude terracota"],
+    ["25", "Anne", "#6d4d4b", "marrom"],
+    ["27", "Marilyn", "#963031", "vermelho queimado"],
+    ["28", "Toffee", "#814a38", "marrom"],
+    ["29", "Rosa Chá", "#9d5e66", "malva escuro"],
+    ["30", "Camurça", "#734a44", "marrom"],
+    ["31", "Chocolate", "#683533", "marrom avermelhado"],
+    ["33", "Bonita", "#ad364d", "vermelho rosado"],
+    ["34", "Licor", "#7b4a46", "marrom"],
+    ["35", "Paris", "#b85853", "rosa queimado"],
+    ["36", "Poesia", "#b95559", "rosa queimado"],
+    ["37", "Tule", "#98616c", "malva escuro"],
+    ["39", "Boneca", "#c1657e", "malva rosado"],
+    ["40", "Desejo", "#dc103e", "vermelho rosado"],
+    ["41", "Fada", "#da5653", "rosa queimado"],
+    ["42", "Intenso", "#792b3c", "vinho"],
+    ["43", "Magia", "#e8217d", "pink"],
+    ["44", "Paixão", "#9e2726", "vermelho queimado"],
+    ["45", "Marrocos", "#963f37", "marrom avermelhado"],
+    ["46", "Coral", "#b54842", "vermelho queimado"],
+    ["47", "Elegance", "#d79d8d", "nude"],
+    ["48", "Goiaba", "#a92f44", "vinho"],
+    ["49", "Luxúria", "#3f273e", "ameixa escuro"],
+    ["50", "Violeta", "#9083a2", "lilás"],
+    ["51", "Bege", "#c4998d", "nude"],
+    ["52", "Destino", "#5c313b", "vinho escuro"],
+    ["53", "Doçura", "#c12d46", "vermelho rosado"],
+    ["54", "Mimo", "#8f594d", "marrom"],
+    ["55", "Morada", "#84534f", "marrom"],
+    ["56", "Perfeito", "#ae1b1f", "vermelho"],
+    ["57", "Sonho", "#a94353", "vermelho rosado"],
+    ["58", "Carmim", "#e73842", "vermelho"],
+    ["59", "Cereja", "#bb263c", "vermelho cereja"],
+    ["60", "Escarlate", "#c81621", "vermelho"],
+    ["61", "Poderoso", "#ef0207", "vermelho"],
+    ["62", "Canela", "#d68a72", "nude pêssego"],
+    ["63", "Creme", "#d97265", "rosa pêssego"],
+    ["64", "Cookie", "#b77467", "nude terracota"],
+    ["65", "Nude Rosado", "#c95e58", "nude terracota"],
+    ["66", "Fama", "#9d2754", "ameixa"],
+    ["70", "Maravilha", "#772e44", "ameixa escuro"],
+    ["72", "Poema", "#af2e67", "pink magenta"],
+    ["73", "Sensação", "#ef9bb2", "rosa claro"],
   ]),
 ];
 

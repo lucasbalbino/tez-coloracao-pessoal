@@ -3418,6 +3418,59 @@ export const EANS: Record<string, Ean[]> = {
   "fran-gl-40108": [{ code: "7898724573718", source: "marca" }], // Lip Bunny Triple
   "fran-st-90101": [{ code: "7898969501880", source: "varejo" }], // Pink
   "fran-st-90102": [{ code: "7898969501897", source: "marca" }], // Wine
+  "tracta-blm-01": [{ code: "7896032627857", source: "varejo" }], // Moda
+  "tracta-blm-02": [{ code: "7896032627864", source: "varejo" }], // Adoro
+  "tracta-blm-04": [{ code: "7896032627888", source: "varejo" }], // Nude
+  "tracta-blm-05": [{ code: "7896032628076", source: "varejo" }], // Amei!
+  "tracta-blm-06": [{ code: "7896032628151", source: "varejo" }], // Curtir
+  "tracta-blm-08": [{ code: "7896032628212", source: "varejo" }], // Tweet
+  "tracta-blm-09": [{ code: "7896032628229", source: "varejo" }], // Face
+  "tracta-blm-11": [{ code: "7896032630109", source: "varejo" }], // Rihanna
+  "tracta-blm-14": [{ code: "7896032630130", source: "varejo" }], // Lady
+  "tracta-blm-16": [{ code: "7896032630154", source: "varejo" }], // Taylor
+  "tracta-blm-24": [{ code: "7896032634305", source: "varejo" }], // Angelina
+  "tracta-blm-25": [{ code: "7896032634312", source: "varejo" }], // Anne
+  "tracta-blm-27": [{ code: "7896032634336", source: "varejo" }], // Marilyn
+  "tracta-blm-28": [{ code: "7896032635654", source: "varejo" }], // Toffee
+  "tracta-blm-29": [{ code: "7896032635661", source: "varejo" }], // Rosa Chá
+  "tracta-blm-30": [{ code: "7896032635678", source: "varejo" }], // Camurça
+  "tracta-blm-31": [{ code: "7896032635685", source: "varejo" }], // Chocolate
+  "tracta-blm-33": [{ code: "7896032636316", source: "varejo" }], // Bonita
+  "tracta-blm-34": [{ code: "7896032636323", source: "varejo" }], // Licor
+  "tracta-blm-35": [{ code: "7896032636330", source: "varejo" }], // Paris
+  "tracta-blm-36": [{ code: "7896032636354", source: "varejo" }], // Poesia
+  "tracta-blm-37": [{ code: "7896032636361", source: "varejo" }], // Tule
+  "tracta-blm-39": [{ code: "7896032638280", source: "varejo" }], // Boneca
+  "tracta-blm-40": [{ code: "7896032638297", source: "varejo" }], // Desejo
+  "tracta-blm-41": [{ code: "7896032638303", source: "varejo" }], // Fada
+  "tracta-blm-42": [{ code: "7896032638310", source: "varejo" }], // Intenso
+  "tracta-blm-43": [{ code: "7896032638327", source: "varejo" }], // Magia
+  "tracta-blm-44": [{ code: "7896032638334", source: "varejo" }], // Paixão
+  "tracta-blm-45": [{ code: "7896032642249", source: "varejo" }], // Marrocos
+  "tracta-blm-46": [{ code: "7896032642256", source: "varejo" }], // Coral
+  "tracta-blm-47": [{ code: "7896032642263", source: "varejo" }], // Elegance
+  "tracta-blm-48": [{ code: "7896032642270", source: "varejo" }], // Goiaba
+  "tracta-blm-49": [{ code: "7896032642287", source: "varejo" }], // Luxúria
+  "tracta-blm-50": [{ code: "7896032642294", source: "varejo" }], // Violeta
+  "tracta-blm-51": [{ code: "7896032647565", source: "varejo" }], // Bege
+  "tracta-blm-52": [{ code: "7896032647589", source: "varejo" }], // Destino
+  "tracta-blm-53": [{ code: "7896032647602", source: "varejo" }], // Doçura
+  "tracta-blm-54": [{ code: "7896032647626", source: "varejo" }], // Mimo
+  "tracta-blm-55": [{ code: "7896032647640", source: "varejo" }], // Morada
+  "tracta-blm-56": [{ code: "7896032647664", source: "varejo" }], // Perfeito
+  "tracta-blm-57": [{ code: "7896032647688", source: "varejo" }], // Sonho
+  "tracta-blm-58": [{ code: "7896032652057", source: "varejo" }], // Carmim
+  "tracta-blm-59": [{ code: "7896032652064", source: "varejo" }], // Cereja
+  "tracta-blm-60": [{ code: "7896032652071", source: "varejo" }], // Escarlate
+  "tracta-blm-61": [{ code: "7896032652088", source: "varejo" }], // Poderoso
+  "tracta-blm-62": [{ code: "7896032653757", source: "varejo" }], // Canela
+  "tracta-blm-63": [{ code: "7896032653764", source: "varejo" }], // Creme
+  "tracta-blm-64": [{ code: "7896032653771", source: "varejo" }], // Cookie
+  "tracta-blm-65": [{ code: "7896032653788", source: "varejo" }], // Nude Rosado
+  "tracta-blm-66": [{ code: "7896032656420", source: "varejo" }], // Fama
+  "tracta-blm-70": [{ code: "7896032656475", source: "varejo" }], // Maravilha
+  "tracta-blm-72": [{ code: "7896032656499", source: "varejo" }], // Poema
+  "tracta-blm-73": [{ code: "7896032656505", source: "varejo" }], // Sensação
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
