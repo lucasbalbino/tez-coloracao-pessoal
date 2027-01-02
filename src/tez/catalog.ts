@@ -68,6 +68,7 @@ export const BRAND_INFO: Record<string, string> = {
   Tracta: "Marca brasileira de maquiagem da Farmaervas.",
   "Fenty Beauty": "Marca de maquiagem criada por Rihanna em 2017.",
   "Rare Beauty": "Marca de maquiagem criada por Selena Gomez em 2020.",
+  "Mari Maria": "Marca brasileira de maquiagem criada por Mari Maria.",
 };
 
 export const LINES = {
@@ -4590,6 +4591,105 @@ export const LINES = {
     desc: "Bálsamo labial com cor suave e brilho intenso.",
     bareNames: true,
     sheer: true,
+  },
+  "mari-cm": {
+    brand: "Mari Maria",
+    name: "Creamy Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado.",
+    bareNames: true,
+  },
+  "mari-bm": {
+    brand: "Mari Maria",
+    name: "Batom Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, no frasco de tampa rosada.",
+    bareNames: true,
+    genericName: true,
+  },
+  "mari-lj": {
+    brand: "Mari Maria",
+    name: "Lip Juice",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial de efeito gloss, em versões com cor e quase sem cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mari-lc": {
+    brand: "Mari Maria",
+    name: "Lip Candy",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, inspirado em doces brasileiros.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mari-lo": {
+    brand: "Mari Maria",
+    name: "Lip Orange",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial em roll-on, de brilho luminoso.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mari-ic": {
+    brand: "Mari Maria",
+    name: "Ice Creamy",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial cremoso, em bisnaga, inspirado em sorvete napolitano.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mari-sl": {
+    brand: "Mari Maria",
+    name: "Simple Lips",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil, de alta pigmentação.",
+    bareNames: true,
+  },
+  "mari-fu": {
+    brand: "Mari Maria",
+    name: "Flush Up",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Mousse para lábios, bochechas e olhos, com aplicador de silicone.",
+    bareNames: true,
+  },
+  "mari-at": {
+    brand: "Mari Maria",
+    name: "Acqua Tint",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Tinta labial líquida, de cor translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mari-gl": {
+    brand: "Mari Maria",
+    name: "Glassy Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso, com dois tons incolores e um nude.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mari-fk": {
+    brand: "Mari Maria",
+    name: "Fire Kiss",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss com partículas de brilho e efeito de volume.",
+    bareNames: true,
+    sheer: true,
+  },
+  "mari-gs": {
+    brand: "Mari Maria",
+    name: "Ginger Glow Batom Stick",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão fino, de acabamento matte e textura cremosa.",
+    bareNames: true,
+  },
+  "mari-gq": {
+    brand: "Mari Maria",
+    name: "Ginger Glow Batom Líquido",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, de alta pigmentação.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -10435,6 +10535,118 @@ export const PRODUCTS: Product[] = [
     ["fgpsvl0004f2", "Nearly Mauve", "#973e4b", "vinho"],
     ["fgpsvl0005f2", "Nearly Apricot", "#cc4f55", "rosa queimado"],
     ["fgpsvl0006f1", "Nearly Petal", "#d68882", "rosa nude"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: tons atuais: amostra oficial do produto; tons antigos: traço do produto no varejo.
+  // CONFERIR: Maria Antônia: código de barras de uma só loja, fora da sequência dos outros.
+  ...shades("mari-cm", "estimada", [
+    ["100810", "Maria Clara", "#de7d6c", "nude rosado"],
+    ["100811", "Maria Claudia", "#954129", "marrom avermelhado"],
+    ["100812", "Maria Luisa", "#a54443", "marrom avermelhado"],
+    ["100813", "Maria Eduarda", "#b65842", "nude terracota"],
+    ["100814", "Maria Rosa", "#c7645e", "rosa queimado"],
+    ["100815", "Maria Julia", "#ad4d35", "laranja queimado"],
+    ["100816", "Maria Sofia", "#912918", "vermelho queimado"],
+    ["100817", "Maria Valentina", "#ac0000", "vermelho"],
+    ["100818", "Maria Liz", "#5e200d", "marrom escuro"],
+    ["100819", "Maria Isabel", "#3d0000", "vinho escuro"],
+    ["100820", "Maria Helena", "#930000", "vermelho escuro"],
+    ["100821", "Maria Isis", "#c00829", "vermelho"],
+    ["100822", "Maria Beatriz", "#5f1300", "marrom avermelhado"],
+    ["100823", "Maria Graça", "#b10000", "vermelho"],
+    ["100824", "Maria Antônia", "#7a0000", "vermelho escuro"],
+    ["ashy", "Ashy", "#d78675", "nude pêssego"],
+    ["blazing", "Blazing", "#b41526", "vermelho cereja"],
+    ["classy", "Classy", "#b86e78", "malva rosado"],
+    ["fancy", "Fancy", "#7a4c4c", "marrom rosado"],
+    ["frosty", "Frosty", "#c95f6b", "malva rosado"],
+    ["gala", "Gala", "#cc2b30", "vermelho"],
+    ["hazel-nude", "Hazel Nude", "#cf756a", "nude rosado"],
+    ["hera", "Hera", "#520713", "vinho escuro"],
+    ["lavish", "Lavish", "#b36964", "marrom rosado"],
+    ["lush", "Lush", "#764a38", "marrom"],
+    ["must-nude", "Must Nude", "#be6971", "malva rosado"],
+    ["posh", "Posh", "#c95d6c", "malva rosado"],
+    ["red-carpet", "Red Carpet", "#810f20", "vermelho escuro"],
+    ["rose-nude", "Rose Nude", "#dc8890", "rosa nude"],
+    ["sexy", "Sexy", "#d3105d", "pink magenta"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 31/12/2026: traço do produto no varejo; Atomic pela foto do frasco e do aplicador.
+  // CONFERIR: Atomic foi lido na foto do frasco e do aplicador. Os tons de mesmo nome da Creamy Matte têm cores diferentes: não unificar.
+  ...shades("mari-bm", "estimada", [
+    ["ashy", "Ashy", "#d78577", "nude pêssego"],
+    ["atomic", "Atomic", "#d21b58", "pink magenta"],
+    ["blazing", "Blazing", "#d5192e", "vermelho"],
+    ["candy", "Candy", "#f24e4b", "coral"],
+    ["eletric", "Eletric", "#ce67bc", "lilás"],
+    ["frosty", "Frosty", "#ca606b", "malva rosado"],
+    ["hazel-nude", "Hazel Nude", "#c8605d", "rosa queimado"],
+    ["must-nude", "Must Nude", "#a4425f", "malva escuro"],
+    ["rose-nude", "Rose Nude", "#df6272", "rosa coral"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: mediana da amostra oficial inteira, sem os reflexos brancos.
+  // CONFERIR: A amostra é uma camada grossa: nos lábios, a cor fica bem mais leve do que a lida.
+  ...shades("mari-lj", "estimada", [
+    ["100973", "Melancia", "#fc467d", "pink"],
+    ["100974", "Morango", "#ef0020", "vermelho"],
+    ["100975", "Tangerina", "#fe3a00", "vermelho alaranjado"],
+    ["100979", "Pitaya", "#ff2999", "pink"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: mediana da amostra oficial inteira, sem os reflexos brancos.
+  // CONFERIR: A amostra é uma camada grossa: nos lábios, a cor fica mais leve. Doce de Leite é nude na descrição da marca e caramelo na amostra.
+  ...shades("mari-lc", "estimada", [
+    ["100981", "Brigadeiro", "#502b1c", "marrom escuro"],
+    ["100982", "Doce de Leite", "#8b4e30", "caramelo"],
+    ["100983", "Goiabada", "#84090c", "vermelho escuro"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: mediana da amostra oficial inteira, sem os reflexos brancos.
+  // CONFERIR: A amostra é uma gota grossa: nos lábios, a cor fica mais leve do que a lida.
+  ...shades("mari-ic", "estimada", [
+    ["101239", "Chocolate", "#652310", "marrom avermelhado"],
+    ["101240", "Strawberry", "#cb2558", "pink magenta"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: massa do produto na foto oficial.
+  // CONFERIR: Em Toffee Temptation vale a massa, bem mais escura do que a embalagem.
+  ...shades("mari-sl", "estimada", [
+    ["101091", "Cocoa Kiss", "#351a17", "marrom escuro"],
+    ["101092", "Mocha Mousse", "#9d5747", "marrom rosado"],
+    ["101093", "Toffee Temptation", "#9a452d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em marimariamakeup.com em 31/12/2026: amostra oficial do produto ao lado do aplicador.
+  // CONFERIR: O site da marca troca entre si as imagens de Petal, Maple e Clay; aqui, cor e foto já estão corrigidas.
+  ...shades("mari-fu", "estimada", [
+    ["100933", "Rose", "#fc549f", "pink"],
+    ["100934", "Petal", "#9f471f", "laranja queimado"],
+    ["100935", "Cedar", "#cc5646", "laranja queimado"],
+    ["100936", "Maple", "#91492e", "marrom avermelhado"],
+    ["100937", "Clay", "#6e0d09", "vermelho escuro"],
+    ["100938", "Root", "#4a1b0c", "marrom escuro"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: mediana do traço do produto no varejo, sem os reflexos brancos.
+  // CONFERIR: O quadrado de cor da loja discorda do traço em Cherry, Gummy e Jam.
+  ...shades("mari-at", "estimada", [
+    ["cherry", "Cherry", "#ff0676", "pink"],
+    ["gummy", "Gummy", "#f00554", "rosa morango"],
+    ["jam", "Jam", "#ff156e", "rosa morango"],
+    ["rouge", "Rouge", "#ff0601", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: mediana do traço do produto no varejo, sem os reflexos brancos.
+  ...shades("mari-gl", "estimada", [
+    ["yummy", "Yummy", "#bc6b6d", "nude rosado"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: traço do produto no varejo.
+  ...shades("mari-gs", "estimada", [
+    ["bold", "Bold", "#d50859", "pink magenta"],
+    ["brave", "Brave", "#b31822", "vermelho"],
+    ["proud", "Proud", "#6c403e", "marrom escuro"],
+    ["show", "Show", "#8d5444", "marrom"],
+    ["true", "True", "#ad645a", "marrom rosado"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: traço do produto no varejo.
+  // CONFERIR: Nas fotos em lábios, o vermelho de Epic é mais fechado do que o lido.
+  ...shades("mari-gq", "estimada", [
+    ["classic", "Classic", "#e77e84", "rosa nude"],
+    ["epic", "Epic", "#f5000d", "vermelho"],
+    ["iconic", "Iconic", "#501018", "vinho escuro"],
   ]),
 ];
 

@@ -530,7 +530,7 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   const dailus = ["02", "04", "06", "08"].map((c) => `dailus-lr-${c}`);
   // Na Rare Beauty, estes tons só são vendidos dentro de kits.
   const rare = ["kwp-kit-admired", "kwp-kit-darling", "spo-kit-worth", "spo-kit-beloved", "sps-kit-heart", "plg-kit-revive", "plg-kit-limitless", "plg-kit-twinkle"].map((c) => `rare-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g, ...detoni, ...nina, ...dailus, ...rare]);
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g, ...detoni, ...nina, ...dailus, ...rare, "mari-cm-hazel-nude"]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);

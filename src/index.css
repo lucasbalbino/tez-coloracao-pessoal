@@ -99,7 +99,7 @@ body {
 /* Compartilhar: tela cheia no celular; janela com a prévia ao lado a partir de 768 px.
    --w é a largura da prévia, limitada pela altura da tela para nada rolar. */
 .tez-share {
-  --w: clamp(88px, calc((100dvh - 478px) * 0.5625), 234px);
+  --w: clamp(88px, calc((100dvh - 368px) * 0.5625), min(270px, 68vw));
   --gap: 16px;
   width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0;
   padding: 0; border: 0; outline: none; overflow-x: hidden; overflow-y: auto;
@@ -113,7 +113,8 @@ body {
 .tez-share-slide { flex: none; box-sizing: border-box; width: var(--w); aspect-ratio: 9 / 16; display: flex; align-items: center; justify-content: center; border: 1px solid #ddd6d9; background: #ffffff; opacity: 0.4; transition: opacity 0.3s; }
 .tez-share-slide[data-on] { opacity: 1; }
 .tez-share-slide:not([data-on]) { cursor: pointer; }
-.tez-share-thumbs { display: flex; justify-content: center; gap: 4px; padding: 0 12px; }
+/* No celular, troca-se de imagem arrastando ou tocando na do lado; as miniaturas ficam só para leitores de tela. */
+.tez-share-thumbs { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .tez-share-thumbs button { flex: 0 1 66px; min-width: 0; padding: 3px; border: 2px solid transparent; background: none; cursor: pointer; }
 .tez-share-thumbs button[aria-pressed="true"] { border-color: #3c3a3d; }
 .tez-share-thumbs span { display: block; box-sizing: border-box; aspect-ratio: 9 / 16; border: 1px solid #ddd6d9; background: #f8f6f7; }
@@ -137,7 +138,7 @@ body {
   .tez-share-view { grid-area: view; margin: 0; padding: 40px 28px; background: #f8f6f7; }
   .tez-share-strip { width: var(--w); margin: 0; transform: translateX(calc(var(--at) * -1 * (var(--w) + var(--gap)))); }
   .tez-share-slide:not([data-on]) { opacity: 0; pointer-events: none; }
-  .tez-share-thumbs { grid-area: thumbs; justify-content: flex-start; padding: 32px 27px 0; }
+  .tez-share-thumbs { grid-area: thumbs; position: static; width: auto; height: auto; overflow: visible; clip-path: none; display: flex; gap: 4px; padding: 32px 27px 0; }
   .tez-share-tone { grid-area: tone; justify-self: start; margin: 16px 32px 0; }
   .tez-share-actions { grid-area: actions; padding: 24px 32px 32px; }
 }

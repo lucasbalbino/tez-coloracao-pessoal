@@ -3746,6 +3746,90 @@ export const EANS: Record<string, Ean[]> = {
   "rare-svb-fgpsvl0004f2": [{ code: "0840122902390", source: "marca" }], // Nearly Mauve
   "rare-svb-fgpsvl0005f2": [{ code: "0840122902406", source: "marca" }], // Nearly Apricot
   "rare-svb-fgpsvl0006f1": [{ code: "0840122905995", source: "marca" }], // Nearly Petal
+  "mari-cm-100810": [{ code: "7898767912093", source: "varejo" }], // Maria Clara
+  "mari-cm-100811": [{ code: "7898767912109", source: "marca" }], // Maria Claudia
+  "mari-cm-100812": [{ code: "7898767912116", source: "marca" }], // Maria Luisa
+  "mari-cm-100813": [{ code: "7898767912123", source: "varejo" }], // Maria Eduarda
+  "mari-cm-100814": [{ code: "7898767912130", source: "marca" }], // Maria Rosa
+  "mari-cm-100815": [{ code: "7898767912147", source: "marca" }], // Maria Julia
+  "mari-cm-100816": [{ code: "7898767912154", source: "marca" }], // Maria Sofia
+  "mari-cm-100817": [{ code: "7898767912161", source: "varejo" }], // Maria Valentina
+  "mari-cm-100818": [{ code: "7898767912178", source: "marca" }], // Maria Liz
+  "mari-cm-100819": [{ code: "7898767912185", source: "varejo" }], // Maria Isabel
+  "mari-cm-100820": [{ code: "7898767912192", source: "marca" }], // Maria Helena
+  "mari-cm-100821": [{ code: "7898767912208", source: "varejo" }], // Maria Isis
+  "mari-cm-100822": [{ code: "7898767912215", source: "marca" }], // Maria Beatriz
+  "mari-cm-100823": [{ code: "7898767912222", source: "marca" }], // Maria Graça
+  "mari-cm-100824": [{ code: "7898767913304", source: "varejo" }], // Maria Antônia
+  "mari-cm-ashy": [{ code: "7896032604247", source: "varejo" }], // Ashy
+  "mari-cm-blazing": [{ code: "7896032604285", source: "varejo" }, { code: "7897840300185", source: "varejo" }], // Blazing
+  "mari-cm-classy": [{ code: "7896032610606", source: "varejo" }, { code: "7897840300178", source: "varejo" }], // Classy
+  "mari-cm-fancy": [{ code: "7896032610521", source: "varejo" }], // Fancy
+  "mari-cm-frosty": [{ code: "7897840300192", source: "varejo" }], // Frosty
+  "mari-cm-gala": [{ code: "7896032610569", source: "varejo" }], // Gala
+  "mari-cm-hera": [{ code: "7896032606920", source: "varejo" }], // Hera
+  "mari-cm-lavish": [{ code: "7896032610316", source: "varejo" }, { code: "7897840300147", source: "varejo" }], // Lavish
+  "mari-cm-lush": [{ code: "7896032610590", source: "varejo" }], // Lush
+  "mari-cm-must-nude": [{ code: "7896032604292", source: "varejo" }], // Must Nude
+  "mari-cm-posh": [{ code: "7896032610439", source: "varejo" }], // Posh
+  "mari-cm-red-carpet": [{ code: "7896032610187", source: "varejo" }, { code: "7897840300109", source: "varejo" }], // Red Carpet
+  "mari-cm-rose-nude": [{ code: "7897840300208", source: "varejo" }], // Rose Nude
+  "mari-cm-sexy": [{ code: "7896032610293", source: "varejo" }], // Sexy
+  "mari-bm-ashy": [{ code: "7896032651074", source: "varejo" }], // Ashy
+  "mari-bm-atomic": [{ code: "7896032651098", source: "varejo" }], // Atomic
+  "mari-bm-blazing": [{ code: "7896032651111", source: "varejo" }], // Blazing
+  "mari-bm-candy": [{ code: "7896032651081", source: "varejo" }], // Candy
+  "mari-bm-drama-nude": [{ code: "7896032656222", source: "varejo" }], // Drama Nude
+  "mari-bm-eletric": [{ code: "7896032651104", source: "varejo" }], // Eletric
+  "mari-bm-frosty": [{ code: "7896032651128", source: "varejo" }], // Frosty
+  "mari-bm-hazel-nude": [{ code: "7896032656239", source: "varejo" }], // Hazel Nude
+  "mari-bm-light-nude": [{ code: "7896032656246", source: "varejo" }], // Light Nude
+  "mari-bm-must-nude": [{ code: "7896032656253", source: "varejo" }], // Must Nude
+  "mari-bm-rose-nude": [{ code: "7896032656260", source: "varejo" }], // Rose Nude
+  "mari-lj-100971": [{ code: "7908198707554", source: "varejo" }], // Açaí
+  "mari-lj-100972": [{ code: "7908198707561", source: "varejo" }], // Blueberry
+  "mari-lj-100973": [{ code: "7908198707608", source: "marca" }], // Melancia
+  "mari-lj-100974": [{ code: "7908198707585", source: "marca" }], // Morango
+  "mari-lj-100975": [{ code: "7908198707592", source: "varejo" }], // Tangerina
+  "mari-lj-100976": [{ code: "7898767911485", source: "varejo" }], // Coco
+  "mari-lj-100977": [{ code: "7898767911492", source: "varejo" }], // Menta
+  "mari-lj-100978": [{ code: "7898767913618", source: "varejo" }], // Banana
+  "mari-lj-100979": [{ code: "7898767913625", source: "marca" }], // Pitaya
+  "mari-lj-100967": [{ code: "7898767913632", source: "marca" }], // Bubble Gum
+  "mari-lc-100981": [{ code: "7898767911508", source: "varejo" }], // Brigadeiro
+  "mari-lc-100982": [{ code: "7898767911515", source: "varejo" }], // Doce de Leite
+  "mari-lc-100983": [{ code: "7898767911522", source: "varejo" }], // Goiabada
+  "mari-lo-100968": [{ code: "7898767913281", source: "marca" }], // Lip Orange
+  "mari-ic-101238": [{ code: "7898767911683", source: "varejo" }], // Vanilla
+  "mari-ic-101239": [{ code: "7898767911706", source: "varejo" }], // Chocolate
+  "mari-ic-101240": [{ code: "7898767911744", source: "varejo" }], // Strawberry
+  "mari-sl-101091": [{ code: "7898767911218", source: "varejo" }], // Cocoa Kiss
+  "mari-sl-101092": [{ code: "7898767911195", source: "varejo" }], // Mocha Mousse
+  "mari-sl-101093": [{ code: "7898767911201", source: "varejo" }], // Toffee Temptation
+  "mari-fu-100933": [{ code: "7898767913823", source: "marca" }], // Rose
+  "mari-fu-100934": [{ code: "7898767913830", source: "marca" }], // Petal
+  "mari-fu-100935": [{ code: "7898767913847", source: "marca" }], // Cedar
+  "mari-fu-100936": [{ code: "7898767913854", source: "marca" }], // Maple
+  "mari-fu-100937": [{ code: "7898767913861", source: "marca" }], // Clay
+  "mari-fu-100938": [{ code: "7898767913878", source: "marca" }], // Root
+  "mari-at-cherry": [{ code: "7896032672093", source: "varejo" }, { code: "7896032604711", source: "varejo" }, { code: "7897840300116", source: "varejo" }], // Cherry
+  "mari-at-gummy": [{ code: "7896032672185", source: "varejo" }, { code: "7896032604520", source: "varejo" }], // Gummy
+  "mari-at-jam": [{ code: "7896032672123", source: "varejo" }, { code: "7896032604513", source: "varejo" }, { code: "7897840300130", source: "varejo" }], // Jam
+  "mari-at-rouge": [{ code: "7896032604551", source: "varejo" }, { code: "7897840300093", source: "varejo" }], // Rouge
+  "mari-gl-jello": [{ code: "7896032661707", source: "varejo" }, { code: "7896032604148", source: "varejo" }], // Jello
+  "mari-gl-sugar": [{ code: "7896032661714", source: "varejo" }, { code: "7896032604117", source: "varejo" }], // Sugar
+  "mari-gl-yummy": [{ code: "7896032661721", source: "varejo" }], // Yummy
+  "mari-fk-bergamota": [{ code: "7897840300284", source: "varejo" }], // Bergamota
+  "mari-fk-bubble-gum": [{ code: "7897840300277", source: "varejo" }], // Bubble Gum
+  "mari-gs-bold": [{ code: "7896032678231", source: "varejo" }], // Bold
+  "mari-gs-brave": [{ code: "7896032678224", source: "varejo" }], // Brave
+  "mari-gs-proud": [{ code: "7896032685154", source: "varejo" }], // Proud
+  "mari-gs-show": [{ code: "7896032685161", source: "varejo" }], // Show
+  "mari-gs-true": [{ code: "7896032685178", source: "varejo" }], // True
+  "mari-gq-classic": [{ code: "7896032685529", source: "varejo" }], // Classic
+  "mari-gq-epic": [{ code: "7896032685512", source: "varejo" }], // Epic
+  "mari-gq-iconic": [{ code: "7896032685505", source: "varejo" }], // Iconic
+  "mari-gq-model": [{ code: "7896032685499", source: "varejo" }], // Model
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
