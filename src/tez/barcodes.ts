@@ -3402,6 +3402,22 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-pg-saint-tropez": [{ code: "7894222007649", source: "varejo" }], // Saint-Tropez
   "dailus-pg-bali": [{ code: "7894222007595", source: "varejo" }], // Bali
   "dailus-pg-dubai": [{ code: "7894222007632", source: "varejo" }], // Dubai
+  "fran-blm-30101": [{ code: "7898969501071", source: "marca" }], // Xoxo
+  "fran-blm-30102": [{ code: "7898969501088", source: "marca" }], // Delicate
+  "fran-blm-30103": [{ code: "7898969501095", source: "marca" }, { code: "7898969501842", source: "varejo" }], // Clarice
+  "fran-blm-30104": [{ code: "7898969501118", source: "marca" }, { code: "7898969501835", source: "varejo" }], // Sensualizani
+  "fran-gp-40101": [{ code: "7898969501132", source: "marca" }], // Glossip Girl
+  "fran-gp-40102": [{ code: "7898969501149", source: "marca" }], // Glossip Gold
+  "fran-lc-50101": [{ code: "7898969501156", source: "varejo" }], // LipChilli
+  "fran-lc-50202": [{ code: "7898724570632", source: "marca" }], // Pink Chilli
+  "fran-lc-50203": [{ code: "7898724570885", source: "marca" }], // ChocoChilli
+  "fran-lc-50204": [{ code: "7898724571356", source: "varejo" }], // GreenChilli
+  "fran-gl-40103": [{ code: "7898724572612", source: "varejo" }], // LipHoney
+  "fran-gl-40104": [{ code: "7898724572643", source: "marca" }], // Lip Bunny
+  "fran-gl-40106": [{ code: "7898724573503", source: "marca" }], // Franboesa
+  "fran-gl-40108": [{ code: "7898724573718", source: "marca" }], // Lip Bunny Triple
+  "fran-st-90101": [{ code: "7898969501880", source: "varejo" }], // Pink
+  "fran-st-90102": [{ code: "7898969501897", source: "marca" }], // Wine
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

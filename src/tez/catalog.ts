@@ -64,6 +64,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Detoni Beauty": "Marca brasileira de maquiagem vegana.",
   "Nina Makeup": "Marca brasileira de maquiagem criada em Balsas, no Maranhão.",
   Dailus: "Marca brasileira de maquiagem e esmaltes.",
+  "Fran by Franciny Ehlke": "Marca brasileira de maquiagem criada por Franciny Ehlke com a empresa MBOOM.",
 };
 
 export const LINES = {
@@ -4203,6 +4204,68 @@ export const LINES = {
     name: "Pop Glam",
     category: "BATOM",
     desc: "Batom em bastão.",
+    bareNames: true,
+  },
+  "fran-blm": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Batom Líquido Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, com aplicador em formato de flecha.",
+    bareNames: true,
+    genericName: true,
+  },
+  "fran-gp": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Glossip",
+    category: "GLOSS · CINTILANTE",
+    desc: "Gloss transparente com partículas peroladas e aplicador em formato de flecha.",
+    bareNames: true,
+    sheer: true,
+  },
+  "fran-lc": {
+    brand: "Fran by Franciny Ehlke",
+    name: "LipChilli",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss com sensação de ardência e efeito de volume, em versões transparentes, com brilho e com cor.",
+    bareNames: true,
+    sheer: true,
+  },
+  "fran-gl": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Gloss Fran",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, quase todos com aplicador largo e embalagem colecionável.",
+    bareNames: true,
+    sheer: true,
+  },
+  "fran-gs": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Glosslicious",
+    category: "GLOSS · BRILHANTE",
+    desc: "Trio de glosses de brilho intenso, vendido em kit de edição limitada.",
+    bareNames: true,
+    sheer: true,
+  },
+  "fran-st": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Stick Tint Balm",
+    category: "BÁLSAMO · MULTIFUNCIONAL",
+    desc: "Bálsamo em bastão com cor, para lábios, bochechas e olhos.",
+    bareNames: true,
+    sheer: true,
+  },
+  "fran-ll": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Loveliner",
+    category: "LÁPIS LABIAL",
+    desc: "Lápis labial apontável em tom rosado, vendido no Love Kit.",
+    bareNames: true,
+  },
+  "fran-cl": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Chocoliner",
+    category: "LÁPIS · OLHOS E LÁBIOS",
+    desc: "Lápis marrom apontável para olhos e contorno dos lábios.",
     bareNames: true,
   },
 } satisfies Record<string, Line>;
@@ -9605,6 +9668,31 @@ export const PRODUCTS: Product[] = [
     ["04", "Marrom", "#8b4230", "marrom avermelhado"],
     ["06", "Terracota", "#b35c4a", "nude terracota"],
     ["08", "Tea Rose", "#d96e7a", "rosa nude"],
+  ]),
+  // Cores lidas em franbyfr.com.br em 02/01/2027: foto oficial da textura de cada tom, com o mesmo recorte na faixa central.
+  // CONFERIR: o frasco do Xoxo é mais claro e rosado (#b85a58) do que a textura usada; é o primeiro a confirmar.
+  ...shades("fran-blm", "estimada", [
+    ["30101", "Xoxo", "#b43c3b", "vermelho queimado"],
+    ["30102", "Delicate", "#b1363a", "vermelho queimado"],
+    ["30103", "Clarice", "#961e24", "vermelho escuro"],
+    ["30104", "Sensualizani", "#a80c18", "vermelho"],
+  ]),
+  // Cores lidas em franbyfr.com.br, Época Cosméticos e Pague Menos em 02/01/2027: amostra oficial do produto: textura no Pink Chilli; parte cheia da amostra do Kit ChilliCake no ChocoChilli.
+  // CONFERIR: o brilho da textura clareia o Pink Chilli; o ChocoChilli é a camada cheia, e nos lábios deve ficar bem mais claro.
+  ...shades("fran-lc", "estimada", [
+    ["50202", "Pink Chilli", "#eab3c9", "rosa claro"],
+    ["50203", "ChocoChilli", "#5e2a1a", "marrom avermelhado"],
+  ]),
+  // Cores lidas em franbyfr.com.br e Época Cosméticos em 02/01/2027: foto oficial da textura do Lip Bunny, reduzida para o brilho não pesar; os demais, sem leitura.
+  // CONFERIR: a textura do Lip Bunny tem partículas de brilho, que alteram a leitura (sem reduzir a foto, #6f4138).
+  ...shades("fran-gl", "estimada", [
+    ["40104", "Lip Bunny", "#764943", "marrom"],
+  ]),
+  // Cores lidas em franbyfr.com.br e Época Cosméticos em 02/01/2027: topo do bastão na arte oficial de cada tom, com o mesmo recorte.
+  // CONFERIR: a borda da amostra do Pink é mais viva e mais rosa (#c70556); é o primeiro a confirmar.
+  ...shades("fran-st", "estimada", [
+    ["90101", "Pink", "#c24463", "vermelho rosado"],
+    ["90102", "Wine", "#a02636", "vermelho queimado"],
   ]),
 ];
 

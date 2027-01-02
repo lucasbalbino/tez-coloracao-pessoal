@@ -1005,6 +1005,32 @@ export const UNRATED: Unrated[] = [
     ["bali", "Bali"],
     ["dubai", "Dubai"],
   ]),
+  ...tones("fran-gp", "transparente", [
+    ["40101", "Glossip Girl"],
+    ["40102", "Glossip Gold"],
+  ]),
+  ...tones("fran-lc", "amostra", [
+    ["50101", "LipChilli"],
+    ["lovechilli", "LoveChilli"],
+  ]),
+  ...tones("fran-lc", "transparente", [["chilli23", "Chilli23"]]),
+  ...tones("fran-lc", "muda", [["50204", "GreenChilli"]]),
+  ...tones("fran-gl", "transparente", [
+    ["40103", "LipHoney"],
+    ["lipbride", "Lip Bride"],
+  ]),
+  ...tones("fran-gl", "amostra", [
+    ["40106", "Franboesa"],
+    ["40108", "Lip Bunny Triple"],
+    ["liplove", "LipLove"],
+  ]),
+  ...tones("fran-gs", "amostra", [
+    ["cherry", "Cherry Lips"],
+    ["juicy", "Juicy Lips"],
+    ["cookie", "Cookie Lips"],
+  ]),
+  ...tones("fran-ll", "amostra", [["01", "Tom único"]]),
+  ...tones("fran-cl", "amostra", [["01", "Tom único"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
