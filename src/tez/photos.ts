@@ -4321,4 +4321,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mari-sl-101091": mmk("Cocoa-Kiss-Still-1.png?v=1791302815"),
   "mari-sl-101092": mmk("Mocha-Mousse-Still-1.png?v=1791302821"),
   "mari-sl-101093": mmk("Toffe-Tomptation-still-1.png?v=1791302828"),
+  "mari-fu-100933": mmk("PDP3-FlushUp-desktop.png?v=1792497109"),
+  "mari-fu-100934": mmk("PDP3-FlushUp-desktop_4.png?v=1792497204"),
+  "mari-fu-100935": mmk("PDP3-FlushUp-desktop_2_9220ff0a-47a7-42e0-b04e-eb20979f3250.png?v=1792497095"),
+  "mari-fu-100936": mmk("PDP3-FlushUp-desktop_3.png?v=1792497154"),
+  "mari-fu-100937": mmk("PDP3-FlushUp-desktop_6.png?v=1792497202"),
+  "mari-fu-100938": mmk("PDP3-FlushUp-desktop_5.png?v=1792497188"),
 };

@@ -4646,6 +4646,13 @@ export const LINES = {
     desc: "Lapiseira labial retrátil, de alta pigmentação.",
     bareNames: true,
   },
+  "mari-fu": {
+    brand: "Mari Maria",
+    name: "Flush Up",
+    category: "MULTIFUNCIONAL · CREMOSO",
+    desc: "Mousse para lábios, bochechas e olhos, com aplicador de silicone.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10565,6 +10572,16 @@ export const PRODUCTS: Product[] = [
     ["101091", "Cocoa Kiss", "#351a17", "marrom escuro"],
     ["101092", "Mocha Mousse", "#9d5747", "marrom rosado"],
     ["101093", "Toffee Temptation", "#9a452d", "marrom avermelhado"],
+  ]),
+  // Cores lidas em marimariamakeup.com em 31/12/2026: amostra oficial do produto ao lado do aplicador.
+  // CONFERIR: O site da marca troca entre si as imagens de Petal, Maple e Clay; aqui, cor e foto já estão corrigidas.
+  ...shades("mari-fu", "estimada", [
+    ["100933", "Rose", "#fc549f", "pink"],
+    ["100934", "Petal", "#9f471f", "laranja queimado"],
+    ["100935", "Cedar", "#cc5646", "laranja queimado"],
+    ["100936", "Maple", "#91492e", "marrom avermelhado"],
+    ["100937", "Clay", "#6e0d09", "vermelho escuro"],
+    ["100938", "Root", "#4a1b0c", "marrom escuro"],
   ]),
 ];
 
