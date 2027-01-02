@@ -838,6 +838,12 @@ export const UNRATED: Unrated[] = [
     ["100870", "Mocha Mousse"],
     ["100871", "Pudim de Chocolate"],
   ]),
+  ...tones("dailus-ma", "amostra", [
+    ["100872", "Calda de Açúcar"],
+    ["100873", "Brigadeiro de Morango"],
+    ["100874", "Morangão"],
+    ["100875", "Cobertura Crocante"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

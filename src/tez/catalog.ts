@@ -4034,6 +4034,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "dailus-ma": {
+    brand: "Dailus",
+    name: "Gloss Morango do Amor",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido, com cor e brilho; dois tons têm partículas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
