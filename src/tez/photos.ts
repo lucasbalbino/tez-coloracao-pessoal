@@ -4230,4 +4230,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rare-spo-fgpspo0002f1": rare("products/soft-pinch-tinted-lip-oil-affection-1440x1952.jpg?v=1679094351"),
   "rare-spo-kit-worth": rare("files/ON-FIGURE-HOL25-SP-CHEEK-LIP-TRIO-TINTED-LIP-OIL-WORTH-GRID.jpg?v=1756226299"),
   "rare-spo-kit-beloved": rare("files/SWATCH-ECOMM-BOTF-SP-MINI-CHEEK-LIP-SET.jpg?v=1734470115"),
+  "rare-sps-fgpfa60001f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-WISH.jpg?v=1782797532"),
+  "rare-sps-fgpfa60004f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-EMBRACE.jpg?v=1782798023"),
+  "rare-sps-fgpfa60005f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-SUCCESS.jpg?v=1782798179"),
+  "rare-sps-fgpfa60006f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-BLOOM.jpg?v=1782798300"),
+  "rare-sps-fgpfa60007f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-FORTUNE.jpg?v=1782798486"),
+  "rare-sps-fgpfa60008f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-JOURNEY.jpg?v=1782798609"),
+  "rare-sps-fgpfa60002f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-DREAM.jpg?v=1782797733"),
+  "rare-sps-fgpfa60003f1": rare("files/ECOMM-SP-LIP-OIL-STICK-CAP-OFF-MUSE.jpg?v=1782797895"),
+  "rare-sps-kit-heart": rare("files/SHADE-GRIDS-HOL26-SP-LIP-OIL-STICK-DARLING.jpg?v=1788552129"),
 };

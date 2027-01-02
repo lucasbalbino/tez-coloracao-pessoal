@@ -3722,6 +3722,14 @@ export const EANS: Record<string, Ean[]> = {
   "rare-spo-fgpspo0008f1": [{ code: "0840122905834", source: "marca" }], // Honesty
   "rare-spo-fgpspo0005f1": [{ code: "0840122905803", source: "marca" }], // Delight
   "rare-spo-fgpspo0002f1": [{ code: "0840122905773", source: "marca" }], // Affection
+  "rare-sps-fgpfa60001f1": [{ code: "0840122910074", source: "marca" }], // Wish
+  "rare-sps-fgpfa60004f1": [{ code: "0840122910029", source: "marca" }], // Embrace
+  "rare-sps-fgpfa60005f1": [{ code: "0840122910036", source: "marca" }], // Success
+  "rare-sps-fgpfa60006f1": [{ code: "0840122910043", source: "marca" }], // Bloom
+  "rare-sps-fgpfa60007f1": [{ code: "0840122910050", source: "marca" }], // Fortune
+  "rare-sps-fgpfa60008f1": [{ code: "0840122910067", source: "marca" }], // Journey
+  "rare-sps-fgpfa60002f1": [{ code: "0840122910005", source: "marca" }], // Dream
+  "rare-sps-fgpfa60003f1": [{ code: "0840122910012", source: "marca" }], // Muse
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

@@ -4559,6 +4559,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rare-sps": {
+    brand: "Rare Beauty",
+    name: "Soft Pinch Lip Oil Stick",
+    category: "ÓLEO LABIAL · EM BASTÃO",
+    desc: "Óleo labial em bastão, com brilho e cor que pode ser construída em camadas.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10363,6 +10371,18 @@ export const PRODUCTS: Product[] = [
     ["fgpspo0002f1", "Affection", "#7b2c4c", "ameixa escuro"],
     ["kit-worth", "Worth", "#e36d62", "rosa coral"],
     ["kit-beloved", "Beloved", "#b03532", "vermelho queimado"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: amostra oficial do produto, cor que predomina fora do brilho.
+  ...shades("rare-sps", "estimada", [
+    ["fgpfa60001f1", "Wish", "#ff6168", "coral"],
+    ["fgpfa60004f1", "Embrace", "#a65e4b", "nude terracota"],
+    ["fgpfa60005f1", "Success", "#fa261d", "vermelho"],
+    ["fgpfa60006f1", "Bloom", "#f04993", "pink"],
+    ["fgpfa60007f1", "Fortune", "#972a4c", "vinho"],
+    ["fgpfa60008f1", "Journey", "#5a3230", "marrom escuro"],
+    ["fgpfa60002f1", "Dream", "#bf656e", "malva rosado"],
+    ["fgpfa60003f1", "Muse", "#ac5553", "rosa queimado"],
+    ["kit-heart", "Heart", "#892c3f", "vinho"],
   ]),
 ];
 
