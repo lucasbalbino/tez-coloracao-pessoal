@@ -3788,4 +3788,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-pr-56": crm("8d0826f32695122e661f1abe5ad05d4312c6052d.jpg"),
   "dailus-pr-58": crm("14267bdac162874784b6f79a3a715db801a0a9a4.jpg"),
   "dailus-pr-60": crm("4b9485711f95ff7d2374ddbd5d9960caaeea84e3.jpg"),
+  "dailus-nc-02": qdb("59151/055de702-a831-4679-bdd5-2919f310f416-dailus-nude-cada-um-tem-o-seu-02-bala-de-leite-batom-liquido-46g.png"),
+  "dailus-nc-04": qdb("59152/fdfdb04f-184e-44b5-80f5-143afb3e1e71-dailus-nude-cada-um-tem-o-seu-04-rose-batom-liquido-46g.png"),
+  "dailus-nc-06": qdb("59153/2bb49b25-288e-4142-b8bb-0665d47abf32-dailus-nude-cada-um-tem-o-seu-06-crema-batom-liquido-46g.png"),
+  "dailus-nc-08": qdb("59154/fb7cd1db-c80e-436f-948c-4f591a236ef5-dailus-nude-cada-um-tem-o-seu-08-rosa-acai-batom-liquido-46g.png"),
+  "dailus-nc-10": qdb("59155/8b1d5003-f20b-43f2-ba6b-447cf84a07ed-dailus-nude-cada-um-tem-o-seu-10-morena-batom-liquido-46g.png"),
+  "dailus-nc-12": qdb("59163/892bd6c8-c3c9-4bf5-86af-a3e7f08937b4-dailus-nude-cada-um-tem-o-seu-12-caramelo-batom-liquido-46g.png"),
+  "dailus-nc-14": qdb("59168/c6ea95c6-ecff-4615-b5fe-7bfd126ac190-dailus-nude-cada-um-tem-o-seu-14-puro-cacau-batom-liquido-46g.png"),
+  "dailus-nc-16": qdb("59169/9c13c407-2907-4e0f-9115-91ccd4aa9d50-dailus-nude-cada-um-tem-o-seu-16-cinza-vinil-batom-liquido-46g.png"),
 };

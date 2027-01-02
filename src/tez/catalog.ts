@@ -4143,6 +4143,12 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     genericName: true,
   },
+  "dailus-nc": {
+    brand: "Dailus",
+    name: "Nude Cada Um Tem o Seu",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, em tons de nude.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9481,6 +9487,18 @@ export const PRODUCTS: Product[] = [
     ["108", "Violet Metalic", "#703e6e", "roxo"],
     ["118", "Winter", "#a17876", "marrom taupe"],
     ["122", "Clicquot", "#b76058", "nude terracota"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, textura do produto.
+  // CONFERIR: A amostra é o produto seco e granulado: vale a cor do meio dela.
+  ...shades("dailus-nc", "estimada", [
+    ["02", "Bala de Leite", "#cc6e6f", "rosa nude"],
+    ["04", "Rose", "#a9464e", "marrom rosado"],
+    ["06", "Crema", "#bc665a", "nude terracota"],
+    ["08", "Rosa Açaí", "#9f3643", "vermelho rosado"],
+    ["10", "Morena", "#80514e", "marrom"],
+    ["12", "Caramelo", "#862d27", "marrom avermelhado"],
+    ["14", "Puro Cacau", "#633030", "marrom avermelhado"],
+    ["16", "Cinza Vinil", "#673439", "marrom avermelhado"],
   ]),
 ];
 
