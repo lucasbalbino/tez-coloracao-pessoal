@@ -4253,4 +4253,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rare-fcb-fgpsp40010f1": rare("files/ECOMM-FC-LIP-BUTTER-LOVED-CLOSED.jpg?v=1764719620"),
   "rare-fcb-fgpsp40009f1": rare("files/ECOMM-FC-LIP-BUTTER-FRIENDLY-CLOSED.jpg?v=1764718812"),
   "rare-fcb-fgpsp40011f1": rare("files/ECOMM-FC-LIP-BUTTER-UPLIFTING-CLOSED.jpg?v=1764718812"),
+  "rare-svb-fgpsvl0001f2": rare("products/Glossy-Lip-Balm-NearlyNeutral-SKU.jpg?v=1762269531"),
+  "rare-svb-fgpsvl0002f2": rare("products/Glossy-Lip-Balm-NearlyRose-SKU.jpg?v=1608610737"),
+  "rare-svb-fgpsvl0003f2": rare("products/Glossy-Lip-Balm-NearlyBerry-SKU.jpg?v=1608610737"),
+  "rare-svb-fgpsvl0004f2": rare("products/Glossy-Lip-Balm-NearlyMauve-SKU.jpg?v=1608610737"),
+  "rare-svb-fgpsvl0005f2": rare("products/Glossy-Lip-Balm-NearlyApricot-SKU.jpg?v=1608610737"),
+  "rare-svb-fgpsvl0006f1": rare("files/ECOMM-SV-GLOSSY-LIP-BALM-NEARLY-PETAL.jpg?v=1731537908"),
 };

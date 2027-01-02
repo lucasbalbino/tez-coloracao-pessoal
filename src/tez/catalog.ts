@@ -4583,6 +4583,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "rare-svb": {
+    brand: "Rare Beauty",
+    name: "Stay Vulnerable Glossy Lip Balm",
+    category: "BÁLSAMO LABIAL · BRILHANTE",
+    desc: "Bálsamo labial com cor suave e brilho intenso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10417,6 +10425,16 @@ export const PRODUCTS: Product[] = [
     ["fgpsp40010f1", "Loved", "#d88a7a", "nude pêssego"],
     ["fgpsp40009f1", "Friendly", "#915138", "caramelo"],
     ["fgpsp40011f1", "Uplifting", "#844545", "marrom avermelhado"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: frasco de frente, recorte no produto.
+  // CONFERIR: A cor foi lida no frasco, porque só Nearly Petal tem amostra oficial: nos lábios ela fica mais clara.
+  ...shades("rare-svb", "estimada", [
+    ["fgpsvl0001f2", "Nearly Neutral", "#8b3c35", "marrom avermelhado"],
+    ["fgpsvl0002f2", "Nearly Rose", "#c34559", "rosa queimado"],
+    ["fgpsvl0003f2", "Nearly Berry", "#611a26", "vinho escuro"],
+    ["fgpsvl0004f2", "Nearly Mauve", "#973e4b", "vinho"],
+    ["fgpsvl0005f2", "Nearly Apricot", "#cc4f55", "rosa queimado"],
+    ["fgpsvl0006f1", "Nearly Petal", "#d68882", "rosa nude"],
   ]),
 ];
 

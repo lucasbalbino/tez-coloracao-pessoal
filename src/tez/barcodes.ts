@@ -3740,6 +3740,12 @@ export const EANS: Record<string, Ean[]> = {
   "rare-fcb-fgpsp40010f1": [{ code: "0840122906930", source: "marca" }], // Loved
   "rare-fcb-fgpsp40009f1": [{ code: "0840122906923", source: "marca" }], // Friendly
   "rare-fcb-fgpsp40011f1": [{ code: "0840122906947", source: "marca" }], // Uplifting
+  "rare-svb-fgpsvl0001f2": [{ code: "0840122902369", source: "marca" }], // Nearly Neutral
+  "rare-svb-fgpsvl0002f2": [{ code: "0840122902376", source: "marca" }], // Nearly Rose
+  "rare-svb-fgpsvl0003f2": [{ code: "0840122902383", source: "marca" }], // Nearly Berry
+  "rare-svb-fgpsvl0004f2": [{ code: "0840122902390", source: "marca" }], // Nearly Mauve
+  "rare-svb-fgpsvl0005f2": [{ code: "0840122902406", source: "marca" }], // Nearly Apricot
+  "rare-svb-fgpsvl0006f1": [{ code: "0840122905995", source: "marca" }], // Nearly Petal
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
