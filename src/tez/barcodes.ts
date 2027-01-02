@@ -3330,6 +3330,36 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-qb-04": [{ code: "7894222009186", source: "varejo" }], // Nude Chic
   "dailus-qb-06": [{ code: "7894222009193", source: "varejo" }], // Pink Lemonade
   "dailus-qb-08": [{ code: "7894222009209", source: "varejo" }], // Orquídea Bloom
+  "dailus-cm-02": [{ code: "7894222003016", source: "varejo" }], // Cup Sweet
+  "dailus-cm-04": [{ code: "7894222003023", source: "varejo" }], // Star
+  "dailus-cm-06": [{ code: "7894222003030", source: "varejo" }], // Cupcake
+  "dailus-cm-08": [{ code: "7894222003047", source: "varejo" }], // Lips Sexy
+  "dailus-cm-10": [{ code: "7894222003054", source: "varejo" }], // Lips Hot
+  "dailus-cm-12": [{ code: "7894222003061", source: "varejo" }], // Lips Classics
+  "dailus-cm-14": [{ code: "7894222003078", source: "varejo" }], // Big Party
+  "dailus-cm-16": [{ code: "7894222003085", source: "varejo" }], // My Dreams
+  "dailus-cm-18": [{ code: "7894222003092", source: "varejo" }], // Apple
+  "dailus-cm-20": [{ code: "7894222003382", source: "varejo" }], // My Love
+  "dailus-cm-22": [{ code: "7894222003399", source: "varejo" }], // Cute Baby
+  "dailus-cm-24": [{ code: "7894222003122", source: "varejo" }], // Cherry
+  "dailus-cm-26": [{ code: "7894222003962", source: "varejo" }], // Romã
+  "dailus-cm-28": [{ code: "7894222003979", source: "varejo" }], // Pitaia
+  "dailus-cm-30": [{ code: "7894222003986", source: "varejo" }], // Lichia
+  "dailus-cm-32": [{ code: "7894222004983", source: "varejo" }], // Lady
+  "dailus-cm-38": [{ code: "7894222005010", source: "varejo" }], // Glamurosa
+  "dailus-cm-40": [{ code: "7894222005027", source: "varejo" }], // Modelete
+  "dailus-cm-42": [{ code: "7894222005034", source: "varejo" }], // Sarada
+  "dailus-cm-44": [{ code: "7894222005058", source: "varejo" }], // Rebelde
+  "dailus-cm-46": [{ code: "7894222005041", source: "varejo" }], // Angelical
+  "dailus-cm-48": [{ code: "7894222005065", source: "varejo" }], // Delicada
+  "dailus-cm-50": [{ code: "7894222005072", source: "varejo" }], // Atrevida
+  "dailus-cm-52": [{ code: "7894222005089", source: "varejo" }], // Top
+  "dailus-cm-54": [{ code: "7894222005096", source: "varejo" }], // Perigosa
+  "dailus-cm-56": [{ code: "7894222005102", source: "varejo" }], // Sutil
+  "dailus-cm-58": [{ code: "7894222005119", source: "varejo" }], // Histérica
+  "dailus-cm-60": [{ code: "7894222005126", source: "varejo" }], // Cheirosa
+  "dailus-cm-62": [{ code: "7894222005133", source: "varejo" }], // Poderosa
+  "dailus-cm-64": [{ code: "7894222005140", source: "varejo" }], // Doce
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

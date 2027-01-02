@@ -4179,6 +4179,12 @@ export const LINES = {
     category: "LÁPIS LABIAL · CREMOSO",
     desc: "Lápis labial cremoso, de ponta macia.",
   },
+  "dailus-cm": {
+    brand: "Dailus",
+    name: "Color Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9555,6 +9561,10 @@ export const PRODUCTS: Product[] = [
   // CONFERIR: O Nude Grey foi lido em uma área pequena da bala.
   ...shades("dailus-ql", "estimada", [
     ["12", "Nude Grey", "#b07973", "nude rosado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  ...shades("dailus-cm", "estimada", [
+    ["16", "My Dreams", "#f85c8d", "pink"],
   ]),
 ];
 
