@@ -3503,6 +3503,8 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-mhd-48": [{ code: "7896032624290", source: "varejo" }], // 48 Cor de Boca
   "tracta-mhd-62": [{ code: "7896032627185", source: "varejo" }], // 62 Marsala
   "tracta-mhd-90": [{ code: "7896032633957", source: "varejo" }], // 90 Marrom Acobreado
+  "tracta-bvr-rozan": [{ code: "7896032688094", source: "varejo" }], // Rozan
+  "tracta-bvr-lourdes": [{ code: "7896032688100", source: "varejo" }], // Lourdes
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

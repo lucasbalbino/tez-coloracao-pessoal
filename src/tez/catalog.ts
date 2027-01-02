@@ -4302,6 +4302,13 @@ export const LINES = {
     desc: "Batom em bala de acabamento matte e alta cobertura.",
     bareNames: true,
   },
+  "tracta-bvr": {
+    brand: "Tracta",
+    name: "Batom Vanessa Rozan by Tracta",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bala semimatte, criado com a maquiadora Vanessa Rozan.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9836,6 +9843,12 @@ export const PRODUCTS: Product[] = [
     ["48", "48 Cor de Boca", "#865245", "marrom"],
     ["62", "62 Marsala", "#814142", "marrom avermelhado"],
     ["90", "90 Marrom Acobreado", "#a7756c", "nude terracota"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: textura oficial ampliada.
+  // CONFERIR: Pina só tem foto na Beleza na Web, que bloqueou a leitura.
+  ...shades("tracta-bvr", "estimada", [
+    ["rozan", "Rozan", "#7d282f", "vermelho escuro"],
+    ["lourdes", "Lourdes", "#722837", "vinho"],
   ]),
 ];
 

@@ -4005,4 +4005,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-mhd-48": epo(223367, "batom-tracta-matte-hd.jpg"),
   "tracta-mhd-62": epo(221132, "7896032627185.jpg"),
   "tracta-mhd-90": epo(221273, "7896032633957.jpg"),
+  "tracta-bvr-rozan": epo(595217, "batom-tracta-by-vanessa-rozan---4-.jpg"),
+  "tracta-bvr-lourdes": epo(595221, "batom-tracta-by-vanessa-rozan---3-.jpg"),
 };
