@@ -10,8 +10,9 @@ const SECTIONS: LegalSection[] = [
   {
     title: "em resumo",
     items: [
-      "Para usar o Tez é preciso ter uma conta, criada com o login do Google.",
-      "Guardamos o necessário para reconhecer você e lembrar da sua cartela.",
+      "Você pode ver os produtos, buscar, usar o leitor de código de barras e ler a curadoria sem ter conta. Para escolher e salvar a sua cartela, é preciso criar uma, com o login do Google.",
+      "Mesmo sem conta, as marcas e as lojas de onde vêm as fotos, o Unsplash e o Google recebem o seu endereço IP.",
+      "Na conta, guardamos o necessário para reconhecer você e lembrar da sua cartela.",
       "Não vendemos os seus dados, não mostramos anúncios e não usamos ferramentas de rastreamento.",
       "Você pode excluir a sua conta quando quiser, na página Conta.",
     ],
@@ -25,9 +26,9 @@ const SECTIONS: LegalSection[] = [
     items: [
       ["Dados do Google", "No login, o Google nos envia o seu nome, o seu e-mail, o link da sua foto de perfil e o código que identifica a sua conta Google. Não recebemos a sua senha."],
       ["Dados do Tez", "A cartela que você escolher, o nome que preferir usar aqui, as datas de criação e de acesso da conta e, se você quiser informar, a data do seu aniversário e uma foto de perfil. A foto é reduzida no seu aparelho antes de ser enviada."],
-      ["Produtos que você indicar", "Quando a busca não encontra um produto e você nos conta qual é, guardamos o que você buscou, o produto informado e a data, ligados à sua conta. Só guardamos se você enviar."],
+      ["Produtos que você indicar", "Quando a busca não encontra um produto e você, com a sua conta aberta, nos conta qual é, guardamos o que você buscou, o produto informado e a data, ligados à sua conta. Só guardamos se você enviar."],
       ["Câmera", "Só é usada quando você abre o leitor de código de barras e permite o acesso. A imagem é processada no seu aparelho: nada é gravado nem enviado. O número lido serve só para achar o produto e não é registrado na sua conta."],
-      ["Registros técnicos", "Os serviços que mantêm o site no ar registram dados como endereço IP, tipo de navegador e horário de acesso, para funcionar e se proteger de abusos."],
+      ["Registros técnicos", "Os serviços que mantêm o site no ar registram dados como endereço IP, tipo de navegador e horário de acesso, com ou sem conta, para funcionar e se proteger de abusos."],
     ],
   },
   {
@@ -37,14 +38,15 @@ const SECTIONS: LegalSection[] = [
       ["Escolher novos produtos", "Usar as suas indicações para decidir o que entra no catálogo. Tratamos esses dados com base no nosso interesse legítimo em melhorar o serviço."],
       ["Manter o site seguro", "Identificar falhas e acessos indevidos. Tratamos esses dados com base no nosso interesse legítimo em proteger o serviço e quem o usa."],
     ],
-    after: "Sem esses dados não conseguimos criar a conta, e sem conta não é possível usar o Tez. Só a tela de entrada, os termos de uso e esta política abrem sem ela. A data de aniversário e a foto são opcionais e aparecem só para você. A foto não é usada para analisar as suas cores. A imagem de “compartilhar cartela”, com a sua foto ou a inicial do seu nome, é criada no seu aparelho e só vai para onde você a enviar.",
+    after: "Sem os dados do Google não conseguimos criar a conta, e sem conta não é possível escolher e salvar a cartela, ver as notas para ela nem indicar produtos. As páginas dos produtos, a busca, o leitor de código de barras, a curadoria, os termos de uso e esta política abrem sem ela. A data de aniversário e a foto são opcionais e aparecem só para você. A foto não é usada para analisar as suas cores. A imagem de “compartilhar cartela”, com a sua foto ou a inicial do seu nome, é criada no seu aparelho e só vai para onde você a enviar.",
   },
   {
     title: "quem mais recebe dados",
+    body: ["As fotos e as fontes de texto do site vêm de outras empresas. Para entregá-las, elas recebem o endereço IP de quem visita, com ou sem conta: as marcas e as lojas, quando uma página mostra as fotos dos produtos delas; o Unsplash, quando mostra a foto de uma edição; e o Google, em qualquer página."],
     items: [
-      ["Supabase", "Guarda as contas, os perfis e as cartelas. O banco de dados fica em São Paulo."],
+      ["Supabase", "Guarda as contas, os perfis e as cartelas, e entrega as edições da curadoria a quem visita o site, com ou sem conta. O banco de dados fica em São Paulo."],
       ["Cloudflare", "Entrega as páginas do site até você."],
-      ["Google", "Faz o login, fornece as fontes de texto do site e entrega a sua foto de perfil. Por causa das fontes, recebe o seu endereço IP já na tela de entrada, antes do login."],
+      ["Google", "Faz o login, fornece as fontes de texto do site e entrega a sua foto de perfil. Por causa das fontes, recebe o seu endereço IP em qualquer página, mesmo que você não tenha conta."],
       ["Unsplash", "As fotos das edições da curadoria podem ser carregadas do Unsplash, um banco de imagens, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Kiko Milano", "As fotos dos batons são carregadas do site da marca, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Quem Disse, Berenice? (Grupo Boticário)", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
@@ -77,12 +79,12 @@ const SECTIONS: LegalSection[] = [
   },
   {
     title: "o que fica no seu navegador",
-    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, os registros de que você já entrou, já viu a apresentação do site e já viu a explicação do leitor de código de barras, a última lista de edições da curadoria e, só durante o login, a página para onde você vai voltar. Sair da conta apaga tudo isso deste navegador."],
+    body: ["O Tez não usa cookies próprios. Na memória do navegador ficam a sessão do seu login, a sua cartela, os registros de que você já entrou, já viu a apresentação do site e já viu a explicação do leitor de código de barras, a última lista de edições da curadoria e, só durante o login, a página para onde você vai voltar. Sem conta, ficam só os registros da apresentação e do leitor, se você passar por eles, a lista de edições e, no login, a página de volta. Sair da conta apaga tudo isso deste navegador; a lista de edições, que é igual para todo mundo, volta a ser guardada em seguida."],
   },
   {
     title: "por quanto tempo",
     body: [
-      "Os dados da conta ficam guardados enquanto ela existir. Quando a conta é excluída, apagamos do nosso banco o nome, o e-mail, a data de aniversário, a foto, o link da foto do Google, a cartela e os produtos que você indicou. Não dá para desfazer, e para voltar a usar o Tez será preciso criar outra conta.",
+      "Os dados da conta ficam guardados enquanto ela existir. Quando a conta é excluída, apagamos do nosso banco o nome, o e-mail, a data de aniversário, a foto, o link da foto do Google, a cartela e os produtos que você indicou. Não dá para desfazer, e para voltar a salvar uma cartela será preciso criar outra conta.",
       "Os registros técnicos podem permanecer por mais algum tempo, conforme os prazos dos serviços citados acima.",
     ],
   },

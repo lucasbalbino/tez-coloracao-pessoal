@@ -70,7 +70,7 @@ function LegalLink({ to, children }: { to: string; children: React.ReactNode }) 
   return <a {...linkTo(to)} style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 3 }}>{children}</a>;
 }
 
-// Os dois aparecem na entrada, antes do login, e um na página do outro.
+// Os dois aparecem junto do login, no rodapé das páginas abertas e um na página do outro.
 export function PrivacyLink({ children = "Política de privacidade" }: { children?: React.ReactNode }) {
   return <LegalLink to={PATHS.privacy}>{children}</LegalLink>;
 }
@@ -79,7 +79,18 @@ export function TermsLink({ children = "Termos de uso" }: { children?: React.Rea
   return <LegalLink to={PATHS.terms}>{children}</LegalLink>;
 }
 
-/** No fim da entrada, da Conta e das páginas legais. */
+/** No fim das páginas abertas, sem conta. Quem tem conta acha os mesmos links nela. */
+export function OpenFooter({ T, side, wide = false }: { T: Theme; side: number | string; wide?: boolean }) {
+  return (
+    <footer style={{ borderTop: `1px solid ${T.line}`, padding: `${wide ? 28 : 24}px ${typeof side === "number" ? `${side}px` : side} ${wide ? 36 : 32}px`, display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "12px 28px", fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.ink }}>
+      <TermsLink />
+      <PrivacyLink />
+      <Copyright T={T} style={wide ? { marginLeft: "auto" } : { width: "100%" }} />
+    </footer>
+  );
+}
+
+/** No fim da Conta, das páginas legais e do rodapé das páginas abertas. */
 export function Copyright({ T, style }: { T: Theme; style?: React.CSSProperties }) {
   return <p style={{ fontFamily: FONT_MONO, fontSize: 15, lineHeight: 1.5, color: T.muted, margin: 0, ...style }}>© 2026 Tez - coloração pessoal</p>;
 }

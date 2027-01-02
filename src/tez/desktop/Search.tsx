@@ -28,6 +28,7 @@ export function Search({
   onQuery,
   onSearch,
   onOpenProduct,
+  onLogin,
 }: {
   st: AppState;
   T: Theme;
@@ -37,6 +38,8 @@ export function Search({
   onQuery: (e: React.ChangeEvent<HTMLInputElement>) => void;
   onSearch: (term?: string) => void;
   onOpenProduct: (id: string) => void;
+  /** Só sem conta. */
+  onLogin?: () => void;
 }) {
   const results = byScore(st.color ? ofColor(st.color) : searchProducts(st.submittedQuery), st.season);
   const only = !st.color && results.length === 1 ? results[0] : null;
@@ -83,7 +86,7 @@ export function Search({
 
       {st.submittedQuery && !results.length && (
         <ResultAnchor offset={ANCHOR} style={{ marginTop: 40, maxWidth: 760 }}>
-          <NoResults query={st.submittedQuery} T={T} fd={fd} wide onSearch={onSearch} />
+          <NoResults query={st.submittedQuery} T={T} fd={fd} wide onSearch={onSearch} onLogin={onLogin} />
         </ResultAnchor>
       )}
 

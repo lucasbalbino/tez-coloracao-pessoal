@@ -187,7 +187,8 @@ export function Scanner({ st, T, seasonLabel, logoSeason, actions }: Tez) {
       aria-label="Leitor de código de barras"
       className={`tez-dialog tez-scan${windowed ? " tez-scan-window" : ""}`}
       // O Esc fecha pela navegação, para o endereço acompanhar.
-      onCancel={(e) => { e.preventDefault(); close(); }}
+      // Com a janela de entrar por cima, ele é dela.
+      onCancel={(e) => { e.preventDefault(); if (!st.login) close(); }}
       onClick={(e) => { if (windowed && e.target === e.currentTarget) close(); }}
       style={{ background: windowed || page ? T.bg : "#29262a", color: T.ink, fontFamily: FONT_MONO, fontOpticalSizing: "none", fontVariationSettings: "'opsz' 28" }}
     >

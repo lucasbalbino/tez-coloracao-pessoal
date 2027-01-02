@@ -1,10 +1,12 @@
 // Tez desktop - a barra de navegação do topo.
 // Marca à esquerda, abas no meio, cartela + avatar da conta à direita.
-// A aba "conta" não aparece na lista: chega-se a ela pelo avatar.
+// A aba "conta" não aparece na lista: chega-se a ela pelo avatar. Sem conta, o
+// lugar do avatar é do "entrar".
 import React from "react";
 import { FONT_MONO } from "../data";
 import type { Theme } from "../logic";
 import { Avatar } from "../Avatar";
+import { Button } from "../ds";
 import { LogoLink } from "../LogoLink";
 import { SeasonIconEl } from "../icons";
 import type { Tab } from "../useTez";
@@ -26,6 +28,7 @@ export function Nav({
   T,
   fd,
   onGoToPick,
+  onLogin,
 }: {
   tab: Tab;
   season: string | null;
@@ -36,6 +39,8 @@ export function Nav({
   T: Theme;
   fd: string;
   onGoToPick: () => void;
+  /** Só sem conta. */
+  onLogin?: () => void;
 }) {
   const accountActive = tab === "account";
 
@@ -107,7 +112,7 @@ export function Nav({
           </div>
         </a>
 
-        <a
+        {onLogin ? <Button size="sm" style={{ minHeight: 44 }} onClick={onLogin}>entrar</Button> : <a
           {...linkTo(PATHS.account)}
           title="conta"
           aria-label="Conta"
@@ -126,7 +131,7 @@ export function Nav({
           }}
         >
           <Avatar photo={photo} fan={22} />
-        </a>
+        </a>}
       </div>
     </nav>
   );

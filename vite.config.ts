@@ -4,7 +4,7 @@ import path from 'path';
 import {defineConfig, loadEnv} from 'vite';
 
 export default defineConfig(({command, mode}) => {
-  // Ninguém usa o site sem conta: sem estes valores ele sairia trancado.
+  // O login, a cartela e a curadoria vêm do Supabase: sem estes valores nada disso funciona.
   const env = loadEnv(mode, __dirname, 'VITE_');
   if (command === 'build' && !(env.VITE_SUPABASE_URL && env.VITE_SUPABASE_PUBLISHABLE_KEY)) {
     throw new Error('Faltam VITE_SUPABASE_URL e VITE_SUPABASE_PUBLISHABLE_KEY em .env.local (veja .env.example).');

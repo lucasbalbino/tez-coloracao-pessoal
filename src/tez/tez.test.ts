@@ -13,7 +13,7 @@ import { centered, cropSide, fitCrop, MAX_ZOOM } from "./photo";
 import { PHOTOS } from "./photos";
 import { contentErrors, coverSrc, parseNote, parsePosts, postDate, readTime, refreshed } from "./posts";
 import { NEWS, REVIEW } from "./posts.fixture";
-import { needsAccount, parseRoute, PATHS } from "./route";
+import { afterPick, browsePath, needsAccount, parseRoute, PATHS } from "./route";
 import { citedIn, lineFit, lineQuery, scanSuggestion, MISSING_MAX, missingDraft, COLOR_GROUPS, editionProducts, homePicks, searchPicks, suggestions, byScore, didYouMean, brandPicks, lineTonesFor, noResultText, picksFor, ofColor, ofLine, searchProducts, similarTo, productKind, OTHER_KIND, trainingPair, varietyFor, type ColorGroup } from "./search";
 import { drawTip, duoUse, tipKindOf, TIPS, type TipKind } from "./tips";
 import { photoOf } from "./backend";
@@ -50,11 +50,23 @@ test("rotas desconhecidas viram notfound", () => {
   assert.deepEqual(parseRoute(PATHS.search("rosa & frio")), { name: "search", q: "rosa & frio" });
 });
 
-test("só a entrada e as páginas legais abrem sem conta", () => {
-  for (const u of [PATHS.welcome, "/entrar", PATHS.privacy, PATHS.terms]) assert.equal(needsAccount(parseRoute(u)), false, u);
+const BROWSE = [PATHS.search("batom"), PATHS.search(), PATHS.color("nudes"), PATHS.scanner(), PATHS.scanner("7891033576166"), PATHS.curation, PATHS.post(POSTS[0].id), PATHS.product(PRODUCTS[0].id), PATHS.product(UNRATED[0].id)];
+const LOCKED = [PATHS.home, PATHS.intro, PATHS.pick, PATHS.cartela, PATHS.account];
+
+test("produtos, curadoria, busca, leitor, entrada e páginas legais abrem sem conta; o resto exige", () => {
+  for (const u of [...BROWSE, PATHS.welcome, "/entrar", PATHS.privacy, PATHS.terms]) assert.equal(needsAccount(parseRoute(u)), false, u);
   assert.equal(parseRoute("/boas-vindas").name, "intro");
-  for (const u of [PATHS.home, PATHS.intro, PATHS.pick, PATHS.cartela, PATHS.search("batom"), PATHS.curation, PATHS.account, PATHS.product(PRODUCTS[0].id), PATHS.post(POSTS[0].id)])
-    assert.equal(needsAccount(parseRoute(u)), true, u);
+  for (const u of LOCKED) assert.equal(needsAccount(parseRoute(u)), true, u);
+});
+
+test("o login que falhou volta com a janela só para uma página aberta", () => {
+  for (const u of BROWSE) assert.equal(browsePath(u), u);
+  for (const u of [...LOCKED, PATHS.welcome, PATHS.terms, "/nada", null]) assert.equal(browsePath(u), null, String(u));
+});
+
+test("depois da roda a pessoa segue para onde ia, nunca de volta à roda ou à apresentação", () => {
+  for (const u of [...BROWSE, PATHS.home, PATHS.cartela]) assert.equal(afterPick(u), u);
+  for (const u of [PATHS.pick, PATHS.intro, null]) assert.equal(afterPick(u), null, String(u));
 });
 
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
@@ -715,7 +727,7 @@ test("leitor: o código fica no endereço, para voltar ao resultado, mesmo fora 
   for (const code of ["8059385002231", "4006381333931"]) assert.deepEqual(parseRoute(PATHS.scanner(code)), { name: "scanner", code });
   assert.equal(findByEan("4006381333931"), null);
   for (const bad of ["8059385002232", "abc", ""]) assert.deepEqual(parseRoute(`/leitor?codigo=${bad}`), { name: "scanner" }, bad);
-  assert.ok(needsAccount(parseRoute(PATHS.scanner())));
+  assert.equal(needsAccount(parseRoute(PATHS.scanner())), false);
   // Expandir leva o mesmo código à busca de sempre.
   const route = parseRoute(PATHS.search("8059385002231"));
   assert.ok(route.name === "search");

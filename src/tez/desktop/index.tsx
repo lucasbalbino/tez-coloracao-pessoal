@@ -1,7 +1,7 @@
 // Tez desktop - a casca larga. Mesma máquina de estados do mobile (useTez),
 // outro layout: telas divididas na entrada e navegação no topo dentro do app.
 import React from "react";
-import { profileOf, type Tez } from "../useTez";
+import { isGuest, profileOf, type Tez } from "../useTez";
 import { Welcome } from "./Splash";
 import { Intro } from "../Intro";
 import { PickSeason } from "../PickSeason";
@@ -17,6 +17,8 @@ import { Gate, SeasonSaveError } from "../AccountParts";
 import { Privacy } from "../Privacy";
 import { Terms } from "../Terms";
 import { NotFound } from "../Notice";
+import { OpenFooter } from "../LegalPage";
+import { NAV_SIDE } from "./parts";
 
 export function Desktop(tez: Tez) {
   const { st, T, fd, fm, ct, resAcc, seasonLabel, logoSeason, actions } = tez;
@@ -90,11 +92,13 @@ export function Desktop(tez: Tez) {
         T={T}
         fd={fd}
         onGoToPick={actions.goToPick}
+        onLogin={isGuest(st) ? actions.openLogin : undefined}
       />
       <SeasonSaveError st={st} T={T} actions={actions} />
       <main style={{ flex: 1, minWidth: 0 }}>
         <Content {...tez} />
       </main>
+      {isGuest(st) && <OpenFooter T={T} side={NAV_SIDE} wide />}
     </div>
   );
 }
@@ -143,6 +147,7 @@ function Content({ st, T, fd, ct, resAcc, seasonLabel, actions }: Tez) {
           onGoToPick={actions.goToPick}
           onQuery={actions.onQuery}
           onSearch={actions.doSearch}
+          onLogin={isGuest(st) ? actions.openLogin : undefined}
           onOpenProduct={actions.openProductFn}
         />
       );

@@ -12,7 +12,7 @@ import { makeTheme, resultAccent, cardTheme, type Theme, type CardTheme } from "
 import { deleteAccount, fetchPosts, loginFailed, saveProfile, signInWithEmail, signInWithGoogle, signOut, watchAccount, type Account } from "./backend";
 import { editErrors, type EditDraft } from "./profile";
 import { clearSaved, introSeen, loadPostRows, loadSaved, savePostRows, markIntroSeen, saveSaved, getNext, setNext } from "./storage";
-import { currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
+import { afterPick, browsePath, canBrowse, currentUrl, goBack, navigate, parseRoute, PATHS, needsAccount, useUrl, type Route } from "./route";
 
 export type Screen = "welcome" | "intro" | "pick" | "app" | "gate" | "privacy" | "terms" | "notfound";
 export type Tab = "home" | "search" | "curation" | "account";
@@ -49,6 +49,8 @@ export interface AppState {
   account: Account | null;
   /** "loading" até sabermos se há alguém logado. */
   accountState: "loading" | "ready" | "error";
+  /** A janela de entrar: o endereço sobre o qual abriu, e se foi para escolher a cartela. */
+  login: { at: string; forSeason: boolean } | null;
   /** Andamento do pedido de login. */
   auth: "idle" | "busy" | "sent" | "error";
   /** Salvando (ou falhou ao salvar) dados da conta. */
@@ -88,6 +90,7 @@ export const INITIAL: AppState = {
   openCartela: false,
   account: null,
   accountState: "loading",
+  login: null,
   auth: loginFailed ? "error" : "idle",
   saving: false,
   saveError: false,
@@ -121,6 +124,8 @@ export interface TezActions {
   retryPosts: () => void;
   goSearchTab: () => void;
   logout: () => void;
+  openLogin: () => void;
+  closeLogin: () => void;
   loginGoogle: () => void;
   loginEmail: (email: string) => void;
   resetAuth: () => void;
@@ -175,6 +180,16 @@ function viewOf(r: Route): Partial<AppState> {
   }
 }
 
+/**
+ * Sabemos que a pessoa está sem conta. Quem já entrou por aqui conta como logado
+ * até o login dizer que não, e também se a conta não carregar: o caminho aí é
+ * tentar de novo, na página Conta.
+ */
+export const isGuest = (s: AppState) => !s.account && (s.accountState === "ready" || !s.entered);
+
+/** O login que falhou volta pela página Conta ou, às vezes, pela raiz. */
+const isFailedReturn = (r: Route, s: AppState) => loginFailed && s.auth === "error" && (r.name === "account" || r.name === "welcome");
+
 /** Endereços que não fazem sentido no estado atual levam a outro lugar. */
 function redirectOf(r: Route, s: AppState): string | null {
   if (s.account) {
@@ -182,11 +197,12 @@ function redirectOf(r: Route, s: AppState): string | null {
     if (r.name === "cartela" && !s.season) return PATHS.pick;
     return null;
   }
-  if (r.name === "account" && loginFailed && s.auth === "error") return PATHS.welcome;
+  // De volta à página em que a pessoa estava, com a janela de entrar e o aviso.
+  if (isFailedReturn(r, s)) return s.login?.at ?? (r.name === "account" ? PATHS.welcome : null);
   return s.accountState === "ready" && needsAccount(r) ? PATHS.welcome : null;
 }
 
-/** Sem a conta carregada nada do conteúdo aparece: a tela espera ou avisa. */
+/** Nas páginas que exigem conta nada aparece até ela carregar: a tela espera ou avisa. */
 function isGated(r: Route, s: AppState): boolean {
   if (s.account) return false;
   return needsAccount(r) || (r.name === "welcome" && s.entered && s.accountState === "loading");
@@ -214,7 +230,8 @@ export function useTez(): Tez {
   const route = parseRoute(url);
   const [local, setSt] = useState<AppState>(() => {
     const saved = loadSaved();
-    return { ...INITIAL, ...saved, pendingSeason: saved.season, posts: parsePosts(loadPostRows()) };
+    const failedAt = loginFailed ? browsePath(getNext()) : null;
+    return { ...INITIAL, ...saved, pendingSeason: saved.season, posts: parsePosts(loadPostRows()), login: failedAt ? { at: failedAt, forSeason: false } : null };
   });
   const missing = isMissingPost(route, local);
   const st: AppState = { ...local, ...viewOf(route), ...(isGated(route, local) ? { screen: "gate" } : missing ? { screen: "notfound" } : {}) };
@@ -231,7 +248,7 @@ export function useTez(): Tez {
   useLayoutEffect(() => {
     if (!redirect) return;
     // Quem chegou por um link direto volta para ele depois de entrar.
-    if (needsAccount(route) && redirect === PATHS.welcome && !loginFailed) setNext(url);
+    if (needsAccount(route) && redirect === PATHS.welcome && !isFailedReturn(route, st)) setNext(url);
     navigate(redirect, { replace: true });
   }, [redirect]);
 
@@ -244,6 +261,8 @@ export function useTez(): Tez {
   useEffect(() => {
     // O campo acompanha a URL ao voltar e avançar; a edição aberta se fecha.
     set({ edit: null, editTried: false, editSaved: false, saveError: false, ...(route.name === "search" ? { searchQuery: route.q } : {}) });
+    // A janela de entrar fica na página em que abriu.
+    return () => set((s) => (s.login?.at === url ? { login: null } : {}));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [url]);
 
@@ -254,10 +273,15 @@ export function useTez(): Tez {
     window.addEventListener("pageshow", onShow);
     const stop = watchAccount((a) => {
       if (a === "error") return set({ account: null, accountState: "error" });
-      if (!a) return set({ account: null, accountState: "ready", seasonUnsaved: false });
+      // Sem login não há cartela: a que ficou no navegador era de uma conta.
+      if (!a) return set({ account: null, accountState: "ready", season: null, pendingSeason: null, seasonUnsaved: false });
       const next = getNext();
       setNext(null);
-      set({ account: a, accountState: "ready", auth: "idle", entered: true, season: a.season, pendingSeason: a.season, returnTo: a.season ? null : next });
+      set((s) => ({
+        account: a, accountState: "ready", auth: "idle", login: null, entered: true, season: a.season, pendingSeason: a.season,
+        // Sem destino guardado, vale a página de onde a pessoa abriu a roda enquanto a conta carregava.
+        returnTo: !next ? s.returnTo : a.season ? null : afterPick(next),
+      }));
       // Acabou de entrar: segue para onde ia. Quem ainda não tem cartela passa
       // antes pela roda e, no primeiro acesso, pela apresentação.
       const atDoor = ["welcome", "home", "account"].includes(parseRoute(currentUrl()).name);
@@ -282,9 +306,9 @@ export function useTez(): Tez {
     if (accountId) byScore(PRODUCTS, st.season).slice(0, 12).forEach((p) => preloadPhoto(p, 400));
   }, [accountId, st.season]);
 
-  // As edições guardadas já estão na tela; esta leitura as atualiza por trás.
+  // As edições guardadas já estão na tela; esta leitura as atualiza por trás. Elas
+  // são as mesmas com e sem conta; sair apaga a lista, e `forget` pede outra leitura.
   useEffect(() => {
-    if (!accountId) return;
     let stopped = false;
     set({ postsState: "loading" });
     fetchPosts().then(
@@ -298,7 +322,7 @@ export function useTez(): Tez {
     return () => {
       stopped = true;
     };
-  }, [accountId, local.postsTry]);
+  }, [local.postsTry]);
 
   const T = makeTheme(st.season);
   const resAcc = resultAccent(st.season, T);
@@ -310,9 +334,16 @@ export function useTez(): Tez {
     set({ auth: "busy" });
     request().then(() => set({ auth: done }), () => set({ auth: "error" }));
   };
-  // No Google a página sai do site: o botão fica travado até lá.
+  const askLogin = (forSeason: boolean) => {
+    if (canBrowse(route)) set({ login: { at: url, forSeason }, auth: "idle" });
+    else navigate(PATHS.welcome);
+  };
+  const openLogin = () => askLogin(false);
+  const closeLogin = () => set({ login: null, auth: "idle" });
+  // No Google a página sai do site: o botão fica travado até lá. Na janela, a volta
+  // é sempre para a página que está embaixo dela.
   const loginGoogle = () => {
-    setNext(getNext() ?? PATHS.home);
+    setNext(st.login ? st.login.at : getNext() ?? PATHS.home);
     login(signInWithGoogle, "busy");
   };
   const loginEmail = (email: string) => login(() => signInWithEmail(email), "sent");
@@ -333,7 +364,8 @@ export function useTez(): Tez {
   };
   // Quem veio de um produto, da busca ou do leitor volta para lá, já com o score.
   const goToPick = () => {
-    const keep = route.name === "product" || route.name === "post" || route.name === "search" || route.name === "scanner";
+    if (isGuest(st)) return askLogin(true);
+    const keep = canBrowse(route) && route.name !== "curation";
     set({ returnTo: keep ? currentUrl() : null, pendingSeason: st.season });
     navigate(PATHS.pick);
   };
@@ -388,7 +420,7 @@ export function useTez(): Tez {
   const forget = () => {
     clearSaved();
     setNext(null);
-    setSt({ ...INITIAL, accountState: "ready", auth: "idle" });
+    setSt((s) => ({ ...INITIAL, accountState: "ready", auth: "idle", postsTry: s.postsTry + 1 }));
     navigate(PATHS.welcome);
   };
   const logout = () => {
@@ -404,7 +436,7 @@ export function useTez(): Tez {
     goToPick, openCartelaFn, closeCartela, setTab, doSearch,
     openProductFn, closeProduct, openPostFn, closePost, toggleNotif, openLatest, retryPosts, goSearchTab, logout, onQuery,
     openEdit, setEdit, cancelEdit, saveEdit, dismissSaved,
-    loginGoogle, loginEmail, resetAuth, removeAccount, retrySeason,
+    openLogin, closeLogin, loginGoogle, loginEmail, resetAuth, removeAccount, retrySeason,
   };
 
   return {

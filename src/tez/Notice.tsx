@@ -20,8 +20,10 @@ export function NotFound({ T, fd }: { T: Theme; fd: string }) {
 }
 
 /** Busca sem resultado, ou código de um produto que ainda não temos: sugere um nome parecido ou, se não houver, pergunta qual é o produto. */
-export function NoResults({ query, T, fd, wide = false, onSearch }: {
+export function NoResults({ query, T, fd, wide = false, onSearch, onLogin }: {
   query: string; T: Theme; fd: string; wide?: boolean; onSearch: (term: string) => void;
+  /** Só sem conta (ver MissingProduct). */
+  onLogin?: () => void;
 }) {
   const near = didYouMean(query);
   const { title, text } = noResultText(query);
@@ -50,7 +52,7 @@ export function NoResults({ query, T, fd, wide = false, onSearch }: {
         {text}
       </div>
       {/* A key recomeça o formulário a cada busca. */}
-      {!near.length && <MissingProduct key={query} query={query} T={T} wide={wide} />}
+      {!near.length && <MissingProduct key={query} query={query} T={T} wide={wide} onLogin={onLogin} />}
     </div>
   );
 }

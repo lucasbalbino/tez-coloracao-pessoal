@@ -5,7 +5,7 @@ const KEY = "tez:v1";
 
 export interface Saved {
   season: string | null;
-  /** Já entrou na conta por aqui: a raiz espera o login em vez de piscar a entrada. */
+  /** Já entrou na conta por aqui: o site espera o login em vez de piscar a entrada ou o "Entrar". */
   entered: boolean;
 }
 
