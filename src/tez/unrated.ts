@@ -1107,6 +1107,7 @@ export const UNRATED: Unrated[] = [
     ["ffs00186", "Barbados Cherry"],
     ["ffs00156", "Coconut"],
   ]),
+  ...tones("fenty-msa", "muda", [["69535", "Strawberry Pop"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

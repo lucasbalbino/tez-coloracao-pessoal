@@ -4521,6 +4521,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-msa": {
+    brand: "Fenty Beauty",
+    name: "Match Stix Color Adaptive",
+    category: "BATOM E BLUSH · EM BASTÃO",
+    desc: "Bastão para bochechas e lábios, com cor que reage à pele.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
