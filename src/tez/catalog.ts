@@ -4615,6 +4615,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mari-lc": {
+    brand: "Mari Maria",
+    name: "Lip Candy",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, inspirado em doces brasileiros.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10514,6 +10522,13 @@ export const PRODUCTS: Product[] = [
     ["100974", "Morango", "#ef0020", "vermelho"],
     ["100975", "Tangerina", "#fe3a00", "vermelho alaranjado"],
     ["100979", "Pitaya", "#ff2999", "pink"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (códigos de barras) em 31/12/2026: mediana da amostra oficial inteira, sem os reflexos brancos.
+  // CONFERIR: A amostra é uma camada grossa: nos lábios, a cor fica mais leve. Doce de Leite é nude na descrição da marca e caramelo na amostra.
+  ...shades("mari-lc", "estimada", [
+    ["100981", "Brigadeiro", "#502b1c", "marrom escuro"],
+    ["100982", "Doce de Leite", "#8b4e30", "caramelo"],
+    ["100983", "Goiabada", "#84090c", "vermelho escuro"],
   ]),
 ];
 

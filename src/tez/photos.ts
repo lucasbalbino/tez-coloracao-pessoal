@@ -4311,4 +4311,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mari-lj-100978": mmk("BANANA.png?v=1791303224"),
   "mari-lj-100979": mmk("PITAYA.png?v=1791303217"),
   "mari-lj-100967": mmk("BUBBLEGUM-2.png?v=1791304950"),
+  "mari-lc-100981": mmk("lip-candy-brigadeiro.png?v=1797447972"),
+  "mari-lc-100982": mmk("lip-candy-doce-de-leite.png?v=1797447972"),
+  "mari-lc-100983": mmk("lip-candy-goiabada.png?v=1797447972"),
 };
