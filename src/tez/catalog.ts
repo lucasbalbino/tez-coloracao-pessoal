@@ -4379,6 +4379,15 @@ export const LINES = {
     desc: "Lápis labial de madeira, com uma versão incolor.",
     bareNames: true,
   },
+  "tracta-lbm": {
+    brand: "Tracta",
+    name: "Lip Balm",
+    category: "BÁLSAMO LABIAL · INCOLOR",
+    desc: "Bálsamo labial em bastão, sem cor.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

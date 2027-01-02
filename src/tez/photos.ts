@@ -4040,4 +4040,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-ldl-03": epo(221961, "7896032625303.jpg"),
   "tracta-ldl-04": epo(222402, "7896032627567-1.jpg"),
   "tracta-ldl-incolor": epo(245092, "7696.jpg"),
+  "tracta-lbm-hidratante": epo(338615, "9743-2.jpg"),
 };

@@ -3538,6 +3538,7 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-ldl-03": [{ code: "7896032625303", source: "varejo" }], // Vinho
   "tracta-ldl-04": [{ code: "7896032627567", source: "varejo" }], // Nude
   "tracta-ldl-incolor": [{ code: "7896032637696", source: "varejo" }], // Incolor
+  "tracta-lbm-hidratante": [{ code: "7896032649743", source: "varejo" }], // Hidratante
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

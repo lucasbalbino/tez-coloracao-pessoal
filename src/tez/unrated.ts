@@ -1066,6 +1066,7 @@ export const UNRATED: Unrated[] = [
   ...tones("tracta-pwl", "transparente", [["incolor", "Incolor"]]),
   ...tones("tracta-pwl", "amostra", [["vermelho", "Vermelho"]]),
   ...tones("tracta-ldl", "transparente", [["incolor", "Incolor"]]),
+  ...tones("tracta-lbm", "transparente", [["hidratante", "Hidratante"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */
