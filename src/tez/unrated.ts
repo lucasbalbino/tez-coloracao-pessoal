@@ -918,6 +918,13 @@ export const UNRATED: Unrated[] = [
     ["58", "58 Boneca"],
     ["60", "60 Vamp"],
   ]),
+  ...tones("dailus-ql", "amostra", [
+    ["02", "02 Rosa Êxtase"],
+    ["04", "04 Roxo Nostálgico"],
+    ["06", "06 Vermelho Frisson"],
+    ["08", "08 Marsalla Rústico"],
+    ["10", "10 Sangria Frutada"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

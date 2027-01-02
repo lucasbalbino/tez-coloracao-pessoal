@@ -3809,4 +3809,10 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-fm-06": qdb("67580/4b3fa7ef-9170-43dc-8aad-53c3bd396171-dailus-flamimos-06-exuberante-batom-cremoso-22g.png"),
   "dailus-fm-08": qdb("67581/b1846913-8bb1-4a9e-b0c5-9dab33238015-dailus-flamimos-08-rosa-raro-batom-matte-22g.png"),
   "dailus-fm-10": qdb("67582/377c51ac-3c48-4b70-b450-67568562bc01-dailus-flamimos-10-coradinho-batom-matte-22g.png"),
+  "dailus-ql-02": crm("09bf40806919b384ea0415951c7198c234d9d862.jpg"),
+  "dailus-ql-04": qdb("59184/fcd0f4b6-9802-4c8a-aeb3-1577c9cc474a-59184-dailus-coisas-de-quem-ama-04-roxo-nostalgico-batom-de-longa-duracao-3g.png"),
+  "dailus-ql-06": crm("b30abf7acaf12f3297121ab60ce5eec61cfcd4fe.jpg"),
+  "dailus-ql-08": crm("4a1741cf1d8f576ae8f89a69799b85198690c144.jpg"),
+  "dailus-ql-10": crm("2bc1a9f4a3b8a253b3b66b7fef9c3f820bbed2e2.jpg"),
+  "dailus-ql-12": qdb("59188/ebfc7632-2871-48bd-a20b-d27b2c07fa8a-59188-dailus-coisas-de-quem-ama-12-nude-grey-batom-de-longa-duracao-3g.png"),
 };

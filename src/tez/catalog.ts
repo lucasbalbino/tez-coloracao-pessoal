@@ -4161,6 +4161,12 @@ export const LINES = {
     category: "BATOM · CREMOSO E MATTE",
     desc: "Batom fino em bastão, com tons cremosos e matte.",
   },
+  "dailus-ql": {
+    brand: "Dailus",
+    name: "Coisas de Quem Ama",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9532,6 +9538,11 @@ export const PRODUCTS: Product[] = [
     ["06", "Exuberante", "#f6495c", "vermelho rosado"],
     ["08", "Rosa Raro", "#b80134", "vermelho cereja"],
     ["10", "Coradinho", "#ff3622", "vermelho"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: bala do batom, na face sem reflexo.
+  // CONFERIR: O Nude Grey foi lido em uma área pequena da bala.
+  ...shades("dailus-ql", "estimada", [
+    ["12", "Nude Grey", "#b07973", "nude rosado"],
   ]),
 ];
 
