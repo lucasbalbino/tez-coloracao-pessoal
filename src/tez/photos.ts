@@ -3796,4 +3796,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-nc-12": qdb("59163/892bd6c8-c3c9-4bf5-86af-a3e7f08937b4-dailus-nude-cada-um-tem-o-seu-12-caramelo-batom-liquido-46g.png"),
   "dailus-nc-14": qdb("59168/c6ea95c6-ecff-4615-b5fe-7bfd126ac190-dailus-nude-cada-um-tem-o-seu-14-puro-cacau-batom-liquido-46g.png"),
   "dailus-nc-16": qdb("59169/9c13c407-2907-4e0f-9115-91ccd4aa9d50-dailus-nude-cada-um-tem-o-seu-16-cinza-vinil-batom-liquido-46g.png"),
+  "dailus-nv-02": qdb("59143/606a11ff-36c7-44b8-8ab7-2c16117fc0fd-dailus-nude-cada-um-tem-o-seu-verniz-02-bala-de-leite-batom-cremoso-4g.png"),
+  "dailus-nv-04": qdb("59144/89d4d939-9574-4883-b00f-4783139e1d41-dailus-nude-cada-um-tem-o-seu-verniz-04-rose-batom-cremoso-4g.png"),
+  "dailus-nv-06": qdb("59145/f765f9b6-6683-4b23-820e-92cf67ee8623-dailus-nude-cada-um-tem-o-seu-verniz-06-crema-batom-cremoso-4g.png"),
+  "dailus-nv-08": qdb("59146/37f2c9e2-4263-4ad1-b8d2-fe666fd3f6b2-dailus-nude-cada-um-tem-o-seu-verniz-08-rosa-acai-batom-cremoso-4g.png"),
+  "dailus-nv-10": qdb("59147/e8df2c7b-d56a-43f8-9a2b-2d7817478f20-dailus-nude-cada-um-tem-o-seu-verniz-10-morena-batom-cremoso-4g.png"),
+  "dailus-nv-12": qdb("59148/16e9bedd-8395-451a-8dfa-f0a244663813-dailus-nude-cada-um-tem-o-seu-verniz-12-caramelo-batom-cremoso-4g.png"),
+  "dailus-nv-14": qdb("59149/5bd2b29b-3ea9-4120-b77d-0340b228e95f-dailus-nude-cada-um-tem-o-seu-verniz-14-puro-cacau-batom-cremoso-4g.png"),
+  "dailus-nv-16": qdb("59150/62503002-4da3-4474-a4c9-a70b1486b1ae-dailus-nude-cada-um-tem-o-seu-verniz-16-cinza-vinil-batom-cremoso-4g.png"),
 };

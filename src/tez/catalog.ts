@@ -4149,6 +4149,12 @@ export const LINES = {
     category: "BATOM LÍQUIDO · MATTE",
     desc: "Batom líquido de acabamento matte, em tons de nude.",
   },
+  "dailus-nv": {
+    brand: "Dailus",
+    name: "Nude Cada Um Tem o Seu Verniz",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de acabamento envernizado, em tons de nude.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9499,6 +9505,18 @@ export const PRODUCTS: Product[] = [
     ["12", "Caramelo", "#862d27", "marrom avermelhado"],
     ["14", "Puro Cacau", "#633030", "marrom avermelhado"],
     ["16", "Cinza Vinil", "#673439", "marrom avermelhado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("dailus-nv", "estimada", [
+    ["02", "Bala de Leite", "#eb9482", "rosa pêssego"],
+    ["04", "Rose", "#fb9598", "rosa nude"],
+    ["06", "Crema", "#d68475", "nude rosado"],
+    ["08", "Rosa Açaí", "#b64e4b", "rosa queimado"],
+    ["10", "Morena", "#a5685b", "nude terracota"],
+    ["12", "Caramelo", "#a35c48", "nude terracota"],
+    ["14", "Puro Cacau", "#6e4138", "marrom escuro"],
+    ["16", "Cinza Vinil", "#8d544f", "marrom avermelhado"],
   ]),
 ];
 
