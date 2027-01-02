@@ -72,7 +72,7 @@ test("depois da roda a pessoa segue para onde ia, nunca de volta à roda ou à a
 test("a busca ignora acento e ordem, e não inventa resultado", () => {
   assert.deepEqual(searchProducts("veil PESSEGO").map((p) => p.id), ["kiko-lmv-09"]);
   assert.deepEqual(searchProducts("vermelho veil").map((p) => p.id), ["kiko-lmv-11", "kiko-lmv-12", "kiko-lmv-13", "kiko-3dx-11"]);
-  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787", "vult-cl-103773", "c1g-mv-merlot", "c1g-mv-savana"]);
+  assert.deepEqual(searchProducts("velvet vinho").map((p) => p.id), ["kiko-vp-317", "kiko-fal-06", "bot-mrt-b59051", "rr-vlq-hb5785", "rr-vlq-hb5787", "vult-cl-103773", "c1g-mv-merlot", "c1g-mv-savana", "fenty-ivl-68569"]);
   assert.deepEqual(searchProducts("  "), []);
 });
 
@@ -528,7 +528,9 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   const nina = ["nina-cm-10330", "nina-cm-10331"];
   // Na Dailus, nenhuma loja publica os da Lapiseira Retrátil, que saiu do site.
   const dailus = ["02", "04", "06", "08"].map((c) => `dailus-lr-${c}`);
-  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g, ...detoni, ...nina, ...dailus]);
+  // Na Rare Beauty, estes tons só são vendidos dentro de kits.
+  const rare = ["kwp-kit-admired", "kwp-kit-darling", "spo-kit-worth", "spo-kit-beloved", "sps-kit-heart", "plg-kit-revive", "plg-kit-limitless", "plg-kit-twinkle"].map((c) => `rare-${c}`);
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g, ...detoni, ...nina, ...dailus, ...rare]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);
