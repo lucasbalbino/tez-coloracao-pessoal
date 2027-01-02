@@ -3636,6 +3636,13 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-slp-30615": [{ code: "0810763030615", source: "marca" }], // Unlocked
   "fenty-slp-30592v1": [{ code: "0840026670920", source: "marca" }], // Unveil
   "fenty-sts-81971": [{ code: "0840026681971", source: "marca" }], // Uncensored
+  "fenty-ssl-45133": [{ code: "0840026645133", source: "marca" }], // Bubble Rum
+  "fenty-ssl-45157": [{ code: "0840026645157", source: "marca" }], // Cookies & Cocoa
+  "fenty-ssl-45102": [{ code: "0840026645102", source: "marca" }], // Glazed
+  "fenty-ssl-45119": [{ code: "0840026645119", source: "marca" }], // Goji Gang
+  "fenty-ssl-45195": [{ code: "0840026645195", source: "marca" }], // Quartz Candy
+  "fenty-ssl-45188": [{ code: "0840026645188", source: "marca" }], // Retro Rose
+  "fenty-ssl-45171": [{ code: "0840026645171", source: "marca" }], // Vamps Who Brunch
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

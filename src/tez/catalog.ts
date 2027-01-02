@@ -4482,6 +4482,14 @@ export const LINES = {
     desc: "Batom fino em bastão retrátil, de acabamento matte.",
     bareNames: true,
   },
+  "fenty-ssl": {
+    brand: "Fenty Beauty",
+    name: "Slip Shine",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom translúcido de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10184,6 +10192,16 @@ export const PRODUCTS: Product[] = [
     ["79817", "Unlawful", "#1f0a07", "marrom escuro"],
     ["30615", "Unlocked", "#e42860", "vermelho rosado"],
     ["30592v1", "Unveil", "#a26652", "nude terracota"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra.
+  // CONFERIR: Todos os tons estão esgotados na loja oficial.
+  ...shades("fenty-ssl", "estimada", [
+    ["45133", "Bubble Rum", "#9f5641", "nude terracota"],
+    ["45157", "Cookies & Cocoa", "#d38372", "nude rosado"],
+    ["45102", "Glazed", "#f89d8b", "rosa pêssego"],
+    ["45119", "Goji Gang", "#b25d64", "malva rosado"],
+    ["45188", "Retro Rose", "#f08f94", "rosa nude"],
+    ["45171", "Vamps Who Brunch", "#76425e", "ameixa escuro"],
   ]),
 ];
 

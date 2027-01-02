@@ -4139,4 +4139,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fenty-slp-30615": fty("products/FB50002_FB5009.jpg?v=1762198478"),
   "fenty-slp-30592v1": fty("products/FB50002_FB5004.jpg?v=1762198480"),
   "fenty-sts-81971": fty("files/FB_S27_T2PRODUCT_ECOMM_STUNNASTIX_UNCENSORED_1200x1500_72DPI.jpg?v=1789594970"),
+  "fenty-ssl-45133": fty("products/FB40026_FB4086.jpg?v=1762198220"),
+  "fenty-ssl-45157": fty("products/FB40026_FB4087.jpg?v=1762198218"),
+  "fenty-ssl-45102": fty("products/FB40026_FB4083.jpg?v=1762198222"),
+  "fenty-ssl-45119": fty("products/FB40026_FB4084.jpg?v=1762198222"),
+  "fenty-ssl-45195": fty("products/FB40026_FB4091.jpg?v=1762198214"),
+  "fenty-ssl-45188": fty("products/FB40026_FB4090.jpg?v=1762198216"),
+  "fenty-ssl-45171": fty("products/FB40026_FB4089.jpg?v=1762198216"),
 };
