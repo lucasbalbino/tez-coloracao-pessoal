@@ -927,6 +927,13 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("dailus-qc", "amostra", [["02", "02 Love"]]),
   ...tones("dailus-qc", "transparente", [["04", "04 Crystal Ice"]]),
+  ...tones("dailus-qb", "amostra", [
+    ["02", "02 Rouge"],
+    ["04", "04 Nude Chic"],
+    ["06", "06 Pink Lemonade"],
+    ["08", "08 Orquídea Bloom"],
+    ["10", "10 Malbec"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

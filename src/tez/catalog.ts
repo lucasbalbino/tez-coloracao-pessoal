@@ -4173,6 +4173,12 @@ export const LINES = {
     category: "BATOM · PEROLADO",
     desc: "Batom em bastão cintilante.",
   },
+  "dailus-qb": {
+    brand: "Dailus",
+    name: "Lápis de Boca Coisas de Quem Ama",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial cremoso, de ponta macia.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

@@ -3817,4 +3817,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-ql-12": qdb("59188/ebfc7632-2871-48bd-a20b-d27b2c07fa8a-59188-dailus-coisas-de-quem-ama-12-nude-grey-batom-de-longa-duracao-3g.png"),
   "dailus-qc-02": crm("0facce68cae792458789e364a8a62593c2479da7.jpg"),
   "dailus-qc-04": qdb("59142/f66f11f2-4b1e-4da2-ac70-eb1a18b51d8c-59142-dailus-coisas-de-quem-ama-04-crystal-icebatom.png"),
+  "dailus-qb-02": crm("86e30392c9aa45ecf5507f3190fe4156cc607d75.jpg"),
+  "dailus-qb-04": crm("2b3c117767bd80992fb054df8dbe74acf8b6c858.jpg"),
+  "dailus-qb-06": crm("2b74fc9a12cffe4bc500d019de8a7dac291db6e2.jpg"),
+  "dailus-qb-08": crm("da0271f01c485ca79eb0c20229617141c4d7c359.jpg"),
 };
