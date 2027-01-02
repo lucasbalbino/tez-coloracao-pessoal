@@ -3485,6 +3485,16 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-sfm-energy": [{ code: "7896032699618", source: "varejo" }], // Energy
   "tracta-sfm-dangerous": [{ code: "7896032699649", source: "varejo" }], // Dangerous
   "tracta-sfm-provocative": [{ code: "7896032699670", source: "varejo" }], // Provocative
+  "tracta-bhi-51": [{ code: "7896032624870", source: "varejo" }], // Vino
+  "tracta-bhi-79": [{ code: "7896032630369", source: "varejo" }], // Mistério
+  "tracta-bhi-93": [{ code: "7896032637214", source: "varejo" }], // Bombom
+  "tracta-bhi-94": [{ code: "7896032637221", source: "varejo" }], // Rosê
+  "tracta-bhi-95": [{ code: "7896032637238", source: "varejo" }], // Lindo
+  "tracta-bhi-96": [{ code: "7896032637245", source: "varejo" }], // Tâmara
+  "tracta-bhi-97": [{ code: "7896032637252", source: "varejo" }], // Amor
+  "tracta-bhi-99": [{ code: "7896032638495", source: "varejo" }], // Buquê
+  "tracta-bhi-100": [{ code: "7896032638501", source: "varejo" }], // Love
+  "tracta-bhi-102": [{ code: "7896032638525", source: "varejo" }], // Pétala
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

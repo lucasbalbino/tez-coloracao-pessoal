@@ -4283,6 +4283,12 @@ export const LINES = {
     desc: "Batom líquido de acabamento semimatte e toque aveludado.",
     bareNames: true,
   },
+  "tracta-bhi": {
+    brand: "Tracta",
+    name: "Batom Hidratante Tracta",
+    category: "BATOM · CREMOSO",
+    desc: "Batom cremoso em bala, de alta cobertura.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9786,6 +9792,20 @@ export const PRODUCTS: Product[] = [
     ["energy", "Energy", "#b5011e", "vermelho"],
     ["dangerous", "Dangerous", "#771220", "vermelho escuro"],
     ["provocative", "Provocative", "#8b3a36", "marrom avermelhado"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: foto da bala do batom.
+  // CONFERIR: Brisa e Ouro são citados por uma loja, sem número, foto ou código: ficaram fora até haver uma fonte.
+  ...shades("tracta-bhi", "estimada", [
+    ["51", "Vino", "#411920", "vinho escuro"],
+    ["79", "Mistério", "#935758", "marrom rosado"],
+    ["93", "Bombom", "#833327", "marrom avermelhado"],
+    ["94", "Rosê", "#c86263", "rosa queimado"],
+    ["95", "Lindo", "#ae415a", "rosa queimado"],
+    ["96", "Tâmara", "#6c1b16", "vermelho escuro"],
+    ["97", "Amor", "#d05c71", "malva rosado"],
+    ["99", "Buquê", "#903b4e", "vinho"],
+    ["100", "Love", "#cf1623", "vermelho"],
+    ["102", "Pétala", "#942a71", "roxo"],
   ]),
 ];
 
