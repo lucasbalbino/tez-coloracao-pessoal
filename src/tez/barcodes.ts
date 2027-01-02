@@ -3133,6 +3133,275 @@ export const EANS: Record<string, Ean[]> = {
   "nina-gx-10044": [{ code: "7898667376421", source: "varejo" }], // Sedna
   "nina-gx-10045": [{ code: "7898667376414", source: "varejo" }], // Saturno
   "nina-gx-10046": [{ code: "7898667376407", source: "varejo" }], // Marte
+  "dailus-mt-100764": [{ code: "7894222036168", source: "marca" }], // Ballet
+  "dailus-mt-100804": [{ code: "7894222039695", source: "marca" }], // Rubi
+  "dailus-mt-100885": [{ code: "7894222043258", source: "marca" }], // Cherry
+  "dailus-mt-100765": [{ code: "7894222036175", source: "marca" }], // Marsala
+  "dailus-mt-100888": [{ code: "7894222043289", source: "marca" }], // Malva
+  "dailus-mt-100887": [{ code: "7894222043272", source: "marca" }], // Cappuccino
+  "dailus-mt-100886": [{ code: "7894222043265", source: "marca" }], // Choco
+  "dailus-mt-100766": [{ code: "7894222036182", source: "marca" }], // Sissone
+  "dailus-mt-100774": [{ code: "7894222037745", source: "marca" }], // Rosé
+  "dailus-mt-100802": [{ code: "7894222039671", source: "marca" }], // Nude
+  "dailus-mt-100803": [{ code: "7894222039688", source: "marca" }], // Fúcsia
+  "dailus-mt-100773": [{ code: "7894222037738", source: "marca" }], // Magenta
+  "dailus-mt-100772": [{ code: "7894222037721", source: "marca" }], // Sapatilha
+  "dailus-vc-100650": [{ code: "7894222021799", source: "marca" }], // Delicada
+  "dailus-vc-100652": [{ code: "7894222021812", source: "marca" }], // Desejada
+  "dailus-vc-100654": [{ code: "7894222021836", source: "marca" }], // Descolada
+  "dailus-vc-100656": [{ code: "7894222021850", source: "marca" }], // Divina
+  "dailus-vc-100658": [{ code: "7894222021874", source: "marca" }], // Divertida
+  "dailus-vc-100796": [{ code: "7894222039558", source: "marca" }], // Distraída
+  "dailus-vc-100797": [{ code: "7894222039565", source: "marca" }], // Desapegada
+  "dailus-vm-100651": [{ code: "7894222021805", source: "marca" }], // Doce
+  "dailus-vm-100653": [{ code: "7894222021829", source: "marca" }], // Descontraída
+  "dailus-vm-100655": [{ code: "7894222021843", source: "marca" }], // Desinibida
+  "dailus-vm-100657": [{ code: "7894222021867", source: "marca" }], // Desafiadora
+  "dailus-vm-100659": [{ code: "7894222021881", source: "marca" }], // Debochada
+  "dailus-vm-100798": [{ code: "7894222039572", source: "marca" }], // Desenrolada
+  "dailus-vm-100800": [{ code: "7894222039657", source: "marca" }], // Destemida
+  "dailus-vm-100801": [{ code: "7894222039664", source: "marca" }], // Decidida
+  "dailus-lc-100808": [{ code: "7894222040714", source: "marca" }], // Latte
+  "dailus-lc-100809": [{ code: "7894222040721", source: "marca" }], // Taupe
+  "dailus-lc-100810": [{ code: "7894222040738", source: "marca" }], // Mauva
+  "dailus-lc-100811": [{ code: "7894222040745", source: "marca" }], // Rosé
+  "dailus-lc-100812": [{ code: "7894222040752", source: "marca" }], // Cacau
+  "dailus-lc-100912": [{ code: "7894222043678", source: "marca" }], // Bombom de Cereja
+  "dailus-lc-100913": [{ code: "7894222043685", source: "marca" }], // Cereja Silvestre
+  "dailus-lc-100914": [{ code: "7894222043692", source: "marca" }], // Mocha Mousse
+  "dailus-lc-100915": [{ code: "7894222043708", source: "marca" }], // Pudim de Chocolate
+  "dailus-cc-100868": [{ code: "7894222042886", source: "marca" }], // Bombom de Cereja
+  "dailus-cc-100869": [{ code: "7894222042893", source: "marca" }], // Cereja Silvestre
+  "dailus-cc-100870": [{ code: "7894222042909", source: "marca" }], // Mocha Mousse
+  "dailus-cc-100871": [{ code: "7894222042916", source: "marca" }], // Pudim de Chocolate
+  "dailus-ma-100872": [{ code: "7894222042992", source: "marca" }], // Calda de Açúcar
+  "dailus-ma-100873": [{ code: "7894222043005", source: "marca" }], // Brigadeiro de Morango
+  "dailus-ma-100874": [{ code: "7894222043012", source: "marca" }], // Morangão
+  "dailus-ma-100875": [{ code: "7894222043029", source: "marca" }], // Cobertura Crocante
+  "dailus-gy-100806": [{ code: "7894222040684", source: "marca" }], // Candy
+  "dailus-gy-100807": [{ code: "7894222040691", source: "marca" }], // Cake
+  "dailus-gy-100805": [{ code: "7894222040677", source: "marca" }], // Cookie
+  "dailus-gt-100842": [{ code: "7894222042152", source: "marca" }], // Pink Glam
+  "dailus-gt-100843": [{ code: "7894222042169", source: "marca" }], // Peach Glow
+  "dailus-gt-100775": [{ code: "7894222037752", source: "marca" }], // Holo Bomb
+  "dailus-gt-100776": [{ code: "7894222037769", source: "marca" }], // Gold Glitter
+  "dailus-gt-100777": [{ code: "7894222037776", source: "marca" }], // Pink Glass
+  "dailus-lg-100712": [{ code: "7894222028842", source: "marca" }], // Incolor
+  "dailus-lo-100849": [{ code: "7894222042541", source: "marca" }], // Cereja
+  "dailus-lo-100850": [{ code: "7894222042558", source: "marca" }], // Uva
+  "dailus-tb-100714": [{ code: "7894222028880", source: "marca" }], // Frozen de Melancia
+  "dailus-tb-100715": [{ code: "7894222028897", source: "marca" }], // Margarita de Morango
+  "dailus-tb-100716": [{ code: "7894222028903", source: "marca" }], // Batida de Amora
+  "dailus-tg-100599": [{ code: "7894222020488", source: "marca" }], // Frozen de Melancia
+  "dailus-tg-100601": [{ code: "7894222020501", source: "marca" }], // Margarita de Morango
+  "dailus-tg-100713": [{ code: "7894222028866", source: "marca" }], // Batida de Amora
+  "dailus-tg-67307": [{ code: "7894222020495", source: "varejo" }], // Pink Lemonade
+  "dailus-tm-100943": [{ code: "7894222044361", source: "marca" }], // Criei Fanfic - Rosinha
+  "dailus-tm-100944": [{ code: "7894222044378", source: "marca" }], // Dei Block - Vermelhinho
+  "dailus-tm-100942": [{ code: "7894222044354", source: "marca" }], // Ficante Premium - Roxinho
+  "dailus-tm-100941": [{ code: "7894222044347", source: "marca" }], // Terapia em Dia - Marronzinho
+  "dailus-mo-100778": [{ code: "7894222037783", source: "marca" }], // Ice Cherry
+  "dailus-mo-100780": [{ code: "7894222037806", source: "marca" }], // Ice Grape
+  "dailus-mo-100779": [{ code: "7894222037790", source: "marca" }], // Ice Apple
+  "dailus-nu-01": [{ code: "7894222020693", source: "varejo" }], // Dona de Mim
+  "dailus-nu-02": [{ code: "7894222020709", source: "varejo" }], // Problema Meu
+  "dailus-nu-03": [{ code: "7894222020716", source: "varejo" }], // Faço Minhas Regras
+  "dailus-nu-04": [{ code: "7894222020723", source: "varejo" }], // Baseada em Afetos Reais
+  "dailus-nu-05": [{ code: "7894222020730", source: "varejo" }], // Propriedade de Ninguém
+  "dailus-nu-06": [{ code: "7894222020747", source: "varejo" }], // Bem Me Quero
+  "dailus-nu-07": [{ code: "7894222020754", source: "varejo" }], // Não Sou Todo Mundo
+  "dailus-nu-08": [{ code: "7894222020761", source: "varejo" }], // Minha Melhor Versão
+  "dailus-nu-09": [{ code: "7894222020778", source: "varejo" }], // Nasci Pronta
+  "dailus-nu-10": [{ code: "7894222020785", source: "varejo" }], // Não Me Compare
+  "dailus-nu-11": [{ code: "7894222020792", source: "varejo" }], // Bem Resolvida
+  "dailus-nu-12": [{ code: "7894222020808", source: "varejo" }], // Ousadia é Ser Eu
+  "dailus-nu-13": [{ code: "7894222021294", source: "varejo" }], // Quem Eu Quiser Ser
+  "dailus-nu-14": [{ code: "7894222021300", source: "varejo" }], // Edição Especial
+  "dailus-nu-15": [{ code: "7894222021317", source: "varejo" }], // Feita de Verdades
+  "dailus-nu-16": [{ code: "7894222021324", source: "varejo" }], // Nada Ofusca Meu Brilho
+  "dailus-nu-17": [{ code: "7894222021331", source: "varejo" }], // Fiz Porque Quis
+  "dailus-nu-18": [{ code: "7894222021348", source: "varejo" }], // Orgulho de Mim
+  "dailus-nu-19": [{ code: "7894222021355", source: "varejo" }], // Lutei, Venci
+  "dailus-nu-20": [{ code: "7894222021362", source: "varejo" }], // Resisto, Logo Existo
+  "dailus-nm-02": [{ code: "7894222020945", source: "varejo" }], // Problema Meu
+  "dailus-nm-03": [{ code: "7894222020952", source: "varejo" }], // Faço Minhas Regras
+  "dailus-nm-07": [{ code: "7894222020990", source: "varejo" }], // Não Sou Todo Mundo
+  "dailus-nm-08": [{ code: "7894222021003", source: "varejo" }], // Minha Melhor Versão
+  "dailus-nm-10": [{ code: "7894222021027", source: "varejo" }], // Não Me Compare
+  "dailus-nm-11": [{ code: "7894222021034", source: "varejo" }], // Bem Resolvida
+  "dailus-nm-12": [{ code: "7894222021041", source: "varejo" }], // Ousadia é Ser Eu
+  "dailus-nm-15": [{ code: "7894222021478", source: "varejo" }], // Feita de Verdades
+  "dailus-nm-17": [{ code: "7894222021492", source: "varejo" }], // Fiz Porque Quis
+  "dailus-nm-18": [{ code: "7894222021508", source: "varejo" }], // Orgulho de Mim
+  "dailus-nm-19": [{ code: "7894222021515", source: "varejo" }], // Lutei, Venci
+  "dailus-nb-01": [{ code: "7894222020938", source: "varejo" }], // Dona de Mim
+  "dailus-nb-04": [{ code: "7894222020969", source: "varejo" }], // Baseada em Afetos Reais
+  "dailus-nb-05": [{ code: "7894222020976", source: "varejo" }], // Propriedade de Ninguém
+  "dailus-nb-06": [{ code: "7894222020983", source: "varejo" }], // Bem Me Quero
+  "dailus-nb-09": [{ code: "7894222021010", source: "varejo" }], // Nasci Pronta
+  "dailus-nb-13": [{ code: "7894222021454", source: "varejo" }], // Quem Eu Quiser Ser
+  "dailus-nb-14": [{ code: "7894222021461", source: "varejo" }], // Edição Especial
+  "dailus-nb-16": [{ code: "7894222021485", source: "varejo" }], // Nada Ofusca Meu Brilho
+  "dailus-nb-20": [{ code: "7894222021522", source: "varejo" }], // Resisto, Logo Existo
+  "dailus-pd-62": [{ code: "7894222009391", source: "varejo" }], // Cobre Metalic
+  "dailus-pd-64": [{ code: "7894222009407", source: "varejo" }], // Marrom Brilhantina
+  "dailus-pd-66": [{ code: "7894222009414", source: "varejo" }], // Cereja Retrô
+  "dailus-pd-68": [{ code: "7894222009421", source: "varejo" }], // Ballet
+  "dailus-pd-70": [{ code: "7894222009438", source: "varejo" }], // Sapatilha
+  "dailus-pd-72": [{ code: "7894222009445", source: "varejo" }], // Bailarina
+  "dailus-pd-74": [{ code: "7894222009452", source: "varejo" }], // Fru Fru
+  "dailus-pd-76": [{ code: "7894222009469", source: "varejo" }], // Saia de Tule
+  "dailus-pd-78": [{ code: "7894222009476", source: "varejo" }], // Colan Marsalla
+  "dailus-pd-80": [{ code: "7894222009483", source: "varejo" }], // Mascavo
+  "dailus-pd-82": [{ code: "7894222009544", source: "varejo" }], // Sissone
+  "dailus-pd-86": [{ code: "7894222009568", source: "varejo" }], // Balancé
+  "dailus-pd-90": [{ code: "7894222009582", source: "varejo" }], // Jetés
+  "dailus-pd-94": [{ code: "7894222009605", source: "varejo" }], // Tiara de Seda
+  "dailus-pd-102": [{ code: "7894222009643", source: "varejo" }], // Cabaré
+  "dailus-pd-104": [{ code: "7894222009650", source: "varejo" }], // Pecado
+  "dailus-pd-108": [{ code: "7894222009674", source: "varejo" }], // Violet Metalic
+  "dailus-pd-110": [{ code: "7894222009681", source: "varejo" }], // Magnific
+  "dailus-pd-112": [{ code: "7894222009698", source: "varejo" }], // Sugar
+  "dailus-pd-114": [{ code: "7894222009704", source: "varejo" }], // Cherry Metalic
+  "dailus-pd-116": [{ code: "7894222009711", source: "varejo" }], // Summer Metalic
+  "dailus-pd-118": [{ code: "7894222009728", source: "varejo" }], // Winter
+  "dailus-pd-120": [{ code: "7894222009735", source: "varejo" }], // Whisky
+  "dailus-pd-122": [{ code: "7894222009742", source: "varejo" }], // Clicquot
+  "dailus-pd-124": [{ code: "7894222009759", source: "varejo" }], // Burlesque
+  "dailus-pd-126": [{ code: "7894222009766", source: "varejo" }], // Grey Trend
+  "dailus-pr-02": [{ code: "7894222005362", source: "varejo" }], // Arabesque
+  "dailus-pr-04": [{ code: "7894222005379", source: "varejo" }], // Atitude
+  "dailus-pr-06": [{ code: "7894222005386", source: "varejo" }], // Sissone
+  "dailus-pr-08": [{ code: "7894222005393", source: "varejo" }], // Ballet
+  "dailus-pr-10": [{ code: "7894222005409", source: "varejo" }], // Plié
+  "dailus-pr-12": [{ code: "7894222007205", source: "varejo" }], // Allegro
+  "dailus-pr-14": [{ code: "7894222007212", source: "varejo" }], // Balancé
+  "dailus-pr-16": [{ code: "7894222007229", source: "varejo" }], // Basque
+  "dailus-pr-20": [{ code: "7894222007243", source: "varejo" }], // Sapatilha
+  "dailus-pr-22": [{ code: "7894222007359", source: "varejo" }], // Laço de Fita
+  "dailus-pr-24": [{ code: "7894222007366", source: "varejo" }], // Bailarina
+  "dailus-pr-26": [{ code: "7894222007373", source: "varejo" }], // Meia Ponta
+  "dailus-pr-28": [{ code: "7894222007380", source: "varejo" }], // Fru Fru
+  "dailus-pr-30": [{ code: "7894222007458", source: "varejo" }], // Coquê Alto
+  "dailus-pr-32": [{ code: "7894222007403", source: "varejo" }], // Saia de Tule
+  "dailus-pr-34": [{ code: "7894222007410", source: "varejo" }], // Tiara de Seda
+  "dailus-pr-36": [{ code: "7894222007427", source: "varejo" }], // Arte nos Pés
+  "dailus-pr-38": [{ code: "7894222007434", source: "varejo" }], // Espetáculo
+  "dailus-pr-40": [{ code: "7894222007441", source: "varejo" }], // Silhueta
+  "dailus-pr-44": [{ code: "7894222008301", source: "varejo" }], // Marshmallow
+  "dailus-pr-46": [{ code: "7894222008318", source: "varejo" }], // Fuchsia
+  "dailus-pr-48": [{ code: "7894222008325", source: "varejo" }], // Mascavo
+  "dailus-pr-50": [{ code: "7894222008332", source: "varejo" }], // Shock
+  "dailus-pr-52": [{ code: "7894222008349", source: "varejo" }], // Cabaré
+  "dailus-pr-54": [{ code: "7894222008356", source: "varejo" }], // Pecado
+  "dailus-pr-56": [{ code: "7894222008363", source: "varejo" }], // Confete
+  "dailus-pr-58": [{ code: "7894222008370", source: "varejo" }], // Boneca
+  "dailus-pr-60": [{ code: "7894222008387", source: "varejo" }], // Vamp
+  "dailus-nc-02": [{ code: "7894222010625", source: "varejo" }], // Bala de Leite
+  "dailus-nc-04": [{ code: "7894222010632", source: "varejo" }], // Rose
+  "dailus-nc-06": [{ code: "7894222010649", source: "varejo" }], // Crema
+  "dailus-nc-08": [{ code: "7894222010656", source: "varejo" }], // Rosa Açaí
+  "dailus-nc-10": [{ code: "7894222010663", source: "varejo" }], // Morena
+  "dailus-nc-12": [{ code: "7894222010670", source: "varejo" }], // Caramelo
+  "dailus-nc-14": [{ code: "7894222010687", source: "varejo" }], // Puro Cacau
+  "dailus-nc-16": [{ code: "7894222010694", source: "varejo" }], // Cinza Vinil
+  "dailus-nv-02": [{ code: "7894222010540", source: "varejo" }], // Bala de Leite
+  "dailus-nv-04": [{ code: "7894222010557", source: "varejo" }], // Rose
+  "dailus-nv-06": [{ code: "7894222010564", source: "varejo" }], // Crema
+  "dailus-nv-08": [{ code: "7894222010571", source: "varejo" }], // Rosa Açaí
+  "dailus-nv-10": [{ code: "7894222010588", source: "varejo" }], // Morena
+  "dailus-nv-12": [{ code: "7894222010595", source: "varejo" }], // Caramelo
+  "dailus-nv-14": [{ code: "7894222010601", source: "varejo" }], // Puro Cacau
+  "dailus-nv-16": [{ code: "7894222010618", source: "varejo" }], // Cinza Vinil
+  "dailus-fm-02": [{ code: "7894222020334", source: "varejo" }], // Enamorado
+  "dailus-fm-04": [{ code: "7894222020341", source: "varejo" }], // Pluma Cor-de-Rosa
+  "dailus-fm-06": [{ code: "7894222020358", source: "varejo" }], // Exuberante
+  "dailus-fm-08": [{ code: "7894222020365", source: "varejo" }], // Rosa Raro
+  "dailus-fm-10": [{ code: "7894222020372", source: "varejo" }], // Coradinho
+  "dailus-ql-02": [{ code: "7894222009223", source: "varejo" }], // Rosa Êxtase
+  "dailus-ql-04": [{ code: "7894222009230", source: "varejo" }], // Roxo Nostálgico
+  "dailus-ql-06": [{ code: "7894222009247", source: "varejo" }], // Vermelho Frisson
+  "dailus-ql-08": [{ code: "7894222009254", source: "varejo" }], // Marsalla Rústico
+  "dailus-ql-10": [{ code: "7894222009261", source: "varejo" }], // Sangria Frutada
+  "dailus-ql-12": [{ code: "7894222009278", source: "varejo" }], // Nude Grey
+  "dailus-qc-02": [{ code: "7894222009285", source: "varejo" }], // Love
+  "dailus-qc-04": [{ code: "7894222009292", source: "varejo" }], // Crystal Ice
+  "dailus-qb-02": [{ code: "7894222009179", source: "varejo" }], // Rouge
+  "dailus-qb-04": [{ code: "7894222009186", source: "varejo" }], // Nude Chic
+  "dailus-qb-06": [{ code: "7894222009193", source: "varejo" }], // Pink Lemonade
+  "dailus-qb-08": [{ code: "7894222009209", source: "varejo" }], // Orquídea Bloom
+  "dailus-cm-02": [{ code: "7894222003016", source: "varejo" }], // Cup Sweet
+  "dailus-cm-04": [{ code: "7894222003023", source: "varejo" }], // Star
+  "dailus-cm-06": [{ code: "7894222003030", source: "varejo" }], // Cupcake
+  "dailus-cm-08": [{ code: "7894222003047", source: "varejo" }], // Lips Sexy
+  "dailus-cm-10": [{ code: "7894222003054", source: "varejo" }], // Lips Hot
+  "dailus-cm-12": [{ code: "7894222003061", source: "varejo" }], // Lips Classics
+  "dailus-cm-14": [{ code: "7894222003078", source: "varejo" }], // Big Party
+  "dailus-cm-16": [{ code: "7894222003085", source: "varejo" }], // My Dreams
+  "dailus-cm-18": [{ code: "7894222003092", source: "varejo" }], // Apple
+  "dailus-cm-20": [{ code: "7894222003382", source: "varejo" }], // My Love
+  "dailus-cm-22": [{ code: "7894222003399", source: "varejo" }], // Cute Baby
+  "dailus-cm-24": [{ code: "7894222003122", source: "varejo" }], // Cherry
+  "dailus-cm-26": [{ code: "7894222003962", source: "varejo" }], // Romã
+  "dailus-cm-28": [{ code: "7894222003979", source: "varejo" }], // Pitaia
+  "dailus-cm-30": [{ code: "7894222003986", source: "varejo" }], // Lichia
+  "dailus-cm-32": [{ code: "7894222004983", source: "varejo" }], // Lady
+  "dailus-cm-38": [{ code: "7894222005010", source: "varejo" }], // Glamurosa
+  "dailus-cm-40": [{ code: "7894222005027", source: "varejo" }], // Modelete
+  "dailus-cm-42": [{ code: "7894222005034", source: "varejo" }], // Sarada
+  "dailus-cm-44": [{ code: "7894222005058", source: "varejo" }], // Rebelde
+  "dailus-cm-46": [{ code: "7894222005041", source: "varejo" }], // Angelical
+  "dailus-cm-48": [{ code: "7894222005065", source: "varejo" }], // Delicada
+  "dailus-cm-50": [{ code: "7894222005072", source: "varejo" }], // Atrevida
+  "dailus-cm-52": [{ code: "7894222005089", source: "varejo" }], // Top
+  "dailus-cm-54": [{ code: "7894222005096", source: "varejo" }], // Perigosa
+  "dailus-cm-56": [{ code: "7894222005102", source: "varejo" }], // Sutil
+  "dailus-cm-58": [{ code: "7894222005119", source: "varejo" }], // Histérica
+  "dailus-cm-60": [{ code: "7894222005126", source: "varejo" }], // Cheirosa
+  "dailus-cm-62": [{ code: "7894222005133", source: "varejo" }], // Poderosa
+  "dailus-cm-64": [{ code: "7894222005140", source: "varejo" }], // Doce
+  "dailus-ck-02": [{ code: "7894222000299", source: "varejo" }], // Coral
+  "dailus-ck-04": [{ code: "7894222000305", source: "varejo" }], // Salmon
+  "dailus-ck-06": [{ code: "7894222000312", source: "varejo" }], // Laranja
+  "dailus-ck-08": [{ code: "7894222000329", source: "varejo" }], // Lilás
+  "dailus-ck-10": [{ code: "7894222000336", source: "varejo" }], // Rosa
+  "dailus-ck-12": [{ code: "7894222000343", source: "varejo" }], // Violeta
+  "dailus-ck-14": [{ code: "7894222000350", source: "varejo" }], // Grape
+  "dailus-ck-18": [{ code: "7894222000374", source: "varejo" }], // Cereja
+  "dailus-ck-20": [{ code: "7894222000381", source: "varejo" }], // Amora
+  "dailus-ck-22": [{ code: "7894222000398", source: "varejo" }], // Natural
+  "dailus-ck-24": [{ code: "7894222000404", source: "varejo" }], // Rosa Antigo
+  "dailus-ck-34": [{ code: "7894222000459", source: "varejo" }], // Framboesa
+  "dailus-ck-36": [{ code: "7894222000466", source: "varejo" }], // Russet
+  "dailus-ck-40": [{ code: "7894222000497", source: "varejo" }], // Vinho
+  "dailus-ck-42": [{ code: "7894222000503", source: "varejo" }], // Truffa
+  "dailus-ck-46": [{ code: "7894222000527", source: "varejo" }], // Canela
+  "dailus-ck-48": [{ code: "7894222000534", source: "varejo" }], // Chocolate
+  "dailus-ck-50": [{ code: "7894222000541", source: "varejo" }], // Caramelo
+  "dailus-ck-54": [{ code: "7894222000565", source: "varejo" }], // Telha
+  "dailus-ck-62": [{ code: "7894222000602", source: "varejo" }], // Marrom Perolado
+  "dailus-ck-66": [{ code: "7894222000626", source: "varejo" }], // Uva
+  "dailus-ck-68": [{ code: "7894222000633", source: "varejo" }], // Pink
+  "dailus-ck-70": [{ code: "7894222000640", source: "varejo" }], // Goiaba
+  "dailus-ck-72": [{ code: "7894222000961", source: "varejo" }], // Pitanga
+  "dailus-ck-74": [{ code: "7894222001265", source: "varejo" }], // Berinjela
+  "dailus-ck-76": [{ code: "7894222001289", source: "varejo" }], // Carmim
+  "dailus-ck-84": [{ code: "7894222001494", source: "varejo" }], // Tomate
+  "dailus-ck-88": [{ code: "7894222002781", source: "varejo" }], // Laranja Flúor
+  "dailus-ck-90": [{ code: "7894222002798", source: "varejo" }], // Angel
+  "dailus-ck-92": [{ code: "7894222002804", source: "varejo" }], // Pêssego
+  "dailus-ck-94": [{ code: "7894222002811", source: "varejo" }], // Lilac
+  "dailus-ck-96": [{ code: "7894222002972", source: "varejo" }], // Nude
+  "dailus-ck-98": [{ code: "7894222002989", source: "varejo" }], // Eletric
+  "dailus-ck-100": [{ code: "7894222002996", source: "varejo" }], // Up Kisses
+  "dailus-pg-avenue": [{ code: "7894222007564", source: "varejo" }], // Avenue
+  "dailus-pg-maldivas": [{ code: "7894222007601", source: "varejo" }], // Maldivas
+  "dailus-pg-florenca": [{ code: "7894222007618", source: "varejo" }], // Florença
+  "dailus-pg-bora-bora": [{ code: "7894222007656", source: "varejo" }], // Bora Bora
+  "dailus-pg-champs-elysees": [{ code: "7894222007571", source: "varejo" }], // Champs-Élysées
+  "dailus-pg-saint-tropez": [{ code: "7894222007649", source: "varejo" }], // Saint-Tropez
+  "dailus-pg-bali": [{ code: "7894222007595", source: "varejo" }], // Bali
+  "dailus-pg-dubai": [{ code: "7894222007632", source: "varejo" }], // Dubai
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
