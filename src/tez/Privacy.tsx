@@ -73,6 +73,7 @@ const SECTIONS: LegalSection[] = [
       ["Tracta", "As fotos dos batons desta marca são carregadas da loja Época Cosméticos e do Consulta Remédios, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Fenty Beauty", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Rare Beauty", "As fotos dos batons desta marca são carregadas do site dela, que por isso recebe o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
+      ["Mari Maria", "As fotos dos batons desta marca são carregadas do site dela, das lojas Beleza na Web (Grupo Boticário) e Época Cosméticos e do Consulta Remédios, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
       ["Eudora (Grupo Boticário)", "As fotos dos batons desta marca são carregadas do site dela e do Consulta Remédios, que por isso recebem o seu endereço IP. Não enviamos quem você é nem a sua cartela."],
     ],
     after: "Essas empresas atuam em vários países, por isso parte dos dados pode ser tratada fora do Brasil. Também podemos entregar dados quando a lei ou uma ordem judicial exigir.",

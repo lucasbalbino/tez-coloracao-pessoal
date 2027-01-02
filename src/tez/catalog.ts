@@ -68,6 +68,7 @@ export const BRAND_INFO: Record<string, string> = {
   Tracta: "Marca brasileira de maquiagem da Farmaervas.",
   "Fenty Beauty": "Marca de maquiagem criada por Rihanna em 2017.",
   "Rare Beauty": "Marca de maquiagem criada por Selena Gomez em 2020.",
+  "Mari Maria": "Marca brasileira de maquiagem criada por Mari Maria.",
 };
 
 export const LINES = {
@@ -4590,6 +4591,13 @@ export const LINES = {
     desc: "Bálsamo labial com cor suave e brilho intenso.",
     bareNames: true,
     sheer: true,
+  },
+  "mari-cm": {
+    brand: "Mari Maria",
+    name: "Creamy Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte aveludado.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -10435,6 +10443,40 @@ export const PRODUCTS: Product[] = [
     ["fgpsvl0004f2", "Nearly Mauve", "#973e4b", "vinho"],
     ["fgpsvl0005f2", "Nearly Apricot", "#cc4f55", "rosa queimado"],
     ["fgpsvl0006f1", "Nearly Petal", "#d68882", "rosa nude"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: tons atuais: amostra oficial do produto; tons antigos: traço do produto no varejo.
+  // CONFERIR: Maria Antônia: código de barras de uma só loja, fora da sequência dos outros.
+  ...shades("mari-cm", "estimada", [
+    ["100810", "Maria Clara", "#de7d6c", "nude rosado"],
+    ["100811", "Maria Claudia", "#954129", "marrom avermelhado"],
+    ["100812", "Maria Luisa", "#a54443", "marrom avermelhado"],
+    ["100813", "Maria Eduarda", "#b65842", "nude terracota"],
+    ["100814", "Maria Rosa", "#c7645e", "rosa queimado"],
+    ["100815", "Maria Julia", "#ad4d35", "laranja queimado"],
+    ["100816", "Maria Sofia", "#912918", "vermelho queimado"],
+    ["100817", "Maria Valentina", "#ac0000", "vermelho"],
+    ["100818", "Maria Liz", "#5e200d", "marrom escuro"],
+    ["100819", "Maria Isabel", "#3d0000", "vinho escuro"],
+    ["100820", "Maria Helena", "#930000", "vermelho escuro"],
+    ["100821", "Maria Isis", "#c00829", "vermelho"],
+    ["100822", "Maria Beatriz", "#5f1300", "marrom avermelhado"],
+    ["100823", "Maria Graça", "#b10000", "vermelho"],
+    ["100824", "Maria Antônia", "#7a0000", "vermelho escuro"],
+    ["ashy", "Ashy", "#d78675", "nude pêssego"],
+    ["blazing", "Blazing", "#b41526", "vermelho cereja"],
+    ["classy", "Classy", "#b86e78", "malva rosado"],
+    ["fancy", "Fancy", "#7a4c4c", "marrom rosado"],
+    ["frosty", "Frosty", "#c95f6b", "malva rosado"],
+    ["gala", "Gala", "#cc2b30", "vermelho"],
+    ["hazel-nude", "Hazel Nude", "#cf756a", "nude rosado"],
+    ["hera", "Hera", "#520713", "vinho escuro"],
+    ["lavish", "Lavish", "#b36964", "marrom rosado"],
+    ["lush", "Lush", "#764a38", "marrom"],
+    ["must-nude", "Must Nude", "#be6971", "malva rosado"],
+    ["posh", "Posh", "#c95d6c", "malva rosado"],
+    ["red-carpet", "Red Carpet", "#810f20", "vermelho escuro"],
+    ["rose-nude", "Rose Nude", "#dc8890", "rosa nude"],
+    ["sexy", "Sexy", "#d3105d", "pink magenta"],
   ]),
 ];
 

@@ -60,6 +60,7 @@ const dls = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1
 const frn = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0629/2058/9446/files/${file}?width=${px}`;
 const fty = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0341/3458/9485/${file}&width=${px}`;
 const rare = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0314/1143/7703/${file}&width=${px}`;
+const mmk = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0731/6147/4209/files/${file}&width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -4259,4 +4260,34 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "rare-svb-fgpsvl0004f2": rare("products/Glossy-Lip-Balm-NearlyMauve-SKU.jpg?v=1608610737"),
   "rare-svb-fgpsvl0005f2": rare("products/Glossy-Lip-Balm-NearlyApricot-SKU.jpg?v=1608610737"),
   "rare-svb-fgpsvl0006f1": rare("files/ECOMM-SV-GLOSSY-LIP-BALM-NEARLY-PETAL.jpg?v=1731537908"),
+  "mari-cm-100810": mmk("MARIA-CLARA.png?v=1791765162"),
+  "mari-cm-100811": mmk("MARIA-CLAUDIA.png?v=1791765177"),
+  "mari-cm-100812": mmk("MARIA-LUISA.png?v=1791765188"),
+  "mari-cm-100813": mmk("MARIA-EDUARDA.png?v=1791765198"),
+  "mari-cm-100814": mmk("MARIA-ROSA.png?v=1791765206"),
+  "mari-cm-100815": mmk("MARIA-JULIA.png?v=1791765131"),
+  "mari-cm-100816": mmk("MARIA-SOFIA.png?v=1791765136"),
+  "mari-cm-100817": mmk("MARIA-VALENTINA.png?v=1791765141"),
+  "mari-cm-100818": mmk("MARIA-LIZ.png?v=1791765152"),
+  "mari-cm-100819": mmk("MARIA-ISABEL.png?v=1791765156"),
+  "mari-cm-100820": mmk("MARIA-HELENA.png?v=1791765171"),
+  "mari-cm-100821": mmk("MARIA-ISIS.png?v=1791765182"),
+  "mari-cm-100822": mmk("MARIA-BEATRIZ.png?v=1791765193"),
+  "mari-cm-100823": mmk("MARIA-GRACA.png?v=1791765201"),
+  "mari-cm-100824": mmk("MARIA-ANTONIA.png?v=1791765105"),
+  "mari-cm-ashy": qdb("MP109509/de8e8470-3c91-45e9-8c5c-71ce331842de-mp109509-batom-creamy-matte-mari-maria-makeup-ashy.png"),
+  "mari-cm-blazing": qdb("MP109505/757877be-7e72-483e-afa9-c53fa81a06a3-mp109505-batom-creamy-matte-mari-maria-makeup-blazing.png"),
+  "mari-cm-classy": qdb("MP81934/9796f2d2-4714-426a-8161-86fe9c1c0bbc-mari-maria-makeup-creamy-matte-classy-batom-liquido-4ml.png"),
+  "mari-cm-fancy": qdb("MP81935/4355ae15-a2e1-4e94-9599-c9c3e2fd7355-mari-maria-makeup-creamy-matte-fancy-batom-liquido-4ml.png"),
+  "mari-cm-frosty": qdb("MP109508/186e2b21-7897-4c08-a61c-7d226dda5107-mp109508-batom-creamy-matte-mari-maria-makeup-frosty.png"),
+  "mari-cm-gala": qdb("MP81185/a142053e-0560-4eee-8321-9c2e14ef55c7-mari-maria-makeup-creamy-matte-gala-batom-liquido-4ml.png"),
+  "mari-cm-hazel-nude": qdb("MP109510/eeca3a4a-cad7-4ccd-8f8f-0e9ba86e8d30-mari-maria-makeup-creamy-matte-hazel-nude-batom-liquido-4ml.png"),
+  "mari-cm-hera": qdb("MP81186/b32b5ad3-82cc-4797-a2d9-df52a8cdaa29-mari-maria-makeup-creamy-matte-hera-batom-liquido-4ml.png"),
+  "mari-cm-lavish": qdb("MP81938/588b489e-2223-411b-ad92-fbb31d1ef16a-mari-maria-makeup-creamy-matte-lavish-batom-liquido-4ml.png"),
+  "mari-cm-lush": qdb("MP81187/7a070a1f-1464-45bd-b2bd-227990c0dd0b-mari-maria-makeup-creamy-matte-lush-batom-liquido-4ml.png"),
+  "mari-cm-must-nude": qdb("MP109506/68ee0c71-583c-4102-bc06-a4150351db2d-mp109506-batom-creamy-matte-mari-maria-makeup-must-nude.png"),
+  "mari-cm-posh": qdb("MP81940/f3d35f9e-6176-4307-904e-b5ba3e39a58b-mp81940-batom-creamy-matte-mari-maria-makeup-posh-4ml.png"),
+  "mari-cm-red-carpet": qdb("MP81941/e27a4723-3548-434b-858a-bb3f1517fb4e-mari-maria-makeup-creamy-matte-red-carpet-batom-liquido-4ml.png"),
+  "mari-cm-rose-nude": qdb("MP109507/88a9ee02-17f2-4827-85e3-19771d5e4407-mp109507-batom-creamy-matte-mari-maria-makeup-rose-nude.png"),
+  "mari-cm-sexy": qdb("MP81188/2d95f49f-b271-4c94-ad24-63793f9d9351-mp81188-batom-liquido-creamy-matte-mari-maria-makeup-sexy.png"),
 };
