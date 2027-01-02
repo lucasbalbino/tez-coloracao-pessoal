@@ -3412,6 +3412,10 @@ export const EANS: Record<string, Ean[]> = {
   "fran-lc-50202": [{ code: "7898724570632", source: "marca" }], // Pink Chilli
   "fran-lc-50203": [{ code: "7898724570885", source: "marca" }], // ChocoChilli
   "fran-lc-50204": [{ code: "7898724571356", source: "varejo" }], // GreenChilli
+  "fran-gl-40103": [{ code: "7898724572612", source: "varejo" }], // LipHoney
+  "fran-gl-40104": [{ code: "7898724572643", source: "marca" }], // Lip Bunny
+  "fran-gl-40106": [{ code: "7898724573503", source: "marca" }], // Franboesa
+  "fran-gl-40108": [{ code: "7898724573718", source: "marca" }], // Lip Bunny Triple
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

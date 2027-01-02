@@ -1015,6 +1015,15 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("fran-lc", "transparente", [["chilli23", "Chilli23"]]),
   ...tones("fran-lc", "muda", [["50204", "GreenChilli"]]),
+  ...tones("fran-gl", "transparente", [
+    ["40103", "LipHoney"],
+    ["lipbride", "Lip Bride"],
+  ]),
+  ...tones("fran-gl", "amostra", [
+    ["40106", "Franboesa"],
+    ["40108", "Lip Bunny Triple"],
+    ["liplove", "LipLove"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -4230,6 +4230,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fran-gl": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Gloss Fran",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho espelhado, quase todos com aplicador largo e embalagem colecionável.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9644,6 +9652,11 @@ export const PRODUCTS: Product[] = [
   ...shades("fran-lc", "estimada", [
     ["50202", "Pink Chilli", "#eab3c9", "rosa claro"],
     ["50203", "ChocoChilli", "#5e2a1a", "marrom avermelhado"],
+  ]),
+  // Cores lidas em franbyfr.com.br e Época Cosméticos em 02/01/2027: foto oficial da textura do Lip Bunny, reduzida para o brilho não pesar; os demais, sem leitura.
+  // CONFERIR: a textura do Lip Bunny tem partículas de brilho, que alteram a leitura (sem reduzir a foto, #6f4138).
+  ...shades("fran-gl", "estimada", [
+    ["40104", "Lip Bunny", "#764943", "marrom"],
   ]),
 ];
 
