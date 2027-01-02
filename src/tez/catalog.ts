@@ -4059,6 +4059,14 @@ export const LINES = {
     genericName: true,
     sheer: true,
   },
+  "dailus-lg": {
+    brand: "Dailus",
+    name: "Lip Gloss Dailus",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss incolor, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
