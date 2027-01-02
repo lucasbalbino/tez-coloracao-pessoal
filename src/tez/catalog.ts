@@ -4123,6 +4123,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte, em tons de nude.",
     genericName: true,
   },
+  "dailus-nb": {
+    brand: "Dailus",
+    name: "Nude Brilho",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido de acabamento brilhante, em tons de nude.",
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9431,6 +9438,19 @@ export const PRODUCTS: Product[] = [
     ["17", "Fiz Porque Quis", "#c8938e", "nude"],
     ["18", "Orgulho de Mim", "#be929c", "malva rosado"],
     ["19", "Lutei, Venci", "#91645e", "marrom taupe"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("dailus-nb", "estimada", [
+    ["01", "Dona de Mim", "#f8ab9d", "nude pêssego"],
+    ["04", "Baseada em Afetos Reais", "#f7c6c5", "rosa claro"],
+    ["05", "Propriedade de Ninguém", "#ffbeb2", "rosa claro"],
+    ["06", "Bem Me Quero", "#feb9c0", "rosa claro"],
+    ["09", "Nasci Pronta", "#f69e9f", "rosa nude"],
+    ["13", "Quem Eu Quiser Ser", "#ce7270", "rosa nude"],
+    ["14", "Edição Especial", "#eb8d7e", "rosa pêssego"],
+    ["16", "Nada Ofusca Meu Brilho", "#f5967e", "rosa pêssego"],
+    ["20", "Resisto, Logo Existo", "#a75c52", "nude terracota"],
   ]),
 ];
 

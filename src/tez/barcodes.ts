@@ -3234,6 +3234,15 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-nm-17": [{ code: "7894222021492", source: "varejo" }], // Fiz Porque Quis
   "dailus-nm-18": [{ code: "7894222021508", source: "varejo" }], // Orgulho de Mim
   "dailus-nm-19": [{ code: "7894222021515", source: "varejo" }], // Lutei, Venci
+  "dailus-nb-01": [{ code: "7894222020938", source: "varejo" }], // Dona de Mim
+  "dailus-nb-04": [{ code: "7894222020969", source: "varejo" }], // Baseada em Afetos Reais
+  "dailus-nb-05": [{ code: "7894222020976", source: "varejo" }], // Propriedade de Ninguém
+  "dailus-nb-06": [{ code: "7894222020983", source: "varejo" }], // Bem Me Quero
+  "dailus-nb-09": [{ code: "7894222021010", source: "varejo" }], // Nasci Pronta
+  "dailus-nb-13": [{ code: "7894222021454", source: "varejo" }], // Quem Eu Quiser Ser
+  "dailus-nb-14": [{ code: "7894222021461", source: "varejo" }], // Edição Especial
+  "dailus-nb-16": [{ code: "7894222021485", source: "varejo" }], // Nada Ofusca Meu Brilho
+  "dailus-nb-20": [{ code: "7894222021522", source: "varejo" }], // Resisto, Logo Existo
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

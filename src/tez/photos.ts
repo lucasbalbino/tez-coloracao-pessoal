@@ -3725,4 +3725,13 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-nm-17": qdb("71150/6a48372e-8103-4162-af48-d151c368ba09-dailus-nude-17-fiz-porque-quis-batom-liquido-4ml.png"),
   "dailus-nm-18": qdb("71151/9073e104-dfe6-4985-960d-d10f83172ed6-dailus-nude-18-orgulho-de-mim-batom-liquido-4ml.png"),
   "dailus-nm-19": qdb("71152/b8df39d9-e113-4aec-a464-13bdeac157ad-dailus-nude-19-lutei-venci-batom-liquido-4ml.png"),
+  "dailus-nb-01": qdb("71134/8657aeef-b601-419d-bf8b-bcd81c5e70e4-dailus-nude-01-dona-de-mim-batom-liquido-4ml.png"),
+  "dailus-nb-04": qdb("71137/b8d0d1d8-68f0-4a19-a004-ba96acf01045-dailus-nude-04-baseada-em-afetos-reais-batom-liquido-4ml.png"),
+  "dailus-nb-05": qdb("71138/b6328b87-8d88-418c-946f-e52cacb6fde0-dailus-nude-05-propriedade-de-ninguem-batom-liquido-4ml.png"),
+  "dailus-nb-06": qdb("71139/0407f033-69d9-463a-a6f3-20b47f1875ab-dailus-nude-06-bem-me-quero-batom-liquido-4ml.png"),
+  "dailus-nb-09": qdb("71142/32b84126-c76c-46bc-96a6-2a175bfed326-dailus-nude-09-nasci-pronta-batom-liquido-4ml.png"),
+  "dailus-nb-13": crm("274824ae098264c3368241d227a5ecb4ff7d8b47.jpg"),
+  "dailus-nb-14": qdb("71147/539efbf4-3045-4ae8-ae55-b392123b003f-dailus-nude-14-edicao-especial-batom-liquido-4ml.png"),
+  "dailus-nb-16": qdb("71149/2d038501-d136-4f69-9b1d-43f921215ab7-dailus-nude-16-nada-ofusca-meu-brilho-batom-liquido-4ml.png"),
+  "dailus-nb-20": qdb("71153/3050d4c2-80f7-407b-87eb-6c73b1f9c59a-dailus-nude-20-resisto-logo-existo-batom-liquido-4ml.png"),
 };
