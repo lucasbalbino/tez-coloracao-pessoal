@@ -3178,6 +3178,9 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-ma-100873": [{ code: "7894222043005", source: "marca" }], // Brigadeiro de Morango
   "dailus-ma-100874": [{ code: "7894222043012", source: "marca" }], // Morangão
   "dailus-ma-100875": [{ code: "7894222043029", source: "marca" }], // Cobertura Crocante
+  "dailus-gy-100806": [{ code: "7894222040684", source: "marca" }], // Candy
+  "dailus-gy-100807": [{ code: "7894222040691", source: "marca" }], // Cake
+  "dailus-gy-100805": [{ code: "7894222040677", source: "marca" }], // Cookie
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

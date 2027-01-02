@@ -4042,6 +4042,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "dailus-gy": {
+    brand: "Dailus",
+    name: "Lip Glossy",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido, com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9287,6 +9295,13 @@ export const PRODUCTS: Product[] = [
     ["100913", "Cereja Silvestre", "#a6314d", "vinho"],
     ["100914", "Mocha Mousse", "#dc8e7e", "nude pêssego"],
     ["100915", "Pudim de Chocolate", "#5b302c", "marrom escuro"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do gloss, na parte de cor cheia.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("dailus-gy", "estimada", [
+    ["100806", "Candy", "#eb7572", "rosa coral"],
+    ["100807", "Cake", "#cb676c", "rosa nude"],
+    ["100805", "Cookie", "#ba7366", "nude terracota"],
   ]),
 ];
 
