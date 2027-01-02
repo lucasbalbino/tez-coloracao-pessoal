@@ -3313,6 +3313,11 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-nv-12": [{ code: "7894222010595", source: "varejo" }], // Caramelo
   "dailus-nv-14": [{ code: "7894222010601", source: "varejo" }], // Puro Cacau
   "dailus-nv-16": [{ code: "7894222010618", source: "varejo" }], // Cinza Vinil
+  "dailus-fm-02": [{ code: "7894222020334", source: "varejo" }], // Enamorado
+  "dailus-fm-04": [{ code: "7894222020341", source: "varejo" }], // Pluma Cor-de-Rosa
+  "dailus-fm-06": [{ code: "7894222020358", source: "varejo" }], // Exuberante
+  "dailus-fm-08": [{ code: "7894222020365", source: "varejo" }], // Rosa Raro
+  "dailus-fm-10": [{ code: "7894222020372", source: "varejo" }], // Coradinho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

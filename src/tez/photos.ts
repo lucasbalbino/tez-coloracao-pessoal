@@ -3804,4 +3804,9 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-nv-12": qdb("59148/16e9bedd-8395-451a-8dfa-f0a244663813-dailus-nude-cada-um-tem-o-seu-verniz-12-caramelo-batom-cremoso-4g.png"),
   "dailus-nv-14": qdb("59149/5bd2b29b-3ea9-4120-b77d-0340b228e95f-dailus-nude-cada-um-tem-o-seu-verniz-14-puro-cacau-batom-cremoso-4g.png"),
   "dailus-nv-16": qdb("59150/62503002-4da3-4474-a4c9-a70b1486b1ae-dailus-nude-cada-um-tem-o-seu-verniz-16-cinza-vinil-batom-cremoso-4g.png"),
+  "dailus-fm-02": qdb("67578/1f5ac847-bb6a-4376-bc4f-61534f461b3f-dailus-flamimos-02-enamorado-batom-cremoso-22g.png"),
+  "dailus-fm-04": qdb("67579/23271ebb-2c4f-4d06-a036-d89b713d41d4-dailus-flamimos-04-pluma-corderosa-batom-cremoso-22g.png"),
+  "dailus-fm-06": qdb("67580/4b3fa7ef-9170-43dc-8aad-53c3bd396171-dailus-flamimos-06-exuberante-batom-cremoso-22g.png"),
+  "dailus-fm-08": qdb("67581/b1846913-8bb1-4a9e-b0c5-9dab33238015-dailus-flamimos-08-rosa-raro-batom-matte-22g.png"),
+  "dailus-fm-10": qdb("67582/377c51ac-3c48-4b70-b450-67568562bc01-dailus-flamimos-10-coradinho-batom-matte-22g.png"),
 };

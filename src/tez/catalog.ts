@@ -4155,6 +4155,12 @@ export const LINES = {
     category: "BATOM · BRILHANTE",
     desc: "Batom em bastão de acabamento envernizado, em tons de nude.",
   },
+  "dailus-fm": {
+    brand: "Dailus",
+    name: "Fla.Mimos",
+    category: "BATOM · CREMOSO E MATTE",
+    desc: "Batom fino em bastão, com tons cremosos e matte.",
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9517,6 +9523,15 @@ export const PRODUCTS: Product[] = [
     ["12", "Caramelo", "#a35c48", "nude terracota"],
     ["14", "Puro Cacau", "#6e4138", "marrom escuro"],
     ["16", "Cinza Vinil", "#8d544f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  // CONFERIR: O 08 Rosa Raro foi lido na bala; apesar do nome, é vermelho.
+  ...shades("dailus-fm", "estimada", [
+    ["02", "Enamorado", "#d06867", "rosa coral"],
+    ["04", "Pluma Cor-de-Rosa", "#ff869b", "rosa claro"],
+    ["06", "Exuberante", "#f6495c", "vermelho rosado"],
+    ["08", "Rosa Raro", "#b80134", "vermelho cereja"],
+    ["10", "Coradinho", "#ff3622", "vermelho"],
   ]),
 ];
 
