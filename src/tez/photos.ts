@@ -3919,4 +3919,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fran-st-90101": epo(503057, "alm-multifuncional-franciny-ehlke-stick-tint-we-love-balm-pink-4.jpg"),
   "fran-st-90102": frn("7898969501897-0.jpg"),
   "fran-ll-01": epo(1097549, "17570081032013.jpg"),
+  "fran-cl-01": frn("choeyes-fran-by-franciny-ehlke-02.jpg"),
 };

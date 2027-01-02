@@ -4261,6 +4261,13 @@ export const LINES = {
     desc: "Lápis labial apontável em tom rosado, vendido no Love Kit.",
     bareNames: true,
   },
+  "fran-cl": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Chocoliner",
+    category: "LÁPIS · OLHOS E LÁBIOS",
+    desc: "Lápis marrom apontável para olhos e contorno dos lábios.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
