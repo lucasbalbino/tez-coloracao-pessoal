@@ -62,6 +62,9 @@ npm run deploy
       vêm da loja dela no Rappi: confirmar também com ele.
 - [ ] Autorização da Nina Makeup para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons que saíram do site
       vêm da Sunset Cosméticos e da Lily Makeup Store: confirmar também com essas lojas.
+- [ ] Autorização da Dailus para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons que saíram do site vêm da
+      Beleza na Web e do Consulta Remédios: confirmar também com essas lojas. Confirmar se as linhas com Mentos e
+      Fla.Mimos dependem de mais alguém.
 - [ ] Autorização das vinte e uma marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.

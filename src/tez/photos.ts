@@ -2,9 +2,9 @@
 //
 // As fotos são da Kiko Milano, da Quem Disse, Berenice?, da Bruna Tavares, da Natura, da
 // Maybelline, da Boca Rosa, da MAC, da Mascavo, da Vic Beauté, da Océane, da Mary Kay, da Payot, da
-// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela, da Contém 1g, da Detoni Beauty e da Nina
-// Makeup: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
-// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela, da Detoni Beauty e da Nina Makeup vem de lojas.
+// Eudora, d'O Boticário, da Avon, da Ruby Rose, da Vult, da Vizzela, da Contém 1g, da Detoni Beauty, da Nina
+// Makeup e da Dailus: para avaliação, com acesso restrito. Divulgar o site com elas depende da autorização de cada marca (ver "Antes de divulgar" no
+// README). Parte das fotos da Océane, da Eudora, da Vult, da Vizzela, da Detoni Beauty, da Nina Makeup e da Dailus vem de lojas.
 //
 // Aqui há só os endereços. Não copie os arquivos para o projeto: o repositório é
 // público. Sem foto, ou se ela falhar, o cartão mostra o fundo listrado.
@@ -55,6 +55,8 @@ const rap = (file: string) => () => `https://images.rappi.com.br/products/${file
 const nin = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0631/7303/4045/files/${file}&width=${px}`;
 /** Os tons da Nina Makeup que saíram do site dela usam as fotos da Sunset e da Lily Makeup Store, de um tamanho só. */
 const lly = (file: string) => () => `https://cdn.awsli.com.br/1370/1370661/produto/${file}`;
+/** Os tons da Dailus que saíram do site dela usam as fotos da Beleza na Web (`qdb`) e do Consulta Remédios (`crm`). */
+const dls = (file: string) => (px: number) => `https://cdn.shopify.com/s/files/1/0936/1702/9411/files/${file}&width=${px}`;
 
 export const PHOTOS: Record<string, (px: number) => string> = {
   "kiko-lmv-01": eva("20caf0ad-9ef7-8ec4-5f17-68acaf0fae81"),
@@ -3622,4 +3624,17 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "nina-gx-10044": nin("sednatextura_e587d18e-6652-414d-a933-57da2eca7edc.png?v=1770655978"),
   "nina-gx-10045": nin("saturnotextura_e739fb53-3c29-421c-b5e3-78e6b8c8afa8.png?v=1770656011"),
   "nina-gx-10046": nin("martetextura_c0c10970-e1f6-4cd2-a76e-a003c40e3c50.png?v=1770656048"),
+  "dailus-mt-100764": dls("7894222036168_1_6a90babe-4bf7-4a06-b760-e232d986ee31.png?v=1754079058"),
+  "dailus-mt-100804": dls("800x915---SITE---LIQUIDO---ABERTO-COM-CAIXA---RUBI_1_bda1d1d3-a751-4fa5-9210-2dd8d1ad78bf.png?v=1753124700"),
+  "dailus-mt-100885": dls("800X915-CHERRY-01.jpg?v=1781269079"),
+  "dailus-mt-100765": dls("7894222036175_1.png?v=1753124698"),
+  "dailus-mt-100888": dls("800X915-MALVA-01.jpg?v=1781269754"),
+  "dailus-mt-100887": dls("800X915-CAPPUCCINO-01_jpg.jpg?v=1781268823"),
+  "dailus-mt-100886": dls("800X915-CHOCO-01.jpg?v=1781269429"),
+  "dailus-mt-100766": dls("7894222036182_1.png?v=1753124702"),
+  "dailus-mt-100774": dls("7894222037745_1.png?v=1753124701"),
+  "dailus-mt-100802": dls("800x915---SITE---LIQUIDO---ABERTO-COM-CAIXA---NUDE--1.png?v=1753124704"),
+  "dailus-mt-100803": qdb("MP153138/ab9a363d-ce5e-4581-9994-afd8d19c919d-mp153138-batom-liquido-dailus-matte-12h-cor-fucscia-5ml.png"),
+  "dailus-mt-100773": qdb("MP100604/5f5847dc-7571-4318-8871-1d2fcf8c990a-mp100604-dailus-batom-liquido-matte-12h-magenta.png"),
+  "dailus-mt-100772": qdb("MP100598/ffb81a7c-7b2d-4c26-b73e-6958e0d285c0-mp100598-dailus-batom-liquido-matte-12h-sapatilha.png"),
 };

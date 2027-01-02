@@ -3133,6 +3133,19 @@ export const EANS: Record<string, Ean[]> = {
   "nina-gx-10044": [{ code: "7898667376421", source: "varejo" }], // Sedna
   "nina-gx-10045": [{ code: "7898667376414", source: "varejo" }], // Saturno
   "nina-gx-10046": [{ code: "7898667376407", source: "varejo" }], // Marte
+  "dailus-mt-100764": [{ code: "7894222036168", source: "marca" }], // Ballet
+  "dailus-mt-100804": [{ code: "7894222039695", source: "marca" }], // Rubi
+  "dailus-mt-100885": [{ code: "7894222043258", source: "marca" }], // Cherry
+  "dailus-mt-100765": [{ code: "7894222036175", source: "marca" }], // Marsala
+  "dailus-mt-100888": [{ code: "7894222043289", source: "marca" }], // Malva
+  "dailus-mt-100887": [{ code: "7894222043272", source: "marca" }], // Cappuccino
+  "dailus-mt-100886": [{ code: "7894222043265", source: "marca" }], // Choco
+  "dailus-mt-100766": [{ code: "7894222036182", source: "marca" }], // Sissone
+  "dailus-mt-100774": [{ code: "7894222037745", source: "marca" }], // Rosé
+  "dailus-mt-100802": [{ code: "7894222039671", source: "marca" }], // Nude
+  "dailus-mt-100803": [{ code: "7894222039688", source: "marca" }], // Fúcsia
+  "dailus-mt-100773": [{ code: "7894222037738", source: "marca" }], // Magenta
+  "dailus-mt-100772": [{ code: "7894222037721", source: "marca" }], // Sapatilha
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

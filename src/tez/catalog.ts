@@ -63,6 +63,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Contém 1g": "Marca brasileira de maquiagem.",
   "Detoni Beauty": "Marca brasileira de maquiagem vegana.",
   "Nina Makeup": "Marca brasileira de maquiagem criada em Balsas, no Maranhão.",
+  Dailus: "Marca brasileira de maquiagem e esmaltes.",
 };
 
 export const LINES = {
@@ -3996,6 +3997,13 @@ export const LINES = {
     desc: "Gloss translúcido com partículas de brilho, de edição limitada.",
     bareNames: true,
     sheer: true,
+  },
+  "dailus-mt": {
+    brand: "Dailus",
+    name: "Matte 12h",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -9189,6 +9197,23 @@ export const PRODUCTS: Product[] = [
     ["10261", "Rainha da Vaquejada", "#dc238e", "pink magenta"],
     ["10262", "Céu Estrelado", "#8d4350", "malva escuro"],
     ["10263", "Musa do Rodeio", "#ca4a58", "rosa queimado"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra chapada; nos quatro tons novos (Cherry, Malva, Cappuccino e Choco), frasco de frente.
+  // CONFERIR: Cherry, Malva, Cappuccino e Choco foram lidos no frasco, que sai mais escuro; o Malva é o mais incerto.
+  ...shades("dailus-mt", "estimada", [
+    ["100764", "Ballet", "#77000e", "vermelho escuro"],
+    ["100804", "Rubi", "#940017", "vermelho escuro"],
+    ["100885", "Cherry", "#7a1130", "vinho"],
+    ["100765", "Marsala", "#7e3737", "marrom avermelhado"],
+    ["100888", "Malva", "#833041", "vinho"],
+    ["100887", "Cappuccino", "#773c34", "marrom avermelhado"],
+    ["100886", "Choco", "#8d4d4f", "marrom rosado"],
+    ["100766", "Sissone", "#9e6353", "nude terracota"],
+    ["100774", "Rosé", "#b56578", "malva rosado"],
+    ["100802", "Nude", "#d5777b", "rosa nude"],
+    ["100803", "Fúcsia", "#a3294e", "vermelho rosado"],
+    ["100773", "Magenta", "#9d2a44", "vinho"],
+    ["100772", "Sapatilha", "#561e28", "vinho escuro"],
   ]),
 ];
 
