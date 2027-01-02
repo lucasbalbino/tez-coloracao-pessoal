@@ -3644,4 +3644,12 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-vc-100658": dls("7894222021874_1.webp?v=1751499768"),
   "dailus-vc-100796": dls("800x915---SITE---ABERTO---VEGANO-11--1.png?v=1753124791"),
   "dailus-vc-100797": dls("800x915---SITE---ABERTO---VEGANO-12--1.png?v=1753124792"),
+  "dailus-vm-100651": dls("7894222021805_1.webp?v=1751501479"),
+  "dailus-vm-100653": dls("7894222021829_1.webp?v=1751501359"),
+  "dailus-vm-100655": dls("7894222021843_1.webp?v=1751501421"),
+  "dailus-vm-100657": dls("7894222021867_1.webp?v=1760044690"),
+  "dailus-vm-100659": dls("7894222021881_1.webp?v=1751501209"),
+  "dailus-vm-100798": dls("800x915---SITE---ABERTO---VEGANO-13.png?v=1753124794"),
+  "dailus-vm-100800": dls("800x915---SITE---ABERTO---VEGANO-14.png?v=1753124793"),
+  "dailus-vm-100801": dls("800x915---SITE---ABERTO---VEGANO-15_d2d07b7a-9746-4959-a423-8bf8185ceb7c.png?v=1754079288"),
 };

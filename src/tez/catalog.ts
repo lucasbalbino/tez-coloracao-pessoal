@@ -4012,6 +4012,13 @@ export const LINES = {
     desc: "Batom em bastão de acabamento cremoso, com brilho.",
     bareNames: true,
   },
+  "dailus-vm": {
+    brand: "Dailus",
+    name: "Batom Vegano Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte aveludado.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9232,6 +9239,18 @@ export const PRODUCTS: Product[] = [
     ["100658", "Divertida", "#921022", "vermelho escuro"],
     ["100796", "Distraída", "#b77b7a", "nude rosado"],
     ["100797", "Desapegada", "#c1828b", "malva rosado"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, sem reflexo nem borda.
+  // CONFERIR: Desenrolada e Destemida têm reflexo e podem ter saído mais claras.
+  ...shades("dailus-vm", "estimada", [
+    ["100651", "Doce", "#c55869", "malva rosado"],
+    ["100653", "Descontraída", "#914640", "marrom avermelhado"],
+    ["100655", "Desinibida", "#7e3641", "malva escuro"],
+    ["100657", "Desafiadora", "#a60811", "vermelho"],
+    ["100659", "Debochada", "#682e2e", "marrom avermelhado"],
+    ["100798", "Desenrolada", "#b26d73", "malva rosado"],
+    ["100800", "Destemida", "#9a564f", "marrom rosado"],
+    ["100801", "Decidida", "#752d31", "marrom avermelhado"],
   ]),
 ];
 
