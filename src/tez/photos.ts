@@ -3886,4 +3886,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-ck-96": crm("660f9bc8c1bb5ce854b62e9b91ec42d4599e4a64.jpg"),
   "dailus-ck-98": crm("11239c5e200341886c6af726f337e2c05d314dd6.jpg"),
   "dailus-ck-100": qdb("59126/26a754be-1e06-421e-b0a8-8c51290880f3-59126-dailus-100-up-kisses-batom-3g.png"),
+  "dailus-lr-02": qdb("59197/24e5df95-d9ae-4ce1-b2de-e762b18a771a-59197-dailus-02-natural-lapis-labial-retrail.png"),
+  "dailus-lr-04": qdb("59198/c62c6037-6c50-48ff-8cfe-78a8665fce76-59198-dailus-04-marrom-lapis-labial-retrail.png"),
+  "dailus-lr-06": qdb("59199/710e027b-abe1-4126-a778-491d37f84a65-59199-dailus-06-terra-cota-lapis-labial-retrail.png"),
+  "dailus-lr-08": qdb("59200/f51fe779-a353-4cff-a644-1319a3f569c8-59200-dailus-08-tea-rose-lapis-labial-retrail.png"),
 };

@@ -4191,6 +4191,13 @@ export const LINES = {
     category: "BATOM · CREMOSO",
     desc: "Batom em bastão de acabamento cremoso, com brilho.",
   },
+  "dailus-lr": {
+    brand: "Dailus",
+    name: "Lapiseira Retrátil Labial",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil.",
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9584,6 +9591,13 @@ export const PRODUCTS: Product[] = [
     ["74", "Berinjela", "#8e5363", "malva escuro"],
     ["84", "Tomate", "#ec372e", "vermelho"],
     ["100", "Up Kisses", "#d36a98", "rosa pink"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, traço do lápis.
+  ...shades("dailus-lr", "estimada", [
+    ["02", "Natural", "#ee9287", "rosa pêssego"],
+    ["04", "Marrom", "#8b4230", "marrom avermelhado"],
+    ["06", "Terracota", "#b35c4a", "nude terracota"],
+    ["08", "Tea Rose", "#d96e7a", "rosa nude"],
   ]),
 ];
 
