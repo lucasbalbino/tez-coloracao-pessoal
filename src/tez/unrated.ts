@@ -869,6 +869,7 @@ export const UNRATED: Unrated[] = [
     ["100780", "Ice Grape"],
   ]),
   ...tones("dailus-mo", "transparente", [["100779", "Ice Apple"]]),
+  ...tones("dailus-nm", "amostra", [["10", "10 Não Me Compare"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

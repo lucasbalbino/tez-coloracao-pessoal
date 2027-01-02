@@ -3223,6 +3223,17 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-nu-18": [{ code: "7894222021348", source: "varejo" }], // Orgulho de Mim
   "dailus-nu-19": [{ code: "7894222021355", source: "varejo" }], // Lutei, Venci
   "dailus-nu-20": [{ code: "7894222021362", source: "varejo" }], // Resisto, Logo Existo
+  "dailus-nm-02": [{ code: "7894222020945", source: "varejo" }], // Problema Meu
+  "dailus-nm-03": [{ code: "7894222020952", source: "varejo" }], // Faço Minhas Regras
+  "dailus-nm-07": [{ code: "7894222020990", source: "varejo" }], // Não Sou Todo Mundo
+  "dailus-nm-08": [{ code: "7894222021003", source: "varejo" }], // Minha Melhor Versão
+  "dailus-nm-10": [{ code: "7894222021027", source: "varejo" }], // Não Me Compare
+  "dailus-nm-11": [{ code: "7894222021034", source: "varejo" }], // Bem Resolvida
+  "dailus-nm-12": [{ code: "7894222021041", source: "varejo" }], // Ousadia é Ser Eu
+  "dailus-nm-15": [{ code: "7894222021478", source: "varejo" }], // Feita de Verdades
+  "dailus-nm-17": [{ code: "7894222021492", source: "varejo" }], // Fiz Porque Quis
+  "dailus-nm-18": [{ code: "7894222021508", source: "varejo" }], // Orgulho de Mim
+  "dailus-nm-19": [{ code: "7894222021515", source: "varejo" }], // Lutei, Venci
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

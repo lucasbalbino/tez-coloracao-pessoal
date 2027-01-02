@@ -4116,6 +4116,13 @@ export const LINES = {
     desc: "Batom em bastão em tons de nude, com acabamentos cremoso, matte e com brilho.",
     genericName: true,
   },
+  "dailus-nm": {
+    brand: "Dailus",
+    name: "Nude Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, em tons de nude.",
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9411,6 +9418,19 @@ export const PRODUCTS: Product[] = [
     ["18", "Orgulho de Mim", "#a66b66", "marrom rosado"],
     ["19", "Lutei, Venci", "#905137", "caramelo"],
     ["20", "Resisto, Logo Existo", "#793e33", "marrom avermelhado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web.
+  ...shades("dailus-nm", "estimada", [
+    ["02", "Problema Meu", "#f5b3ad", "rosa claro"],
+    ["03", "Faço Minhas Regras", "#e3adab", "rosa claro"],
+    ["07", "Não Sou Todo Mundo", "#f0a5ab", "rosa nude"],
+    ["08", "Minha Melhor Versão", "#ec9192", "rosa nude"],
+    ["11", "Bem Resolvida", "#f9a189", "rosa pêssego"],
+    ["12", "Ousadia é Ser Eu", "#e38f78", "nude pêssego"],
+    ["15", "Feita de Verdades", "#f4a59a", "rosa nude"],
+    ["17", "Fiz Porque Quis", "#c8938e", "nude"],
+    ["18", "Orgulho de Mim", "#be929c", "malva rosado"],
+    ["19", "Lutei, Venci", "#91645e", "marrom taupe"],
   ]),
 ];
 
