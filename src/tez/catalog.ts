@@ -4653,6 +4653,14 @@ export const LINES = {
     desc: "Mousse para lábios, bochechas e olhos, com aplicador de silicone.",
     bareNames: true,
   },
+  "mari-at": {
+    brand: "Mari Maria",
+    name: "Acqua Tint",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Tinta labial líquida, de cor translúcida.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10582,6 +10590,14 @@ export const PRODUCTS: Product[] = [
     ["100936", "Maple", "#91492e", "marrom avermelhado"],
     ["100937", "Clay", "#6e0d09", "vermelho escuro"],
     ["100938", "Root", "#4a1b0c", "marrom escuro"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: mediana do traço do produto no varejo, sem os reflexos brancos.
+  // CONFERIR: O quadrado de cor da loja discorda do traço em Cherry, Gummy e Jam.
+  ...shades("mari-at", "estimada", [
+    ["cherry", "Cherry", "#ff0676", "pink"],
+    ["gummy", "Gummy", "#f00554", "rosa morango"],
+    ["jam", "Jam", "#ff156e", "rosa morango"],
+    ["rouge", "Rouge", "#ff0601", "vermelho alaranjado"],
   ]),
 ];
 

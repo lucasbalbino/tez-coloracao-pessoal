@@ -3812,6 +3812,10 @@ export const EANS: Record<string, Ean[]> = {
   "mari-fu-100936": [{ code: "7898767913854", source: "marca" }], // Maple
   "mari-fu-100937": [{ code: "7898767913861", source: "marca" }], // Clay
   "mari-fu-100938": [{ code: "7898767913878", source: "marca" }], // Root
+  "mari-at-cherry": [{ code: "7896032672093", source: "varejo" }, { code: "7896032604711", source: "varejo" }, { code: "7897840300116", source: "varejo" }], // Cherry
+  "mari-at-gummy": [{ code: "7896032672185", source: "varejo" }, { code: "7896032604520", source: "varejo" }], // Gummy
+  "mari-at-jam": [{ code: "7896032672123", source: "varejo" }, { code: "7896032604513", source: "varejo" }, { code: "7897840300130", source: "varejo" }], // Jam
+  "mari-at-rouge": [{ code: "7896032604551", source: "varejo" }, { code: "7897840300093", source: "varejo" }], // Rouge
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

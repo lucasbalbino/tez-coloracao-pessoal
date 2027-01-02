@@ -4327,4 +4327,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mari-fu-100936": mmk("PDP3-FlushUp-desktop_3.png?v=1792497154"),
   "mari-fu-100937": mmk("PDP3-FlushUp-desktop_6.png?v=1792497202"),
   "mari-fu-100938": mmk("PDP3-FlushUp-desktop_5.png?v=1792497188"),
+  "mari-at-cherry": qdb("MP226149/547423f0-87cd-463f-9614-93c68a3ab168-2024-04-19t132544754039309-6421e55ea56ab95773b4d583-6150258599031588035.jpg"),
+  "mari-at-gummy": qdb("MP226148/b63a9efc-f5cd-467c-9fdd-09b2a43c7ddd-2024-04-19t132544729775462-6421e55ea56ab95773b4d583-16068651713931719598.jpg"),
+  "mari-at-jam": qdb("MP226147/468f7abd-80e7-451b-9cd8-ea1e848b1e6f-2024-04-19t132546880142539-6421e55ea56ab95773b4d583-3267631293733152467.jpg"),
+  "mari-at-rouge": qdb("MP226150/3a829f14-4f62-4b2d-a1b6-4f00e65907b3-2024-04-19t132544773405681-6421e55ea56ab95773b4d583-10825007838934083595.jpg"),
 };
