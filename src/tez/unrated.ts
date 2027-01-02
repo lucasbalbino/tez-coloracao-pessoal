@@ -1031,6 +1031,88 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("fran-ll", "amostra", [["01", "Tom único"]]),
   ...tones("fran-cl", "amostra", [["01", "Tom único"]]),
+  ...tones("tracta-blm", "amostra", [
+    ["67", "67 Rosa Fantasy"],
+    ["68", "68 Framboesa"],
+  ]),
+  ...tones("tracta-b15", "amostra", [
+    ["03", "03 Charme"],
+    ["04", "04 Diva"],
+    ["05", "05 Classic"],
+  ]),
+  ...tones("tracta-mhd", "amostra", [["84", "84 Avelã"]]),
+  ...tones("tracta-bvr", "amostra", [["pina", "Pina"]]),
+  ...tones("tracta-bjm", "amostra", [
+    ["celebrate", "Celebrate"],
+    ["fabulous-bridal", "Fabulous Bridal"],
+    ["honey-moon", "Honey Moon"],
+  ]),
+  ...tones("tracta-bbt", "amostra", [["camila", "Camila"]]),
+  ...tones("tracta-tin", "amostra", [
+    ["brownie", "Brownie"],
+    ["maca-do-amor", "Maçã do Amor"],
+    ["rosa-choque", "Rosa Choque"],
+    ["rubi", "Rubi"],
+    ["vinho-tinto", "Vinho Tinto"],
+  ]),
+  ...tones("tracta-lgl", "transparente", [
+    ["aqua", "Aqua"],
+    ["espumante", "Espumante"],
+  ]),
+  ...tones("tracta-pwg", "transparente", [
+    ["tule", "Tule"],
+    ["estelar", "Estelar"],
+  ]),
+  ...tones("tracta-pwl", "transparente", [["incolor", "Incolor"]]),
+  ...tones("tracta-pwl", "amostra", [["vermelho", "Vermelho"]]),
+  ...tones("tracta-ldl", "transparente", [["incolor", "Incolor"]]),
+  ...tones("tracta-lbm", "transparente", [["hidratante", "Hidratante"]]),
+  ...tones("fenty-gbu", "fantasia", [["88208", "Caviar Crystalz"]]),
+  ...tones("fenty-gbu", "transparente", [
+    ["88130", "Diamond Milk"],
+    ["45584", "Glass Slipper"],
+  ]),
+  ...tones("fenty-gbh", "transparente", [
+    ["62536", "Glass Slipper"],
+    ["57532", "Lemon Lava"],
+  ]),
+  ...tones("fenty-gbs", "fantasia", [
+    ["88123", "Caviar Crystalz"],
+    ["78667", "How Many Carats?!"],
+    ["78445", "Shimmering Icy Amethy$t"],
+  ]),
+  ...tones("fenty-gbo", "transparente", [["78483", "$uperfine $uga"]]),
+  ...tones("fenty-gbo", "fantasia", [["78537", "Miss Jellyfish"]]),
+  ...tones("fenty-gbi", "transparente", [
+    ["61140", "Cold Heart'd"],
+    ["78889", "Cucum'brrr"],
+    ["78896", "Ice'd Pineapple"],
+    ["78872", "Melon Chillz"],
+  ]),
+  ...tones("fenty-gbk", "amostra", [["82930", "Fu$y Fusion"]]),
+  ...tones("fenty-gbk", "fantasia", [["80271", "Unicorn Blizzard"]]),
+  ...tones("fenty-sts", "amostra", [["81971", "Uncensored"]]),
+  ...tones("fenty-ssl", "transparente", [["45195", "Quartz Candy"]]),
+  ...tones("fenty-tlo", "transparente", [
+    ["58836", "Barbados Cherry"],
+    ["ffs00062", "Black Cherry"],
+    ["ffs00068", "Cacao"],
+    ["ffs00146", "Cinnamon Sugar"],
+    ["ffs00063", "Coconut"],
+    ["ffs00061", "Dragon Fruit"],
+    ["68347", "Kalahari Melon"],
+    ["ffs00065", "Passion Fruit"],
+  ]),
+  ...tones("fenty-lxb", "transparente", [
+    ["ffs00186", "Barbados Cherry"],
+    ["ffs00156", "Coconut"],
+  ]),
+  ...tones("fenty-msa", "muda", [["69535", "Strawberry Pop"]]),
+  ...tones("rare-plg", "transparente", [
+    ["fgpsu50021f1", "Dazzle"],
+    ["kit-flash", "Flash"],
+  ]),
+  ...tones("rare-fcb", "transparente", [["fgpsp40008f1", "Easygoing"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

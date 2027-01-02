@@ -67,7 +67,12 @@ npm run deploy
       Fla.Mimos dependem de mais alguém.
 - [ ] Autorização da Fran by Franciny Ehlke para as fotos (`src/tez/photos.ts`), ou trocá-las. As dos tons que saíram
       do site vêm da Época Cosméticos: confirmar também com essa loja.
-- [ ] Autorização das vinte e três marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
+- [ ] Autorização da Tracta (Farmaervas) para as fotos (`src/tez/photos.ts`), ou trocá-las. O site dela estava fora do
+      ar: todas vêm da Época Cosméticos e do Consulta Remédios, confirmar também com essas lojas. Confirmar se as linhas
+      com Vanessa Rozan, Junior Mendes e Bruna Tavares dependem de mais alguém.
+- [ ] Autorização da Fenty Beauty para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização da Rare Beauty para as fotos (`src/tez/photos.ts`), ou trocá-las.
+- [ ] Autorização das vinte e seis marcas para os logos (`src/tez/BrandFilter.tsx`), ou voltar aos nomes em texto.
 - [ ] Confirmar as cores marcadas como `"estimada"` em `src/tez/catalog.ts`.
 - [ ] Nome do responsável pelos dados na política de privacidade.
 - [ ] Revisão jurídica dos termos de uso e da política de privacidade.

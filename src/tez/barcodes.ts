@@ -3418,6 +3418,334 @@ export const EANS: Record<string, Ean[]> = {
   "fran-gl-40108": [{ code: "7898724573718", source: "marca" }], // Lip Bunny Triple
   "fran-st-90101": [{ code: "7898969501880", source: "varejo" }], // Pink
   "fran-st-90102": [{ code: "7898969501897", source: "marca" }], // Wine
+  "tracta-blm-01": [{ code: "7896032627857", source: "varejo" }], // Moda
+  "tracta-blm-02": [{ code: "7896032627864", source: "varejo" }], // Adoro
+  "tracta-blm-04": [{ code: "7896032627888", source: "varejo" }], // Nude
+  "tracta-blm-05": [{ code: "7896032628076", source: "varejo" }], // Amei!
+  "tracta-blm-06": [{ code: "7896032628151", source: "varejo" }], // Curtir
+  "tracta-blm-08": [{ code: "7896032628212", source: "varejo" }], // Tweet
+  "tracta-blm-09": [{ code: "7896032628229", source: "varejo" }], // Face
+  "tracta-blm-11": [{ code: "7896032630109", source: "varejo" }], // Rihanna
+  "tracta-blm-14": [{ code: "7896032630130", source: "varejo" }], // Lady
+  "tracta-blm-16": [{ code: "7896032630154", source: "varejo" }], // Taylor
+  "tracta-blm-24": [{ code: "7896032634305", source: "varejo" }], // Angelina
+  "tracta-blm-25": [{ code: "7896032634312", source: "varejo" }], // Anne
+  "tracta-blm-27": [{ code: "7896032634336", source: "varejo" }], // Marilyn
+  "tracta-blm-28": [{ code: "7896032635654", source: "varejo" }], // Toffee
+  "tracta-blm-29": [{ code: "7896032635661", source: "varejo" }], // Rosa Chá
+  "tracta-blm-30": [{ code: "7896032635678", source: "varejo" }], // Camurça
+  "tracta-blm-31": [{ code: "7896032635685", source: "varejo" }], // Chocolate
+  "tracta-blm-33": [{ code: "7896032636316", source: "varejo" }], // Bonita
+  "tracta-blm-34": [{ code: "7896032636323", source: "varejo" }], // Licor
+  "tracta-blm-35": [{ code: "7896032636330", source: "varejo" }], // Paris
+  "tracta-blm-36": [{ code: "7896032636354", source: "varejo" }], // Poesia
+  "tracta-blm-37": [{ code: "7896032636361", source: "varejo" }], // Tule
+  "tracta-blm-39": [{ code: "7896032638280", source: "varejo" }], // Boneca
+  "tracta-blm-40": [{ code: "7896032638297", source: "varejo" }], // Desejo
+  "tracta-blm-41": [{ code: "7896032638303", source: "varejo" }], // Fada
+  "tracta-blm-42": [{ code: "7896032638310", source: "varejo" }], // Intenso
+  "tracta-blm-43": [{ code: "7896032638327", source: "varejo" }], // Magia
+  "tracta-blm-44": [{ code: "7896032638334", source: "varejo" }], // Paixão
+  "tracta-blm-45": [{ code: "7896032642249", source: "varejo" }], // Marrocos
+  "tracta-blm-46": [{ code: "7896032642256", source: "varejo" }], // Coral
+  "tracta-blm-47": [{ code: "7896032642263", source: "varejo" }], // Elegance
+  "tracta-blm-48": [{ code: "7896032642270", source: "varejo" }], // Goiaba
+  "tracta-blm-49": [{ code: "7896032642287", source: "varejo" }], // Luxúria
+  "tracta-blm-50": [{ code: "7896032642294", source: "varejo" }], // Violeta
+  "tracta-blm-51": [{ code: "7896032647565", source: "varejo" }], // Bege
+  "tracta-blm-52": [{ code: "7896032647589", source: "varejo" }], // Destino
+  "tracta-blm-53": [{ code: "7896032647602", source: "varejo" }], // Doçura
+  "tracta-blm-54": [{ code: "7896032647626", source: "varejo" }], // Mimo
+  "tracta-blm-55": [{ code: "7896032647640", source: "varejo" }], // Morada
+  "tracta-blm-56": [{ code: "7896032647664", source: "varejo" }], // Perfeito
+  "tracta-blm-57": [{ code: "7896032647688", source: "varejo" }], // Sonho
+  "tracta-blm-58": [{ code: "7896032652057", source: "varejo" }], // Carmim
+  "tracta-blm-59": [{ code: "7896032652064", source: "varejo" }], // Cereja
+  "tracta-blm-60": [{ code: "7896032652071", source: "varejo" }], // Escarlate
+  "tracta-blm-61": [{ code: "7896032652088", source: "varejo" }], // Poderoso
+  "tracta-blm-62": [{ code: "7896032653757", source: "varejo" }], // Canela
+  "tracta-blm-63": [{ code: "7896032653764", source: "varejo" }], // Creme
+  "tracta-blm-64": [{ code: "7896032653771", source: "varejo" }], // Cookie
+  "tracta-blm-65": [{ code: "7896032653788", source: "varejo" }], // Nude Rosado
+  "tracta-blm-66": [{ code: "7896032656420", source: "varejo" }], // Fama
+  "tracta-blm-70": [{ code: "7896032656475", source: "varejo" }], // Maravilha
+  "tracta-blm-72": [{ code: "7896032656499", source: "varejo" }], // Poema
+  "tracta-blm-73": [{ code: "7896032656505", source: "varejo" }], // Sensação
+  "tracta-sfm-stronger": [{ code: "7896032680272", source: "varejo" }], // Stronger
+  "tracta-sfm-romantic": [{ code: "7896032680302", source: "varejo" }], // Romantic
+  "tracta-sfm-pretty": [{ code: "7896032680326", source: "varejo" }], // Pretty
+  "tracta-sfm-vintage": [{ code: "7896032699533", source: "varejo" }], // Vintage
+  "tracta-sfm-wood": [{ code: "7896032699557", source: "varejo" }], // Wood
+  "tracta-sfm-kiss": [{ code: "7896032699564", source: "varejo" }], // Kiss
+  "tracta-sfm-sexy": [{ code: "7896032680388", source: "varejo" }], // Sexy
+  "tracta-sfm-savage": [{ code: "7896032680333", source: "varejo" }], // Savage
+  "tracta-sfm-destiny": [{ code: "7896032680357", source: "varejo" }], // Destiny
+  "tracta-sfm-poison": [{ code: "7896032699588", source: "varejo" }], // Poison
+  "tracta-sfm-divine": [{ code: "7896032699595", source: "varejo" }], // Divine
+  "tracta-sfm-energy": [{ code: "7896032699618", source: "varejo" }], // Energy
+  "tracta-sfm-dangerous": [{ code: "7896032699649", source: "varejo" }], // Dangerous
+  "tracta-sfm-provocative": [{ code: "7896032699670", source: "varejo" }], // Provocative
+  "tracta-bhi-51": [{ code: "7896032624870", source: "varejo" }], // Vino
+  "tracta-bhi-79": [{ code: "7896032630369", source: "varejo" }], // Mistério
+  "tracta-bhi-93": [{ code: "7896032637214", source: "varejo" }], // Bombom
+  "tracta-bhi-94": [{ code: "7896032637221", source: "varejo" }], // Rosê
+  "tracta-bhi-95": [{ code: "7896032637238", source: "varejo" }], // Lindo
+  "tracta-bhi-96": [{ code: "7896032637245", source: "varejo" }], // Tâmara
+  "tracta-bhi-97": [{ code: "7896032637252", source: "varejo" }], // Amor
+  "tracta-bhi-99": [{ code: "7896032638495", source: "varejo" }], // Buquê
+  "tracta-bhi-100": [{ code: "7896032638501", source: "varejo" }], // Love
+  "tracta-bhi-102": [{ code: "7896032638525", source: "varejo" }], // Pétala
+  "tracta-b15-01": [{ code: "7896032660816", source: "varejo" }], // Ametista
+  "tracta-b15-02": [{ code: "7896032660823", source: "varejo" }], // Atração
+  "tracta-b15-06": [{ code: "7896032660878", source: "varejo" }], // Musa
+  "tracta-mhd-24": [{ code: "7896032623347", source: "varejo" }], // 24
+  "tracta-mhd-47": [{ code: "7896032624283", source: "varejo" }], // 47 Cor de Boca II
+  "tracta-mhd-48": [{ code: "7896032624290", source: "varejo" }], // 48 Cor de Boca
+  "tracta-mhd-62": [{ code: "7896032627185", source: "varejo" }], // 62 Marsala
+  "tracta-mhd-90": [{ code: "7896032633957", source: "varejo" }], // 90 Marrom Acobreado
+  "tracta-bvr-rozan": [{ code: "7896032688094", source: "varejo" }], // Rozan
+  "tracta-bvr-lourdes": [{ code: "7896032688100", source: "varejo" }], // Lourdes
+  "tracta-bbt-camila": [{ code: "7896032632417", source: "varejo" }], // Camila
+  "tracta-bbt-evelyn": [{ code: "7896032635234", source: "varejo" }], // Evelyn
+  "tracta-bbt-helisa": [{ code: "7896032635159", source: "varejo" }], // Helisa
+  "tracta-bbt-paula": [{ code: "7896032636828", source: "varejo" }], // Paula
+  "tracta-bbt-raquel": [{ code: "7896032636835", source: "varejo" }], // Raquel
+  "tracta-bbt-thamires": [{ code: "7896032635241", source: "varejo" }], // Thamires
+  "tracta-tin-brownie": [{ code: "7896032652170", source: "varejo" }], // Brownie
+  "tracta-tin-maca-do-amor": [{ code: "7896032652194", source: "varejo" }], // Maçã do Amor
+  "tracta-tin-rosa-choque": [{ code: "7896032652156", source: "varejo" }], // Rosa Choque
+  "tracta-tin-rubi": [{ code: "7896032652187", source: "varejo" }], // Rubi
+  "tracta-tin-vinho-tinto": [{ code: "7896032652255", source: "varejo" }], // Vinho Tinto
+  "tracta-pwt-100": [{ code: "7896032681002", source: "varejo" }], // Caqui
+  "tracta-pwt-101": [{ code: "7896032681019", source: "varejo" }], // Goiabada
+  "tracta-pwt-102": [{ code: "7896032681026", source: "varejo" }], // Pipoca Doce
+  "tracta-pwt-103": [{ code: "7896032681033", source: "varejo" }], // Maçã do Amor
+  "tracta-gin-desejo": [{ code: "7896032656338", source: "varejo" }], // Desejo
+  "tracta-gin-encanto": [{ code: "7896032656345", source: "varejo" }], // Encanto
+  "tracta-gin-segredo": [{ code: "7896032656352", source: "varejo" }], // Segredo
+  "tracta-lgl-aqua": [{ code: "7896032643321", source: "varejo" }], // Aqua
+  "tracta-lgl-bourbon": [{ code: "7896032643338", source: "varejo" }], // Bourbon
+  "tracta-lgl-marrasquino": [{ code: "7896032643352", source: "varejo" }], // Marrasquino
+  "tracta-lgl-rum": [{ code: "7896032643369", source: "varejo" }], // Rum
+  "tracta-lgl-espumante": [{ code: "7896032643345", source: "varejo" }], // Espumante
+  "tracta-pwg-flerte": [{ code: "7896032680937", source: "varejo" }], // Flerte
+  "tracta-pwg-tule": [{ code: "7896032680920", source: "varejo" }], // Tule
+  "tracta-pwg-estelar": [{ code: "7896032680944", source: "varejo" }], // Estelar
+  "tracta-pwl-incolor": [{ code: "7896032658585", source: "varejo" }], // Incolor
+  "tracta-pwl-vermelho": [{ code: "7896032658592", source: "varejo" }], // Vermelho
+  "tracta-ldl-01": [{ code: "7896032625273", source: "varejo" }], // Marrom
+  "tracta-ldl-02": [{ code: "7896032625280", source: "varejo" }], // Vermelho
+  "tracta-ldl-03": [{ code: "7896032625303", source: "varejo" }], // Vinho
+  "tracta-ldl-04": [{ code: "7896032627567", source: "varejo" }], // Nude
+  "tracta-ldl-incolor": [{ code: "7896032637696", source: "varejo" }], // Incolor
+  "tracta-lbm-hidratante": [{ code: "7896032649743", source: "varejo" }], // Hidratante
+  "fenty-gbu-42842": [{ code: "0840026671545", source: "marca" }], // $weet Mouth
+  "fenty-gbu-71576": [{ code: "0840026671576", source: "marca" }], // CLF Candy Soda
+  "fenty-gbu-88208": [{ code: "0840026688208", source: "marca" }], // Caviar Crystalz
+  "fenty-gbu-66879": [{ code: "0840026666879", source: "marca" }], // Champ Stamp Fantasy
+  "fenty-gbu-78643": [{ code: "0840026678643", source: "marca" }], // Cherry Amor
+  "fenty-gbu-88130": [{ code: "0840026688130", source: "marca" }], // Diamond Milk
+  "fenty-gbu-22513": [{ code: "0840026671569", source: "marca" }], // Fenty Glow
+  "fenty-gbu-30578": [{ code: "0840026671552", source: "marca" }], // Fu$y
+  "fenty-gbu-62369": [{ code: "0840026662369", source: "marca" }], // Fuchsia Flex
+  "fenty-gbu-80196": [{ code: "0840026680196", source: "marca" }], // Gimme Space
+  "fenty-gbu-45584": [{ code: "0840026677318", source: "marca" }], // Glass Slipper
+  "fenty-gbu-80288": [{ code: "0840026680288", source: "marca" }], // Grape Splash
+  "fenty-gbu-42859": [{ code: "0840026677301", source: "marca" }], // Hot Chocolit
+  "fenty-gbu-70623": [{ code: "0840026670623", source: "marca" }], // Hot Chocolit Fantasy
+  "fenty-gbu-80202": [{ code: "0840026680202", source: "marca" }], // Mango Margz
+  "fenty-gbu-68590": [{ code: "0840026668590", source: "marca" }], // Pink Dragonfly
+  "fenty-gbu-69528": [{ code: "0840026671538", source: "marca" }], // RiRi
+  "fenty-gbu-81223": [{ code: "0840026681223", source: "marca" }], // Rose Amber
+  "fenty-gbu-81896": [{ code: "0840026681896", source: "marca" }], // Wattab!*%#
+  "fenty-gbu-87706": [{ code: "0840026687706", source: "marca" }], // Wattabrat
+  "fenty-gbh-83050": [{ code: "0840026683050", source: "marca" }], // Candy Lava
+  "fenty-gbh-57655": [{ code: "0840026657655", source: "marca" }], // Fenty Glow Heat
+  "fenty-gbh-57662": [{ code: "0840026677110", source: "marca" }], // Fu$Y Heat
+  "fenty-gbh-62536": [{ code: "0840026662536", source: "marca" }], // Glass Slipper
+  "fenty-gbh-54630": [{ code: "0840026677097", source: "marca" }], // Hot Cherry
+  "fenty-gbh-57679": [{ code: "0840026657679", source: "marca" }], // Hot Chocolit Heat
+  "fenty-gbh-57983": [{ code: "0840026657983", source: "marca" }], // Lavender Savage
+  "fenty-gbh-57532": [{ code: "0840026657532", source: "marca" }], // Lemon Lava
+  "fenty-gbh-83043": [{ code: "0840026683043", source: "marca" }], // Purple Pepp'r
+  "fenty-gbh-69412": [{ code: "0840026669412", source: "marca" }], // RiRi Heat
+  "fenty-gbs-83944": [{ code: "0840026683944", source: "deduzido" }], // $weet Whiskey
+  "fenty-gbs-83937": [{ code: "0840026683937", source: "marca" }], // Birthday Suit
+  "fenty-gbs-76809": [{ code: "0840026676809", source: "marca" }], // Black'r Berry
+  "fenty-gbs-68026": [{ code: "0840026668026", source: "marca" }], // Blaz'd Donut
+  "fenty-gbs-88123": [{ code: "0840026688123", source: "marca" }], // Caviar Crystalz
+  "fenty-gbs-68040": [{ code: "0840026668040", source: "marca" }], // Fenty Glow
+  "fenty-gbs-68064": [{ code: "0840026668064", source: "marca" }], // High'Biscus
+  "fenty-gbs-72696": [{ code: "0840026672696", source: "marca" }], // Hot Chocolit
+  "fenty-gbs-78667": [{ code: "0840026678667", source: "marca" }], // How Many Carats?!
+  "fenty-gbs-68057": [{ code: "0840026668057", source: "marca" }], // Is it Fu$y
+  "fenty-gbs-83920": [{ code: "0840026683920", source: "marca" }], // Lu$t Bunny
+  "fenty-gbs-83951": [{ code: "0840026683951", source: "deduzido" }], // Midnight Ballerina
+  "fenty-gbs-72665": [{ code: "0840026672665", source: "marca" }], // RiRi
+  "fenty-gbs-82527": [{ code: "0840026682527", source: "marca" }], // Rose Amber
+  "fenty-gbs-78452": [{ code: "0840026678452", source: "marca" }], // Shimmering C U In Maui
+  "fenty-gbs-78384": [{ code: "0840026678384", source: "marca" }], // Shimmering Fenty Glow
+  "fenty-gbs-78438": [{ code: "0840026678438", source: "marca" }], // Shimmering Flamingo Fling
+  "fenty-gbs-78377": [{ code: "0840026678377", source: "marca" }], // Shimmering Fu$y
+  "fenty-gbs-78407": [{ code: "0840026678407", source: "marca" }], // Shimmering Hot Chocolit
+  "fenty-gbs-78445": [{ code: "0840026678445", source: "marca" }], // Shimmering Icy Amethy$t
+  "fenty-gbs-72672": [{ code: "0840026672672", source: "marca" }], // Sorta Selfi$h
+  "fenty-gbs-72689": [{ code: "0840026672689", source: "marca" }], // Sp'ice Cold
+  "fenty-gbs-72702": [{ code: "0840026672702", source: "marca" }], // The MVP
+  "fenty-gbs-68033": [{ code: "0840026668033", source: "marca" }], // Two'Lip Kiss
+  "fenty-gbc-65711": [{ code: "0840026665711", source: "marca" }], // Cookie Jar
+  "fenty-gbc-65698": [{ code: "0840026665698", source: "marca" }], // Fenty Glow
+  "fenty-gbc-65728": [{ code: "0840026665728", source: "marca" }], // Fruit Snackz
+  "fenty-gbc-65704": [{ code: "0840026665704", source: "marca" }], // Honey Waffles
+  "fenty-gbc-65681": [{ code: "0840026665681", source: "marca" }], // Mauve Wive$
+  "fenty-gbo-78483": [{ code: "0840026678483", source: "marca" }], // $uperfine $uga
+  "fenty-gbo-78506": [{ code: "0840026678506", source: "marca" }], // Fenty Glow
+  "fenty-gbo-78469": [{ code: "0840026678469", source: "marca" }], // Fro$ted Bunz
+  "fenty-gbo-78490": [{ code: "0840026678490", source: "marca" }], // Fu$y
+  "fenty-gbo-78537": [{ code: "0840026678537", source: "marca" }], // Miss Jellyfish
+  "fenty-gbo-78544": [{ code: "0840026678544", source: "marca" }], // Razzberry Jamz
+  "fenty-gbo-78520": [{ code: "0840026678520", source: "marca" }], // Rose Amber
+  "fenty-gbi-78865": [{ code: "0840026678865", source: "marca" }], // Berry Jelly
+  "fenty-gbi-61140": [{ code: "0840026661140", source: "marca" }], // Cold Heart'd
+  "fenty-gbi-78889": [{ code: "0840026678889", source: "marca" }], // Cucum'brrr
+  "fenty-gbi-78896": [{ code: "0840026678896", source: "marca" }], // Ice'd Pineapple
+  "fenty-gbi-78872": [{ code: "0840026678872", source: "marca" }], // Melon Chillz
+  "fenty-gbb-82862": [{ code: "0840026682862", source: "marca" }], // In a Jam
+  "fenty-gbb-82879": [{ code: "0840026682879", source: "marca" }], // Pink Blink
+  "fenty-gbp-82947": [{ code: "0840026682947", source: "marca" }], // Moonstone Mischief
+  "fenty-gbk-82930": [{ code: "0840026682930", source: "marca" }], // Fu$y Fusion
+  "fenty-gbk-80271": [{ code: "0840026680271", source: "marca" }], // Unicorn Blizzard
+  "fenty-ivl-66312": [{ code: "0840026666312", source: "marca" }], // Bread Winn'r
+  "fenty-ivl-66329": [{ code: "0840026666329", source: "marca" }], // C-Suite'Heart
+  "fenty-ivl-68477": [{ code: "0840026668477", source: "marca" }], // Fashion Fiend
+  "fenty-ivl-68538": [{ code: "0840026668538", source: "marca" }], // Fiyaproof
+  "fenty-ivl-66299": [{ code: "0840026666299", source: "marca" }], // H.B.I.C.
+  "fenty-ivl-68507": [{ code: "0840026668507", source: "marca" }], // Noodz & Dudez
+  "fenty-ivl-68514": [{ code: "0840026668514", source: "marca" }], // Pow'r Thirsty
+  "fenty-ivl-66305": [{ code: "0840026666305", source: "marca" }], // RiRi
+  "fenty-ivl-66282": [{ code: "0840026666282", source: "marca" }], // The MVP
+  "fenty-ivl-68521": [{ code: "0840026668521", source: "marca" }], // Truth Fairy
+  "fenty-ivl-68569": [{ code: "0840026668569", source: "marca" }], // Wicked Whine
+  "fenty-slp-79800": [{ code: "0840026679800", source: "marca" }], // RiRi
+  "fenty-slp-28454v1": [{ code: "0816657028454", source: "marca" }], // Unbutton
+  "fenty-slp-22360": [{ code: "0840026670906", source: "marca" }], // Uncensored
+  "fenty-slp-30585": [{ code: "0840026670913", source: "marca" }], // Uncuffed
+  "fenty-slp-46703": [{ code: "0840026646703", source: "marca" }], // Underdawg
+  "fenty-slp-79794": [{ code: "0840026679794", source: "marca" }], // Uninterested
+  "fenty-slp-79817": [{ code: "0840026679817", source: "marca" }], // Unlawful
+  "fenty-slp-30615": [{ code: "0810763030615", source: "marca" }], // Unlocked
+  "fenty-slp-30592v1": [{ code: "0840026670920", source: "marca" }], // Unveil
+  "fenty-sts-81971": [{ code: "0840026681971", source: "marca" }], // Uncensored
+  "fenty-ssl-45133": [{ code: "0840026645133", source: "marca" }], // Bubble Rum
+  "fenty-ssl-45157": [{ code: "0840026645157", source: "marca" }], // Cookies & Cocoa
+  "fenty-ssl-45102": [{ code: "0840026645102", source: "marca" }], // Glazed
+  "fenty-ssl-45119": [{ code: "0840026645119", source: "marca" }], // Goji Gang
+  "fenty-ssl-45195": [{ code: "0840026645195", source: "marca" }], // Quartz Candy
+  "fenty-ssl-45188": [{ code: "0840026645188", source: "marca" }], // Retro Rose
+  "fenty-ssl-45171": [{ code: "0840026645171", source: "marca" }], // Vamps Who Brunch
+  "fenty-phs-57617": [{ code: "0840026657617", source: "marca" }], // Berry Banger
+  "fenty-phs-70166": [{ code: "0840026670166", source: "marca" }], // Fuchsia Wife
+  "fenty-phs-70173": [{ code: "0840026670173", source: "marca" }], // Gem and I
+  "fenty-phs-57587": [{ code: "0840026657587", source: "marca" }], // Mai Type
+  "fenty-phs-57600": [{ code: "0840026657600", source: "marca" }], // Strawberry Sangria
+  "fenty-phs-57594": [{ code: "0840026657594", source: "marca" }], // Zesty Bestie
+  "fenty-tol-57129": [{ code: "0840026657129", source: "marca" }], // Apri'caught
+  "fenty-tol-57136": [{ code: "0840026657136", source: "marca" }], // Bored Heaux
+  "fenty-tol-57143": [{ code: "0840026657143", source: "marca" }], // Brown'd Out
+  "fenty-tol-57150": [{ code: "0840026657150", source: "marca" }], // Bubble-tini
+  "fenty-tol-57174": [{ code: "0840026657174", source: "marca" }], // Coal Blooded
+  "fenty-tol-68750": [{ code: "0840026668750", source: "marca" }], // Extra Thigh
+  "fenty-tol-68767": [{ code: "0840026668767", source: "marca" }], // I Woodn't
+  "fenty-tol-68774": [{ code: "0840026668774", source: "marca" }], // Pnut Butta
+  "fenty-tol-57099": [{ code: "0840026657099", source: "marca" }], // RiRi
+  "fenty-tol-82510": [{ code: "0840026682510", source: "marca" }], // Rose Amber
+  "fenty-tol-57105": [{ code: "0840026657105", source: "marca" }], // Rubbabandz
+  "fenty-tol-57112": [{ code: "0840026657112", source: "marca" }], // Satin Panty
+  "fenty-tol-57082": [{ code: "0840026657082", source: "marca" }], // The MVP
+  "fenty-tol-57167": [{ code: "0840026657167", source: "marca" }], // They So Vine
+  "fenty-tol-68736": [{ code: "0840026668736", source: "marca" }], // Thugz Blush Too
+  "fenty-tol-68743": [{ code: "0840026668743", source: "marca" }], // Whiskey
+  "fenty-tlo-58836": [{ code: "0840026658836", source: "marca" }], // Barbados Cherry
+  "fenty-tlo-ffs00062": [{ code: "0840026685009", source: "marca" }], // Black Cherry
+  "fenty-tlo-ffs00068": [{ code: "0840026685061", source: "marca" }], // Cacao
+  "fenty-tlo-ffs00146": [{ code: "0197426000599", source: "marca" }], // Cinnamon Sugar
+  "fenty-tlo-ffs00063": [{ code: "0840026685016", source: "marca" }], // Coconut
+  "fenty-tlo-ffs00061": [{ code: "0840026684996", source: "marca" }], // Dragon Fruit
+  "fenty-tlo-68347": [{ code: "0840026668347", source: "marca" }], // Kalahari Melon
+  "fenty-tlo-ffs00065": [{ code: "0840026685030", source: "marca" }], // Passion Fruit
+  "fenty-lxb-ffs00186": [{ code: "0197426001596", source: "marca" }], // Barbados Cherry
+  "fenty-lxb-ffs00156": [{ code: "0197426000766", source: "marca" }], // Coconut
+  "fenty-msa-69535": [{ code: "0840026683098", source: "marca" }], // Strawberry Pop
+  "rare-kwl-fgpkwl0001f1": [{ code: "0840122905025", source: "marca" }], // Talented
+  "rare-kwl-fgpkwl0002f1": [{ code: "0840122905032", source: "marca" }], // Creative
+  "rare-kwl-fgpkwl0006f1": [{ code: "0840122905070", source: "marca" }], // Fun
+  "rare-kwl-fgpkwl0007f1": [{ code: "0840122905087", source: "marca" }], // Wise
+  "rare-kwl-fgpkwl0008f1": [{ code: "0840122905094", source: "marca" }], // Bold
+  "rare-kwl-fgpkwl0009f1": [{ code: "0840122905100", source: "marca" }], // Gifted
+  "rare-kwl-fgpkwl0010f1": [{ code: "0840122905117", source: "marca" }], // Strong
+  "rare-kwl-fgpkwl0012f1": [{ code: "0840122906343", source: "marca" }], // Devoted
+  "rare-kwl-fgpkwl0003f1": [{ code: "0840122905049", source: "marca" }], // Lively
+  "rare-kwl-fgpkwl0004f1": [{ code: "0840122905056", source: "marca" }], // Worthy
+  "rare-kwl-fgpkwl0005f1": [{ code: "0840122905063", source: "marca" }], // Humble
+  "rare-kwp-fgpkwl016lf1": [{ code: "0840122909955", source: "marca" }], // Sweet
+  "rare-kwp-fgpkwl017lf1": [{ code: "0840122909962", source: "marca" }], // Lovely
+  "rare-kwp-fgpkwl018lf1": [{ code: "0840122909979", source: "marca" }], // Intuitive
+  "rare-kwp-fgpkwl019lf1": [{ code: "0840122909986", source: "marca" }], // Proud
+  "rare-kwp-fgpkwl020lf1": [{ code: "0840122909993", source: "marca" }], // Alluring
+  "rare-kwp-fgpkwl001lf1": [{ code: "0840122905179", source: "marca" }], // Talented
+  "rare-kwp-fgpkwl002lf1": [{ code: "0840122905186", source: "marca" }], // Creative
+  "rare-kwp-fgpkwl003lf1": [{ code: "0840122905193", source: "marca" }], // Lively
+  "rare-kwp-fgpkwl004lf1": [{ code: "0840122905209", source: "marca" }], // Worthy
+  "rare-kwp-fgpkwl005lf1": [{ code: "0840122905216", source: "marca" }], // Humble
+  "rare-kwp-fgpkwl006lf1": [{ code: "0840122905223", source: "marca" }], // Fun
+  "rare-kwp-fgpkwl007lf1": [{ code: "0840122905230", source: "marca" }], // Wise
+  "rare-kwp-fgpkwl008lf1": [{ code: "0840122905247", source: "marca" }], // Bold
+  "rare-kwp-fgpkwl009lf1": [{ code: "0840122905254", source: "marca" }], // Gifted
+  "rare-kwp-fgpkwl010lf1": [{ code: "0840122905261", source: "marca" }], // Strong
+  "rare-kwp-fgpkwl012lf1": [{ code: "0840122906473", source: "marca" }], // Devoted
+  "rare-lsm-fgplsc0007f2": [{ code: "0840122900259", source: "marca" }], // Ascend
+  "rare-lsm-fgplsc0002f2": [{ code: "0840122900211", source: "marca" }], // Brave
+  "rare-lsm-fgplsc0001f2": [{ code: "0840122900198", source: "marca" }], // Courage
+  "rare-lsm-fgplsc0008f2": [{ code: "0840122900181", source: "marca" }], // Energize
+  "rare-lsm-fgplsc0003f2": [{ code: "0840122900174", source: "marca" }], // Fearless
+  "rare-lsm-fgplsc0006f2": [{ code: "0840122900167", source: "marca" }], // Inspire
+  "rare-lsm-fgplsc0005f2": [{ code: "0840122900273", source: "marca" }], // Motivate
+  "rare-lsm-fgplsc0004f2": [{ code: "0840122900242", source: "marca" }], // Thrilling
+  "rare-lsm-fgplsc0012f2": [{ code: "0840122900235", source: "marca" }], // Daring
+  "rare-lsm-fgplsc0010f2": [{ code: "0840122900204", source: "marca" }], // Heroic
+  "rare-lsm-fgplsc0011f2": [{ code: "0840122900228", source: "marca" }], // Transform
+  "rare-spo-fgpspo0006f1": [{ code: "0840122905810", source: "marca" }], // Hope
+  "rare-spo-fgpspo0003f1": [{ code: "0840122905780", source: "marca" }], // Happy
+  "rare-spo-fgpspo0004f1": [{ code: "0840122905797", source: "marca" }], // Joy
+  "rare-spo-fgpspo0007f1": [{ code: "0840122905827", source: "marca" }], // Wonder
+  "rare-spo-fgpspo0001f1": [{ code: "0840122905766", source: "marca" }], // Serenity
+  "rare-spo-fgpspo0008f1": [{ code: "0840122905834", source: "marca" }], // Honesty
+  "rare-spo-fgpspo0005f1": [{ code: "0840122905803", source: "marca" }], // Delight
+  "rare-spo-fgpspo0002f1": [{ code: "0840122905773", source: "marca" }], // Affection
+  "rare-sps-fgpfa60001f1": [{ code: "0840122910074", source: "marca" }], // Wish
+  "rare-sps-fgpfa60004f1": [{ code: "0840122910029", source: "marca" }], // Embrace
+  "rare-sps-fgpfa60005f1": [{ code: "0840122910036", source: "marca" }], // Success
+  "rare-sps-fgpfa60006f1": [{ code: "0840122910043", source: "marca" }], // Bloom
+  "rare-sps-fgpfa60007f1": [{ code: "0840122910050", source: "marca" }], // Fortune
+  "rare-sps-fgpfa60008f1": [{ code: "0840122910067", source: "marca" }], // Journey
+  "rare-sps-fgpfa60002f1": [{ code: "0840122910005", source: "marca" }], // Dream
+  "rare-sps-fgpfa60003f1": [{ code: "0840122910012", source: "marca" }], // Muse
+  "rare-plg-fgpsu50021f1": [{ code: "0840122908613", source: "marca" }], // Dazzle
+  "rare-plg-fgpsu50022f1": [{ code: "0840122908620", source: "marca" }], // Beam
+  "rare-plg-fgpsu50023f1": [{ code: "0840122908637", source: "marca" }], // Flicker
+  "rare-plg-fgpsu50024f1": [{ code: "0840122908644", source: "marca" }], // Glimmer
+  "rare-plg-fgpsu50025f1": [{ code: "0840122908651", source: "marca" }], // Spark
+  "rare-plg-fgpsu50026f1": [{ code: "0840122908668", source: "marca" }], // Blaze
+  "rare-fcb-fgpsp40008f1": [{ code: "0840122906817", source: "marca" }], // Easygoing
+  "rare-fcb-fgpsp40010f1": [{ code: "0840122906930", source: "marca" }], // Loved
+  "rare-fcb-fgpsp40009f1": [{ code: "0840122906923", source: "marca" }], // Friendly
+  "rare-fcb-fgpsp40011f1": [{ code: "0840122906947", source: "marca" }], // Uplifting
+  "rare-svb-fgpsvl0001f2": [{ code: "0840122902369", source: "marca" }], // Nearly Neutral
+  "rare-svb-fgpsvl0002f2": [{ code: "0840122902376", source: "marca" }], // Nearly Rose
+  "rare-svb-fgpsvl0003f2": [{ code: "0840122902383", source: "marca" }], // Nearly Berry
+  "rare-svb-fgpsvl0004f2": [{ code: "0840122902390", source: "marca" }], // Nearly Mauve
+  "rare-svb-fgpsvl0005f2": [{ code: "0840122902406", source: "marca" }], // Nearly Apricot
+  "rare-svb-fgpsvl0006f1": [{ code: "0840122905995", source: "marca" }], // Nearly Petal
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
