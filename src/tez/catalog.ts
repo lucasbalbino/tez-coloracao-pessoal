@@ -4331,6 +4331,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "tracta-pwt": {
+    brand: "Tracta",
+    name: "Power Tint",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Tinta labial líquida com brilho leve.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9881,6 +9889,14 @@ export const PRODUCTS: Product[] = [
     ["paula", "Paula", "#ab8276", "nude"],
     ["raquel", "Raquel", "#6d3d4d", "ameixa escuro"],
     ["thamires", "Thamires", "#766169", "malva escuro"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja.
+  // CONFERIR: O frasco é vermelho em todos os tons: vale a amostra da loja. A cor no uso é mais suave.
+  ...shades("tracta-pwt", "estimada", [
+    ["100", "Caqui", "#e65052", "coral"],
+    ["101", "Goiabada", "#ca4e73", "rosa pink"],
+    ["102", "Pipoca Doce", "#d7539e", "pink magenta"],
+    ["103", "Maçã do Amor", "#c53978", "pink magenta"],
   ]),
 ];
 
