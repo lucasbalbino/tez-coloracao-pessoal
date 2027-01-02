@@ -514,7 +514,9 @@ test("todo tom com nota tem código de barras, menos os da Natura e da Avon, vá
   const detoni = ["detoni-lv-amberbrown", "detoni-lv-fadedrose", "detoni-lv-tandoorispice", "detoni-lg-lg002db", "detoni-lg-rosenude", "detoni-lg-lg004db"];
   // Os dois da Coffee Make, da Nina Makeup, só são vendidos em um kit.
   const nina = ["nina-cm-10330", "nina-cm-10331"];
-  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g, ...detoni, ...nina]);
+  // Na Dailus, nenhuma loja publica os da Lapiseira Retrátil, que saiu do site.
+  const dailus = ["02", "04", "06", "08"].map((c) => `dailus-lr-${c}`);
+  assert.deepEqual(PRODUCTS.filter((p) => !["Natura", "Avon"].includes(p.brand) && !EANS[p.id]?.length).map((p) => p.id), [...stabilo, ...maybelline, ...choco, ...oceane, ...maryKay, ...boticario, ...vult, ...vizzela, ...contem1g, ...detoni, ...nina, ...dailus]);
   // Os sem nota podem ter código, mas não precisam.
   for (const id of Object.keys(EANS)) assert.ok(itemById(id), id);
   const codes = Object.values(EANS).flat().map((e) => e.code);

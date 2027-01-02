@@ -63,6 +63,7 @@ export const BRAND_INFO: Record<string, string> = {
   "Contém 1g": "Marca brasileira de maquiagem.",
   "Detoni Beauty": "Marca brasileira de maquiagem vegana.",
   "Nina Makeup": "Marca brasileira de maquiagem criada em Balsas, no Maranhão.",
+  Dailus: "Marca brasileira de maquiagem e esmaltes.",
 };
 
 export const LINES = {
@@ -3996,6 +3997,213 @@ export const LINES = {
     desc: "Gloss translúcido com partículas de brilho, de edição limitada.",
     bareNames: true,
     sheer: true,
+  },
+  "dailus-mt": {
+    brand: "Dailus",
+    name: "Matte 12h",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    bareNames: true,
+  },
+  "dailus-vc": {
+    brand: "Dailus",
+    name: "Batom Vegano Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de acabamento cremoso, com brilho.",
+    bareNames: true,
+  },
+  "dailus-vm": {
+    brand: "Dailus",
+    name: "Batom Vegano Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte aveludado.",
+    bareNames: true,
+  },
+  "dailus-lc": {
+    brand: "Dailus",
+    name: "Lápis para Contorno Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial apontável, de textura macia.",
+    bareNames: true,
+  },
+  "dailus-cc": {
+    brand: "Dailus",
+    name: "Gloss Choco Cherry",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido, com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "dailus-ma": {
+    brand: "Dailus",
+    name: "Gloss Morango do Amor",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido, com cor e brilho; dois tons têm partículas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "dailus-gy": {
+    brand: "Dailus",
+    name: "Lip Glossy",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss translúcido, com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "dailus-gt": {
+    brand: "Dailus",
+    name: "Lip Glitter",
+    category: "GLOSS · COM GLITTER",
+    desc: "Gloss brilhante com partículas de glitter.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
+  "dailus-lg": {
+    brand: "Dailus",
+    name: "Lip Gloss Dailus",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss incolor, de acabamento brilhante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "dailus-lo": {
+    brand: "Dailus",
+    name: "Lip Oil Plump",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com cor e brilho.",
+    bareNames: true,
+    sheer: true,
+  },
+  "dailus-tb": {
+    brand: "Dailus",
+    name: "Tint Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, com cor e brilho suave.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
+  "dailus-tg": {
+    brand: "Dailus",
+    name: "Lip Tint Gel",
+    category: "LIP TINT · EM GEL",
+    desc: "Lip tint em gel, de cor translúcida.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
+  "dailus-tm": {
+    brand: "Dailus",
+    name: "Lip Tint Multifuncional",
+    category: "LIP TINT · LÍQUIDO",
+    desc: "Lip tint líquido para lábios e bochechas.",
+    bareNames: true,
+    sheer: true,
+  },
+  "dailus-mo": {
+    brand: "Dailus",
+    name: "Feat. Mentos Lip Oil Plump",
+    category: "ÓLEO LABIAL · BRILHANTE",
+    desc: "Óleo labial com brilho, de sensação refrescante.",
+    bareNames: true,
+    sheer: true,
+  },
+  "dailus-nu": {
+    brand: "Dailus",
+    name: "Nude",
+    category: "BATOM · CREMOSO E MATTE",
+    desc: "Batom em bastão em tons de nude, com acabamentos cremoso, matte e com brilho.",
+    genericName: true,
+  },
+  "dailus-nm": {
+    brand: "Dailus",
+    name: "Nude Matte",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, em tons de nude.",
+    genericName: true,
+  },
+  "dailus-nb": {
+    brand: "Dailus",
+    name: "Nude Brilho",
+    category: "BATOM LÍQUIDO · BRILHANTE",
+    desc: "Batom líquido de acabamento brilhante, em tons de nude.",
+    genericName: true,
+  },
+  "dailus-pd": {
+    brand: "Dailus",
+    name: "PRO 12 Horas",
+    category: "BATOM LÍQUIDO · METÁLICO E MATTE",
+    desc: "Batom líquido de alta cobertura, com tons matte e metálicos.",
+  },
+  "dailus-pr": {
+    brand: "Dailus",
+    name: "PRO",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte.",
+    genericName: true,
+  },
+  "dailus-nc": {
+    brand: "Dailus",
+    name: "Nude Cada Um Tem o Seu",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, em tons de nude.",
+  },
+  "dailus-nv": {
+    brand: "Dailus",
+    name: "Nude Cada Um Tem o Seu Verniz",
+    category: "BATOM · BRILHANTE",
+    desc: "Batom em bastão de acabamento envernizado, em tons de nude.",
+  },
+  "dailus-fm": {
+    brand: "Dailus",
+    name: "Fla.Mimos",
+    category: "BATOM · CREMOSO E MATTE",
+    desc: "Batom fino em bastão, com tons cremosos e matte.",
+  },
+  "dailus-ql": {
+    brand: "Dailus",
+    name: "Coisas de Quem Ama",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+  },
+  "dailus-qc": {
+    brand: "Dailus",
+    name: "Coisas de Quem Ama Cintilante",
+    category: "BATOM · PEROLADO",
+    desc: "Batom em bastão cintilante.",
+  },
+  "dailus-qb": {
+    brand: "Dailus",
+    name: "Lápis de Boca Coisas de Quem Ama",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial cremoso, de ponta macia.",
+  },
+  "dailus-cm": {
+    brand: "Dailus",
+    name: "Color Matte",
+    category: "BATOM · MATTE",
+    desc: "Batom em bastão de acabamento matte.",
+  },
+  "dailus-ck": {
+    brand: "Dailus",
+    name: "Color Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de acabamento cremoso, com brilho.",
+  },
+  "dailus-lr": {
+    brand: "Dailus",
+    name: "Lapiseira Retrátil Labial",
+    category: "LÁPIS LABIAL · AUTOMÁTICO",
+    desc: "Lapiseira labial retrátil.",
+    genericName: true,
+  },
+  "dailus-pg": {
+    brand: "Dailus",
+    name: "Pop Glam",
+    category: "BATOM",
+    desc: "Batom em bastão.",
+    bareNames: true,
   },
 } satisfies Record<string, Line>;
 
@@ -9189,6 +9397,214 @@ export const PRODUCTS: Product[] = [
     ["10261", "Rainha da Vaquejada", "#dc238e", "pink magenta"],
     ["10262", "Céu Estrelado", "#8d4350", "malva escuro"],
     ["10263", "Musa do Rodeio", "#ca4a58", "rosa queimado"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra chapada; nos quatro tons novos (Cherry, Malva, Cappuccino e Choco), frasco de frente.
+  // CONFERIR: Cherry, Malva, Cappuccino e Choco foram lidos no frasco, que sai mais escuro; o Malva é o mais incerto.
+  ...shades("dailus-mt", "estimada", [
+    ["100764", "Ballet", "#77000e", "vermelho escuro"],
+    ["100804", "Rubi", "#940017", "vermelho escuro"],
+    ["100885", "Cherry", "#7a1130", "vinho"],
+    ["100765", "Marsala", "#7e3737", "marrom avermelhado"],
+    ["100888", "Malva", "#833041", "vinho"],
+    ["100887", "Cappuccino", "#773c34", "marrom avermelhado"],
+    ["100886", "Choco", "#8d4d4f", "marrom rosado"],
+    ["100766", "Sissone", "#9e6353", "nude terracota"],
+    ["100774", "Rosé", "#b56578", "malva rosado"],
+    ["100802", "Nude", "#d5777b", "rosa nude"],
+    ["100803", "Fúcsia", "#a3294e", "vermelho rosado"],
+    ["100773", "Magenta", "#9d2a44", "vinho"],
+    ["100772", "Sapatilha", "#561e28", "vinho escuro"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, sem reflexo nem borda.
+  // CONFERIR: O Divina sai mais escuro na amostra do que na bala. Distraída e Desapegada têm reflexo.
+  ...shades("dailus-vc", "estimada", [
+    ["100650", "Delicada", "#e0737a", "rosa nude"],
+    ["100652", "Desejada", "#a84b4b", "marrom rosado"],
+    ["100654", "Descolada", "#9d2d3b", "vermelho escuro"],
+    ["100656", "Divina", "#a5131f", "vermelho"],
+    ["100658", "Divertida", "#921022", "vermelho escuro"],
+    ["100796", "Distraída", "#b77b7a", "nude rosado"],
+    ["100797", "Desapegada", "#c1828b", "malva rosado"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, sem reflexo nem borda.
+  // CONFERIR: Desenrolada e Destemida têm reflexo e podem ter saído mais claras.
+  ...shades("dailus-vm", "estimada", [
+    ["100651", "Doce", "#c55869", "malva rosado"],
+    ["100653", "Descontraída", "#914640", "marrom avermelhado"],
+    ["100655", "Desinibida", "#7e3641", "malva escuro"],
+    ["100657", "Desafiadora", "#a60811", "vermelho"],
+    ["100659", "Debochada", "#682e2e", "marrom avermelhado"],
+    ["100798", "Desenrolada", "#b26d73", "malva rosado"],
+    ["100800", "Destemida", "#9a564f", "marrom rosado"],
+    ["100801", "Decidida", "#752d31", "marrom avermelhado"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: ponta do lápis, no meio-tom entre a luz e a sombra.
+  // CONFERIR: Bombom de Cereja, Cereja Silvestre, Mocha Mousse e Pudim de Chocolate são as leituras mais incertas.
+  ...shades("dailus-lc", "estimada", [
+    ["100808", "Latte", "#c88b7f", "nude"],
+    ["100809", "Taupe", "#975c57", "marrom rosado"],
+    ["100810", "Mauva", "#946162", "marrom rosado"],
+    ["100811", "Rosé", "#a4656b", "nude rosado"],
+    ["100812", "Cacau", "#7d4b48", "marrom"],
+    ["100912", "Bombom de Cereja", "#893747", "vinho"],
+    ["100913", "Cereja Silvestre", "#a6314d", "vinho"],
+    ["100914", "Mocha Mousse", "#dc8e7e", "nude pêssego"],
+    ["100915", "Pudim de Chocolate", "#5b302c", "marrom escuro"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do gloss, na parte de cor cheia.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("dailus-gy", "estimada", [
+    ["100806", "Candy", "#eb7572", "rosa coral"],
+    ["100807", "Cake", "#cb676c", "rosa nude"],
+    ["100805", "Cookie", "#ba7366", "nude terracota"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: textura do gloss no fundo da foto oficial.
+  // CONFERIR: O brilho e as partículas alteram a leitura da cor.
+  ...shades("dailus-gt", "estimada", [
+    ["100842", "Pink Glam", "#b80174", "pink magenta"],
+    ["100843", "Peach Glow", "#df9599", "rosa nude"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, sem reflexo nem borda.
+  // CONFERIR: A amostra é pequena e tem falhas; nos lábios, a cor tende a ficar mais clara.
+  ...shades("dailus-tb", "estimada", [
+    ["100714", "Frozen de Melancia", "#d72c29", "vermelho"],
+    ["100715", "Margarita de Morango", "#b7071f", "vermelho"],
+    ["100716", "Batida de Amora", "#8e1b2d", "vermelho escuro"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, na parte de cor cheia.
+  // CONFERIR: A amostra é uma camada grossa; nos lábios, a cor tende a ficar bem mais clara.
+  ...shades("dailus-tg", "estimada", [
+    ["100599", "Frozen de Melancia", "#ba1401", "vermelho"],
+    ["100601", "Margarita de Morango", "#9b0008", "vermelho"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  // CONFERIR: A bala tem luz e sombra: a cor pode estar mais clara do que nos lábios.
+  ...shades("dailus-nu", "estimada", [
+    ["01", "Dona de Mim", "#e19289", "rosa nude"],
+    ["02", "Problema Meu", "#f7ab9a", "nude pêssego"],
+    ["03", "Faço Minhas Regras", "#eb9079", "nude pêssego"],
+    ["04", "Baseada em Afetos Reais", "#f5b3a3", "nude pêssego"],
+    ["05", "Propriedade de Ninguém", "#fdaeb2", "rosa nude"],
+    ["06", "Bem Me Quero", "#f39191", "rosa nude"],
+    ["07", "Não Sou Todo Mundo", "#f7a9a2", "rosa nude"],
+    ["08", "Minha Melhor Versão", "#ef847b", "rosa pêssego"],
+    ["09", "Nasci Pronta", "#d96971", "rosa coral"],
+    ["10", "Não Me Compare", "#df6775", "rosa coral"],
+    ["11", "Bem Resolvida", "#d87256", "nude terracota"],
+    ["12", "Ousadia é Ser Eu", "#e68773", "nude rosado"],
+    ["13", "Quem Eu Quiser Ser", "#df795f", "coral alaranjado"],
+    ["14", "Edição Especial", "#ed816c", "nude pêssego"],
+    ["15", "Feita de Verdades", "#f18f71", "nude pêssego"],
+    ["16", "Nada Ofusca Meu Brilho", "#cc695e", "nude terracota"],
+    ["17", "Fiz Porque Quis", "#c2785f", "nude terracota"],
+    ["18", "Orgulho de Mim", "#a66b66", "marrom rosado"],
+    ["19", "Lutei, Venci", "#905137", "caramelo"],
+    ["20", "Resisto, Logo Existo", "#793e33", "marrom avermelhado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web.
+  ...shades("dailus-nm", "estimada", [
+    ["02", "Problema Meu", "#f5b3ad", "rosa claro"],
+    ["03", "Faço Minhas Regras", "#e3adab", "rosa claro"],
+    ["07", "Não Sou Todo Mundo", "#f0a5ab", "rosa nude"],
+    ["08", "Minha Melhor Versão", "#ec9192", "rosa nude"],
+    ["11", "Bem Resolvida", "#f9a189", "rosa pêssego"],
+    ["12", "Ousadia é Ser Eu", "#e38f78", "nude pêssego"],
+    ["15", "Feita de Verdades", "#f4a59a", "rosa nude"],
+    ["17", "Fiz Porque Quis", "#c8938e", "nude"],
+    ["18", "Orgulho de Mim", "#be929c", "malva rosado"],
+    ["19", "Lutei, Venci", "#91645e", "marrom taupe"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("dailus-nb", "estimada", [
+    ["01", "Dona de Mim", "#f8ab9d", "nude pêssego"],
+    ["04", "Baseada em Afetos Reais", "#f7c6c5", "rosa claro"],
+    ["05", "Propriedade de Ninguém", "#ffbeb2", "rosa claro"],
+    ["06", "Bem Me Quero", "#feb9c0", "rosa claro"],
+    ["09", "Nasci Pronta", "#f69e9f", "rosa nude"],
+    ["13", "Quem Eu Quiser Ser", "#ce7270", "rosa nude"],
+    ["14", "Edição Especial", "#eb8d7e", "rosa pêssego"],
+    ["16", "Nada Ofusca Meu Brilho", "#f5967e", "rosa pêssego"],
+    ["20", "Resisto, Logo Existo", "#a75c52", "nude terracota"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web.
+  // CONFERIR: 74 Fru Fru e 76 Saia de Tule têm a mesma foto na loja: uma das duas está errada.
+  // O brilho dos metálicos (66, 108, 118 e 122) altera a leitura.
+  ...shades("dailus-pd", "estimada", [
+    ["66", "Cereja Retrô", "#914450", "malva escuro"],
+    ["68", "Ballet", "#af3036", "vermelho queimado"],
+    ["70", "Sapatilha", "#833c48", "malva escuro"],
+    ["78", "Colan Marsalla", "#af5e60", "marrom rosado"],
+    ["80", "Mascavo", "#854e54", "malva escuro"],
+    ["82", "Sissone", "#b56262", "rosa queimado"],
+    ["90", "Jetés", "#764242", "marrom rosado"],
+    ["102", "Cabaré", "#b94050", "vermelho queimado"],
+    ["104", "Pecado", "#9b2444", "vinho"],
+    ["108", "Violet Metalic", "#703e6e", "roxo"],
+    ["118", "Winter", "#a17876", "marrom taupe"],
+    ["122", "Clicquot", "#b76058", "nude terracota"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, textura do produto.
+  // CONFERIR: A amostra é o produto seco e granulado: vale a cor do meio dela.
+  ...shades("dailus-nc", "estimada", [
+    ["02", "Bala de Leite", "#cc6e6f", "rosa nude"],
+    ["04", "Rose", "#a9464e", "marrom rosado"],
+    ["06", "Crema", "#bc665a", "nude terracota"],
+    ["08", "Rosa Açaí", "#9f3643", "vermelho rosado"],
+    ["10", "Morena", "#80514e", "marrom"],
+    ["12", "Caramelo", "#862d27", "marrom avermelhado"],
+    ["14", "Puro Cacau", "#633030", "marrom avermelhado"],
+    ["16", "Cinza Vinil", "#673439", "marrom avermelhado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  // CONFERIR: O brilho altera a leitura da cor.
+  ...shades("dailus-nv", "estimada", [
+    ["02", "Bala de Leite", "#eb9482", "rosa pêssego"],
+    ["04", "Rose", "#fb9598", "rosa nude"],
+    ["06", "Crema", "#d68475", "nude rosado"],
+    ["08", "Rosa Açaí", "#b64e4b", "rosa queimado"],
+    ["10", "Morena", "#a5685b", "nude terracota"],
+    ["12", "Caramelo", "#a35c48", "nude terracota"],
+    ["14", "Puro Cacau", "#6e4138", "marrom escuro"],
+    ["16", "Cinza Vinil", "#8d544f", "marrom avermelhado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  // CONFERIR: O 08 Rosa Raro foi lido na bala; apesar do nome, é vermelho.
+  ...shades("dailus-fm", "estimada", [
+    ["02", "Enamorado", "#d06867", "rosa coral"],
+    ["04", "Pluma Cor-de-Rosa", "#ff869b", "rosa claro"],
+    ["06", "Exuberante", "#f6495c", "vermelho rosado"],
+    ["08", "Rosa Raro", "#b80134", "vermelho cereja"],
+    ["10", "Coradinho", "#ff3622", "vermelho"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: bala do batom, na face sem reflexo.
+  // CONFERIR: O Nude Grey foi lido em uma área pequena da bala.
+  ...shades("dailus-ql", "estimada", [
+    ["12", "Nude Grey", "#b07973", "nude rosado"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  ...shades("dailus-cm", "estimada", [
+    ["16", "My Dreams", "#f85c8d", "pink"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: bala do batom, na face sem reflexo.
+  // CONFERIR: A bala tem muito reflexo: só têm nota os tons em que as fotos das duas lojas concordam.
+  ...shades("dailus-ck", "estimada", [
+    ["14", "Grape", "#ff7ab9", "pink fúcsia"],
+    ["18", "Cereja", "#8d000c", "vermelho escuro"],
+    ["22", "Natural", "#e4897d", "nude pêssego"],
+    ["40", "Vinho", "#c24454", "rosa queimado"],
+    ["66", "Uva", "#a83e4d", "vermelho rosado"],
+    ["72", "Pitanga", "#ff6177", "rosa morango"],
+    ["74", "Berinjela", "#8e5363", "malva escuro"],
+    ["84", "Tomate", "#ec372e", "vermelho"],
+    ["100", "Up Kisses", "#d36a98", "rosa pink"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, traço do lápis.
+  ...shades("dailus-lr", "estimada", [
+    ["02", "Natural", "#ee9287", "rosa pêssego"],
+    ["04", "Marrom", "#8b4230", "marrom avermelhado"],
+    ["06", "Terracota", "#b35c4a", "nude terracota"],
+    ["08", "Tea Rose", "#d96e7a", "rosa nude"],
   ]),
 ];
 
