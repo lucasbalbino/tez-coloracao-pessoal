@@ -3703,6 +3703,17 @@ export const EANS: Record<string, Ean[]> = {
   "rare-kwp-fgpkwl009lf1": [{ code: "0840122905254", source: "marca" }], // Gifted
   "rare-kwp-fgpkwl010lf1": [{ code: "0840122905261", source: "marca" }], // Strong
   "rare-kwp-fgpkwl012lf1": [{ code: "0840122906473", source: "marca" }], // Devoted
+  "rare-lsm-fgplsc0007f2": [{ code: "0840122900259", source: "marca" }], // Ascend
+  "rare-lsm-fgplsc0002f2": [{ code: "0840122900211", source: "marca" }], // Brave
+  "rare-lsm-fgplsc0001f2": [{ code: "0840122900198", source: "marca" }], // Courage
+  "rare-lsm-fgplsc0008f2": [{ code: "0840122900181", source: "marca" }], // Energize
+  "rare-lsm-fgplsc0003f2": [{ code: "0840122900174", source: "marca" }], // Fearless
+  "rare-lsm-fgplsc0006f2": [{ code: "0840122900167", source: "marca" }], // Inspire
+  "rare-lsm-fgplsc0005f2": [{ code: "0840122900273", source: "marca" }], // Motivate
+  "rare-lsm-fgplsc0004f2": [{ code: "0840122900242", source: "marca" }], // Thrilling
+  "rare-lsm-fgplsc0012f2": [{ code: "0840122900235", source: "marca" }], // Daring
+  "rare-lsm-fgplsc0010f2": [{ code: "0840122900204", source: "marca" }], // Heroic
+  "rare-lsm-fgplsc0011f2": [{ code: "0840122900228", source: "marca" }], // Transform
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

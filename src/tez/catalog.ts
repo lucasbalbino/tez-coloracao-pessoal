@@ -4544,6 +4544,13 @@ export const LINES = {
     desc: "Lápis labial cremoso, à prova d'água e de acabamento matte.",
     bareNames: true,
   },
+  "rare-lsm": {
+    brand: "Rare Beauty",
+    name: "Lip Soufflé Matte Lip Cream",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Creme labial de textura aerada e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10320,6 +10327,20 @@ export const PRODUCTS: Product[] = [
     ["fgpkwl012lf1", "Devoted", "#c1101a", "vermelho"],
     ["kit-admired", "Admired", "#a04b48", "marrom rosado"],
     ["kit-darling", "Darling", "#944944", "marrom avermelhado"],
+  ]),
+  // Cores lidas em rarebeauty.com (loja dos Estados Unidos) em 02/01/2027: amostra oficial do produto, cor que predomina fora do brilho.
+  ...shades("rare-lsm", "estimada", [
+    ["fgplsc0007f2", "Ascend", "#d80f7b", "pink magenta"],
+    ["fgplsc0002f2", "Brave", "#bf5f43", "nude terracota"],
+    ["fgplsc0001f2", "Courage", "#b97169", "marrom rosado"],
+    ["fgplsc0008f2", "Energize", "#f47291", "rosa pink"],
+    ["fgplsc0003f2", "Fearless", "#a25855", "marrom rosado"],
+    ["fgplsc0006f2", "Inspire", "#d01617", "vermelho"],
+    ["fgplsc0005f2", "Motivate", "#f0537a", "pink"],
+    ["fgplsc0004f2", "Thrilling", "#74483b", "marrom"],
+    ["fgplsc0012f2", "Daring", "#b17590", "malva"],
+    ["fgplsc0010f2", "Heroic", "#b41451", "pink magenta"],
+    ["fgplsc0011f2", "Transform", "#880327", "vermelho escuro"],
   ]),
 ];
 
