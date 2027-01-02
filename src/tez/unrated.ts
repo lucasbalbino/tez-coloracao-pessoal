@@ -1063,6 +1063,8 @@ export const UNRATED: Unrated[] = [
     ["tule", "Tule"],
     ["estelar", "Estelar"],
   ]),
+  ...tones("tracta-pwl", "transparente", [["incolor", "Incolor"]]),
+  ...tones("tracta-pwl", "amostra", [["vermelho", "Vermelho"]]),
 ];
 
 /** Um produto do site, com ou sem nota. */

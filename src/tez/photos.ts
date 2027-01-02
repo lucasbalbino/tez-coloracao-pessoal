@@ -4033,4 +4033,6 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "tracta-pwg-flerte": epo(525419, "gloss-labial-volumizador-tracta-power-gloss--1-.jpg"),
   "tracta-pwg-tule": epo(526965, "gloss-labial-volumizador-tracta-power-gloss--1-.jpg"),
   "tracta-pwg-estelar": epo(526969, "gloss-labial-volumizador-tracta-power-gloss--1-.jpg"),
+  "tracta-pwl-incolor": epo(400312, "gloss-labial-tracta-power-lips-incolor.jpg"),
+  "tracta-pwl-vermelho": epo(400313, "gloss-labial-tracta-power-lips-vermelho.jpg"),
 };

@@ -3531,6 +3531,8 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-pwg-flerte": [{ code: "7896032680937", source: "varejo" }], // Flerte
   "tracta-pwg-tule": [{ code: "7896032680920", source: "varejo" }], // Tule
   "tracta-pwg-estelar": [{ code: "7896032680944", source: "varejo" }], // Estelar
+  "tracta-pwl-incolor": [{ code: "7896032658585", source: "varejo" }], // Incolor
+  "tracta-pwl-vermelho": [{ code: "7896032658592", source: "varejo" }], // Vermelho
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

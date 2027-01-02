@@ -4364,6 +4364,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "tracta-pwl": {
+    brand: "Tracta",
+    name: "Power Lips Tracta",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss de efeito volumoso.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
