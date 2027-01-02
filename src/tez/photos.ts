@@ -3637,4 +3637,11 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-mt-100803": qdb("MP153138/ab9a363d-ce5e-4581-9994-afd8d19c919d-mp153138-batom-liquido-dailus-matte-12h-cor-fucscia-5ml.png"),
   "dailus-mt-100773": qdb("MP100604/5f5847dc-7571-4318-8871-1d2fcf8c990a-mp100604-dailus-batom-liquido-matte-12h-magenta.png"),
   "dailus-mt-100772": qdb("MP100598/ffb81a7c-7b2d-4c26-b73e-6958e0d285c0-mp100598-dailus-batom-liquido-matte-12h-sapatilha.png"),
+  "dailus-vc-100650": dls("7894222021799_1.webp?v=1751499424"),
+  "dailus-vc-100652": dls("7894222021812_1.webp?v=1751499692"),
+  "dailus-vc-100654": dls("7894222021836_1.webp?v=1751499594"),
+  "dailus-vc-100656": dls("07-DIVINA---ABERTO.webp?v=1751499838"),
+  "dailus-vc-100658": dls("7894222021874_1.webp?v=1751499768"),
+  "dailus-vc-100796": dls("800x915---SITE---ABERTO---VEGANO-11--1.png?v=1753124791"),
+  "dailus-vc-100797": dls("800x915---SITE---ABERTO---VEGANO-12--1.png?v=1753124792"),
 };

@@ -4005,6 +4005,13 @@ export const LINES = {
     desc: "Batom líquido de acabamento matte.",
     bareNames: true,
   },
+  "dailus-vc": {
+    brand: "Dailus",
+    name: "Batom Vegano Cremoso",
+    category: "BATOM · CREMOSO",
+    desc: "Batom em bastão de acabamento cremoso, com brilho.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9214,6 +9221,17 @@ export const PRODUCTS: Product[] = [
     ["100803", "Fúcsia", "#a3294e", "vermelho rosado"],
     ["100773", "Magenta", "#9d2a44", "vinho"],
     ["100772", "Sapatilha", "#561e28", "vinho escuro"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, sem reflexo nem borda.
+  // CONFERIR: O Divina sai mais escuro na amostra do que na bala. Distraída e Desapegada têm reflexo.
+  ...shades("dailus-vc", "estimada", [
+    ["100650", "Delicada", "#e0737a", "rosa nude"],
+    ["100652", "Desejada", "#a84b4b", "marrom rosado"],
+    ["100654", "Descolada", "#9d2d3b", "vermelho escuro"],
+    ["100656", "Divina", "#a5131f", "vermelho"],
+    ["100658", "Divertida", "#921022", "vermelho escuro"],
+    ["100796", "Distraída", "#b77b7a", "nude rosado"],
+    ["100797", "Desapegada", "#c1828b", "malva rosado"],
   ]),
 ];
 
