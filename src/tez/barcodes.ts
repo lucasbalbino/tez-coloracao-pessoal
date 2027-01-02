@@ -3533,6 +3533,11 @@ export const EANS: Record<string, Ean[]> = {
   "tracta-pwg-estelar": [{ code: "7896032680944", source: "varejo" }], // Estelar
   "tracta-pwl-incolor": [{ code: "7896032658585", source: "varejo" }], // Incolor
   "tracta-pwl-vermelho": [{ code: "7896032658592", source: "varejo" }], // Vermelho
+  "tracta-ldl-01": [{ code: "7896032625273", source: "varejo" }], // Marrom
+  "tracta-ldl-02": [{ code: "7896032625280", source: "varejo" }], // Vermelho
+  "tracta-ldl-03": [{ code: "7896032625303", source: "varejo" }], // Vinho
+  "tracta-ldl-04": [{ code: "7896032627567", source: "varejo" }], // Nude
+  "tracta-ldl-incolor": [{ code: "7896032637696", source: "varejo" }], // Incolor
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

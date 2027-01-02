@@ -4372,6 +4372,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "tracta-ldl": {
+    brand: "Tracta",
+    name: "Lápis Delineador Labial",
+    category: "LÁPIS LABIAL · CREMOSO",
+    desc: "Lápis labial de madeira, com uma versão incolor.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9946,6 +9953,13 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja.
   ...shades("tracta-pwg", "estimada", [
     ["flerte", "Flerte", "#ff1f31", "vermelho"],
+  ]),
+  // Cores lidas em epocacosmeticos.com.br e consultaremedios.com.br em 02/01/2027: amostra chapada do tom publicada pela loja.
+  ...shades("tracta-ldl", "estimada", [
+    ["01", "Marrom", "#682103", "marrom avermelhado"],
+    ["02", "Vermelho", "#b10302", "vermelho"],
+    ["03", "Vinho", "#691121", "vinho escuro"],
+    ["04", "Nude", "#945039", "marrom avermelhado"],
   ]),
 ];
 
