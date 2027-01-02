@@ -4445,6 +4445,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbp": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Prismatic",
+    category: "GLOSS · HOLOGRÁFICO",
+    desc: "Gloss com reflexos que mudam com a luz.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10115,6 +10123,10 @@ export const PRODUCTS: Product[] = [
   ...shades("fenty-gbb", "estimada", [
     ["82862", "In a Jam", "#a51562", "pink magenta"],
     ["82879", "Pink Blink", "#d1116a", "pink magenta"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: textura oficial ampliada, cor média.
+  ...shades("fenty-gbp", "estimada", [
+    ["82947", "Moonstone Mischief", "#703e45", "marrom avermelhado"],
   ]),
 ];
 
