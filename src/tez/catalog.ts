@@ -4075,6 +4075,15 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "dailus-tb": {
+    brand: "Dailus",
+    name: "Tint Balm",
+    category: "BÁLSAMO LABIAL · COM COR",
+    desc: "Bálsamo labial em bastão, com cor e brilho suave.",
+    bareNames: true,
+    genericName: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9333,6 +9342,13 @@ export const PRODUCTS: Product[] = [
   ...shades("dailus-gt", "estimada", [
     ["100842", "Pink Glam", "#b80174", "pink magenta"],
     ["100843", "Peach Glow", "#df9599", "rosa nude"],
+  ]),
+  // Cores lidas em dailus.com.br em 02/01/2027: amostra oficial do produto, sem reflexo nem borda.
+  // CONFERIR: A amostra é pequena e tem falhas; nos lábios, a cor tende a ficar mais clara.
+  ...shades("dailus-tb", "estimada", [
+    ["100714", "Frozen de Melancia", "#d72c29", "vermelho"],
+    ["100715", "Margarita de Morango", "#b7071f", "vermelho"],
+    ["100716", "Batida de Amora", "#8e1b2d", "vermelho escuro"],
   ]),
 ];
 

@@ -3680,4 +3680,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "dailus-lg-100712": dls("7894222028842_1--1.png?v=1751774497"),
   "dailus-lo-100849": dls("800x915-LIP-OIL-CEREJA-01.jpg?v=1756216611"),
   "dailus-lo-100850": dls("800x915-LIP-OIL-UVA-01.jpg?v=1756216340"),
+  "dailus-tb-100714": dls("7894222028880_1_070f3325-5725-4a21-af57-57280104369e.png?v=1751914875"),
+  "dailus-tb-100715": dls("7894222028897_1_c33c014b-8c0a-4d47-8dda-721412cb7159.png?v=1751914850"),
+  "dailus-tb-100716": dls("7894222028903_1_9d62a9cc-29b8-45bb-84fe-e67108227a53.png?v=1753124767"),
 };
