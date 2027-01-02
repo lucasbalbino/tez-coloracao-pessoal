@@ -3673,6 +3673,8 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-tlo-ffs00061": [{ code: "0840026684996", source: "marca" }], // Dragon Fruit
   "fenty-tlo-68347": [{ code: "0840026668347", source: "marca" }], // Kalahari Melon
   "fenty-tlo-ffs00065": [{ code: "0840026685030", source: "marca" }], // Passion Fruit
+  "fenty-lxb-ffs00186": [{ code: "0197426001596", source: "marca" }], // Barbados Cherry
+  "fenty-lxb-ffs00156": [{ code: "0197426000766", source: "marca" }], // Coconut
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

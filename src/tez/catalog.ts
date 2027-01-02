@@ -4513,6 +4513,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-lxb": {
+    brand: "Fenty Beauty",
+    name: "Lux Balm",
+    category: "BÁLSAMO LABIAL · INCOLOR",
+    desc: "Bálsamo labial em bastão, de acabamento natural.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

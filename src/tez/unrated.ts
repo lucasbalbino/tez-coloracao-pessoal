@@ -1103,6 +1103,10 @@ export const UNRATED: Unrated[] = [
     ["68347", "Kalahari Melon"],
     ["ffs00065", "Passion Fruit"],
   ]),
+  ...tones("fenty-lxb", "transparente", [
+    ["ffs00186", "Barbados Cherry"],
+    ["ffs00156", "Coconut"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
