@@ -4429,6 +4429,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbi": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Ice",
+    category: "GLOSS · REFRESCANTE",
+    desc: "Gloss translúcido com sensação refrescante.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10088,6 +10096,11 @@ export const PRODUCTS: Product[] = [
     ["78490", "Fu$y", "#e17f84", "rosa nude"],
     ["78544", "Razzberry Jamz", "#aa3a67", "ameixa"],
     ["78520", "Rose Amber", "#98686f", "malva escuro"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra.
+  // CONFERIR: Berry Jelly é o único com cor bem visível no esfregaço; os outros parecem quase incolores. Conferir em um tester.
+  ...shades("fenty-gbi", "estimada", [
+    ["78865", "Berry Jelly", "#ff7aac", "rosa pink"],
   ]),
 ];
 

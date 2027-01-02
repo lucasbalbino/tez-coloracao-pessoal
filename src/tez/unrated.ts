@@ -1083,6 +1083,12 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("fenty-gbo", "transparente", [["78483", "$uperfine $uga"]]),
   ...tones("fenty-gbo", "fantasia", [["78537", "Miss Jellyfish"]]),
+  ...tones("fenty-gbi", "transparente", [
+    ["61140", "Cold Heart'd"],
+    ["78889", "Cucum'brrr"],
+    ["78896", "Ice'd Pineapple"],
+    ["78872", "Melon Chillz"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */
