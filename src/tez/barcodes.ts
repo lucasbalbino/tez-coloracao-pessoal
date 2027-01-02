@@ -3559,6 +3559,16 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-gbu-81223": [{ code: "0840026681223", source: "marca" }], // Rose Amber
   "fenty-gbu-81896": [{ code: "0840026681896", source: "marca" }], // Wattab!*%#
   "fenty-gbu-87706": [{ code: "0840026687706", source: "marca" }], // Wattabrat
+  "fenty-gbh-83050": [{ code: "0840026683050", source: "marca" }], // Candy Lava
+  "fenty-gbh-57655": [{ code: "0840026657655", source: "marca" }], // Fenty Glow Heat
+  "fenty-gbh-57662": [{ code: "0840026677110", source: "marca" }], // Fu$Y Heat
+  "fenty-gbh-62536": [{ code: "0840026662536", source: "marca" }], // Glass Slipper
+  "fenty-gbh-54630": [{ code: "0840026677097", source: "marca" }], // Hot Cherry
+  "fenty-gbh-57679": [{ code: "0840026657679", source: "marca" }], // Hot Chocolit Heat
+  "fenty-gbh-57983": [{ code: "0840026657983", source: "marca" }], // Lavender Savage
+  "fenty-gbh-57532": [{ code: "0840026657532", source: "marca" }], // Lemon Lava
+  "fenty-gbh-83043": [{ code: "0840026683043", source: "marca" }], // Purple Pepp'r
+  "fenty-gbh-69412": [{ code: "0840026669412", source: "marca" }], // RiRi Heat
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

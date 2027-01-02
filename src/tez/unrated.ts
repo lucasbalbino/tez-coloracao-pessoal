@@ -1072,6 +1072,10 @@ export const UNRATED: Unrated[] = [
     ["88130", "Diamond Milk"],
     ["45584", "Glass Slipper"],
   ]),
+  ...tones("fenty-gbh", "transparente", [
+    ["62536", "Glass Slipper"],
+    ["57532", "Lemon Lava"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

@@ -4397,6 +4397,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-gbh": {
+    brand: "Fenty Beauty",
+    name: "Gloss Bomb Heat",
+    category: "GLOSS · EFEITO VOLUME",
+    desc: "Gloss de brilho intenso com sensação de aquecimento, sem partículas cintilantes na maioria dos tons.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10000,6 +10008,18 @@ export const PRODUCTS: Product[] = [
     ["81223", "Rose Amber", "#6f4547", "marrom"],
     ["81896", "Wattab!*%#", "#de106c", "pink magenta"],
     ["87706", "Wattabrat", "#e289a2", "rosa claro"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra; em Hot Cherry, faixa de cor oficial; em Purple Pepp'r e RiRi Heat, textura oficial ampliada.
+  // CONFERIR: Purple Pepp'r é muito escuro na amostra, mas a marca o descreve como translúcido: nas fotos em boca, a cor fica bem mais suave.
+  ...shades("fenty-gbh", "estimada", [
+    ["83050", "Candy Lava", "#fcb2a7", "nude pêssego"],
+    ["57655", "Fenty Glow Heat", "#b76348", "nude terracota"],
+    ["57662", "Fu$Y Heat", "#c0675d", "nude terracota"],
+    ["54630", "Hot Cherry", "#a12022", "vermelho"],
+    ["57679", "Hot Chocolit Heat", "#80341f", "marrom avermelhado"],
+    ["57983", "Lavender Savage", "#cf638f", "rosa pink"],
+    ["83043", "Purple Pepp'r", "#3c102f", "vinho escuro"],
+    ["69412", "RiRi Heat", "#a4535d", "malva escuro"],
   ]),
 ];
 
