@@ -3615,6 +3615,17 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-gbp-82947": [{ code: "0840026682947", source: "marca" }], // Moonstone Mischief
   "fenty-gbk-82930": [{ code: "0840026682930", source: "marca" }], // Fu$y Fusion
   "fenty-gbk-80271": [{ code: "0840026680271", source: "marca" }], // Unicorn Blizzard
+  "fenty-ivl-66312": [{ code: "0840026666312", source: "marca" }], // Bread Winn'r
+  "fenty-ivl-66329": [{ code: "0840026666329", source: "marca" }], // C-Suite'Heart
+  "fenty-ivl-68477": [{ code: "0840026668477", source: "marca" }], // Fashion Fiend
+  "fenty-ivl-68538": [{ code: "0840026668538", source: "marca" }], // Fiyaproof
+  "fenty-ivl-66299": [{ code: "0840026666299", source: "marca" }], // H.B.I.C.
+  "fenty-ivl-68507": [{ code: "0840026668507", source: "marca" }], // Noodz & Dudez
+  "fenty-ivl-68514": [{ code: "0840026668514", source: "marca" }], // Pow'r Thirsty
+  "fenty-ivl-66305": [{ code: "0840026666305", source: "marca" }], // RiRi
+  "fenty-ivl-66282": [{ code: "0840026666282", source: "marca" }], // The MVP
+  "fenty-ivl-68521": [{ code: "0840026668521", source: "marca" }], // Truth Fairy
+  "fenty-ivl-68569": [{ code: "0840026668569", source: "marca" }], // Wicked Whine
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

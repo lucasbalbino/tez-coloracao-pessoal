@@ -4461,6 +4461,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fenty-ivl": {
+    brand: "Fenty Beauty",
+    name: "Fenty Icon Velvet",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de textura cremosa e acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10135,6 +10142,21 @@ export const PRODUCTS: Product[] = [
   // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: textura oficial ampliada, cor média.
   ...shades("fenty-gbp", "estimada", [
     ["82947", "Moonstone Mischief", "#703e45", "marrom avermelhado"],
+  ]),
+  // Cores lidas em fentybeauty.com (loja dos Estados Unidos) em 02/01/2027: esfregaço oficial do produto, cor que predomina fora do brilho e da sombra; em Truth Fairy, produto no aplicador.
+  // CONFERIR: Truth Fairy não tem esfregaço oficial e foi lido no aplicador.
+  ...shades("fenty-ivl", "estimada", [
+    ["66312", "Bread Winn'r", "#51302c", "marrom escuro"],
+    ["66329", "C-Suite'Heart", "#bb757b", "nude rosado"],
+    ["68477", "Fashion Fiend", "#cc7f78", "nude rosado"],
+    ["68538", "Fiyaproof", "#9b3732", "vermelho queimado"],
+    ["66299", "H.B.I.C.", "#822223", "vermelho escuro"],
+    ["68507", "Noodz & Dudez", "#d07968", "nude rosado"],
+    ["68514", "Pow'r Thirsty", "#9c5039", "marrom avermelhado"],
+    ["66305", "RiRi", "#a25c6a", "malva rosado"],
+    ["66282", "The MVP", "#a22232", "vermelho queimado"],
+    ["68521", "Truth Fairy", "#8d4f4a", "marrom avermelhado"],
+    ["68569", "Wicked Whine", "#672831", "vinho escuro"],
   ]),
 ];
 
