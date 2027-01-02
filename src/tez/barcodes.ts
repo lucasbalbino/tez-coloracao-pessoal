@@ -3635,6 +3635,7 @@ export const EANS: Record<string, Ean[]> = {
   "fenty-slp-79817": [{ code: "0840026679817", source: "marca" }], // Unlawful
   "fenty-slp-30615": [{ code: "0810763030615", source: "marca" }], // Unlocked
   "fenty-slp-30592v1": [{ code: "0840026670920", source: "marca" }], // Unveil
+  "fenty-sts-81971": [{ code: "0840026681971", source: "marca" }], // Uncensored
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

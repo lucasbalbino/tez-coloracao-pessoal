@@ -4475,6 +4475,13 @@ export const LINES = {
     desc: "Batom líquido de longa duração e acabamento matte suave.",
     bareNames: true,
   },
+  "fenty-sts": {
+    brand: "Fenty Beauty",
+    name: "Stunna Stix",
+    category: "BATOM EM CANETA · MATTE",
+    desc: "Batom fino em bastão retrátil, de acabamento matte.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;

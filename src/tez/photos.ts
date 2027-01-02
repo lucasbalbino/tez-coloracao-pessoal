@@ -4138,4 +4138,5 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fenty-slp-79817": fty("files/FB_FALL25_T2PRODUCT_ECOMM_STUNNA_UNLAWFUL_1200X1500_72DPI.jpg?v=1753824946"),
   "fenty-slp-30615": fty("products/FB50002_FB5009.jpg?v=1762198478"),
   "fenty-slp-30592v1": fty("products/FB50002_FB5004.jpg?v=1762198480"),
+  "fenty-sts-81971": fty("files/FB_S27_T2PRODUCT_ECOMM_STUNNASTIX_UNCENSORED_1200x1500_72DPI.jpg?v=1789594970"),
 };
