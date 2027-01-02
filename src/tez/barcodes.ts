@@ -3203,6 +3203,26 @@ export const EANS: Record<string, Ean[]> = {
   "dailus-mo-100778": [{ code: "7894222037783", source: "marca" }], // Ice Cherry
   "dailus-mo-100780": [{ code: "7894222037806", source: "marca" }], // Ice Grape
   "dailus-mo-100779": [{ code: "7894222037790", source: "marca" }], // Ice Apple
+  "dailus-nu-01": [{ code: "7894222020693", source: "varejo" }], // Dona de Mim
+  "dailus-nu-02": [{ code: "7894222020709", source: "varejo" }], // Problema Meu
+  "dailus-nu-03": [{ code: "7894222020716", source: "varejo" }], // Faço Minhas Regras
+  "dailus-nu-04": [{ code: "7894222020723", source: "varejo" }], // Baseada em Afetos Reais
+  "dailus-nu-05": [{ code: "7894222020730", source: "varejo" }], // Propriedade de Ninguém
+  "dailus-nu-06": [{ code: "7894222020747", source: "varejo" }], // Bem Me Quero
+  "dailus-nu-07": [{ code: "7894222020754", source: "varejo" }], // Não Sou Todo Mundo
+  "dailus-nu-08": [{ code: "7894222020761", source: "varejo" }], // Minha Melhor Versão
+  "dailus-nu-09": [{ code: "7894222020778", source: "varejo" }], // Nasci Pronta
+  "dailus-nu-10": [{ code: "7894222020785", source: "varejo" }], // Não Me Compare
+  "dailus-nu-11": [{ code: "7894222020792", source: "varejo" }], // Bem Resolvida
+  "dailus-nu-12": [{ code: "7894222020808", source: "varejo" }], // Ousadia é Ser Eu
+  "dailus-nu-13": [{ code: "7894222021294", source: "varejo" }], // Quem Eu Quiser Ser
+  "dailus-nu-14": [{ code: "7894222021300", source: "varejo" }], // Edição Especial
+  "dailus-nu-15": [{ code: "7894222021317", source: "varejo" }], // Feita de Verdades
+  "dailus-nu-16": [{ code: "7894222021324", source: "varejo" }], // Nada Ofusca Meu Brilho
+  "dailus-nu-17": [{ code: "7894222021331", source: "varejo" }], // Fiz Porque Quis
+  "dailus-nu-18": [{ code: "7894222021348", source: "varejo" }], // Orgulho de Mim
+  "dailus-nu-19": [{ code: "7894222021355", source: "varejo" }], // Lutei, Venci
+  "dailus-nu-20": [{ code: "7894222021362", source: "varejo" }], // Resisto, Logo Existo
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */

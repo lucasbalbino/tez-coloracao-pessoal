@@ -4109,6 +4109,13 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "dailus-nu": {
+    brand: "Dailus",
+    name: "Nude",
+    category: "BATOM · CREMOSO E MATTE",
+    desc: "Batom em bastão em tons de nude, com acabamentos cremoso, matte e com brilho.",
+    genericName: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -9380,6 +9387,30 @@ export const PRODUCTS: Product[] = [
   ...shades("dailus-tg", "estimada", [
     ["100599", "Frozen de Melancia", "#ba1401", "vermelho"],
     ["100601", "Margarita de Morango", "#9b0008", "vermelho"],
+  ]),
+  // Cores lidas em Beleza na Web em 02/01/2027: amostra da Beleza na Web, recorte da bala.
+  // CONFERIR: A bala tem luz e sombra: a cor pode estar mais clara do que nos lábios.
+  ...shades("dailus-nu", "estimada", [
+    ["01", "Dona de Mim", "#e19289", "rosa nude"],
+    ["02", "Problema Meu", "#f7ab9a", "nude pêssego"],
+    ["03", "Faço Minhas Regras", "#eb9079", "nude pêssego"],
+    ["04", "Baseada em Afetos Reais", "#f5b3a3", "nude pêssego"],
+    ["05", "Propriedade de Ninguém", "#fdaeb2", "rosa nude"],
+    ["06", "Bem Me Quero", "#f39191", "rosa nude"],
+    ["07", "Não Sou Todo Mundo", "#f7a9a2", "rosa nude"],
+    ["08", "Minha Melhor Versão", "#ef847b", "rosa pêssego"],
+    ["09", "Nasci Pronta", "#d96971", "rosa coral"],
+    ["10", "Não Me Compare", "#df6775", "rosa coral"],
+    ["11", "Bem Resolvida", "#d87256", "nude terracota"],
+    ["12", "Ousadia é Ser Eu", "#e68773", "nude rosado"],
+    ["13", "Quem Eu Quiser Ser", "#df795f", "coral alaranjado"],
+    ["14", "Edição Especial", "#ed816c", "nude pêssego"],
+    ["15", "Feita de Verdades", "#f18f71", "nude pêssego"],
+    ["16", "Nada Ofusca Meu Brilho", "#cc695e", "nude terracota"],
+    ["17", "Fiz Porque Quis", "#c2785f", "nude terracota"],
+    ["18", "Orgulho de Mim", "#a66b66", "marrom rosado"],
+    ["19", "Lutei, Venci", "#905137", "caramelo"],
+    ["20", "Resisto, Logo Existo", "#793e33", "marrom avermelhado"],
   ]),
 ];
 
