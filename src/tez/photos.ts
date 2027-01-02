@@ -4331,4 +4331,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mari-at-gummy": qdb("MP226148/b63a9efc-f5cd-467c-9fdd-09b2a43c7ddd-2024-04-19t132544729775462-6421e55ea56ab95773b4d583-16068651713931719598.jpg"),
   "mari-at-jam": qdb("MP226147/468f7abd-80e7-451b-9cd8-ea1e848b1e6f-2024-04-19t132546880142539-6421e55ea56ab95773b4d583-3267631293733152467.jpg"),
   "mari-at-rouge": qdb("MP226150/3a829f14-4f62-4b2d-a1b6-4f00e65907b3-2024-04-19t132544773405681-6421e55ea56ab95773b4d583-10825007838934083595.jpg"),
+  "mari-gl-jello": qdb("MP279030/0b2f27fc-b3c9-4318-8d8c-f6b4ce10a9a8-mp279030-gloss-labial-mari-maria-makeup-glassy-lips-jello-4ml.png"),
+  "mari-gl-sugar": qdb("MP279029/207f7cba-8146-4f20-837a-3b63d83a6954-mp279029-gloss-labial-mari-maria-makeup-glassy-lips-sugar-4ml.png"),
+  "mari-gl-yummy": qdb("MP279026/720d762f-8146-4363-a9ec-3cbba7d351d5-mp279026-gloss-labial-mari-maria-makeup-glassy-lips-yummy-4ml.png"),
 };

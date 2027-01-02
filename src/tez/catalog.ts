@@ -4661,6 +4661,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "mari-gl": {
+    brand: "Mari Maria",
+    name: "Glassy Lips",
+    category: "GLOSS · BRILHANTE",
+    desc: "Gloss de brilho intenso, com dois tons incolores e um nude.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10598,6 +10606,10 @@ export const PRODUCTS: Product[] = [
     ["gummy", "Gummy", "#f00554", "rosa morango"],
     ["jam", "Jam", "#ff156e", "rosa morango"],
     ["rouge", "Rouge", "#ff0601", "vermelho alaranjado"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: mediana do traço do produto no varejo, sem os reflexos brancos.
+  ...shades("mari-gl", "estimada", [
+    ["yummy", "Yummy", "#bc6b6d", "nude rosado"],
   ]),
 ];
 
