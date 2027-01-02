@@ -1042,6 +1042,11 @@ export const UNRATED: Unrated[] = [
   ]),
   ...tones("tracta-mhd", "amostra", [["84", "84 Avelã"]]),
   ...tones("tracta-bvr", "amostra", [["pina", "Pina"]]),
+  ...tones("tracta-bjm", "amostra", [
+    ["celebrate", "Celebrate"],
+    ["fabulous-bridal", "Fabulous Bridal"],
+    ["honey-moon", "Honey Moon"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

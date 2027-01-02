@@ -4309,6 +4309,13 @@ export const LINES = {
     desc: "Batom em bala semimatte, criado com a maquiadora Vanessa Rozan.",
     bareNames: true,
   },
+  "tracta-bjm": {
+    brand: "Tracta",
+    name: "Batom Junior Mendes by Tracta",
+    category: "BATOM · SEMIMATTE",
+    desc: "Batom em bala semimatte, criado com o maquiador Junior Mendes.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
