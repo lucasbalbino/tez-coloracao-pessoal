@@ -4341,4 +4341,8 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "mari-gs-proud": qdb("20056311/87f91fd1-6dbd-4b79-a87b-deb44326146b-20056311-mari-maria-gin-glow-bat-stick-proud-11g.png"),
   "mari-gs-show": qdb("20056312/8a12c318-b5e1-4ed6-b112-60163401375f-20056312-mari-maria-gin-glow-bat-stick-show-11g.png"),
   "mari-gs-true": qdb("20056313/f33e9d33-6dce-4226-b088-f0e2acefd99c-20056313-mari-maria-ging-glow-bat-stick-true-11g.png"),
+  "mari-gq-classic": qdb("20056314/fbd7599b-209b-416a-b189-0f903029ea2e-20056314-mari-mariaginglow-bat-liq-classic-4ml.png"),
+  "mari-gq-epic": qdb("20056315/d9a27710-0b62-4da3-973a-3acc9a7870b9-20056315-mari-mariaginglow-bat-liq-epic-4ml.png"),
+  "mari-gq-iconic": qdb("20056316/e7649cb0-5ce5-4d02-99c2-e6eda61fa1bf-20056316-mari-mariaginglow-bat-liq-iconic-4ml.png"),
+  "mari-gq-model": crm("6315e696b62b045882c5e5200bb1ff83e0869eed.jpg?1683300249"),
 };

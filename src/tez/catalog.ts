@@ -4684,6 +4684,13 @@ export const LINES = {
     desc: "Batom em bastão fino, de acabamento matte e textura cremosa.",
     bareNames: true,
   },
+  "mari-gq": {
+    brand: "Mari Maria",
+    name: "Ginger Glow Batom Líquido",
+    category: "BATOM LÍQUIDO · MATTE",
+    desc: "Batom líquido de acabamento matte, de alta pigmentação.",
+    bareNames: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
@@ -10633,6 +10640,13 @@ export const PRODUCTS: Product[] = [
     ["proud", "Proud", "#6c403e", "marrom escuro"],
     ["show", "Show", "#8d5444", "marrom"],
     ["true", "True", "#ad645a", "marrom rosado"],
+  ]),
+  // Cores lidas em marimariamakeup.com e varejo (belezanaweb.com.br, consultaremedios.com.br, drogaraia.com.br) em 31/12/2026: traço do produto no varejo.
+  // CONFERIR: Nas fotos em lábios, o vermelho de Epic é mais fechado do que o lido.
+  ...shades("mari-gq", "estimada", [
+    ["classic", "Classic", "#e77e84", "rosa nude"],
+    ["epic", "Epic", "#f5000d", "vermelho"],
+    ["iconic", "Iconic", "#501018", "vinho escuro"],
   ]),
 ];
 

@@ -3826,6 +3826,10 @@ export const EANS: Record<string, Ean[]> = {
   "mari-gs-proud": [{ code: "7896032685154", source: "varejo" }], // Proud
   "mari-gs-show": [{ code: "7896032685161", source: "varejo" }], // Show
   "mari-gs-true": [{ code: "7896032685178", source: "varejo" }], // True
+  "mari-gq-classic": [{ code: "7896032685529", source: "varejo" }], // Classic
+  "mari-gq-epic": [{ code: "7896032685512", source: "varejo" }], // Epic
+  "mari-gq-iconic": [{ code: "7896032685505", source: "varejo" }], // Iconic
+  "mari-gq-model": [{ code: "7896032685499", source: "varejo" }], // Model
 };
 
 /** O dígito verificador fecha a conta: pesos 1 e 3 alternados, soma múltipla de 10. */
