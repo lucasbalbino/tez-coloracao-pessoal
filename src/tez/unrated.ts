@@ -1024,6 +1024,11 @@ export const UNRATED: Unrated[] = [
     ["40108", "Lip Bunny Triple"],
     ["liplove", "LipLove"],
   ]),
+  ...tones("fran-gs", "amostra", [
+    ["cherry", "Cherry Lips"],
+    ["juicy", "Juicy Lips"],
+    ["cookie", "Cookie Lips"],
+  ]),
 ];
 
 /** Um produto do site, com ou sem nota. */

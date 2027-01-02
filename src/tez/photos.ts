@@ -3913,4 +3913,7 @@ export const PHOTOS: Record<string, (px: number) => string> = {
   "fran-gl-40104": frn("lip-bunny-fran-02.jpg"),
   "fran-gl-40106": frn("Gloss-Franboesa-Fran-by-FR-02.jpg"),
   "fran-gl-40108": frn("lip-bunny-triple-fran-by-fr-02.jpg"),
+  "fran-gs-cherry": epo(1075342, "7898724571417_3.jpg"),
+  "fran-gs-juicy": epo(1075341, "7898724571417_1.jpg"),
+  "fran-gs-cookie": epo(1075340, "7898724571417_2.jpg"),
 };

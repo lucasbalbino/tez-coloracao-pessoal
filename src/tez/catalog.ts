@@ -4238,6 +4238,14 @@ export const LINES = {
     bareNames: true,
     sheer: true,
   },
+  "fran-gs": {
+    brand: "Fran by Franciny Ehlke",
+    name: "Glosslicious",
+    category: "GLOSS · BRILHANTE",
+    desc: "Trio de glosses de brilho intenso, vendido em kit de edição limitada.",
+    bareNames: true,
+    sheer: true,
+  },
 } satisfies Record<string, Line>;
 
 export type LineId = keyof typeof LINES;
